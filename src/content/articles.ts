@@ -61,6 +61,8 @@ import * as passerEpargneIsrFiscalite from "./articles/passer-epargne-isr-fiscal
 import * as questionnaireDurabilite from "./articles/questionnaire-durabilite-assurance-vie-comment-repondre";
 import * as gestionPiloteeOuLibre from "./articles/gestion-pilotee-ou-gestion-libre-assurance-vie-isr";
 import * as etfIsrOuFondsActif from "./articles/etf-isr-ou-fonds-isr-actif-lequel-choisir";
+import * as souscrireAvIsr from "./articles/souscrire-assurance-vie-isr-etapes-documents-delais";
+import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp";
 
 type ArticleModule = {
   meta: ArticleMeta;
@@ -119,6 +121,8 @@ const modules: ArticleModule[] = [
   questionnaireDurabilite,
   gestionPiloteeOuLibre,
   etfIsrOuFondsActif,
+  souscrireAvIsr,
+  ouSouscrireAvIsr,
 ];
 
 /** Tous les articles, triés par date de publication décroissante. */
