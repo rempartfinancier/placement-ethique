@@ -28,6 +28,7 @@ import * as engagementVsExclusion from "./articles/engagement-actionnarial-vs-ex
 import * as assuranceVieIsrGuide from "./articles/assurance-vie-isr-guide-2026";
 import * as assuranceVieLuxembourgeoise from "./articles/assurance-vie-luxembourgeoise-investissement-responsable";
 import * as perVsAssuranceVie from "./articles/per-vs-assurance-vie-isr";
+import * as guideAchatPerIsr from "./articles/guide-achat-per-isr";
 import * as perProtectionFamiliale from "./articles/per-protection-familiale";
 import * as perEthiqueRetraite from "./articles/per-ethique-optimiser-retraite";
 import * as quelleEnveloppe from "./articles/quelle-enveloppe-investissement-ethique";
@@ -125,6 +126,7 @@ const modules: ArticleModule[] = [
   souscrireAvIsr,
   ouSouscrireAvIsr,
   guideAchatAvIsr,
+  guideAchatPerIsr,
 ];
 
 /** Tous les articles, triés par date de publication décroissante. */
