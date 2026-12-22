@@ -67,6 +67,7 @@ import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-ban
 import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
 import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
+import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
 
 type ArticleModule = {
   meta: ArticleMeta;
@@ -131,6 +132,7 @@ const modules: ArticleModule[] = [
   guideAchatPerIsr,
   guideAchatAvLuxembourgeoise,
   guideAchatScpiIsr,
+  guideAchatFondsEtfIsr,
 ];
 
 /** Tous les articles, triés par date de publication décroissante. */
