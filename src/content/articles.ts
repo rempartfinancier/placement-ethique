@@ -69,6 +69,12 @@ import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-v
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
 import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
 import * as guideAchatEpargneSolidaire from "./articles/guide-achat-epargne-solidaire-finansol";
+import * as avIsrCasChiffre from "./articles/assurance-vie-isr-cas-chiffre-100000-euros-15-ans";
+import * as perIsrSimulation from "./articles/per-isr-simulation-20-ans-frais-contre-avantage-fiscal";
+import * as avLuxCoutReel from "./articles/assurance-vie-luxembourgeoise-responsable-cout-reel-cas-300000-euros";
+import * as scpiIsrRendementNet from "./articles/scpi-isr-rendement-net-reel-apres-frais-et-impots";
+import * as fondsEtfLireDic from "./articles/fonds-etf-isr-lire-un-dic-frais-courants-cas-20-ans";
+import * as epargneSolidaireCout from "./articles/epargne-solidaire-combien-va-vraiment-aux-projets-cas-10000-euros";
 
 type ArticleModule = {
   meta: ArticleMeta;
@@ -135,6 +141,12 @@ const modules: ArticleModule[] = [
   guideAchatScpiIsr,
   guideAchatFondsEtfIsr,
   guideAchatEpargneSolidaire,
+  avIsrCasChiffre,
+  perIsrSimulation,
+  avLuxCoutReel,
+  scpiIsrRendementNet,
+  fondsEtfLireDic,
+  epargneSolidaireCout,
 ];
 
 /** Tous les articles, triés par date de publication décroissante. */

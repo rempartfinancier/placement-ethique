@@ -4,7 +4,7 @@ import { PageHero } from "@/components/PageHero";
 
 // Mentions légales — texte canonique du brief (§9.1), commun au réseau
 // EXP Capital : EXP Capital est la SEULE entité mentionnée ; jamais
-// Épargne Plurielle ni Uptimi Conseil, ni aucun statut CIF/mandat.
+// Uptimi Conseil, ni aucun statut CIF/mandat.
 
 export const Route = createFileRoute("/mentions-legales")({
   head: () => ({
