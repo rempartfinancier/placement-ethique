@@ -65,6 +65,7 @@ import * as etfIsrOuFondsActif from "./articles/etf-isr-ou-fonds-isr-actif-leque
 import * as souscrireAvIsr from "./articles/souscrire-assurance-vie-isr-etapes-documents-delais";
 import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp";
 import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
+import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
 
 type ArticleModule = {
   meta: ArticleMeta;
@@ -127,6 +128,7 @@ const modules: ArticleModule[] = [
   ouSouscrireAvIsr,
   guideAchatAvIsr,
   guideAchatPerIsr,
+  guideAchatAvLuxembourgeoise,
 ];
 
 /** Tous les articles, triés par date de publication décroissante. */
