@@ -68,6 +68,7 @@ import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
 import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
 import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
+import * as guideAchatEpargneSolidaire from "./articles/guide-achat-epargne-solidaire-finansol";
 
 type ArticleModule = {
   meta: ArticleMeta;
@@ -133,6 +134,7 @@ const modules: ArticleModule[] = [
   guideAchatAvLuxembourgeoise,
   guideAchatScpiIsr,
   guideAchatFondsEtfIsr,
+  guideAchatEpargneSolidaire,
 ];
 
 /** Tous les articles, triés par date de publication décroissante. */
