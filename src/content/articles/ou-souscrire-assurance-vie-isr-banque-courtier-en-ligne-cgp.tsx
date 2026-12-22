@@ -128,8 +128,10 @@ export function Corps() {
       <ul>
         <li>
           <strong>Le coût d'entrée.</strong> L'absence de frais sur versement, pratique courante
-          dans ce canal, évite de perdre d'emblée jusqu'à 5 % de chaque versement, plafond légal
-          annuel des frais à l'entrée et sur versement selon service-public.gouv.fr.
+          dans ce canal, évite de perdre d'emblée une fraction de chaque versement : les frais sur
+          versement, fixés librement par chaque contrat, sont prélevés à la souscription et à chaque
+          versement ultérieur, et atteignent couramment plusieurs pour cent dans les réseaux
+          traditionnels.
         </li>
         <li>
           <strong>L'étendue de l'univers.</strong> Une architecture ouverte permet souvent d'accéder à
@@ -274,7 +276,9 @@ export function Corps() {
           détaille les modèles.
         </li>
         <li>
-          <strong>L'indépendance réelle.</strong> Le mot « indépendant » n'est pas protégé : demandez
+          <strong>L'indépendance réelle.</strong> Le mot « indépendant » dans un nom commercial ne
+          garantit pas, à lui seul, un conseil indépendant au sens réglementaire (qui interdit de
+          conserver des rétrocessions sur les placements financiers) : demandez
           combien d'assureurs partenaires et combien de contrats le conseiller peut effectivement
           vous proposer, et selon quelle logique ils ont été choisis.
         </li>

@@ -237,8 +237,10 @@ export function Corps() {
         </li>
         <li>
           <strong>La sécurité de l'assureur.</strong> Le fonds en euros est garanti par l'assureur,
-          pas par l'État. En France, un mécanisme de garantie des assurés existe, avec un plafond
-          par assuré à vérifier sur le site officiel du fonds de garantie. Pour un contrat
+          pas par l'État. En France, le Fonds de garantie des assurances de personnes (FGAP)
+          intervient en cas de défaillance de l'assureur, dans la limite de 70 000 € par assuré et
+          par assureur pour l'assurance vie, tous contrats confondus ; ce plafond se vérifie sur le
+          site officiel du fonds. Pour un contrat
           luxembourgeois, le dispositif est différent, avec le{" "}
           <LienArticle slug="assurance-vie-luxembourgeoise-investissement-responsable">
             triangle de sécurité
@@ -488,10 +490,12 @@ export function Corps() {
         pouvez renoncer sans motif.
       </p>
       <p>
-        Le délai de renonciation s'allonge dans certains cas particuliers (information
-        précontractuelle incomplète, par exemple) : la fiche officielle de{" "}
+        Le délai de renonciation s'allonge lorsque l'information précontractuelle n'a pas été
+        correctement remise : il court alors à partir de la remise des documents manquants, dans la
+        limite de huit ans à compter de la date où vous avez été informé de la conclusion du
+        contrat. La fiche officielle de{" "}
         <a
-          href="https://www.service-public.gouv.fr/particuliers/vosdroits/F15274"
+          href="https://www.service-public.gouv.fr/particuliers/vosdroits/F15268"
           target="_blank"
           rel="noreferrer"
         >
