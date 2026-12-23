@@ -36,7 +36,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Comment sont imposés les fonds et ETF ISR ?",
-      a: "Cela dépend de l'enveloppe : assurance vie, PER, PEA ou compte-titres. Sur un compte-titres, les gains relèvent du prélèvement forfaitaire unique, de 31,4 % depuis 2026 selon les sources que nous suivons, taux à vérifier. En assurance vie, la fiscalité est celle du contrat. En PEA, les règles dépendent de l'ancienneté du plan. Les règles évoluent : vérifiez-les avant d'agir.",
+      a: "Cela dépend de l'enveloppe : assurance vie, PER, PEA ou compte-titres. Sur un compte-titres, les gains relèvent du prélèvement forfaitaire unique, de 31,4 % depuis 2026 (12,8 % d'impôt et 18,6 % de prélèvements sociaux). En assurance vie, la fiscalité est celle du contrat. En PEA, les règles dépendent de l'ancienneté du plan. Les règles évoluent : vérifiez-les avant d'agir.",
     },
     {
       q: "Faut-il privilégier un fonds Article 9 ?",
@@ -54,7 +54,7 @@ export function Corps() {
           lisez le document d'informations clés (DIC) en cinq minutes : objectif, indicateur de
           risque, coûts, durée recommandée, puis vérifiez le label et l'indice. Pour 50 000 €
           investis pendant 20 ans, à rendement brut identique de 5 % par an, un écart de frais
-          annuels de 1,5 point (2,5 % contre 0,95 % tout compris) produit environ 28 700 € de
+          annuels d'environ 1,5 point (2,5 % contre 0,95 % tout compris) produit environ 28 700 € de
           différence avant impôt. L'ETF n'est pas toujours moins cher, et un fonds actif peut
           justifier ses frais : ce qui compte, c'est de savoir ce que l'on paie. Les fonds et ETF
           présentent un risque de perte en capital.
@@ -207,13 +207,12 @@ export function Corps() {
       </table>
       <p>
         Le piège serait de conclure « l'ETF gagne toujours ». L'hypothèse de rendement brut égal est
-        précisément ce que personne ne peut garantir. Un fonds actif qui bat son indice de plus de
-        1,5 point par an, net de frais, sur 20 ans justifierait son prix, et rien ne dit qu'un
-        gérant y parvienne de façon régulière : les études sur la persistance de la surperformance
-        ne s'accordent pas. À l'inverse, un ETF peut présenter un écart de suivi par rapport à son
-        indice, un indice ESG peut sous-performer sur certaines périodes, et un portefeuille d'ETF
-        thématiques est loin d'un marché large. Le calcul établit ce que l'on paie, pas ce que l'on
-        gagnera.
+        précisément ce que personne ne peut garantir. Un fonds actif qui battrait son indice
+        d'environ 1,5 point par an avant frais, pendant 20 ans, compenserait son surcoût, mais rien
+        ne permet de savoir à l'avance quel gérant y parviendra. À l'inverse, un ETF peut présenter
+        un écart de suivi par rapport à son indice, un indice ESG peut sous-performer sur certaines
+        périodes, et un portefeuille d'ETF thématiques est loin d'un marché large. Le calcul établit
+        ce que l'on paie, pas ce que l'on gagnera.
       </p>
       <p>
         La conclusion pratique : si vous achetez un fonds actif, soyez capable de dire ce que le
@@ -237,8 +236,8 @@ export function Corps() {
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           la refonte de SFDR et les règles de l'ESMA sur les noms de fonds
         </LienArticle>{" "}
-        décrit le cadre. Gardez en tête qu'un seuil de 80 % laisse jusqu'à 20 % de l'actif sans
-        contrainte.
+        décrit le cadre. Gardez en tête qu'un seuil de 80 % laisse jusqu'à 20 % de l'actif hors de
+        la stratégie annoncée, sous réserve des exclusions.
       </p>
       <h3>L'indice « ESG » qui ressemble beaucoup à l'indice classique</h3>
       <p>
@@ -275,10 +274,11 @@ export function Corps() {
       </p>
       <h3>L'Article 9 pris pour un sommet de vertu</h3>
       <p>
-        Les classifications SFDR sont déclaratives. En novembre 2025, la Commission européenne a
-        proposé de remplacer les Articles 8 et 9 par trois catégories de produits, dans une réforme
-        encore en discussion ; son calendrier est à vérifier. D'ici là, utilisez la classification
-        comme un point de départ, et consultez{" "}
+        Les classifications SFDR sont déclaratives. Le 19 novembre 2026, le Conseil et le Parlement
+        européens ont trouvé un accord provisoire pour remplacer les Articles 8 et 9 par trois
+        catégories de produits ; le texte doit encore être adopté formellement et s'appliquera deux
+        ans après sa publication. D'ici là, utilisez la classification comme un point de départ, et
+        consultez{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           ce que garantissent vraiment les Articles 8 et 9
         </LienArticle>
@@ -286,8 +286,10 @@ export function Corps() {
       </p>
       <h3>Le greenwashing par le vocabulaire</h3>
       <p>
-        « Engagé », « positif », « impact », « transition » n'ont pas de définition légale. Voyez
-        comment les repérer dans{" "}
+        « Engagé » ou « positif » n'ont pas de définition légale. « Impact » et « transition » sont
+        encadrés par les orientations de l'ESMA lorsqu'ils figurent dans le nom d'un fonds, mais pas
+        lorsqu'ils apparaissent dans une brochure ou dans le nom d'un contrat. Voyez comment les
+        repérer dans{" "}
         <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
           notre méthode pour repérer le greenwashing d'un fonds vert
         </LienArticle>
@@ -317,8 +319,7 @@ export function Corps() {
         </li>
         <li>
           <strong>En compte-titres.</strong> Prélèvement forfaitaire unique sur les gains, de 31,4 %
-          depuis 2026 selon les sources que nous suivons (taux à vérifier), sans limite de
-          versement.
+          depuis 2026 (12,8 % d'impôt et 18,6 % de prélèvements sociaux), sans limite de versement.
         </li>
       </ul>
       <p>

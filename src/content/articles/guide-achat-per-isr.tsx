@@ -1096,9 +1096,11 @@ export function Corps() {
           <strong>Relever votre plafond.</strong> Il figure sur votre dernier avis d'imposition, à
           la rubrique « plafond épargne retraite ». Pour les versements de 2026, il est égal à 10 %
           des revenus professionnels de 2025, avec un minimum de 4 710 € et un maximum de 37 680 €
-          pour un salarié ; les indépendants disposent d'un mode de calcul spécifique, plus élevé.
-          Les plafonds non utilisés des années précédentes s'y ajoutent, et les couples soumis à
-          imposition commune peuvent mutualiser les leurs.
+          pour un salarié (calculés sur le plafond de la sécurité sociale de 2025 ;
+          service-public.gouv.fr affiche un maximum de 38 448 €, qui correspond au plafond de 2026 :
+          c'est votre avis d'imposition qui fait foi) ; les indépendants disposent d'un mode de
+          calcul spécifique, plus élevé. Les plafonds non utilisés des années précédentes s'y
+          ajoutent, et les couples soumis à imposition commune peuvent mutualiser les leurs.
         </li>
         <li>
           <strong>Présélectionner deux ou trois contrats</strong> et réunir pour chacun la notice,
@@ -1130,11 +1132,18 @@ export function Corps() {
       </ol>
       <p>
         Sur le report des plafonds, une précision s'impose. La loi de finances pour 2026 a porté de
-        trois à cinq ans la durée pendant laquelle un plafond non utilisé peut être reporté. D'après
-        les commentaires publiés à ce jour, cet allongement vaut pour les plafonds constitués à
-        partir de 2026 ; ceux des années antérieures resteraient soumis à l'ancienne durée. Si vous
-        comptez sur d'anciens plafonds pour un versement important, faites confirmer le montant
-        disponible par votre avis d'imposition ou par votre centre des finances publiques.
+        trois à cinq ans la durée pendant laquelle un plafond non utilisé peut être reporté. D'après{" "}
+        <a
+          href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+          target="_blank"
+          rel="noreferrer"
+        >
+          service-public.gouv.fr
+        </a>
+        , cet allongement vaut pour les plafonds constitués à partir de 2026 ; la part non utilisée
+        de 2024 reste utilisable jusqu'en 2027, celle de 2025 jusqu'en 2028. Si vous comptez sur
+        d'anciens plafonds pour un versement important, faites confirmer le montant disponible par
+        votre avis d'imposition ou par votre centre des finances publiques.
       </p>
 
       <h3>Quels documents préparer ?</h3>

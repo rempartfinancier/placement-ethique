@@ -276,7 +276,7 @@ Branche `content/articles-2026-11-14`. Rien n'est poussé ni fusionné : relectu
 
 ## Transversal
 - Auteurs : alternance Petrisot / Pollet / Petrisot (non modifiée) — à confirmer par l'éditeur.
-- Aucun « CIF », « ORIAS », « Épargne Plurielle », « Uptimi », « Calendly », « TODO » ou « À CONFIRMER » dans les trois articles ; slugs `LienArticle` tous existants.
+- Aucun « CIF », « ORIAS », « [ancien partenaire, nom dans CLAUDE.md] », « Uptimi », « Calendly », « TODO » ou « À CONFIRMER » dans les trois articles ; slugs `LienArticle` tous existants.
 - Validations après corrections : prettier + eslint OK sur les trois fichiers, `bun run build` OK, `tsc --noEmit` : seule l'erreur préexistante `src/lib/antispam.test.ts`. `src/routeTree.gen.ts` modifié par le build, non commité.
 
 ## Relecture 2026-11-15 — ETF ISR ou fonds ISR actif
@@ -288,7 +288,7 @@ Branche `content/articles-2026-11-14`. Rien n'est poussé ni fusionné : relectu
 - Orientations ESMA34-1592494965-657 (version FR lue) : points 4 à 6 (application 3 mois après publication, +6 mois pour les fonds existants), 15 à 18 (seuil 80 % ; exclusions art. 12(1) a-c ou a-g). Communiqué ESMA du 21/08/2024 : application le 21/11/2024, fonds existants au 21/05/2025. Dates confirmées.
 - Règlement délégué (UE) 2020/1818 : art. 3, 7(1) (7 % par an), 9 (30 %), 10(2) (exclusions a-c au 31/12/2022), 11 (50 %), 12(1) a-g (1 % charbon, 10 % combustibles liquides, 50 % gaz, 50 % électricité > 100 g CO2e/kWh) confirmés sur le texte anglais (version retenue au Royaume-Uni, legislation.gov.uk, libellé identique hors « UK » / nomenclature) ; EUR-Lex inaccessible à l'outil.
 - Paragraphe « Notre grille de lecture » : aucune conclusion sur la performance, aucune accusation nommée, aucun avantage du cabinet. Conservé.
-- Aucun ETF, fonds, société de gestion ni fournisseur d'indice nommé ; aucun « CIF », « ORIAS », « Épargne Plurielle », « Uptimi », « Calendly », « TODO » ; « recommandation » non employé ; vouvoiement. Liens entrants (`etf-isr-debutants`, `pieges-inconvenients-investissement-ethique`) et entrée `articles.ts` corrects.
+- Aucun ETF, fonds, société de gestion ni fournisseur d'indice nommé ; aucun « CIF », « ORIAS », « [ancien partenaire, nom dans CLAUDE.md] », « Uptimi », « Calendly », « TODO » ; « recommandation » non employé ; vouvoiement. Liens entrants (`etf-isr-debutants`, `pieges-inconvenients-investissement-ethique`) et entrée `articles.ts` corrects.
 
 **Corrigé (avant → après)**
 - Résumé : « Ce point d'écart est la seule différence certaine : […] les données du régulateur européen ne désignent aucun gagnant durable » (inexact : l'ESMA montre un retard moyen des fonds actions actifs sur 1 et 10 ans) → l'écart de frais est connu d'avance ; les moyennes du régulateur varient selon la classe d'actifs et la période et ne préjugent pas de l'avenir.

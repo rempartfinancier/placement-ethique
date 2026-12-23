@@ -185,9 +185,10 @@ export function Corps() {
             <td>Label associatif de la finance solidaire (FAIR)</td>
             <td>
               Le financement d'activités d'utilité sociale ou environnementale ; pour les fonds dits
-              « 90-10 », une poche de 5 à 10 % en titres d'entreprises solidaires
+              « 90-10 », une poche de 5 à 15 % (10 % au plus avant le relèvement du plafond) en
+              titres d'entreprises solidaires
             </td>
-            <td>Que les 90 % restants répondent à vos critères : vérifiez leur gestion</td>
+            <td>Que le reste du fonds réponde à vos critères : vérifiez sa gestion</td>
           </tr>
           <tr>
             <td>SFDR, article 8 ou 9</td>
@@ -208,10 +209,10 @@ export function Corps() {
         </a>
         . Le référentiel Greenfin a été révisé en 2024 : consultez la version en vigueur sur le site
         du ministère chargé de la Transition écologique avant de vous appuyer sur une exclusion
-        précise. Enfin, la classification SFDR est en cours de refonte : la Commission européenne a
-        proposé le 20 novembre 2025 de remplacer les articles 8 et 9 par trois catégories, dont
-        l'application n'est pas attendue avant 2028 selon les calendriers publiés. Nous suivons ce
-        dossier dans{" "}
+        précise. Enfin, la classification SFDR est en cours de refonte : le 19 novembre 2026, le
+        Conseil et le Parlement européens ont trouvé un accord provisoire pour remplacer les
+        articles 8 et 9 par trois catégories ; le texte doit encore être adopté formellement et
+        s'appliquera deux ans après sa publication. Nous suivons ce dossier dans{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           notre article sur la refonte du SFDR et les règles de l'ESMA sur les noms de fonds
         </LienArticle>

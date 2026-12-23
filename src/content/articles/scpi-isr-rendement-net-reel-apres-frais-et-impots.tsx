@@ -84,10 +84,10 @@ export function Corps() {
 
       <h2>Du taux de distribution au rendement net : les quatre couches</h2>
       <p>
-        Le « taux de distribution » est le dividende brut versé sur l'année, rapporté au prix moyen
-        de souscription de la part. Il est calculé avant fiscalité de l'associé. Il n'est ni un taux
-        de rendement interne, ni une garantie. Entre cette annonce et votre poche, quatre couches
-        s'intercalent.
+        Le « taux de distribution » est le dividende brut versé au titre de l'année, rapporté au
+        prix de souscription de la part au 1er janvier de cette année. Il est calculé avant
+        fiscalité de l'associé. Il n'est ni un taux de rendement interne, ni une garantie. Entre
+        cette annonce et votre poche, quatre couches s'intercalent.
       </p>
       <table>
         <thead>
@@ -181,7 +181,8 @@ export function Corps() {
       <p>
         Le rendement annuel net est ici le taux qui égalise les 50 000 € investis à la somme des
         revenus nets annuels et de la valeur de revente après dix ans. Il illustre un ordre de
-        grandeur, non un résultat attendu. Trois enseignements s'en dégagent.
+        grandeur, non un résultat attendu, et ne tient pas compte de la part de CSG déductible du
+        revenu imposable, qui allège légèrement l'impôt. Trois enseignements s'en dégagent.
       </p>
       <ul>
         <li>
@@ -215,12 +216,19 @@ export function Corps() {
       <h3>Les loyers : revenus fonciers</h3>
       <p>
         En détention directe, les loyers sont des revenus fonciers imposables au barème de l'impôt
-        sur le revenu, auxquels s'ajoutent les prélèvements sociaux de 17,2 %. Les sources que nous
-        avons consultées indiquent que la hausse de CSG de la loi de financement de la sécurité
-        sociale pour 2026 ne concerne pas les revenus fonciers : à vérifier sur les textes en
-        vigueur. Un régime micro-foncier existe sous un plafond de revenus bruts fonciers annuels,
-        avec un abattement forfaitaire de 30 % ; il est rarement le plus favorable lorsque la SCPI
-        est la seule source de revenus fonciers, mais il se simule.
+        sur le revenu, auxquels s'ajoutent les prélèvements sociaux de 17,2 %. La hausse de CSG de
+        la loi de financement de la sécurité sociale pour 2026 ne concerne pas les revenus fonciers,
+        d'après{" "}
+        <a
+          href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2329"
+          target="_blank"
+          rel="noreferrer"
+        >
+          service-public.gouv.fr
+        </a>
+        . Un régime micro-foncier existe jusqu'à 15 000 € de revenus fonciers bruts annuels, avec un
+        abattement forfaitaire de 30 %, mais il n'est pas ouvert si vos seuls revenus fonciers
+        proviennent de parts de SCPI : il faut aussi louer un bien nu en direct.
       </p>
       <h3>Les revenus de source étrangère</h3>
       <p>
@@ -292,9 +300,10 @@ export function Corps() {
         </li>
         <li>
           <strong>La classification SFDR.</strong> Article 8 ou 9 est une déclaration de la société
-          de gestion, non une certification. Le cadre est en cours de réforme : en novembre 2025, la
-          Commission européenne a proposé de le remplacer par trois catégories de produits, et le
-          calendrier d'adoption est à vérifier. Voyez{" "}
+          de gestion, non une certification. Le cadre est en cours de réforme : le 19 novembre 2026,
+          le Conseil et le Parlement européens ont trouvé un accord provisoire pour remplacer ces
+          articles par trois catégories de produits ; le texte doit encore être adopté formellement
+          et s'appliquera deux ans après sa publication. Voyez{" "}
           <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
             ce que garantissent les Articles 8 et 9
           </LienArticle>
@@ -416,7 +425,7 @@ export function Corps() {
       </p>
       <p>
         Ne pas faire le calcul, c'est découvrir à la dixième année que l'on a immobilisé 50 000 €
-        pour un gain annuel à peine supérieur à celui d'un placement sans frais d'entrée. La
+        pour un gain annuel proche de celui d'un placement sans frais d'entrée, voire inférieur. La
         prochaine étape : reprenez le tableau avec votre tranche d'imposition, demandez à la société
         de gestion le détail par pays, le plan de travaux et le TOF des dernières années, et suivez
         les étapes du <LienArticle slug="guide-achat-scpi-isr">guide d'achat</LienArticle>.

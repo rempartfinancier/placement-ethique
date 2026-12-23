@@ -24,7 +24,7 @@ export const meta: ArticleMeta = {
   faq: [
     {
       q: "Que finance exactement un fonds solidaire dit « 90/10 » ?",
-      a: "Environ 90 % de l'encours est investi comme un fonds classique, et une part limitée, de l'ordre de 5 à 10 % et parfois davantage selon les produits, est investie dans des entreprises solidaires non cotées, souvent agréées ESUS (entreprise solidaire d'utilité sociale). Il ne s'agit pas d'un don : l'argent est investi en titres ou en prêts, que l'entreprise doit en principe rembourser ou rémunérer. La part constatée figure dans le reporting du fonds.",
+      a: "L'essentiel de l'encours est investi comme un fonds classique, et une part limitée, de 5 à 15 % depuis que le plafond de 10 % a été relevé, est investie dans des entreprises solidaires non cotées, souvent agréées ESUS (entreprise solidaire d'utilité sociale). Il ne s'agit pas d'un don : l'argent est investi en titres ou en prêts, que l'entreprise doit en principe rembourser ou rémunérer. La part constatée figure dans le reporting du fonds.",
     },
     {
       q: "Que signifie le label Finansol ?",
@@ -241,9 +241,9 @@ export function Corps() {
       <h3>Le label Finansol n'est pas un label de gestion</h3>
       <p>
         Il atteste d'un niveau de solidarité et de transparence du produit. Il ne dit rien de ce que
-        contient la partie de 90 % du fonds, ni de ses frais, ni de sa performance. Un fonds peut
-        être labellisé Finansol et détenir des entreprises que vous ne souhaitez pas financer. Pour
-        sa portée précise, lisez{" "}
+        contient la partie non solidaire du fonds, 85 à 95 % de l'actif, ni de ses frais, ni de sa
+        performance. Un fonds peut être labellisé Finansol et détenir des entreprises que vous ne
+        souhaitez pas financer. Pour sa portée précise, lisez{" "}
         <LienArticle slug="label-finansol-finance-solidaire">
           notre article sur le label Finansol
         </LienArticle>
@@ -270,9 +270,10 @@ export function Corps() {
       <h3>Une classification SFDR qui ne dit rien de la poche solidaire</h3>
       <p>
         Un fonds classé Article 8 ou 9 déclare une ambition de durabilité, sans lien nécessaire avec
-        la part solidaire. Le cadre européen est en cours de réforme : en novembre 2025, la
-        Commission européenne a proposé de remplacer les Articles 8 et 9 par trois catégories de
-        produits ; le calendrier d'adoption est à vérifier.{" "}
+        la part solidaire. Le cadre européen est en cours de réforme : le 19 novembre 2026, le
+        Conseil et le Parlement européens ont trouvé un accord provisoire pour remplacer les
+        Articles 8 et 9 par trois catégories de produits ; le texte doit encore être adopté
+        formellement et s'appliquera deux ans après sa publication.{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           Ce que garantissent les Articles 8 et 9
         </LienArticle>{" "}

@@ -246,9 +246,9 @@ export function Corps() {
             L'Info Durable
           </a>
           , l'arrêté a été publié au Journal officiel le 27 novembre 2026, pour une application aux
-          nouveaux candidats à partir du 1ᵉʳ janvier 2027 et une période de transition pour les
-          fonds déjà labellisés. Le texte renforce le volet climat : une part croissante des actifs
-          (15 % en 2028, 25 % en 2029, 35 % en 2030, selon la même source) devra suivre une
+          nouveaux candidats à partir du 1ᵉʳ janvier 2027 et un délai d'un an laissé aux fonds déjà
+          labellisés pour s'y conformer. Le texte renforce le volet climat : une part croissante des
+          actifs (15 % en 2028, 25 % en 2029, 35 % en 2030, selon la même source) devra suivre une
           stratégie de décarbonation étayée par une trajectoire d'au moins dix ans. Conséquence
           pratique pour vous : demandez à la société de gestion sous quelle version du référentiel
           la SCPI est labellisée, et à quelle date tombe son prochain audit de renouvellement. Les
@@ -514,8 +514,9 @@ export function Corps() {
       </p>
       <p>
         Le cadre européen est lui-même en cours de refonte : les catégories « article 8 » et «
-        article 9 » doivent laisser place à de nouvelles catégories de produits, avec une période de
-        transition. Nous suivons ce dossier dans{" "}
+        article 9 » doivent laisser place à trois nouvelles catégories de produits, selon l'accord
+        provisoire trouvé le 19 novembre 2026 entre le Conseil et le Parlement européens, deux ans
+        après la publication du texte définitif. Nous suivons ce dossier dans{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           notre article sur la refonte de SFDR
         </LienArticle>
@@ -999,8 +1000,10 @@ export function Corps() {
           </a>
           , le taux des prélèvements sociaux reste de 17,2 % sur les revenus fonciers en 2026 : la
           hausse de la CSG votée pour 2026 ne les concerne pas. Le régime micro-foncier (abattement
-          forfaitaire de 30 %) est accessible sous conditions, notamment de plafond de revenus
-          fonciers ; à défaut, le régime réel permet de déduire les intérêts d'un emprunt.
+          forfaitaire de 30 %) est réservé aux foyers dont les revenus fonciers bruts ne dépassent
+          pas 15 000 € et qui louent aussi un bien nu en direct : il n'est pas ouvert si vos seuls
+          revenus fonciers viennent de SCPI ; à défaut, le régime réel permet de déduire les
+          intérêts d'un emprunt.
         </li>
         <li>
           <strong>SCPI investies hors de France.</strong> Les loyers de source étrangère sont

@@ -47,7 +47,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Un contrat luxembourgeois peut-il contenir un fonds en euros ?",
-      a: "Les contrats luxembourgeois reposent surtout sur des unités de compte, des fonds internes et des supports cotés ; le fonds en euros garanti à la française est rare. Si la sécurisation d'une partie du capital compte pour vous, vérifiez ce que le contrat propose à la place.",
+      a: "Parfois. Les contrats luxembourgeois reposent surtout sur des unités de compte et des fonds internes ; certains, proposés le plus souvent par des filiales d'assureurs français, donnent accès à un fonds en euros réassuré en France, avec une part souvent limitée. Si la sécurisation d'une partie du capital compte pour vous, demandez si ce support existe, dans quelle limite et auprès de quel réassureur.",
     },
   ],
 };
@@ -223,8 +223,8 @@ export function Corps() {
         comprise dans le rachat est imposée, avec un abattement annuel de 4 600 € pour une personne
         seule ou 9 200 € pour un couple soumis à imposition commune, puis un taux de 7,5 % sur la
         part des primes inférieure ou égale à 150 000 € (primes versées depuis le 27 septembre
-        2017), et 12,8 % au-delà. Pour un versement de 300 000 €, une partie du contrat relève donc
-        du taux de 12,8 %. Ces règles sont décrites par{" "}
+        2017), et 12,8 % au-delà. Pour un versement de 300 000 €, sans autre contrat, environ la
+        moitié des gains relève donc du taux de 12,8 %. Ces règles sont décrites par{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F15274"
           target="_blank"
@@ -237,18 +237,35 @@ export function Corps() {
       <p>
         Les prélèvements sociaux, de 17,2 % sur les produits d'assurance vie, s'ajoutent. En 2026,
         la loi de financement de la sécurité sociale a relevé la CSG sur certains revenus du
-        capital, mais les produits d'assurance vie semblent exclus de cette hausse selon les sources
-        que nous avons consultées : point à vérifier sur les textes en vigueur. Pour un contrat
-        souscrit auprès d'un assureur étranger, la manière dont ces prélèvements sont collectés,
-        directement par l'assureur ou par déclaration de l'épargnant, doit être clarifiée avant de
-        signer, car elle change la gestion de votre trésorerie à la sortie. Vérifiez-la auprès de
-        l'assureur et du service des impôts.
+        capital, mais les produits d'assurance vie sont exclus de cette hausse, d'après{" "}
+        <a
+          href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2329"
+          target="_blank"
+          rel="noreferrer"
+        >
+          service-public.gouv.fr
+        </a>
+        . Pour un contrat souscrit auprès d'un assureur étranger, la manière dont ces prélèvements
+        sont collectés, directement par l'assureur ou par déclaration de l'épargnant, doit être
+        clarifiée avant de signer, car elle change la gestion de votre trésorerie à la sortie.
+        Vérifiez-la auprès de l'assureur et du service des impôts.
       </p>
       <p>
         À cela s'ajoute une obligation de déclaration : un contrat souscrit à l'étranger doit être
-        déclaré à l'administration fiscale française, dans la déclaration de revenus, avec une
-        amende en cas d'oubli. Les modalités exactes (formulaire, périmètre, contrats concernés)
-        sont à confirmer sur impots.gouv.fr.
+        déclaré chaque année à l'administration fiscale française, avec la déclaration de revenus
+        (formulaire 3916-3916 bis), sous peine d'une amende de 1 500 € par contrat non déclaré. Les
+        modalités à jour figurent sur impots.gouv.fr.
+      </p>
+      <p>
+        Enfin, un point à surveiller : le budget 2027, adopté par le Parlement le 18 décembre 2026
+        selon la presse spécialisée, était encore soumis au Conseil constitutionnel et non promulgué
+        à notre connaissance au 23 décembre. Son article 6 réserve le régime fiscal de l'assurance
+        vie aux contrats qui respectent plusieurs conditions : primes versées en numéraire, unités
+        de compte proches de celles admises en droit français, fonds dédiés sans actifs liés au
+        souscripteur ou à ses proches. Ces conditions viseraient les contrats souscrits depuis le
+        1er octobre 2026 et les primes versées depuis cette date sur les contrats plus anciens ;
+        pour les fonds dédiés de ces derniers, l'échéance serait le 1er juillet 2027. Vérifiez le
+        texte promulgué et ses décrets avant de souscrire.
       </p>
       <p>
         Côté transmission, l'assurance vie bénéficie du régime de l'article 990 I du Code général
@@ -333,8 +350,9 @@ export function Corps() {
       <h3>Une classification SFDR présentée comme une certification</h3>
       <p>
         Article 8 et Article 9 sont des déclarations de la société de gestion, soumises à un cadre
-        en réforme. En novembre 2025, la Commission européenne a proposé de remplacer ces articles
-        par trois catégories de produits ; le calendrier d'adoption est à vérifier.{" "}
+        en réforme. Le 19 novembre 2026, le Conseil et le Parlement européens ont trouvé un accord
+        provisoire pour remplacer ces articles par trois catégories de produits ; le texte doit
+        encore être adopté formellement et s'appliquera deux ans après sa publication.{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           Notre article sur la refonte de SFDR
         </LienArticle>{" "}
@@ -342,9 +360,10 @@ export function Corps() {
       </p>
       <h3>Un questionnaire de durabilité mal rempli</h3>
       <p>
-        Depuis la directive européenne sur les marchés d'instruments financiers, les distributeurs
-        doivent recueillir vos préférences de durabilité. Vos réponses guident la sélection des
-        supports : répondre trop vite risque de rendre ces supports incohérents avec vos souhaits.{" "}
+        Depuis août 2022, les règles européennes sur la distribution d'assurances imposent aux
+        distributeurs de recueillir vos préférences de durabilité lorsqu'ils vous conseillent un
+        produit d'investissement. Vos réponses guident la sélection des supports : répondre trop
+        vite risque de rendre ces supports incohérents avec vos souhaits.{" "}
         <LienArticle slug="questionnaire-durabilite-assurance-vie-comment-repondre">
           Comment répondre au questionnaire de durabilité
         </LienArticle>{" "}

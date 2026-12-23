@@ -87,7 +87,7 @@ sont des données d'entrée, au même titre qu'une contrainte d'API.
   immatriculée au RCS de Versailles sous le n° 987 986 247, inscrite à l'ORIAS sous
   le n° 25005915 (vérifiable sur www.orias.fr). **EXP Capital N'EST PAS CIF**
   (conseiller en investissements financiers au sens réglementaire).
-- **Ne jamais** mentionner « Épargne Plurielle », « Uptimi Conseil », un statut CIF,
+- **Ne jamais** mentionner « [ancien partenaire, nom dans CLAUDE.md] », « Uptimi Conseil », un statut CIF,
   un mandat, ou toute référence à un conseil réglementé qui n'est pas celui-ci. Ce
   sont des noms d'entités *sœurs* du même réseau, utilisées sur d'autres sites — ne
   jamais les faire apparaître ici, même par erreur de copier-coller.

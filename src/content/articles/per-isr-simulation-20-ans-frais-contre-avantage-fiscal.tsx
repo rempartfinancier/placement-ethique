@@ -4,7 +4,8 @@ import { FaqArticle } from "./faq";
 
 export const meta: ArticleMeta = {
   slug: "per-isr-simulation-20-ans-frais-contre-avantage-fiscal",
-  title: "PER ISR : sur 20 ans, vos frais peuvent absorber les deux tiers de l'avantage fiscal",
+  title:
+    "PER ISR : sur 20 ans, un écart de frais peut absorber près de la moitié de l'avantage fiscal",
   excerpt:
     "Simulation chiffrée d'un PER responsable sur 20 ans : économie d'impôt à l'entrée, fiscalité à la sortie, poids des frais et pièges de la gestion pilotée « responsable ».",
   readingTime: "17 min",
@@ -19,11 +20,11 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Quel est le plafond de déduction d'un PER en 2026 ?",
-      a: "Pour les salariés, le plafond annuel est de 10 % des revenus professionnels de l'année précédente, dans la limite de 10 % de 8 plafonds annuels de la sécurité sociale, avec un minimum de 10 % d'un plafond. Sur la base du plafond 2025 (47 100 €), cela donne un maximum d'environ 37 680 € et un minimum d'environ 4 710 € : montants à vérifier sur votre avis d'imposition, qui indique votre plafond disponible, reports inclus.",
+      a: "Pour les salariés, le plafond annuel est de 10 % des revenus professionnels de l'année précédente, dans la limite de 10 % de 8 plafonds annuels de la sécurité sociale, avec un minimum de 10 % d'un plafond. Sur la base du plafond 2025 (47 100 €), cela donne un maximum d'environ 37 680 € et un minimum d'environ 4 710 € : service-public.gouv.fr affiche de son côté un maximum de 38 448 €, qui correspond au plafond de la sécurité sociale de 2026. Le montant qui fait foi est celui de votre avis d'imposition, reports inclus.",
     },
     {
       q: "Que se passe-t-il si mes versements sont plus élevés que mon plafond ?",
-      a: "La fraction excédentaire n'est pas déductible de votre revenu imposable. Vous pouvez cependant utiliser les plafonds non utilisés des trois années précédentes, reportables. Vérifiez sur l'avis d'impôt le montant disponible avant de verser.",
+      a: "La fraction excédentaire n'est pas déductible de votre revenu imposable. Vous pouvez cependant utiliser vos plafonds non utilisés des années précédentes : ils sont reportables trois ans pour ceux constitués jusqu'en 2025, cinq ans à partir de ceux de 2026. Vérifiez sur l'avis d'impôt le montant disponible avant de verser.",
     },
     {
       q: "Peut-on récupérer son PER avant la retraite ?",
@@ -51,14 +52,14 @@ export function Corps() {
         <p>
           <strong>En résumé :</strong> un PER « responsable » vous fait économiser de l'impôt
           aujourd'hui et vous en demandera demain. Dans notre simulation, 3 000 € versés chaque
-          année pendant 20 ans, par un contribuable imposé à 30 %, génèrent environ 18 000 € de
-          déductions, dont 11 400 € de gain net d'arbitrage de tranche si l'on est imposé à 11 % à
-          la retraite. Or l'écart de frais entre un PER sobre et un PER cher, à gestion identique,
-          représente à lui seul environ 7 600 € sur la période, soit les deux tiers de cet avantage.
-          Avant de comparer des logos de label, additionnez donc les frais, vérifiez le contenu réel
-          de la gestion pilotée et demandez la composition de la poche non cotée. Les unités de
-          compte présentent un risque de perte en capital, et l'épargne est bloquée jusqu'à la
-          retraite hors cas légaux.
+          année pendant 20 ans, par un contribuable imposé à 30 %, génèrent environ 18 000 €
+          d'économie d'impôt, dont 11 400 € de gain net si l'on est imposé à 11 % à la retraite. Or
+          l'écart de frais entre un PER sobre et un PER cher, à gestion identique, représente à lui
+          seul environ 7 500 € d'épargne en moins, soit environ 5 200 € après impôt sur les gains :
+          près de la moitié de cet avantage. Avant de comparer des logos de label, additionnez donc
+          les frais, vérifiez le contenu réel de la gestion pilotée et demandez la composition de la
+          poche non cotée. Les unités de compte présentent un risque de perte en capital, et
+          l'épargne est bloquée jusqu'à la retraite hors cas légaux.
         </p>
       </div>
 
@@ -139,9 +140,9 @@ export function Corps() {
         Calcul purement arithmétique, qui suppose que chaque versement tient dans votre plafond et
         ne vous fait pas changer de tranche. Ce plafond, pour un salarié, est de 10 % de vos revenus
         professionnels de l'année précédente, plafonné à 10 % de huit fois le plafond annuel de la
-        sécurité sociale (soit environ 37 680 € avec le plafond de 47 100 € de 2025, à vérifier),
-        avec un minimum d'environ 4 710 €. Votre avis d'imposition indique le montant exact
-        disponible, plafonds des trois années précédentes inclus. Depuis le 1er janvier 2026, les
+        sécurité sociale (soit environ 37 680 € avec le plafond de 47 100 € de 2025), avec un
+        minimum d'environ 4 710 €. Votre avis d'imposition indique le montant exact disponible,
+        plafonds non utilisés des années précédentes inclus. Depuis le 1er janvier 2026, les
         versements effectués à compter de 70 ans ne sont plus déductibles, d'après{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/actualites/A18841"
@@ -194,12 +195,12 @@ export function Corps() {
               <strong>≈ 79 000 €</strong>
             </td>
             <td>
-              <strong>≈ 71 400 €</strong>
+              <strong>≈ 71 500 €</strong>
             </td>
           </tr>
           <tr>
             <td>Écart dû aux frais</td>
-            <td colSpan={2}>≈ 7 600 € en faveur du PER A</td>
+            <td colSpan={2}>≈ 7 500 € en faveur du PER A</td>
           </tr>
         </tbody>
       </table>
@@ -208,18 +209,18 @@ export function Corps() {
         l'entrée, les 60 000 € versés sont déduits : 18 000 € d'impôt économisé. À la sortie, ces
         mêmes 60 000 € seront imposés au barème de l'impôt sur le revenu, comme le décrit
         service-public.gouv.fr. Si votre tranche à la retraite est de 11 %, cela représente 6 600 €.
-        L'arbitrage de tranche vaut donc 18 000 − 6 600 = 11 400 €. L'écart de frais de 7 600 €
-        absorbe les deux tiers de ce gain.
+        L'arbitrage de tranche vaut donc 18 000 − 6 600 = 11 400 €. L'écart de frais réduit les
+        gains de 7 500 €, soit environ 5 200 € une fois déduits les 31,4 % qui auraient été prélevés
+        sur ces gains : près de la moitié (45 %) de l'avantage fiscal.
       </p>
       <p>
         Trois réserves. D'abord, la sortie en capital en une seule fois peut vous faire monter de
         tranche l'année de la sortie : fractionner le retrait ou choisir la rente change le calcul.
         Ensuite, la part de gains est soumise au prélèvement forfaitaire unique et aux prélèvements
-        sociaux : 31,4 % depuis le 1er janvier 2026 selon les guides que nous suivons (12,8 %
-        d'impôt et 18,6 % de prélèvements sociaux), taux à vérifier sur les textes en vigueur lors
-        de la sortie, car les règles ont changé en 2026 et peuvent changer encore. Enfin, nous
-        ignorons ici votre tranche à la retraite, qui est la variable décisive : si elle reste à 30
-        %, l'arbitrage s'annule et seule subsiste la question des frais.
+        sociaux : 31,4 % depuis le 1er janvier 2026 (12,8 % d'impôt et 18,6 % de prélèvements
+        sociaux). Ces règles ont changé en 2026 et peuvent changer encore d'ici à votre sortie.
+        Enfin, nous ignorons ici votre tranche à la retraite, qui est la variable décisive : si elle
+        reste à 30 %, l'arbitrage s'annule et seule subsiste la question des frais.
       </p>
       <p>
         Le détail de ces arbitrages, ainsi que la manière de choisir un montant de versement, se
@@ -280,8 +281,9 @@ export function Corps() {
       <p>
         Certains contrats facturent une gestion pilotée responsable plus cher que la gestion pilotée
         standard. Comparez les deux, à contenu égal. Si l'option verte coûte 0,3 point de plus par
-        an, sur 20 ans elle représente l'équivalent d'environ 6 % de la valeur finale : ce peut être
-        justifié, à condition de savoir pourquoi.
+        an, elle réduit la valeur finale d'environ 3 % après 20 ans de versements annuels réguliers,
+        et de près de 6 % pour une somme placée dès le départ : ce peut être justifié, à condition
+        de savoir pourquoi.
       </p>
 
       <h2>Les autres pièges de lecture d'un PER « responsable »</h2>
@@ -310,9 +312,10 @@ export function Corps() {
         </li>
         <li>
           <strong>La confusion entre SFDR et label.</strong> Une classification Article 8 est
-          déclarée par la société de gestion. Le cadre est en cours de refonte : en novembre 2025,
-          la Commission européenne a proposé de remplacer les Articles 8 et 9 par trois catégories
-          de produits, et le calendrier d'adoption est à vérifier.{" "}
+          déclarée par la société de gestion. Le cadre est en cours de refonte : le 19 novembre
+          2026, le Conseil et le Parlement européens ont trouvé un accord provisoire pour remplacer
+          les Articles 8 et 9 par trois catégories de produits ; le texte doit encore être adopté
+          formellement et s'appliquera deux ans après sa publication.{" "}
           <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
             Notre article sur la refonte de SFDR
           </LienArticle>{" "}

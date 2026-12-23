@@ -17,7 +17,7 @@ chaque affirmation, et publie sa propre grille de rémunération en clair.
 
 1. **EXP Capital est la SEULE entité juridique mentionnée** : SASU au capital
    de 1 000 €, RCS Versailles 987 986 247, ORIAS n° 25005915 (www.orias.fr).
-   EXP Capital N'EST PAS CIF. Ne JAMAIS écrire : « Épargne Plurielle »,
+   EXP Capital N'EST PAS CIF. Ne JAMAIS écrire : « [ancien partenaire, nom dans CLAUDE.md] »,
    « Uptimi », « CIF », « conseiller en investissements financiers », un
    mandat, ou toute référence à un conseil réglementé.
 2. Le site est **informatif et éducatif**. Aucun CTA ne dit « conseil

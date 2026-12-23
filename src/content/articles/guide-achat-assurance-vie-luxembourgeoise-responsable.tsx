@@ -733,6 +733,17 @@ export function Corps() {
         qui est à vérifier dans la documentation fiscale de l'assureur.
       </p>
       <p>
+        <strong>À surveiller fin 2026.</strong> Le budget 2027, adopté par le Parlement le 18
+        décembre 2026 selon la presse spécialisée, était encore soumis au Conseil constitutionnel et
+        non promulgué à notre connaissance au 23 décembre. Son article 6 réserve le régime fiscal de
+        l'assurance vie aux contrats qui respectent plusieurs conditions : primes versées en
+        numéraire, unités de compte proches de celles admises en droit français, fonds dédiés sans
+        actifs liés au souscripteur ou à ses proches. Ces conditions viseraient les contrats
+        souscrits depuis le 1er octobre 2026 et les primes versées depuis cette date sur les
+        contrats plus anciens ; pour les fonds dédiés de ces derniers, l'échéance serait le 1er
+        juillet 2027. Vérifiez le texte promulgué et ses décrets avant de souscrire.
+      </p>
+      <p>
         Si vous envisagez de vendre des placements existants pour alimenter le contrat, notre
         article{" "}
         <LienArticle slug="passer-epargne-isr-fiscalite-par-enveloppe">
@@ -833,7 +844,9 @@ export function Corps() {
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           ce que garantissent vraiment les Articles 8 et 9
         </LienArticle>
-        . Ce cadre est en cours de révision au niveau européen ; notre point sur{" "}
+        . Ce cadre est en cours de révision : le 19 novembre 2026, le Conseil et le Parlement
+        européens ont trouvé un accord provisoire pour remplacer ces articles par trois catégories
+        de produits, applicables deux ans après la publication du texte définitif ; notre point sur{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           la refonte de SFDR et les règles de l'ESMA sur les noms de fonds
         </LienArticle>{" "}

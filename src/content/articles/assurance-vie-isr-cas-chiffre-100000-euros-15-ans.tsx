@@ -24,7 +24,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Les prélèvements sociaux ont-ils augmenté en 2026 sur l'assurance vie ?",
-      a: "La loi de financement de la sécurité sociale pour 2026 a relevé la CSG sur certains revenus du capital, mais les sources que nous avons consultées indiquent que les produits des contrats d'assurance vie en sont exclus et restent à 17,2 %. Ce point est à vérifier sur les textes en vigueur le jour du rachat.",
+      a: "Non. La loi de financement de la sécurité sociale pour 2026 a porté les prélèvements sociaux à 18,6 % sur une partie des revenus du capital, mais les produits des contrats d'assurance vie restent à 17,2 %, comme l'indique service-public.gouv.fr. Le taux applicable est celui en vigueur le jour du rachat.",
     },
     {
       q: "Que couvre la garantie de 70 000 € en cas de faillite de l'assureur ?",
@@ -140,8 +140,8 @@ export function Corps() {
       <p>
         Les distributeurs d'assurance vie doivent publier sur leur site un tableau standardisé des
         frais de leurs contrats. Cette obligation de transparence est relativement récente et sa
-        qualité varie : certains tableaux sont lisibles, d'autres ne renvoient qu'à la notice. Nous
-        recommandons de demander la version à jour et de la rapprocher du{" "}
+        qualité varie : certains tableaux sont lisibles, d'autres ne renvoient qu'à la notice.
+        Demandez la version à jour et rapprochez-la du{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F15273"
           target="_blank"
@@ -149,8 +149,7 @@ export function Corps() {
         >
           descriptif de souscription de service-public.gouv.fr
         </a>
-        . La base légale exacte de ce tableau est à vérifier sur Légifrance avant de la citer face à
-        un distributeur.
+        .
       </p>
       <p>
         Pour une vue d'ensemble de ce que coûtent les contrats dans le détail, consultez{" "}
@@ -238,10 +237,11 @@ export function Corps() {
       <p>
         Les deux contrats sont, dans la brochure, « responsables ». Le contrat B peut même avoir une
         gamme labellisée plus étoffée. Mais un point de frais annuels supplémentaire, plus deux
-        points à l'entrée, coûte un quart de la plus-value brute sur quinze ans. L'enseignement
-        n'est pas que le contrat A est préférable : il peut avoir une gamme plus pauvre, un assureur
-        moins solide ou un service moins bon. L'enseignement est que le débat sur le caractère
-        responsable ne dispense jamais de poser l'addition.
+        points à l'entrée, coûte plus du quart de la plus-value que le placement aurait produite
+        sans aucun frais (environ 80 000 €). L'enseignement n'est pas que le contrat A est
+        préférable : il peut avoir une gamme plus pauvre, un assureur moins solide ou un service
+        moins bon. L'enseignement est que le débat sur le caractère responsable ne dispense jamais
+        de poser l'addition.
       </p>
       <p>
         Une réserve de méthode. Dans la réalité, les frais de gestion du contrat s'appliquent
@@ -286,10 +286,17 @@ export function Corps() {
       <p>
         Un point d'actualité 2026 : la loi de financement de la sécurité sociale a relevé de 1,4
         point la CSG sur certains revenus du capital, portant à 18,6 % le taux global de
-        prélèvements sociaux sur ces revenus. Les sources que nous avons consultées indiquent que
-        les produits des contrats d'assurance vie sont exclus de cette hausse et restent à 17,2 %.
-        Comme ce point peut évoluer, il est à vérifier sur les textes en vigueur au moment du
-        rachat. Le cas ci-dessous retient 17,2 %.
+        prélèvements sociaux sur ces revenus. Les produits des contrats d'assurance vie sont exclus
+        de cette hausse et restent à 17,2 %, d'après{" "}
+        <a
+          href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2329"
+          target="_blank"
+          rel="noreferrer"
+        >
+          service-public.gouv.fr
+        </a>
+        . Le taux applicable sera celui en vigueur au moment du rachat. Le cas ci-dessous retient
+        17,2 %.
       </p>
       <table>
         <thead>
@@ -357,7 +364,7 @@ export function Corps() {
       <h2>Les pièges de lecture d'un contrat « responsable »</h2>
       <p>
         Le greenwashing en assurance vie prend moins la forme d'un mensonge que d'un raccourci.
-        Voici ceux que nous rencontrons le plus souvent en accompagnant des épargnants.
+        Voici les plus courants.
       </p>
       <h3>« Contrat éthique » : un adjectif, pas un cahier des charges</h3>
       <p>
@@ -370,9 +377,9 @@ export function Corps() {
       </p>
       <h3>Le fonds en euros, grand absent de la discussion</h3>
       <p>
-        Pour beaucoup de contrats, 40 à 70 % de l'épargne reste placée sur le fonds en euros. Son
-        contenu, géré par l'assureur dans son actif général, n'est pas choisi par vous et sa
-        composition précise est rarement publiée au niveau d'une ligne. Demandez la politique
+        Dans beaucoup de contrats, une part importante de l'épargne reste placée sur le fonds en
+        euros. Son contenu, géré par l'assureur dans son actif général, n'est pas choisi par vous et
+        sa composition précise est rarement publiée au niveau d'une ligne. Demandez la politique
         d'investissement de l'assureur, ses exclusions sectorielles et son taux d'obligations vertes
         ou sociales. À défaut, la partie sécurisée de votre épargne est peut-être la moins «
         responsable » de votre contrat. Notre article{" "}
@@ -419,12 +426,12 @@ export function Corps() {
       <p>
         Le règlement européen SFDR oblige les sociétés de gestion à classer leurs fonds, notamment
         en Article 8 (promotion de caractéristiques environnementales ou sociales) et Article 9
-        (objectif d'investissement durable). Cette classification est auto-déclarée. En novembre
-        2025, la Commission européenne a proposé de remplacer ces articles par trois catégories de
-        produits, dites « transition », « ESG basics » et « durable », dans le cadre d'une réforme
-        qui doit encore être discutée par le Parlement européen et le Conseil. Le calendrier
-        d'adoption est à vérifier : en pratique, la mention « Article 8 » ou « Article 9 » sur un
-        document commercial 2026 peut donc changer de nom prochainement. Notre article{" "}
+        (objectif d'investissement durable). Cette classification est auto-déclarée. Le 19 novembre
+        2026, le Conseil et le Parlement européens ont trouvé un accord provisoire pour remplacer
+        ces articles par trois catégories de produits, dites « transition », « ESG basics » et «
+        durable » ; le texte doit encore être adopté formellement et s'appliquera deux ans après sa
+        publication. D'ici là, les mentions « Article 8 » et « Article 9 » restent en vigueur. Notre
+        article{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           sur la refonte de SFDR et les règles de l'ESMA sur les noms de fonds
         </LienArticle>{" "}
@@ -523,9 +530,9 @@ export function Corps() {
       <p>
         Retenons trois choses. Un contrat responsable se juge à ce qu'il contient, y compris sa
         poche sécurisée, et non à son adjectif. Sur quinze ans, un point de frais annuels en plus
-        peut coûter plusieurs dizaines de milliers d'euros sur 100 000 € investis, comme le montre
-        ce cas, sans que la dimension responsable y gagne quoi que ce soit. Enfin, la fiscalité
-        après 8 ans est favorable, mais elle ne corrige pas un contrat trop cher.
+        coûte environ 20 000 € sur 100 000 € investis dans les hypothèses de ce cas, sans que la
+        dimension responsable y gagne quoi que ce soit. Enfin, la fiscalité après 8 ans est
+        favorable, mais elle ne corrige pas un contrat trop cher.
       </p>
       <p>
         Ne pas faire ce calcul a un coût que vous ne verrez pas : il ne figurera sur aucun relevé.

@@ -203,8 +203,8 @@ export function Corps() {
             </td>
             <td>
               Les dimensions sociales et de gouvernance au-delà des controverses ; la présence
-              possible du nucléaire depuis la révision de 2024 ; un choix restreint (un peu plus
-              d'une centaine de fonds début 2026 selon le ministère)
+              possible du nucléaire depuis la révision de 2024 ; un choix restreint (98 fonds selon
+              la page du ministère consultée le 23 décembre 2026)
             </td>
             <td>
               <a
@@ -299,9 +299,10 @@ export function Corps() {
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           notre article sur ce que garantit la classification Article 8 ou 9
         </LienArticle>
-        . Une révision du règlement est en cours de négociation au niveau européen ; à notre
-        connaissance, à la date de rédaction, les catégories actuelles s'appliquent toujours et le
-        calendrier de la réforme reste à vérifier auprès des sources officielles. Nous suivons ce
+        . Une révision du règlement est en cours : le 19 novembre 2026, le Conseil et le Parlement
+        européens ont trouvé un accord provisoire pour remplacer ces catégories par trois nouvelles
+        ; le texte doit encore être adopté formellement et s'appliquera deux ans après sa
+        publication. D'ici là, les catégories actuelles s'appliquent toujours. Nous suivons ce
         dossier dans{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           notre point sur la refonte du SFDR et les règles de l'ESMA sur les noms de fonds
@@ -860,15 +861,15 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Dans cet exemple, l'écart entre le premier et le deuxième montage atteint 10 528 € au bout
-        de quinze ans, pour 30 000 € versés. Ce chiffre ne dit pas que l'ETF rapportera davantage :
-        il dit que, pour arriver au même résultat, le fonds actif doit produire environ 1,5 point de
-        performance avant frais de plus chaque année pendant quinze ans. Certains fonds y
-        parviennent sur certaines périodes, d'autres non, et rien ne permet de le savoir d'avance.
-        Le surcoût, lui, est connu le jour de la signature. Pour refaire le calcul avec vos
-        montants, le <a href="/outils/simulateur">simulateur d'épargne</a> donne des ordres de
-        grandeur à partir d'hypothèses que vous fixez ; ses résultats sont des pistes, pas des
-        prévisions.
+        Dans cet exemple, l'écart entre l'ETF et le fonds actif, tous deux en gestion libre, atteint
+        10 528 € au bout de quinze ans, pour 30 000 € versés. Ce chiffre ne dit pas que l'ETF
+        rapportera davantage : il dit que, pour arriver au même résultat, le fonds actif doit
+        produire environ 1,5 point de performance avant frais de plus chaque année pendant quinze
+        ans. Certains fonds y parviennent sur certaines périodes, d'autres non, et rien ne permet de
+        le savoir d'avance. Le surcoût, lui, est connu le jour de la signature. Pour refaire le
+        calcul avec vos montants, le <a href="/outils/simulateur">simulateur d'épargne</a> donne des
+        ordres de grandeur à partir d'hypothèses que vous fixez ; ses résultats sont des pistes, pas
+        des prévisions.
       </p>
       <p>
         Pour Claire, la situation type du début, ce tableau transforme une impression en question
