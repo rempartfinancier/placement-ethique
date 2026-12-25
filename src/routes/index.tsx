@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { CTA } from "@/components/CTA";
@@ -24,7 +25,7 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Placement éthique : investir sans greenwashing | Placement-éthique.fr" },
+      { title: titreOnglet("Placement éthique : investir sans greenwashing") },
       {
         name: "description",
         content:

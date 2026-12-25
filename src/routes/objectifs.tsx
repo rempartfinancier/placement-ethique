@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
@@ -21,8 +22,7 @@ export const Route = createFileRoute("/objectifs")({
   head: () => ({
     meta: [
       {
-        title:
-          "Quel placement pour quel objectif de vie ? Retraite, enfants, impôts, transmission | Placement-éthique.fr",
+        title: titreOnglet("Quel placement pour quel objectif de vie ?"),
       },
       {
         name: "description",

@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
@@ -8,8 +9,7 @@ export const Route = createFileRoute("/guide")({
   head: () => ({
     meta: [
       {
-        title:
-          "Diagnostic contrat ISR (PDF gratuit) — votre assurance vie est-elle vraiment transparente ? | Placement-éthique.fr",
+        title: titreOnglet("Diagnostic contrat ISR : PDF gratuit"),
       },
       {
         name: "description",

@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
@@ -16,7 +17,7 @@ export const Route = createFileRoute("/a-propos")({
   head: () => ({
     meta: [
       {
-        title: "Qui sommes-nous ? Le cabinet qui vérifie avant d'affirmer | Placement-éthique.fr",
+        title: titreOnglet("Qui sommes-nous ? Le cabinet qui vérifie avant d'affirmer"),
       },
       {
         name: "description",

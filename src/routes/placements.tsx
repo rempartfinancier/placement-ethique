@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
@@ -26,7 +27,7 @@ export const Route = createFileRoute("/placements")({
   head: () => ({
     meta: [
       {
-        title: "Quels placements responsables choisir ? Le panorama complet | Placement-éthique.fr",
+        title: titreOnglet("Quels placements responsables choisir ? Le panorama complet"),
       },
       {
         name: "description",

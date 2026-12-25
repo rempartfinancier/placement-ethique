@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { getArticle, articleContent } from "@/content/articles";
 import { ArticleLayout } from "@/components/ArticleLayout";
+import { titreArticle } from "@/lib/seo";
 
 export const Route = createFileRoute("/articles/$slug")({
   loader: ({ params }) => {
@@ -13,7 +14,7 @@ export const Route = createFileRoute("/articles/$slug")({
     if (!a) return {};
     return {
       meta: [
-        { title: `${a.title} | Placement-éthique.fr` },
+        { title: titreArticle(a.slug, a.title) },
         { name: "description", content: a.excerpt },
         { property: "og:title", content: a.title },
         { property: "og:description", content: a.excerpt },

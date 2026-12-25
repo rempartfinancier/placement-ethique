@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -19,7 +20,7 @@ import {
 export const Route = createFileRoute("/outils/per-isr")({
   head: () => ({
     meta: [
-      { title: "Simulateur PER ISR — économie d'impôt et capital retraite | Placement-éthique.fr" },
+      { title: titreOnglet("Simulateur PER ISR — économie d'impôt et capital retraite") },
       {
         name: "description",
         content:

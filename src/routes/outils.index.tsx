@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -28,7 +29,7 @@ import {
 export const Route = createFileRoute("/outils/")({
   head: () => ({
     meta: [
-      { title: "Outils & simulateurs éthiques | Placement-éthique.fr" },
+      { title: titreOnglet("Outils & simulateurs éthiques") },
       {
         name: "description",
         content:

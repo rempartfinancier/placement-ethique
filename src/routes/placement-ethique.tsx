@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
@@ -6,7 +7,7 @@ import { articles } from "@/content/articles";
 import type { ArticleCategory } from "@/content/article-types";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
-const TITLE = "Placement éthique : guide complet 2026 | Placement-éthique.fr";
+const TITLE = titreOnglet("Placement éthique : guide complet 2026");
 const DESCRIPTION =
   "Placement éthique : définition, différences entre ISR, ESG et solidaire, principaux supports, méthode en 5 vérifications pour repérer le greenwashing, FAQ.";
 const URL = "https://placement-ethique.fr/placement-ethique";
@@ -274,24 +275,26 @@ function PlacementEthiquePage() {
           </p>
 
           <h2>Éthique, ISR, ESG, solidaire, impact : quelles différences ?</h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Terme</th>
-                <th>Ce qu'il désigne</th>
-              </tr>
-            </thead>
-            <tbody>
-              {definitions.map((d) => (
-                <tr key={d.terme}>
-                  <td>
-                    <strong>{d.terme}</strong>
-                  </td>
-                  <td>{d.sens}</td>
+          <div className="overflow-x-auto">
+            <table>
+              <thead>
+                <tr>
+                  <th>Terme</th>
+                  <th>Ce qu'il désigne</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {definitions.map((d) => (
+                  <tr key={d.terme}>
+                    <td>
+                      <strong>{d.terme}</strong>
+                    </td>
+                    <td>{d.sens}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
           <p>
             Pour approfondir :{" "}
             <Link to="/articles/$slug" params={{ slug: "isr-esg-impact-investing-differences" }}>
@@ -306,28 +309,30 @@ function PlacementEthiquePage() {
             dans des enveloppes différentes. Le tableau ci-dessous les compare sur ce qu'elles
             financent, le risque et le point de vigilance principal.
           </p>
-          <table>
-            <thead>
-              <tr>
-                <th>Famille</th>
-                <th>Ce qu'elle finance</th>
-                <th>Risque</th>
-                <th>À surveiller</th>
-              </tr>
-            </thead>
-            <tbody>
-              {familles.map((f) => (
-                <tr key={f.nom}>
-                  <td>
-                    <strong>{f.nom}</strong>
-                  </td>
-                  <td>{f.finance}</td>
-                  <td>{f.risque}</td>
-                  <td>{f.vigilance}</td>
+          <div className="overflow-x-auto">
+            <table>
+              <thead>
+                <tr>
+                  <th>Famille</th>
+                  <th>Ce qu'elle finance</th>
+                  <th>Risque</th>
+                  <th>À surveiller</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {familles.map((f) => (
+                  <tr key={f.nom}>
+                    <td>
+                      <strong>{f.nom}</strong>
+                    </td>
+                    <td>{f.finance}</td>
+                    <td>{f.risque}</td>
+                    <td>{f.vigilance}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
           <p>
             Les unités de compte présentent un risque de perte en capital. Ce tableau est une
             présentation générale, non une recommandation. Pour aller plus loin, chaque famille a

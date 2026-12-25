@@ -220,28 +220,30 @@ function CgpPage() {
           </ol>
 
           <h2>CGP, conseiller bancaire ou investir seul : que choisir ?</h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Critère</th>
-                <th>Cabinet de gestion de patrimoine</th>
-                <th>Conseiller bancaire</th>
-                <th>Investir seul</th>
-              </tr>
-            </thead>
-            <tbody>
-              {compare.map((c) => (
-                <tr key={c.critere}>
-                  <td>
-                    <strong>{c.critere}</strong>
-                  </td>
-                  <td>{c.cgp}</td>
-                  <td>{c.banque}</td>
-                  <td>{c.seul}</td>
+          <div className="overflow-x-auto">
+            <table>
+              <thead>
+                <tr>
+                  <th>Critère</th>
+                  <th>Cabinet de gestion de patrimoine</th>
+                  <th>Conseiller bancaire</th>
+                  <th>Investir seul</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {compare.map((c) => (
+                  <tr key={c.critere}>
+                    <td>
+                      <strong>{c.critere}</strong>
+                    </td>
+                    <td>{c.cgp}</td>
+                    <td>{c.banque}</td>
+                    <td>{c.seul}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
           <p>
             Aucune option n'est meilleure en toutes circonstances. Investir seul convient à qui a le
             temps et la méthode ; un accompagnement devient utile quand plusieurs enjeux se

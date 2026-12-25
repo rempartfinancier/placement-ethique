@@ -81,36 +81,32 @@ export function CookieConsent() {
     <div
       role="dialog"
       aria-label="Gestion des cookies"
-      className="fixed inset-x-0 bottom-0 z-50 p-4"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-background px-3 py-2"
+      style={{ boxShadow: "var(--shadow-elevated)" }}
     >
-      <div className="container-prose">
-        <div
-          className="mx-auto max-w-3xl rounded-2xl border border-border bg-background p-5"
-          style={{ boxShadow: "var(--shadow-elevated)" }}
+      <div className="mx-auto flex max-w-4xl items-center gap-2">
+        <p className="flex-1 text-xs leading-snug text-muted-foreground">
+          Mesure d'audience Google avec votre accord.{" "}
+          <Link to="/confidentialite" className="underline">
+            Détails
+          </Link>
+        </p>
+        <button
+          type="button"
+          className="btn-ghost text-xs"
+          style={{ padding: "0.6rem 0.8rem" }}
+          onClick={() => decider("refuse")}
         >
-          <p className="text-sm leading-relaxed text-muted-foreground">
-            <strong className="text-foreground">Cookies.</strong> Nous aimerions utiliser un outil
-            de mesure d'audience (Google Tag Manager) pour comprendre quelles pages vous sont
-            utiles. Aucun traceur n'est déposé tant que vous n'avez pas accepté — et le site
-            fonctionne exactement pareil sans. Détails dans notre{" "}
-            <Link to="/confidentialite" className="underline">
-              politique de confidentialité
-            </Link>
-            .
-          </p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <button
-              type="button"
-              className="btn-primary text-sm"
-              onClick={() => decider("accepte")}
-            >
-              Accepter la mesure d'audience
-            </button>
-            <button type="button" className="btn-ghost text-sm" onClick={() => decider("refuse")}>
-              Continuer sans accepter
-            </button>
-          </div>
-        </div>
+          Refuser
+        </button>
+        <button
+          type="button"
+          className="btn-ghost text-xs"
+          style={{ padding: "0.6rem 0.8rem" }}
+          onClick={() => decider("accepte")}
+        >
+          Accepter
+        </button>
       </div>
     </div>
   );

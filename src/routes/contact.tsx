@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -84,7 +85,7 @@ const conseillers = [
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Prendre rendez-vous — premier échange offert | Placement-éthique.fr" },
+      { title: titreOnglet("Prendre rendez-vous — premier échange offert") },
       {
         name: "description",
         content:

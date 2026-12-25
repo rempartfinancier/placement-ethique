@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import {
@@ -21,7 +22,7 @@ import { eur, pct } from "@/components/simulators/format";
 export const Route = createFileRoute("/outils/empreinte-carbone-epargne")({
   head: () => ({
     meta: [
-      { title: "Quelle est l'empreinte carbone de votre épargne ? | Placement-éthique.fr" },
+      { title: titreOnglet("Quelle est l'empreinte carbone de votre épargne ?") },
       {
         name: "description",
         content:

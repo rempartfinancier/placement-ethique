@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Clock, FileCheck2, ArrowRight } from "lucide-react";
@@ -17,7 +18,7 @@ import {
 export const Route = createFileRoute("/outils/portefeuilles-types")({
   head: () => ({
     meta: [
-      { title: "Portefeuilles éthiques types : où en est l'univers ISR ? | Placement-éthique.fr" },
+      { title: titreOnglet("Portefeuilles éthiques types : où en est l'univers ISR ?") },
       {
         name: "description",
         content:

@@ -1,3 +1,4 @@
+import { IMAGE_PARTAGE, ORGANISATION_JSON_LD, filAriane } from "@/lib/seo";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -77,7 +78,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  head: ({ matches }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -90,6 +91,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "Placement-éthique.fr" },
       { property: "og:site_name", content: "Placement-éthique.fr" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: IMAGE_PARTAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: IMAGE_PARTAGE },
       {
         property: "og:title",
         content: "Placement-éthique.fr — L'investissement éthique, sans le vernis",
@@ -134,6 +139,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "/favicon.svg",
       },
     ],
+    scripts: [ORGANISATION_JSON_LD, filAriane(matches[matches.length - 1]?.pathname ?? "")]
+      .filter(Boolean)
+      .map((d) => ({ type: "application/ld+json", children: JSON.stringify(d) })),
   }),
   shellComponent: RootShell,
   component: RootComponent,

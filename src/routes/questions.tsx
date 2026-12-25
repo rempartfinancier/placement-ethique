@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ChevronDown, Search } from "lucide-react";
@@ -399,8 +400,7 @@ export const Route = createFileRoute("/questions")({
   head: () => ({
     meta: [
       {
-        title:
-          "40 questions fréquentes sur l'investissement éthique — labels, SFDR, greenwashing | Placement-éthique.fr",
+        title: titreOnglet("Investissement éthique : 40 questions fréquentes"),
       },
       {
         name: "description",
