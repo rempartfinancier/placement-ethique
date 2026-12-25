@@ -11,7 +11,8 @@ import { Link } from "@tanstack/react-router";
 
 export const OUVRIR_COOKIES_EVENT = "pe-cookies-ouvrir";
 
-const STORAGE_KEY = "pe-consent-traceurs";
+// Clé renommée quand le bandeau a annoncé le pixel Meta : l'accord est redemandé.
+const STORAGE_KEY = "pe-consent-traceurs-2";
 // Conteneur GTM dédié à placement-ethique.fr (GO-LIVE-CHECKLIST item 3,
 // résolu). Le snippet <noscript>/<iframe> fourni par Google n'est
 // délibérément pas repris : il se charge inconditionnellement (aucune
@@ -48,13 +49,27 @@ function chargerGtm() {
   document.head.appendChild(script);
 }
 
+// Efface les cookies de mesure et de publicité déjà posés.
+function effacerCookies() {
+  const domaines = ["", location.hostname, `.${location.hostname.replace(/^www\./, "")}`];
+  for (const nom of document.cookie.split(";").map((c) => c.split("=")[0].trim())) {
+    if (!/^(_ga|_gid|_fbp|_fbc|_gcl)/.test(nom)) continue;
+    for (const d of domaines) {
+      document.cookie = `${nom}=; Max-Age=0; path=/${d ? `; domain=${d}` : ""}`;
+    }
+  }
+}
+
 export function CookieConsent() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const choix = lireChoix();
     if (choix === "accepte") chargerGtm();
-    else if (choix === null) setVisible(true);
+    else {
+      effacerCookies();
+      if (choix === null) setVisible(true);
+    }
 
     const ouvrir = () => setVisible(true);
     window.addEventListener(OUVRIR_COOKIES_EVENT, ouvrir);
@@ -68,11 +83,10 @@ export function CookieConsent() {
       /* stockage indisponible : le choix ne vaut que pour cette page */
     }
     setVisible(false);
-    if (choix === "accepte") {
-      chargerGtm();
-    }
-    // Refus après une acceptation antérieure : GTM peut être déjà chargé sur
-    // CETTE page — le refus prend pleinement effet dès la navigation suivante.
+    if (choix === "accepte") return chargerGtm();
+    effacerCookies();
+    // Retrait d'un accord : on recharge pour arrêter les traceurs déjà actifs.
+    if (document.querySelector('script[src*="googletagmanager.com/gtm.js"]')) location.reload();
   }
 
   if (!visible) return null;
@@ -86,7 +100,7 @@ export function CookieConsent() {
     >
       <div className="mx-auto flex max-w-4xl items-center gap-2">
         <p className="flex-1 text-xs leading-snug text-muted-foreground">
-          Mesure d'audience Google avec votre accord.{" "}
+          Mesure d'audience et publicité (Google, Meta) après accord.{" "}
           <Link to="/confidentialite" className="underline">
             Détails
           </Link>

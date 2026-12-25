@@ -59,15 +59,16 @@ function ConfidentialitePage() {
         <div className="container-prose max-w-3xl space-y-6">
           <Bloc titre="Cookies et traceurs — votre choix, dès la première visite">
             <p>
-              Un bandeau vous demande votre accord dès votre arrivée sur le site : la mesure
-              d'audience (Google Tag Manager) ne se charge qu'après votre acceptation. Si vous
-              refusez, aucun traceur n'est déposé — et le site fonctionne exactement pareil. Votre
-              choix est conservé 13 mois au maximum, puis redemandé, et vous pouvez le modifier à
-              tout moment ci-dessous ou via « Gérer les cookies » en bas de chaque page.
+              Un bandeau vous demande votre accord dès votre arrivée sur le site. Après votre
+              acceptation seulement, Google Tag Manager charge des outils de Google et de Meta (dont
+              le pixel Meta) pour la mesure d'audience et la publicité. Si vous refusez, ces outils
+              ne sont pas chargés, et le site fonctionne de la même façon. Votre choix est conservé
+              13 mois au maximum, puis redemandé, et vous pouvez le modifier à tout moment
+              ci-dessous ou via « Gérer les cookies » en bas de chaque page.
             </p>
             <p>
-              L'espace client n'utilise aucun cookie publicitaire : seuls des identifiants
-              techniques de session (authentification) sont nécessaires à son fonctionnement.
+              L'espace client a besoin d'identifiants techniques de session (authentification) pour
+              fonctionner.
             </p>
             <button
               type="button"
@@ -174,8 +175,8 @@ function ConfidentialitePage() {
                 contractuelles types) — hébergement du site ;
               </li>
               <li>
-                <strong className="text-foreground">Google Tag Manager / mesure d'audience</strong>{" "}
-                — statistiques de fréquentation.
+                <strong className="text-foreground">Google et Meta</strong> (via Google Tag Manager)
+                — mesure d'audience et publicité, uniquement après votre accord.
               </li>
             </ul>
             <p>
