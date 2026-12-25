@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -36,8 +37,7 @@ export const Route = createFileRoute("/tarifs")({
   head: () => ({
     meta: [
       {
-        title:
-          "Comment est rémunéré un cabinet de gestion de patrimoine spécialisé en investissement responsable ? | Placement-éthique.fr",
+        title: titreOnglet("Rémunération d'un cabinet en investissement responsable"),
       },
       {
         name: "description",

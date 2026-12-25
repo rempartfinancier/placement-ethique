@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -10,7 +11,7 @@ export const Route = createFileRoute("/outils/diagnostic")({
   head: () => ({
     meta: [
       {
-        title: "Diagnostic patrimoine éthique — solide ET aligné ? | Placement-éthique.fr",
+        title: titreOnglet("Diagnostic patrimoine éthique — solide ET aligné ?"),
       },
       {
         name: "description",

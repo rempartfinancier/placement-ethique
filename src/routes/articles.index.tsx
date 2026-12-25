@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -10,7 +11,7 @@ import { Clock, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/articles/")({
   head: () => ({
     meta: [
-      { title: "Articles & guides — Investissement éthique | Placement-éthique.fr" },
+      { title: titreOnglet("Articles & guides — Investissement éthique") },
       {
         name: "description",
         content:

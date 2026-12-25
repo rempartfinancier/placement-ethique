@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import {
@@ -41,8 +42,7 @@ export const Route = createFileRoute("/outils/comparateur-enveloppes")({
   head: () => ({
     meta: [
       {
-        title:
-          "Comparateur d'enveloppes — Assurance vie, PER ou compte-titres ? | Placement-éthique.fr",
+        title: titreOnglet("Comparateur : assurance vie, PER ou compte-titres ?"),
       },
       {
         name: "description",

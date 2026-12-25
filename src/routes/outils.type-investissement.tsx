@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -9,7 +10,7 @@ import { ArrowRight, ShieldCheck, RotateCcw } from "lucide-react";
 export const Route = createFileRoute("/outils/type-investissement")({
   head: () => ({
     meta: [
-      { title: "Quel type d'investissement responsable pour vous ? | Placement-éthique.fr" },
+      { title: titreOnglet("Quel type d'investissement responsable pour vous ?") },
       {
         name: "description",
         content:

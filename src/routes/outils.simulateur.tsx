@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -9,7 +10,7 @@ import { deserialiserEtat } from "@/lib/simulateur-placements/share";
 export const Route = createFileRoute("/outils/simulateur")({
   head: () => ({
     meta: [
-      { title: "Simulateur d'épargne responsable — assurance vie & PER | Placement-éthique.fr" },
+      { title: titreOnglet("Simulateur d'épargne responsable — assurance vie & PER") },
       {
         name: "description",
         content:

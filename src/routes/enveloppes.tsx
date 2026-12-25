@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
@@ -22,8 +23,7 @@ export const Route = createFileRoute("/enveloppes")({
   head: () => ({
     meta: [
       {
-        title:
-          "Assurance vie, PER, PEA ou CTO : quelle enveloppe pour investir responsable ? | Placement-éthique.fr",
+        title: titreOnglet("Assurance vie, PER, PEA : quelle enveloppe responsable ?"),
       },
       {
         name: "description",

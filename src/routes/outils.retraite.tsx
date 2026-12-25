@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArrowRight } from "lucide-react";
@@ -11,7 +12,7 @@ import type { PdfDoc } from "@/lib/pdf";
 export const Route = createFileRoute("/outils/retraite")({
   head: () => ({
     meta: [
-      { title: "Combien épargner pour ma retraite responsable ? | Placement-éthique.fr" },
+      { title: titreOnglet("Combien épargner pour ma retraite responsable ?") },
       {
         name: "description",
         content:

@@ -11,7 +11,8 @@ import { Link } from "@tanstack/react-router";
 
 export const OUVRIR_COOKIES_EVENT = "pe-cookies-ouvrir";
 
-const STORAGE_KEY = "pe-consent-traceurs";
+// Clé renommée quand le bandeau a annoncé le pixel Meta : l'accord est redemandé.
+const STORAGE_KEY = "pe-consent-traceurs-2";
 // Conteneur GTM dédié à placement-ethique.fr (GO-LIVE-CHECKLIST item 3,
 // résolu). Le snippet <noscript>/<iframe> fourni par Google n'est
 // délibérément pas repris : il se charge inconditionnellement (aucune
@@ -48,13 +49,27 @@ function chargerGtm() {
   document.head.appendChild(script);
 }
 
+// Efface les cookies de mesure et de publicité déjà posés.
+function effacerCookies() {
+  const domaines = ["", location.hostname, `.${location.hostname.replace(/^www\./, "")}`];
+  for (const nom of document.cookie.split(";").map((c) => c.split("=")[0].trim())) {
+    if (!/^(_ga|_gid|_fbp|_fbc|_gcl)/.test(nom)) continue;
+    for (const d of domaines) {
+      document.cookie = `${nom}=; Max-Age=0; path=/${d ? `; domain=${d}` : ""}`;
+    }
+  }
+}
+
 export function CookieConsent() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const choix = lireChoix();
     if (choix === "accepte") chargerGtm();
-    else if (choix === null) setVisible(true);
+    else {
+      effacerCookies();
+      if (choix === null) setVisible(true);
+    }
 
     const ouvrir = () => setVisible(true);
     window.addEventListener(OUVRIR_COOKIES_EVENT, ouvrir);
@@ -68,11 +83,10 @@ export function CookieConsent() {
       /* stockage indisponible : le choix ne vaut que pour cette page */
     }
     setVisible(false);
-    if (choix === "accepte") {
-      chargerGtm();
-    }
-    // Refus après une acceptation antérieure : GTM peut être déjà chargé sur
-    // CETTE page — le refus prend pleinement effet dès la navigation suivante.
+    if (choix === "accepte") return chargerGtm();
+    effacerCookies();
+    // Retrait d'un accord : on recharge pour arrêter les traceurs déjà actifs.
+    if (document.querySelector('script[src*="googletagmanager.com/gtm.js"]')) location.reload();
   }
 
   if (!visible) return null;
@@ -81,36 +95,32 @@ export function CookieConsent() {
     <div
       role="dialog"
       aria-label="Gestion des cookies"
-      className="fixed inset-x-0 bottom-0 z-50 p-4"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-background px-3 py-2"
+      style={{ boxShadow: "var(--shadow-elevated)" }}
     >
-      <div className="container-prose">
-        <div
-          className="mx-auto max-w-3xl rounded-2xl border border-border bg-background p-5"
-          style={{ boxShadow: "var(--shadow-elevated)" }}
+      <div className="mx-auto flex max-w-4xl items-center gap-2">
+        <p className="flex-1 text-xs leading-snug text-muted-foreground">
+          Mesure d'audience et publicité (Google, Meta) après accord.{" "}
+          <Link to="/confidentialite" className="underline">
+            Détails
+          </Link>
+        </p>
+        <button
+          type="button"
+          className="btn-ghost text-xs"
+          style={{ padding: "0.6rem 0.8rem" }}
+          onClick={() => decider("refuse")}
         >
-          <p className="text-sm leading-relaxed text-muted-foreground">
-            <strong className="text-foreground">Cookies.</strong> Nous aimerions utiliser un outil
-            de mesure d'audience (Google Tag Manager) pour comprendre quelles pages vous sont
-            utiles. Aucun traceur n'est déposé tant que vous n'avez pas accepté — et le site
-            fonctionne exactement pareil sans. Détails dans notre{" "}
-            <Link to="/confidentialite" className="underline">
-              politique de confidentialité
-            </Link>
-            .
-          </p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <button
-              type="button"
-              className="btn-primary text-sm"
-              onClick={() => decider("accepte")}
-            >
-              Accepter la mesure d'audience
-            </button>
-            <button type="button" className="btn-ghost text-sm" onClick={() => decider("refuse")}>
-              Continuer sans accepter
-            </button>
-          </div>
-        </div>
+          Refuser
+        </button>
+        <button
+          type="button"
+          className="btn-ghost text-xs"
+          style={{ padding: "0.6rem 0.8rem" }}
+          onClick={() => decider("accepte")}
+        >
+          Accepter
+        </button>
       </div>
     </div>
   );

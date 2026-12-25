@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState, type ReactNode } from "react";
 import { ArrowRight, BadgeCheck, Banknote, Info, Percent } from "lucide-react";
@@ -18,7 +19,7 @@ export const Route = createFileRoute("/outils/comparateur-eco-ptz")({
   head: () => ({
     meta: [
       {
-        title: "Éco-PTZ ou prêt travaux classique : quel coût réel ? | Placement-éthique.fr",
+        title: titreOnglet("Éco-PTZ ou prêt travaux classique : quel coût réel ?"),
       },
       {
         name: "description",

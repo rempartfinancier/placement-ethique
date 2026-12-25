@@ -1,3 +1,4 @@
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -23,8 +24,7 @@ export const Route = createFileRoute("/outils/decodeur-label")({
   head: () => ({
     meta: [
       {
-        title:
-          "Décodeur de labels ISR, Greenfin, Finansol, SFDR — que garantissent-ils vraiment ? | Placement-éthique.fr",
+        title: titreOnglet("Labels ISR, Greenfin, Finansol, SFDR : le décodeur"),
       },
       {
         name: "description",

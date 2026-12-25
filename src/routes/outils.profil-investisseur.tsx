@@ -13,6 +13,7 @@
 // « recommandation » (réservée au conseil écrit humain).
 // ============================================================
 
+import { titreOnglet } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { AlertTriangle, ArrowRight, CheckCircle2, Clock, ShieldAlert } from "lucide-react";
@@ -32,7 +33,7 @@ export const Route = createFileRoute("/outils/profil-investisseur")({
   head: () => ({
     meta: [
       {
-        title: "Profil investisseur éthique : quiz gratuit en 10 questions | Placement-éthique.fr",
+        title: titreOnglet("Profil investisseur éthique : quiz gratuit en 10 questions"),
       },
       {
         name: "description",
