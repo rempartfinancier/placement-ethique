@@ -151,7 +151,9 @@ function PortefeuillesTypesPage() {
                 const grilles = (["av", "per"] as const).filter((e) => contrat.frais[e]);
                 return (
                   <div key={id} className="rounded-2xl border border-border bg-card p-6">
-                    <h3 className="font-display text-xl text-foreground">{contrat.libelle}</h3>
+                    <h3 className="font-sans font-semibold text-xl text-foreground">
+                      {contrat.libelle}
+                    </h3>
                     <p className="text-sm text-muted-foreground mt-1">
                       {contrat.assureur} · distribution {contrat.distribution}
                     </p>

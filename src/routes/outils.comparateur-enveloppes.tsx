@@ -491,11 +491,6 @@ function ComparateurEnveloppesPage() {
                   className="rounded-2xl p-7 text-primary-foreground relative overflow-hidden"
                   style={{ background: "var(--gradient-encre)" }}
                 >
-                  <div
-                    className="absolute -top-20 -right-20 h-56 w-56 rounded-full opacity-25 blur-3xl"
-                    style={{ background: "var(--gradient-grenat)" }}
-                    aria-hidden
-                  />
                   <div className="relative">
                     <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
                       Piste la plus avantageuse selon ces hypothèses
@@ -720,7 +715,7 @@ function ComparateurEnveloppesPage() {
           <h2 className="display-2 mt-4">Avant d'utiliser ce comparateur</h2>
           <Accordion type="single" collapsible className="mt-8">
             <AccordionItem value="q1">
-              <AccordionTrigger className="text-left font-display text-lg">
+              <AccordionTrigger className="text-left font-sans font-semibold text-lg">
                 Cet outil peut-il remplacer un échange avec un conseiller ?
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground leading-relaxed">
@@ -732,7 +727,7 @@ function ComparateurEnveloppesPage() {
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="q2">
-              <AccordionTrigger className="text-left font-display text-lg">
+              <AccordionTrigger className="text-left font-sans font-semibold text-lg">
                 Pourquoi le compte-titres n'a-t-il pas toujours le capital net le plus élevé ?
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground leading-relaxed">
@@ -745,7 +740,7 @@ function ComparateurEnveloppesPage() {
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="q3">
-              <AccordionTrigger className="text-left font-display text-lg">
+              <AccordionTrigger className="text-left font-sans font-semibold text-lg">
                 Et le PEA, la SCPI ou l'épargne salariale ?
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground leading-relaxed">
@@ -772,7 +767,7 @@ function ComparateurEnveloppesPage() {
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="q4">
-              <AccordionTrigger className="text-left font-display text-lg">
+              <AccordionTrigger className="text-left font-sans font-semibold text-lg">
                 Je ne connais pas ma tranche marginale d'imposition (TMI), que faire ?
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground leading-relaxed">

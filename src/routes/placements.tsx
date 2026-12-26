@@ -705,13 +705,13 @@ function PlacementsPage() {
                   >
                     <Icon size={18} aria-hidden />
                   </span>
-                  <h3 className="mt-4 font-display text-lg">{title}</h3>
+                  <h3 className="mt-4 font-sans font-semibold text-lg">{title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{body}</p>
                 </div>
               ))}
 
               <div className="rounded-2xl p-5" style={{ background: "var(--accent)" }}>
-                <h3 className="font-display text-lg">
+                <h3 className="font-sans font-semibold text-lg">
                   Pourquoi aucun fonds n'est nommé sur cette page
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-foreground/80">

@@ -326,7 +326,7 @@ function GuideWizard() {
                 }}
               >
                 <div className="flex items-center justify-between gap-3 flex-wrap">
-                  <h3 className="font-display text-xl text-foreground">{piste.title}</h3>
+                  <h3 className="font-sans font-semibold text-xl text-foreground">{piste.title}</h3>
                   <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
                     <Clock size={13} /> {piste.duration}
                   </span>
@@ -551,7 +551,9 @@ function OutilsIndex() {
                           <Clock size={12} /> {t.duration}
                         </span>
                       </div>
-                      <h3 className="font-display text-xl mt-1.5 text-foreground">{t.title}</h3>
+                      <h3 className="font-sans font-semibold text-xl mt-1.5 text-foreground">
+                        {t.title}
+                      </h3>
                       <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{t.body}</p>
                       <p className="mt-3 text-xs text-foreground/75">
                         <span className="font-semibold" style={{ color: "var(--grenat)" }}>

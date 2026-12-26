@@ -334,7 +334,7 @@ function ContactPage() {
                 <span className="font-display text-2xl" style={{ color: "var(--grenat)" }}>
                   {s.n}
                 </span>
-                <h3 className="font-display text-xl mt-4">{s.t}</h3>
+                <h3 className="font-sans font-semibold text-xl mt-4">{s.t}</h3>
                 <p className="mt-3 text-muted-foreground leading-relaxed text-[15px]">{s.d}</p>
               </li>
             ))}
@@ -367,7 +367,7 @@ function ContactPage() {
                       }}
                     />
                   </div>
-                  <h4 className="font-display text-lg mt-4">{p.nom}</h4>
+                  <h4 className="font-sans font-semibold text-lg mt-4">{p.nom}</h4>
                   <p className="text-sm mt-1" style={{ color: "var(--grenat)" }}>
                     {p.role}
                   </p>
@@ -382,7 +382,7 @@ function ContactPage() {
                 </span>
                 <a
                   href="mailto:contact@placement-ethique.fr"
-                  className="mt-4 font-display text-lg break-all hover:text-[var(--grenat)] transition-colors"
+                  className="mt-4 font-sans font-semibold text-lg break-all hover:text-[var(--grenat)] transition-colors"
                 >
                   contact@placement-ethique.fr
                 </a>
@@ -411,7 +411,7 @@ function ContactPage() {
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {faq.map((item) => (
               <article key={item.q} className="card-paper">
-                <h3 className="font-display text-xl">{item.q}</h3>
+                <h3 className="font-sans font-semibold text-xl">{item.q}</h3>
                 <p className="mt-3 text-muted-foreground leading-relaxed text-[15px]">{item.a}</p>
               </article>
             ))}

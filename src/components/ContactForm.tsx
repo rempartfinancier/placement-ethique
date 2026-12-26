@@ -123,7 +123,9 @@ export function ContactForm({
         >
           <CheckCircle2 size={32} />
         </div>
-        <h3 className="text-xl font-display text-foreground mb-2">Message envoyé avec succès</h3>
+        <h3 className="text-xl font-sans font-semibold text-foreground mb-2">
+          Message envoyé avec succès
+        </h3>
         <p className="text-muted-foreground">
           Nous avons bien reçu votre demande. Un conseiller vous recontactera sous 48 heures
           ouvrées.

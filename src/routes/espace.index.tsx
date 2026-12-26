@@ -75,7 +75,9 @@ function TableauDeBord() {
 
           {data.dossiers.length === 0 ? (
             <div className="card-paper mt-6 p-8">
-              <h3 className="font-display text-xl text-foreground">Aucun dossier pour l'instant</h3>
+              <h3 className="font-sans font-semibold text-xl text-foreground">
+                Aucun dossier pour l'instant
+              </h3>
               <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
                 Un dossier sert à préparer votre échange avec un conseiller : votre projet, votre
                 situation (par tranches), les pistes de placements qui vous intéressent. Vous le
@@ -102,7 +104,7 @@ function TableauDeBord() {
                   >
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-3">
-                        <span className="font-display text-lg text-foreground">
+                        <span className="font-sans font-semibold text-lg text-foreground">
                           {dossier.titre}
                         </span>
                         <StatutBadge statut={dossier.statut} />

@@ -502,7 +502,7 @@ function Sommaire() {
       aria-label="Sommaire"
       className="p-6 rounded-2xl border border-border bg-card/50 backdrop-blur-sm max-h-[70vh] overflow-y-auto"
     >
-      <h3 className="font-display text-lg font-semibold text-foreground mb-4">Sommaire</h3>
+      <h3 className="font-sans text-lg font-semibold text-foreground mb-4">Sommaire</h3>
       <ul className="space-y-3 text-sm relative border-l border-border/80 pl-4">
         {tocItems.map((item) => {
           const isActive = activeId === item.id;
@@ -557,7 +557,7 @@ function LongSection({
         </span>
         <p className="eyebrow !mb-0">{eyebrow}</p>
       </div>
-      <h2 className="display-3 font-display font-semibold text-foreground mb-5">{title}</h2>
+      <h2 className="display-3 font-display text-foreground mb-5">{title}</h2>
       <div className="prose-article max-w-none">{children}</div>
     </section>
   );
@@ -605,7 +605,7 @@ function FaqItem({ q, a }: { q: string; a: string }) {
         className="w-full px-6 py-5 flex items-center justify-between gap-6 text-left"
         aria-expanded={open}
       >
-        <span className="font-display text-base md:text-lg text-foreground font-semibold">{q}</span>
+        <span className="font-sans text-base md:text-lg text-foreground font-semibold">{q}</span>
         <ChevronDown
           size={18}
           className={`shrink-0 text-[var(--grenat)] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
@@ -678,7 +678,7 @@ function TarifsPage() {
             <p className="eyebrow" style={{ color: "var(--grenat)" }}>
               Notre engagement
             </p>
-            <h2 className="display-3 mt-4 max-w-3xl font-display font-semibold leading-tight text-foreground">
+            <h2 className="display-3 mt-4 max-w-3xl font-display leading-tight text-foreground">
               L'épargnant a le droit de savoir qui rémunère son conseiller, combien, et pourquoi.
             </h2>
             <p className="mt-5 text-foreground/80 leading-relaxed max-w-3xl text-sm font-medium">
@@ -719,7 +719,7 @@ function TarifsPage() {
                     <Icon size={20} />
                   </span>
                   <div>
-                    <h3 className="font-display text-xl">{title}</h3>
+                    <h3 className="font-sans font-semibold text-xl">{title}</h3>
                     <p className="mt-2 text-muted-foreground leading-relaxed">{body}</p>
                   </div>
                 </div>
@@ -762,7 +762,7 @@ function TarifsPage() {
                     <div key={r.label} className="flex items-baseline justify-between gap-4 py-3">
                       <dt className="text-sm text-foreground/80">{r.label}</dt>
                       <dd
-                        className="font-display text-lg text-right"
+                        className="font-sans font-semibold text-lg text-right"
                         style={{ color: "var(--grenat)" }}
                       >
                         {r.value}
@@ -1110,7 +1110,7 @@ function TarifsPage() {
                 <div className="grid md:grid-cols-3 gap-6 mt-6">
                   <div className="rounded-xl border border-border bg-card p-5">
                     <Sparkles size={18} style={{ color: "var(--grenat)" }} />
-                    <h4 className="font-display font-semibold text-base mt-3">L'accompagnement</h4>
+                    <h4 className="font-sans font-semibold text-base mt-3">L'accompagnement</h4>
                     <p className="text-xs text-muted-foreground leading-relaxed mt-2">
                       Calibrer un versement PER sur votre tranche marginale d'imposition, arbitrer
                       entre deux enveloppes selon votre horizon, rédiger une clause bénéficiaire qui
@@ -1119,7 +1119,7 @@ function TarifsPage() {
                   </div>
                   <div className="rounded-xl border border-border bg-card p-5">
                     <SearchCheck size={18} style={{ color: "var(--grenat)" }} />
-                    <h4 className="font-display font-semibold text-base mt-3">La vérification</h4>
+                    <h4 className="font-sans font-semibold text-base mt-3">La vérification</h4>
                     <p className="text-xs text-muted-foreground leading-relaxed mt-2">
                       Lire les DIC, les reportings SFDR et les méthodologies de labels avant
                       d'ouvrir une piste ; vérifier ce qu'un fonds « responsable » détient, au lieu
@@ -1129,7 +1129,7 @@ function TarifsPage() {
                   </div>
                   <div className="rounded-xl border border-border bg-card p-5">
                     <CheckCircle2 size={18} style={{ color: "var(--grenat)" }} />
-                    <h4 className="font-display font-semibold text-base mt-3">Le suivi</h4>
+                    <h4 className="font-sans font-semibold text-base mt-3">Le suivi</h4>
                     <p className="text-xs text-muted-foreground leading-relaxed mt-2">
                       Revue annuelle de l'allocation, surveillance des labels (validité,
                       renouvellement) et des classifications SFDR de vos supports, révision de la
@@ -1189,7 +1189,7 @@ function TarifsPage() {
                     <span className="h-10 w-10 rounded-full flex items-center justify-center bg-[var(--accent)] text-[var(--grenat)]">
                       <Scale size={18} />
                     </span>
-                    <h3 className="font-display font-semibold text-base">Un PER mal calibré</h3>
+                    <h3 className="font-sans font-semibold text-base">Un PER mal calibré</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
                       Un épargnant dans la tranche marginale d'imposition de 11 % qui verse 300 €
                       par mois sur un PER économise environ 33 € d'impôt par mois, au prix d'un
@@ -1203,7 +1203,7 @@ function TarifsPage() {
                     <span className="h-10 w-10 rounded-full flex items-center justify-center bg-[var(--accent)] text-[var(--grenat)]">
                       <FileSignature size={18} />
                     </span>
-                    <h3 className="font-display font-semibold text-base">
+                    <h3 className="font-sans font-semibold text-base">
                       Une clause bénéficiaire vague
                     </h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
@@ -1226,7 +1226,7 @@ function TarifsPage() {
                     <span className="h-10 w-10 rounded-full flex items-center justify-center bg-[var(--accent)] text-[var(--grenat)]">
                       <SearchCheck size={18} />
                     </span>
-                    <h3 className="font-display font-semibold text-base">
+                    <h3 className="font-sans font-semibold text-base">
                       Un label perdu, sans que personne ne le voie
                     </h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
@@ -1455,7 +1455,7 @@ function TarifsPage() {
                     <div key={step.title} className="flex gap-4">
                       <div className="flex flex-col items-center shrink-0">
                         <span
-                          className="h-10 w-10 rounded-full flex items-center justify-center font-display text-sm"
+                          className="h-10 w-10 rounded-full flex items-center justify-center font-sans font-semibold text-sm"
                           style={{
                             background: "var(--gradient-grenat)",
                             color: "var(--grenat-foreground)",
@@ -1470,7 +1470,7 @@ function TarifsPage() {
                       <div className="pb-6">
                         <div className="flex items-center gap-2">
                           <step.icon size={16} style={{ color: "var(--grenat)" }} />
-                          <h4 className="font-display font-semibold text-base text-foreground">
+                          <h4 className="font-sans font-semibold text-base text-foreground">
                             {step.title}
                           </h4>
                         </div>
@@ -1669,7 +1669,7 @@ function TarifsPage() {
               />
             </div>
             <div className="text-center sm:text-left space-y-1">
-              <p className="font-display text-xl font-semibold text-foreground">Alexandre Pollet</p>
+              <p className="font-sans font-semibold text-xl text-foreground">Alexandre Pollet</p>
               <p className="text-xs font-medium" style={{ color: "var(--grenat)" }}>
                 Communication, contenu et partenariats · EXP Capital
               </p>

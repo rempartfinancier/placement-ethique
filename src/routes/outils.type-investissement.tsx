@@ -282,7 +282,7 @@ function TypeInvestissementPage() {
               <ol className="space-y-8">
                 {questions.map((q, i) => (
                   <li key={i} className="rounded-xl border border-border bg-card p-6">
-                    <p className="font-display text-lg text-foreground">
+                    <p className="font-sans font-semibold text-lg text-foreground">
                       <span style={{ color: "var(--grenat)" }} className="mr-2">
                         {i + 1}.
                       </span>
@@ -369,7 +369,7 @@ function TypeInvestissementPage() {
                 <div key={k} className="rounded-xl border border-border bg-card p-6 space-y-4">
                   <div className="flex items-start gap-4">
                     <span
-                      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-display text-sm"
+                      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-sans font-semibold text-sm"
                       style={{
                         background: "var(--gradient-grenat)",
                         color: "var(--grenat-foreground)",
@@ -381,7 +381,7 @@ function TypeInvestissementPage() {
                       <p className="text-xs text-muted-foreground uppercase tracking-wider">
                         {rankLabel[idx]}
                       </p>
-                      <h3 className="font-display text-xl text-foreground mt-0.5">
+                      <h3 className="font-sans font-semibold text-xl text-foreground mt-0.5">
                         {labels[k].name}
                       </h3>
                       <p className="mt-2 text-muted-foreground leading-relaxed text-sm">
@@ -433,7 +433,7 @@ function TypeInvestissementPage() {
 
               <div className="rounded-xl border border-border bg-card p-6">
                 <p className="eyebrow">Vue d'ensemble</p>
-                <h3 className="font-display text-xl text-foreground mt-1">
+                <h3 className="font-sans font-semibold text-xl text-foreground mt-1">
                   Compatibilité des 7 classes d'actifs avec votre profil
                 </h3>
                 <div className="mt-5 space-y-4">

@@ -125,7 +125,9 @@ function DossierDetail() {
         <div className="space-y-6 lg:col-span-2">
           {/* Où en est le dossier */}
           <div className="card-paper p-6">
-            <h2 className="font-display text-xl text-foreground">Où en est votre demande</h2>
+            <h2 className="font-sans font-semibold text-xl text-foreground">
+              Où en est votre demande
+            </h2>
             <div className="mt-5">
               <StatutTimeline statut={dossier.statut} />
             </div>
@@ -133,7 +135,7 @@ function DossierDetail() {
 
           {/* Ce qui a été saisi / transmis */}
           <div className="card-paper p-6">
-            <h2 className="font-display text-xl text-foreground">
+            <h2 className="font-sans font-semibold text-xl text-foreground">
               {dossier.statut === "brouillon"
                 ? "Ce que contient votre brouillon"
                 : "Ce que vous avez transmis"}
@@ -210,7 +212,7 @@ function DossierDetail() {
 
           {/* Historique */}
           <div className="card-paper p-6">
-            <h2 className="font-display text-xl text-foreground">Historique</h2>
+            <h2 className="font-sans font-semibold text-xl text-foreground">Historique</h2>
             <ul className="mt-4 space-y-2.5">
               {events.map((event) => (
                 <li
@@ -231,7 +233,7 @@ function DossierDetail() {
         <div className="space-y-6">
           {clientPeutModifier(dossier.statut) && (
             <div className="card-paper p-6">
-              <h2 className="font-display text-lg text-foreground">Votre brouillon</h2>
+              <h2 className="font-sans font-semibold text-lg text-foreground">Votre brouillon</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Rien n'a été transmis. Reprenez-le quand vous voulez, ou supprimez-le : il n'en
                 restera rien.
@@ -270,7 +272,9 @@ function DossierDetail() {
 
           {(dossier.statut === "transmis" || dossier.statut === "echange_planifie") && (
             <div className="card-paper p-6">
-              <h2 className="font-display text-lg text-foreground">Prochaine étape : l'échange</h2>
+              <h2 className="font-sans font-semibold text-lg text-foreground">
+                Prochaine étape : l'échange
+              </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Votre conseiller vous recontacte à partir de votre dossier. Vous pouvez aussi
                 réserver vous-même un créneau dans le même calendrier, pour le même échange.
@@ -283,7 +287,7 @@ function DossierDetail() {
 
           {dossier.statut === "recommandation_transmise" && (
             <div className="card-paper p-6">
-              <h2 className="font-display text-lg text-foreground">
+              <h2 className="font-sans font-semibold text-lg text-foreground">
                 Votre décision, sans pression
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
@@ -300,7 +304,9 @@ function DossierDetail() {
 
           {clientPeutRetirer(dossier.statut) && (
             <div className="card-paper p-6">
-              <h2 className="font-display text-lg text-foreground">Retirer ma demande</h2>
+              <h2 className="font-sans font-semibold text-lg text-foreground">
+                Retirer ma demande
+              </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Possible à tout moment tant que rien n'est signé, sans justification. Votre dossier
                 sera clos sans suite.
@@ -355,7 +361,9 @@ function DossierDetail() {
 
           {(dossier.statut === "signature_en_cours" || dossier.statut === "finalise") && (
             <div className="card-paper p-6">
-              <h2 className="font-display text-lg text-foreground">Votre interlocuteur</h2>
+              <h2 className="font-sans font-semibold text-lg text-foreground">
+                Votre interlocuteur
+              </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 À ce stade, tout passe par votre conseiller, y compris un éventuel renoncement dans
                 les délais légaux de rétractation. Écrivez-nous à{" "}
@@ -372,7 +380,7 @@ function DossierDetail() {
 
           {dossier.statut === "sans_suite" && (
             <div className="card-paper p-6">
-              <h2 className="font-display text-lg text-foreground">Et maintenant ?</h2>
+              <h2 className="font-sans font-semibold text-lg text-foreground">Et maintenant ?</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Ce dossier est clos et aucune souscription n'a eu lieu. Vous pouvez en ouvrir un
                 nouveau quand vous voulez, ou simplement continuer à explorer le site.

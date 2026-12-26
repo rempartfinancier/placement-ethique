@@ -206,7 +206,7 @@ function AProposPage() {
                       <Icon size={18} aria-hidden />
                     </span>
                     <div>
-                      <h3 className="font-display text-lg">{titre}</h3>
+                      <h3 className="font-sans font-semibold text-lg">{titre}</h3>
                       <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{phrase}</p>
                     </div>
                   </li>
@@ -291,11 +291,6 @@ function AProposPage() {
         <div className="pointer-events-none absolute top-0 right-0 p-12 opacity-5" aria-hidden>
           <ShieldCheck size={400} />
         </div>
-        <div
-          className="absolute -bottom-32 -left-32 h-80 w-80 rounded-full opacity-20 blur-3xl"
-          style={{ background: "var(--gradient-grenat)" }}
-          aria-hidden
-        />
         <div className="container-prose relative z-10 max-w-3xl">
           <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-4" style={{ color: "var(--grenat-clair)" }}>
@@ -305,7 +300,7 @@ function AProposPage() {
               </p>
             </div>
             <div className="rounded-lg border border-white/20 bg-white/10 px-4 py-2 shadow-md backdrop-blur-sm">
-              <span className="font-display text-xl font-bold uppercase tracking-widest text-white">
+              <span className="font-sans font-semibold text-xl uppercase tracking-widest text-white">
                 EXP Capital
               </span>
             </div>

@@ -312,13 +312,13 @@ function EnveloppesPage() {
                 <div key={e.n} className="card-paper">
                   <div className="flex items-start gap-4">
                     <span
-                      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-display text-lg"
+                      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-sans font-semibold text-lg"
                       style={{ background: "var(--accent)", color: "var(--grenat)" }}
                     >
                       {e.n}
                     </span>
                     <div>
-                      <h3 className="font-display text-lg leading-snug">{e.q}</h3>
+                      <h3 className="font-sans font-semibold text-lg leading-snug">{e.q}</h3>
                       <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{e.r}</p>
                     </div>
                   </div>
@@ -994,7 +994,7 @@ function EnveloppesPage() {
               >
                 <Scale size={20} aria-hidden />
               </span>
-              <h3 className="font-display text-xl mt-4">Comparateur d'enveloppes</h3>
+              <h3 className="font-sans font-semibold text-xl mt-4">Comparateur d'enveloppes</h3>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 Assurance vie, PER, PEA, CTO : comparez le capital net d'impôt selon votre horizon,
                 votre TMI et vos versements.
@@ -1010,7 +1010,7 @@ function EnveloppesPage() {
               >
                 <Calculator size={20} aria-hidden />
               </span>
-              <h3 className="font-display text-xl mt-4">Projection d'épargne</h3>
+              <h3 className="font-sans font-semibold text-xl mt-4">Projection d'épargne</h3>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 Votre épargne an par an, frais réels et fiscalité complète de l'assurance vie et du
                 PER incluses.
@@ -1026,7 +1026,7 @@ function EnveloppesPage() {
               >
                 <PiggyBank size={20} aria-hidden />
               </span>
-              <h3 className="font-display text-xl mt-4">PER ISR : économie d'impôt</h3>
+              <h3 className="font-sans font-semibold text-xl mt-4">PER ISR : économie d'impôt</h3>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 Mesurez ce qu'un versement PER vous fait économiser selon votre TMI, et ce que cela
                 implique à la sortie.

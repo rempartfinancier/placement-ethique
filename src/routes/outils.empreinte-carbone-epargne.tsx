@@ -346,11 +346,6 @@ function EmpreinteCarboneePage() {
                   className="rounded-2xl p-7 text-primary-foreground relative overflow-hidden"
                   style={{ background: "var(--gradient-encre)" }}
                 >
-                  <div
-                    className="absolute -top-20 -right-20 h-56 w-56 rounded-full opacity-25 blur-3xl"
-                    style={{ background: "var(--gradient-grenat)" }}
-                    aria-hidden
-                  />
                   <div className="relative">
                     <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
                       Où se joue le levier sur votre épargne
@@ -441,7 +436,7 @@ function EmpreinteCarboneePage() {
                     >
                       <p.icon size={16} aria-hidden />
                     </span>
-                    <h3 className="font-display text-lg text-foreground">{p.label}</h3>
+                    <h3 className="font-sans font-semibold text-lg text-foreground">{p.label}</h3>
                   </div>
 
                   <div className="mt-4 grid grid-cols-2 gap-3">

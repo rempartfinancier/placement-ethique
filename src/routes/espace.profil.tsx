@@ -59,7 +59,7 @@ function ProfilPage() {
       <div className="mt-10 grid gap-6 lg:grid-cols-2">
         {/* Coordonnées : saisies par le client */}
         <div className="card-paper p-6">
-          <h2 className="font-display text-xl text-foreground">Vos coordonnées</h2>
+          <h2 className="font-sans font-semibold text-xl text-foreground">Vos coordonnées</h2>
           <p className="mt-1.5 text-sm text-muted-foreground">
             Utilisées uniquement pour que votre conseiller puisse vous recontacter sur vos dossiers.
           </p>
@@ -160,7 +160,9 @@ function ProfilPage() {
 
         {/* Droits RGPD */}
         <div className="card-paper p-6">
-          <h2 className="font-display text-xl text-foreground">Vos droits sur ces données</h2>
+          <h2 className="font-sans font-semibold text-xl text-foreground">
+            Vos droits sur ces données
+          </h2>
           <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-muted-foreground">
             <li>
               <strong className="text-foreground">Accès et rectification :</strong> tout ce que nous
@@ -191,7 +193,9 @@ function ProfilPage() {
 
       {/* Registre des consentements : données CONFIRMÉES, jamais modifiables */}
       <div className="card-paper mt-6 p-6">
-        <h2 className="font-display text-xl text-foreground">Registre de vos consentements</h2>
+        <h2 className="font-sans font-semibold text-xl text-foreground">
+          Registre de vos consentements
+        </h2>
         <p className="mt-1.5 text-sm text-muted-foreground">
           Chaque consentement donné lors d'une transmission de dossier est archivé ici avec son
           libellé exact, sa version et sa date.

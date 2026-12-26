@@ -437,7 +437,7 @@ function ProfilInvestisseurPage() {
               <ol className="space-y-8">
                 {questions.map((q, i) => (
                   <li key={i} className="rounded-xl border border-border bg-card p-6">
-                    <p className="font-display text-lg text-foreground">
+                    <p className="font-sans font-semibold text-lg text-foreground">
                       <span style={{ color: "var(--grenat)" }} className="mr-2">
                         {i + 1}.
                       </span>
@@ -489,7 +489,7 @@ function ProfilInvestisseurPage() {
                 </p>
 
                 <div className="mt-6">
-                  <p className="font-display text-lg text-foreground">
+                  <p className="font-sans font-semibold text-lg text-foreground">
                     <span style={{ color: "var(--grenat)" }} className="mr-2">
                       11.
                     </span>
@@ -511,7 +511,7 @@ function ProfilInvestisseurPage() {
                 </div>
 
                 <div className="mt-7">
-                  <p className="font-display text-lg text-foreground">
+                  <p className="font-sans font-semibold text-lg text-foreground">
                     <span style={{ color: "var(--grenat)" }} className="mr-2">
                       12.
                     </span>

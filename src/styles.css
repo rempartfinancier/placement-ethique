@@ -8,7 +8,9 @@
 /*
  * Placement-ethique.fr — design system
  * « L'investissement éthique, sans le vernis. »
- * Ivoire neutre, encre bleu-nuit, grenat profond. Fraunces display + Inter body.
+ * Fond bleu pâle, panneaux blancs, encre bleu-nuit, grenat profond.
+ * Instrument Serif pour les grands titres, DM Sans pour le reste.
+ * Aplats uniquement : ni dégradé, ni halo flou, ni animation d'entrée.
  * Délibérément AUCUN vert de marque : le site combat le greenwashing, son
  * identité ne doit pas ressembler à ce qu'elle critique. Le vert n'existe
  * qu'en token fonctionnel (--verifie) pour les badges de statut.
@@ -22,8 +24,8 @@
   --radius-xl: calc(var(--radius) + 4px);
   --radius-2xl: calc(var(--radius) + 8px);
 
-  --font-display: "Fraunces", "Georgia", serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", "Georgia", serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -53,69 +55,65 @@
 }
 
 :root {
-  --radius: 0.5rem;
+  --radius: 0.75rem;
 
-  /* ivoire neutre, encre bleu-nuit */
-  --paper: oklch(0.973 0.006 95);
-  --ink: oklch(0.24 0.035 255);
+  /* fond bleu pâle, encre bleu-nuit */
+  --paper: oklch(0.948 0.014 245);
+  --ink: oklch(0.256 0.05 259);
 
-  --background: oklch(0.973 0.006 95);
-  --foreground: oklch(0.24 0.035 255);
+  --background: oklch(0.948 0.014 245);
+  --foreground: oklch(0.256 0.05 259);
 
-  --card: oklch(0.986 0.004 95);
-  --card-foreground: oklch(0.24 0.035 255);
+  /* panneaux et cartes : blanc franc, pour trancher sur le fond */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.256 0.05 259);
 
-  --popover: oklch(0.986 0.004 95);
-  --popover-foreground: oklch(0.24 0.035 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.256 0.05 259);
 
   /* encre bleu-nuit = primaire de marque */
-  --primary: oklch(0.3 0.05 255);
-  --primary-foreground: oklch(0.973 0.006 95);
+  --primary: oklch(0.256 0.05 259);
+  --primary-foreground: oklch(1 0 0);
 
-  --secondary: oklch(0.93 0.008 95);
-  --secondary-foreground: oklch(0.28 0.04 255);
+  --secondary: oklch(0.916 0.021 248);
+  --secondary-foreground: oklch(0.256 0.05 259);
 
-  --muted: oklch(0.93 0.008 95);
-  --muted-foreground: oklch(0.46 0.02 250);
+  --muted: oklch(0.916 0.021 248);
+  --muted-foreground: oklch(0.4 0.052 260);
 
-  /* accent doux : blush grenat très pâle (fonds d'icônes, pastilles) */
-  --accent: oklch(0.92 0.018 25);
-  --accent-foreground: oklch(0.28 0.04 255);
+  /* accent doux : grenat très pâle (fonds d'icônes, pastilles) */
+  --accent: oklch(0.932 0.018 9);
+  --accent-foreground: oklch(0.256 0.05 259);
 
   --destructive: oklch(0.55 0.18 28);
-  --destructive-foreground: oklch(0.98 0.004 95);
+  --destructive-foreground: oklch(1 0 0);
 
-  --border: oklch(0.885 0.008 90);
-  --input: oklch(0.885 0.008 90);
-  --ring: oklch(0.5 0.07 255);
+  --border: oklch(0.874 0.022 250);
+  --input: oklch(0.824 0.028 253);
+  --ring: oklch(0.401 0.125 259);
 
   /* grenat profond — accent signature (fonds clairs) */
-  --grenat: oklch(0.44 0.14 20);
-  --grenat-foreground: oklch(0.973 0.006 95);
+  --grenat: oklch(0.433 0.143 17);
+  --grenat-foreground: oklch(1 0 0);
 
   /* grenat clair — accents lisibles sur fond bleu-nuit */
-  --grenat-clair: oklch(0.74 0.09 25);
+  --grenat-clair: oklch(0.784 0.082 11);
 
   /* vert fonctionnel UNIQUEMENT (badge vérifié / statut positif) */
-  --verifie: oklch(0.55 0.1 155);
+  --verifie: oklch(0.5 0.1 155);
 
-  /* gradients & ombres */
-  --gradient-hero: linear-gradient(
-    135deg,
-    oklch(0.24 0.035 255 / 0.82),
-    oklch(0.32 0.05 255 / 0.6)
-  );
-  --gradient-grenat: linear-gradient(120deg, oklch(0.5 0.15 22), oklch(0.4 0.13 15));
-  --gradient-paper: linear-gradient(180deg, oklch(0.973 0.006 95), oklch(0.948 0.01 90));
-  --gradient-encre: linear-gradient(135deg, oklch(0.3 0.05 255), oklch(0.22 0.03 255));
+  /* Les noms « gradient » sont conservés pour les composants existants,
+     mais ce sont des aplats : le site n'utilise plus de dégradé. */
+  --gradient-hero: linear-gradient(var(--ink), var(--ink));
+  --gradient-grenat: linear-gradient(var(--grenat), var(--grenat));
+  --gradient-paper: linear-gradient(var(--paper), var(--paper));
+  --gradient-encre: linear-gradient(var(--ink), var(--ink));
 
-  --shadow-soft:
-    0 1px 2px oklch(0.24 0.035 255 / 0.06), 0 8px 24px -12px oklch(0.24 0.035 255 / 0.18);
-  --shadow-elevated:
-    0 2px 4px oklch(0.24 0.035 255 / 0.08), 0 24px 48px -20px oklch(0.24 0.035 255 / 0.28);
-  --shadow-grenat: 0 12px 32px -16px oklch(0.44 0.14 20 / 0.5);
+  --shadow-soft: 0 1px 2px color-mix(in oklch, var(--ink) 6%, transparent);
+  --shadow-elevated: 0 18px 40px -24px color-mix(in oklch, var(--ink) 40%, transparent);
+  --shadow-grenat: none;
 
-  --transition-smooth: 400ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 180ms ease;
 }
 
 .dark {
@@ -149,17 +147,32 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
-    font-feature-settings: "ss01", "cv11";
     -webkit-font-smoothing: antialiased;
   }
+  /* Instrument Serif n'existe qu'en graisse normale : on l'utilise pour les
+     grands titres, sans faux gras. Les intertitres courts passent en DM Sans. */
   h1,
   h2,
-  h3,
-  h4,
   .font-display {
     font-family: var(--font-display);
-    font-weight: 500;
-    letter-spacing: -0.015em;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    font-synthesis-weight: none;
+  }
+  h3,
+  h4 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.005em;
+  }
+  h3.font-display,
+  h4.font-display {
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
 }
 
@@ -176,23 +189,15 @@
     }
   }
 
+  /* Surtitre : une simple ligne de texte, sans capitales ni filet. */
   .eyebrow {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     font-family: var(--font-sans);
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--color-muted-foreground);
-  }
-  .eyebrow::before {
-    content: "";
-    display: inline-block;
-    width: 1.75rem;
-    height: 1px;
-    background: var(--grenat);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--grenat);
   }
 
   .btn-primary {
@@ -204,15 +209,12 @@
     background: var(--color-primary);
     color: var(--color-primary-foreground);
     border-radius: 999px;
-    font-weight: 500;
-    font-size: 0.92rem;
-    letter-spacing: 0.01em;
-    transition: var(--transition-smooth);
-    box-shadow: var(--shadow-soft);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color var(--transition-smooth);
   }
   .btn-primary:hover {
-    transform: translateY(-1px);
-    box-shadow: var(--shadow-elevated);
+    background: color-mix(in oklch, var(--color-primary) 86%, white);
   }
 
   .btn-grenat {
@@ -221,16 +223,15 @@
     justify-content: center;
     gap: 0.5rem;
     padding: 0.85rem 1.5rem;
-    background: var(--gradient-grenat);
+    background: var(--grenat);
     color: var(--grenat-foreground);
     border-radius: 999px;
-    font-weight: 500;
-    font-size: 0.92rem;
-    transition: var(--transition-smooth);
-    box-shadow: var(--shadow-grenat);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color var(--transition-smooth);
   }
   .btn-grenat:hover {
-    transform: translateY(-1px);
+    background: color-mix(in oklch, var(--grenat) 88%, black);
   }
 
   .btn-ghost {
@@ -240,28 +241,25 @@
     padding: 0.85rem 1.25rem;
     color: var(--color-foreground);
     border-radius: 999px;
-    border: 1px solid var(--color-border);
-    font-weight: 500;
-    font-size: 0.92rem;
+    border: 1px solid var(--color-foreground);
+    font-weight: 600;
+    font-size: 0.95rem;
     background: transparent;
-    transition: var(--transition-smooth);
+    transition: background-color var(--transition-smooth);
   }
   .btn-ghost:hover {
-    background: var(--color-secondary);
-    border-color: var(--color-primary);
+    background: color-mix(in oklch, var(--color-foreground) 8%, transparent);
   }
 
   .card-paper {
     background: var(--color-card);
     border: 1px solid var(--color-border);
-    border-radius: 1rem;
+    border-radius: 1.25rem;
     padding: 1.75rem;
-    transition: var(--transition-smooth);
+    transition: border-color var(--transition-smooth);
   }
-  .card-paper:hover {
-    border-color: color-mix(in oklch, var(--grenat) 40%, transparent);
-    box-shadow: var(--shadow-soft);
-    transform: translateY(-2px);
+  a.card-paper:hover {
+    border-color: var(--color-foreground);
   }
 
   .section {
@@ -275,23 +273,23 @@
 
   .display-1 {
     font-family: var(--font-display);
-    font-weight: 500;
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
-    line-height: 1.04;
-    letter-spacing: -0.02em;
+    font-weight: 400;
+    font-size: clamp(2.75rem, 6vw, 5.25rem);
+    line-height: 1;
+    letter-spacing: -0.015em;
   }
   .display-2 {
     font-family: var(--font-display);
-    font-weight: 500;
-    font-size: clamp(2rem, 4.5vw, 3.15rem);
-    line-height: 1.08;
-    letter-spacing: -0.015em;
+    font-weight: 400;
+    font-size: clamp(2.1rem, 3.8vw, 3.25rem);
+    line-height: 1.06;
+    letter-spacing: -0.01em;
   }
   .display-3 {
     font-family: var(--font-display);
-    font-weight: 500;
-    font-size: clamp(1.5rem, 2.6vw, 2rem);
-    line-height: 1.15;
+    font-weight: 400;
+    font-size: clamp(1.7rem, 2.6vw, 2.25rem);
+    line-height: 1.12;
   }
 
   .lead {
@@ -340,8 +338,41 @@
     border: 1px solid color-mix(in oklch, var(--grenat) 30%, transparent);
   }
 
+  /* Conservée pour les pages qui l'utilisent, mais sans effet : le contenu
+     s'affiche tout de suite. */
   .fade-up {
-    animation: fadeUp 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: none;
+  }
+
+  /* Panneau : grand bloc blanc ou encre posé sur le fond bleu. */
+  .panneau {
+    background: var(--color-card);
+    border-radius: 1.75rem;
+    padding: clamp(1.75rem, 5vw, 4rem);
+  }
+  .panneau-encre {
+    background: var(--ink);
+    color: var(--primary-foreground);
+    border-radius: 1.75rem;
+    padding: clamp(1.75rem, 5vw, 4rem);
+  }
+
+  .champ {
+    width: 100%;
+    font: inherit;
+    color: var(--color-foreground);
+    background: var(--color-card);
+    border: 1px solid var(--input);
+    border-radius: 0.75rem;
+    padding: 0.85rem 1rem;
+  }
+  .champ::placeholder {
+    color: color-mix(in oklch, var(--color-muted-foreground) 80%, transparent);
+  }
+  .champ:focus {
+    outline: 2px solid var(--ring);
+    outline-offset: 1px;
+    border-color: transparent;
   }
 
   .prose-article {
@@ -354,15 +385,16 @@
   }
   .prose-article h2 {
     font-family: var(--font-display);
-    font-size: 1.9rem;
-    line-height: 1.2;
+    font-size: 2.15rem;
+    line-height: 1.12;
     margin-top: 3rem;
     color: var(--color-foreground);
   }
   .prose-article h3 {
-    font-family: var(--font-display);
-    font-size: 1.35rem;
-    line-height: 1.3;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.35;
     margin-top: 2rem;
     color: var(--color-foreground);
   }
@@ -419,8 +451,8 @@
     vertical-align: top;
   }
   .prose-article th {
-    font-family: var(--font-display);
-    font-weight: 500;
+    font-family: var(--font-sans);
+    font-weight: 600;
     background: color-mix(in oklch, var(--secondary) 60%, var(--color-card));
   }
   .prose-article pre {
@@ -440,13 +472,3 @@
   }
 }
 
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}

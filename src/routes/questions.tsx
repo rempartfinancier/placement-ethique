@@ -575,7 +575,7 @@ function FaqRow({ item }: { item: FaqItem }) {
         aria-expanded={open}
         className="w-full px-6 py-5 flex items-center justify-between gap-6 text-left"
       >
-        <span className="font-display text-base md:text-lg text-foreground font-semibold">
+        <span className="font-sans text-base md:text-lg text-foreground font-semibold">
           {item.q}
         </span>
         <ChevronDown

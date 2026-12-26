@@ -294,7 +294,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                 onClick={() => dispatch({ type: "ENVELOPPE", valeur: env })}
                 className={`rounded-xl border p-4 text-left transition-colors ${
                   active
-                    ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)]"
+                    ? "border-[var(--grenat)] bg-accent"
                     : "border-border bg-card hover:border-foreground/40"
                 }`}
               >
@@ -338,7 +338,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
               onClick={() => dispatch({ type: "FREQUENCE_VERSEMENT", valeur: f.value })}
               className={`rounded-full border px-3 py-1 text-xs transition-colors ${
                 etat.frequenceVersement === f.value
-                  ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)] text-foreground"
+                  ? "border-[var(--grenat)] bg-accent text-foreground"
                   : "border-border text-muted-foreground hover:border-foreground/40"
               }`}
             >
@@ -402,7 +402,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
               onClick={() => dispatch({ type: "TAUX_UC", valeur: p.tauxPct })}
               className={`rounded-full border px-3 py-1 text-xs transition-colors ${
                 etat.tauxUcPct === p.tauxPct
-                  ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)] text-foreground"
+                  ? "border-[var(--grenat)] bg-accent text-foreground"
                   : "border-border text-muted-foreground hover:border-foreground/40"
               }`}
             >
@@ -447,7 +447,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                     }
                     className={`rounded-xl border p-4 text-left transition-colors ${
                       active
-                        ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)]"
+                        ? "border-[var(--grenat)] bg-accent"
                         : "border-border bg-card hover:border-foreground/40"
                     }`}
                   >
@@ -465,7 +465,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
               onClick={() => dispatch({ type: "APPLIQUER_PRESET_FRAIS", valeur: "perso" })}
               className={`rounded-xl border p-4 text-left transition-colors ${
                 etat.presetFrais === "perso"
-                  ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)]"
+                  ? "border-[var(--grenat)] bg-accent"
                   : "border-border bg-card hover:border-foreground/40"
               }`}
             >
@@ -747,7 +747,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                     {alertes.map((a) => (
                       <div
                         key={a.code}
-                        className="rounded-xl border border-[oklch(0.8_0.08_82)] bg-[oklch(0.97_0.025_85)] p-4 text-sm text-foreground leading-relaxed"
+                        className="rounded-xl border border-[var(--grenat)] bg-accent p-4 text-sm text-foreground leading-relaxed"
                       >
                         ⚠ {a.message}
                       </div>
@@ -829,7 +829,7 @@ function TmiPills({
             onClick={() => onChange(tmi)}
             className={`rounded-full border px-3 py-1 text-xs transition-colors ${
               valeur === tmi
-                ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)] text-foreground"
+                ? "border-[var(--grenat)] bg-accent text-foreground"
                 : "border-border text-muted-foreground hover:border-foreground/40"
             }`}
           >

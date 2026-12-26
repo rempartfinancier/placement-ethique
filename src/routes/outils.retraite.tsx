@@ -290,11 +290,6 @@ function RetraitePage() {
                   className="rounded-2xl p-7 text-primary-foreground relative overflow-hidden"
                   style={{ background: "var(--gradient-encre)" }}
                 >
-                  <div
-                    className="absolute -top-20 -right-20 h-56 w-56 rounded-full opacity-25 blur-3xl"
-                    style={{ background: "var(--gradient-grenat)" }}
-                    aria-hidden
-                  />
                   <div className="relative">
                     <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
                       Piste d'épargne mensuelle

@@ -410,7 +410,7 @@ function DiagnosticPage() {
                             }}
                             className={`rounded-lg border px-3 py-2 text-sm transition-colors ${
                               active
-                                ? "border-[var(--grenat)] bg-[oklch(0.97_0.025_85)] text-foreground"
+                                ? "border-[var(--grenat)] bg-accent text-foreground"
                                 : "border-border hover:border-foreground/40 text-foreground/80"
                             }`}
                           >
@@ -490,7 +490,7 @@ function DiagnosticPage() {
                       <div key={s.kind}>
                         <div className="flex items-baseline justify-between mb-2">
                           <p className="text-sm font-medium text-foreground">{s.label}</p>
-                          <p className="font-display text-lg text-foreground">
+                          <p className="font-sans font-semibold text-lg text-foreground">
                             {s.value}
                             <span className="text-sm text-muted-foreground">/{SUB_MAX}</span>
                           </p>
@@ -512,14 +512,14 @@ function DiagnosticPage() {
 
               {topPistes.length > 0 && (
                 <div className="rounded-2xl border border-[var(--grenat)]/30 bg-[var(--grenat)]/5 p-8">
-                  <h3 className="font-display text-xl text-foreground mb-5">
+                  <h3 className="font-sans font-semibold text-xl text-foreground mb-5">
                     Vos 3 premières pistes
                   </h3>
                   <ol className="space-y-4">
                     {topPistes.map((action, i) => (
                       <li key={i} className="flex items-start gap-4">
                         <span
-                          className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full font-display text-sm"
+                          className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full font-sans font-semibold text-sm"
                           style={{
                             background: "var(--gradient-grenat)",
                             color: "var(--grenat-foreground)",
@@ -538,7 +538,7 @@ function DiagnosticPage() {
               )}
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="font-display text-xl text-foreground">
+                <h3 className="font-sans font-semibold text-xl text-foreground">
                   Toutes vos pistes de progression
                 </h3>
                 {answers.every((a) => a === "yes") ? (

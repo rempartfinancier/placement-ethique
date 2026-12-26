@@ -77,7 +77,7 @@ function ConnexionPage() {
             <p className="eyebrow">Espace client</p>
             <h1 className="display-2 mt-4">
               Votre espace,{" "}
-              <span className="italic" style={{ color: "var(--grenat-clair)" }}>
+              <span className="italic" style={{ color: "var(--grenat)" }}>
                 sans mot de passe
               </span>
               .

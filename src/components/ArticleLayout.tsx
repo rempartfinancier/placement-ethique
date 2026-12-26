@@ -175,7 +175,7 @@ export function ArticleLayout({
                   onClick={() => setIsMobileTocOpen(!isMobileTocOpen)}
                   className="w-full px-5 py-4 flex items-center justify-between text-left font-semibold text-foreground hover:bg-muted/30 transition-colors"
                 >
-                  <span className="flex items-center gap-2 font-display text-lg">
+                  <span className="flex items-center gap-2 font-sans font-semibold text-lg">
                     Sommaire de l'article
                   </span>
                   {isMobileTocOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
@@ -211,7 +211,7 @@ export function ArticleLayout({
                 ne renvoie pas vers ses voisins. */}
             {related.length > 0 && (
               <aside className="mt-14 max-w-3xl" aria-labelledby="a-lire-ensuite">
-                <h2 id="a-lire-ensuite" className="font-display text-2xl font-semibold">
+                <h2 id="a-lire-ensuite" className="font-display text-2xl">
                   À lire ensuite
                 </h2>
                 <ul className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -223,7 +223,7 @@ export function ArticleLayout({
                         className="card-paper block h-full"
                       >
                         <span className="eyebrow text-xs">{r.category}</span>
-                        <span className="mt-2 block font-display text-lg leading-snug">
+                        <span className="mt-2 block font-sans font-semibold text-lg leading-snug">
                           {r.title}
                         </span>
                         <span className="mt-2 inline-flex items-center gap-1 text-sm text-muted-foreground">
@@ -251,9 +251,7 @@ export function ArticleLayout({
             {/* Table des matières */}
             {headings.length > 0 && (
               <div className="p-6 rounded-2xl border border-border bg-card/40 backdrop-blur-sm">
-                <h3 className="font-display text-xl text-foreground font-semibold mb-4">
-                  Sommaire
-                </h3>
+                <h3 className="font-sans font-semibold text-xl text-foreground mb-4">Sommaire</h3>
                 <nav aria-label="Table des matières">
                   <ul className="space-y-3.5 text-sm relative border-l border-border/80 pl-4">
                     {headings.map((item) => {
@@ -302,7 +300,7 @@ export function ArticleLayout({
                 <Clock size={20} />
               </div>
               <div>
-                <h4 className="font-display text-lg text-foreground font-semibold">
+                <h4 className="font-sans text-lg text-foreground font-semibold">
                   Échanger avec un conseiller
                 </h4>
                 <p className="text-sm text-muted-foreground mt-2 leading-relaxed">

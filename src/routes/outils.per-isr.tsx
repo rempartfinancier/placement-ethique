@@ -301,7 +301,7 @@ function PerIsrPage() {
                     background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
                   }}
                 >
-                  <p className="font-display text-lg text-foreground">
+                  <p className="font-sans font-semibold text-lg text-foreground">
                     Le PER sert aussi à protéger vos proches
                   </p>
                   <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
@@ -364,7 +364,9 @@ function PerIsrPage() {
                     background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
                   }}
                 >
-                  <p className="font-display text-lg text-foreground">Au-delà de l'impôt</p>
+                  <p className="font-sans font-semibold text-lg text-foreground">
+                    Au-delà de l'impôt
+                  </p>
                   <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground leading-relaxed">
                     <li>
                       Transmission hors succession : sur un PER assurantiel, en cas de décès avant

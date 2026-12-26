@@ -4,33 +4,23 @@ import { NewsletterSignup } from "./NewsletterSignup";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 border-t border-border bg-[var(--ink)] text-[oklch(0.96_0.006_95)]">
+    <footer className="mt-10 bg-[var(--ink)] text-white">
       <div className="container-prose py-16 grid gap-12 md:grid-cols-4">
         <div className="md:col-span-2 max-w-sm">
-          <div className="flex items-center gap-2.5">
-            <span
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full font-display text-lg"
-              style={{ background: "var(--gradient-grenat)", color: "var(--grenat-foreground)" }}
-            >
-              P.
-            </span>
-            <span className="font-display text-xl">
-              Placement-éthique<span className="text-[var(--grenat-clair)]">.fr</span>
-            </span>
-          </div>
+          <p className="font-display text-[1.75rem] leading-none">
+            Placement-éthique<span className="text-[var(--grenat-clair)]">.fr</span>
+          </p>
           <p className="mt-5 text-sm leading-relaxed text-white/70">
             Cabinet de conseil en gestion de patrimoine spécialisé dans l'investissement éthique et
             responsable. Avant de proposer un support, nous vérifions ce que son label garantit et
             ce qu'il détient.
           </p>
-          <h4 className="font-display text-base mt-8 mb-1 text-[var(--grenat-clair)]">
-            La newsletter
-          </h4>
+          <h4 className="text-base mt-8 mb-1 text-white">La newsletter</h4>
           <NewsletterSignup />
         </div>
 
         <div>
-          <h4 className="font-display text-base mb-4 text-[var(--grenat-clair)]">Explorer</h4>
+          <h4 className="text-base mb-4 text-white">Explorer</h4>
           <ul className="space-y-2.5 text-sm text-white/75">
             <li>
               <Link to="/placement-ethique" className="hover:text-white">
@@ -86,7 +76,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h4 className="font-display text-base mb-4 text-[var(--grenat-clair)]">Contact</h4>
+          <h4 className="text-base mb-4 text-white">Contact</h4>
           <ul className="space-y-2.5 text-sm text-white/75">
             <li>
               <Link to="/contact" className="hover:text-white">

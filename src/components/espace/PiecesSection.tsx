@@ -131,7 +131,7 @@ export function PiecesSection({
 
   return (
     <div className="card-paper p-6">
-      <h2 className="font-display text-xl text-foreground">Pièces justificatives</h2>
+      <h2 className="font-sans font-semibold text-xl text-foreground">Pièces justificatives</h2>
       <p className="mt-1 text-sm text-muted-foreground">
         Optionnel : déposer une pièce prépare l'échange et n'engage rien.
       </p>

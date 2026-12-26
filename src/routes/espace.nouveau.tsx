@@ -648,7 +648,9 @@ function NouveauDossier() {
                     />
                     <span className="min-w-0">
                       <span className="flex flex-wrap items-center gap-2">
-                        <span className="font-display text-lg text-foreground">{produit.nom}</span>
+                        <span className="font-sans font-semibold text-lg text-foreground">
+                          {produit.nom}
+                        </span>
                         <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">
                           {produit.tag}
                         </span>
@@ -711,7 +713,7 @@ function NouveauDossier() {
             })}
 
             <div className="mt-8">
-              <h2 className="font-display text-xl text-foreground">
+              <h2 className="font-sans font-semibold text-xl text-foreground">
                 Présentes au catalogue, volontairement absentes du parcours en ligne
               </h2>
               <div className="mt-4 space-y-3">
@@ -721,7 +723,9 @@ function NouveauDossier() {
                     className="rounded-2xl border border-dashed border-border bg-muted/40 p-5"
                   >
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-display text-lg text-foreground/80">{cat.nom}</span>
+                      <span className="font-sans font-semibold text-lg text-foreground/80">
+                        {cat.nom}
+                      </span>
                       <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs text-muted-foreground">
                         {cat.tag}
                       </span>
@@ -781,7 +785,7 @@ function NouveauDossier() {
                     : "border-border bg-card hover:border-primary/40"
                 }`}
               >
-                <span className="font-display text-lg text-foreground">
+                <span className="font-sans font-semibold text-lg text-foreground">
                   Construire l'allocation avec mon conseiller
                 </span>
                 <span className="mt-1.5 block text-sm leading-relaxed text-muted-foreground">
@@ -801,7 +805,7 @@ function NouveauDossier() {
                     : "border-border bg-card hover:border-primary/40"
                 }`}
               >
-                <span className="font-display text-lg text-foreground">
+                <span className="font-sans font-semibold text-lg text-foreground">
                   Esquisser moi-même une allocation
                 </span>
                 <span className="mt-1.5 block text-sm leading-relaxed text-muted-foreground">
@@ -1079,7 +1083,9 @@ function NouveauDossier() {
             {/* Relecture : les données saisies, présentées pour CONFIRMATION
                 explicite avant transmission. */}
             <div>
-              <h2 className="font-display text-xl text-foreground">Relisez ce qui sera transmis</h2>
+              <h2 className="font-sans font-semibold text-xl text-foreground">
+                Relisez ce qui sera transmis
+              </h2>
               <dl className="mt-4 grid gap-x-8 gap-y-3 text-sm md:grid-cols-2">
                 <div>
                   <dt className="text-muted-foreground">Dossier</dt>
@@ -1161,7 +1167,9 @@ function NouveauDossier() {
             </Champ>
 
             <div>
-              <h2 className="font-display text-xl text-foreground">Vos consentements, un par un</h2>
+              <h2 className="font-sans font-semibold text-xl text-foreground">
+                Vos consentements, un par un
+              </h2>
               <p className="mt-1.5 text-sm text-muted-foreground">
                 Un consentement par catégorie de donnée. Aucun n'est pré-coché, et le libellé exact
                 de chacun est archivé avec sa date dans votre espace (Profil &amp; données). Détail
