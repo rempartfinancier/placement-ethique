@@ -37,6 +37,7 @@ import * as scpiIsrPanorama from "./articles/scpi-isr-environnementales-panorama
 import * as scpiIsrVsClassique from "./articles/scpi-isr-vs-scpi-classique";
 import * as immobilierResponsable from "./articles/investissement-immobilier-responsable-commencer";
 import * as dispositifsFiscaux from "./articles/dispositifs-fiscaux-demarche-ethique";
+import * as produitsStructuresVertsEsg from "./articles/produits-structures-verts-esg-que-financent-ils";
 import * as preparerRetraite from "./articles/preparer-retraite-epargne-alignee-valeurs";
 import * as retraiteCapitalOuRente from "./articles/retraite-capital-ou-rente-per-ethique";
 import * as donationTransmission from "./articles/donation-transmission-coherence-valeurs";
@@ -108,6 +109,7 @@ const modules: ArticleModule[] = [
   scpiIsrVsClassique,
   immobilierResponsable,
   dispositifsFiscaux,
+  produitsStructuresVertsEsg,
   preparerRetraite,
   retraiteCapitalOuRente,
   donationTransmission,
