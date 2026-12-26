@@ -33,7 +33,7 @@ Abréviations :
 
 ## Points à faire valider par un humain
 
-1. **Exemples A et B.** Le cabinet n'a communiqué aucune allocation (`profils.ts`, `lignes: null`). Les deux répartitions par classe d'actifs ont été construites pour l'article et y sont présentées comme telles. À valider ou à retirer.
+1. **Exemples A et B : conservés**, sur décision prise le 26/12/2026. Le cabinet n'a communiqué aucune allocation (`profils.ts`, `lignes: null`) : les deux répartitions par classe d'actifs ont été construites pour l'article et y sont présentées comme telles.
 2. **Avertissement repris tel quel** (`AVERTISSEMENT_PROFIL_TYPE`, importé) : il parle d'un backtest, alors que les exemples n'affichent aucune performance. Il dit aussi « après étude de votre profil ».
 3. **Règles de pratique signées « nous »** : précaution de 3 à 6 mois de dépenses (6 à 12 pour un indépendant), seuil de rééquilibrage de 5 points, thématiques plafonnées à 10 % par thème et 25 % au total, socle large d'au moins la moitié des actions, réduction du risque 3 à 5 ans avant l'échéance, répartition du fonds en euros entre deux assureurs au-delà de 70 000 €.
 4. **Légifrance refuse les accès automatisés et le site de l'AMF est en maintenance jusqu'au 28/12.** Les règles sont donc sourcées sur des pages secondaires. À recouper avec les textes en vigueur : HCSF (art. L. 631-2-1 du code monétaire et financier, la source est une réponse ministérielle de 2017), FGAP (la source est un rapport sur le PLF 2027), fonds 90/10 (source de 2013).
