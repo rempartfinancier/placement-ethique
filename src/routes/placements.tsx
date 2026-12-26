@@ -93,7 +93,12 @@ const classes = [
         (capital garanti par l'assureur, dans les conditions du contrat) et des unités de compte —
         dont des fonds responsables, labellisés ISR ou Greenfin, ou classés Article 8 ou 9 selon la
         réglementation européenne SFDR. Sa fiscalité s'allège après huit ans de détention, et la
-        clause bénéficiaire en fait aussi un outil de transmission.
+        clause bénéficiaire en fait aussi un outil de transmission. Les contrats que nous
+        distribuons, leurs frais et notre méthode de vérification sont sur la page{" "}
+        <Link to="/assurance-vie-ethique" className="underline underline-offset-2">
+          assurance vie éthique
+        </Link>
+        .
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
