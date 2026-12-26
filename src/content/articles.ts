@@ -43,6 +43,7 @@ import * as donationTransmission from "./articles/donation-transmission-coherenc
 import * as patrimoineEngage from "./articles/transmettre-patrimoine-engage-fonds-partage";
 import * as bilanPatrimonial from "./articles/bilan-patrimonial-investissement-ethique-rendez-vous";
 import * as metauxPrecieux from "./articles/metaux-precieux-investissement-ethique";
+import * as fiscaliteAssuranceVieRachat from "./articles/fiscalite-assurance-vie-rachat-abattement-succession";
 import * as empreinteCarboneEpargne from "./articles/empreinte-carbone-epargne-pourquoi-mesurer";
 import * as ouPlacerArgentMontant from "./articles/ou-placer-argent-facon-ethique-montant";
 import * as fraisConseillerIndependant from "./articles/frais-conseiller-gestion-patrimoine-independant";
@@ -114,6 +115,7 @@ const modules: ArticleModule[] = [
   patrimoineEngage,
   bilanPatrimonial,
   metauxPrecieux,
+  fiscaliteAssuranceVieRachat,
   empreinteCarboneEpargne,
   ouPlacerArgentMontant,
   fraisConseillerIndependant,
