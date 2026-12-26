@@ -61,6 +61,7 @@ import * as sfdrRefonteEsma from "./articles/sfdr-refonte-et-regles-esma-noms-de
 import * as passerEpargneIsrFiscalite from "./articles/passer-epargne-isr-fiscalite-par-enveloppe";
 import * as questionnaireDurabilite from "./articles/questionnaire-durabilite-assurance-vie-comment-repondre";
 import * as gestionPiloteeOuLibre from "./articles/gestion-pilotee-ou-gestion-libre-assurance-vie-isr";
+import * as suiviAnnuel from "./articles/suivi-annuel-epargne-responsable-que-verifier-chaque-annee";
 import * as etfIsrOuFondsActif from "./articles/etf-isr-ou-fonds-isr-actif-lequel-choisir";
 import * as souscrireAvIsr from "./articles/souscrire-assurance-vie-isr-etapes-documents-delais";
 import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp";
@@ -132,6 +133,7 @@ const modules: ArticleModule[] = [
   passerEpargneIsrFiscalite,
   questionnaireDurabilite,
   gestionPiloteeOuLibre,
+  suiviAnnuel,
   etfIsrOuFondsActif,
   souscrireAvIsr,
   ouSouscrireAvIsr,
