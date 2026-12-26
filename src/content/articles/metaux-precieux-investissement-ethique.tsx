@@ -24,12 +24,12 @@ export function Corps() {
           </strong>{" "}
           Un : accepter que le métal ne produit rien et ne finance rien une fois extrait, si bien
           que la question éthique se pose en amont, à l'extraction, donc dans le choix de la
-          filière. Deux : savoir qu'il n'existe pas d'« or labellisé ISR » : les labels responsables
-          s'appliquent à des fonds, pas à un métal ; il existe en revanche des certifications de
-          filière (Fairmined, or recyclé, affineurs accrédités) aux garanties réelles mais
-          partielles. Trois : choisir sa forme d'exposition en connaissance de cause : lingot, ETC
-          ou actions de sociétés minières n'offrent ni la même traçabilité, ni le même levier
-          d'actionnaire, ni la même fiscalité.
+          filière. Deux : savoir qu'il n'existe pas d'« or labellisé ISR », car les labels
+          responsables s'appliquent à des fonds, pas à un métal ; il existe en revanche des
+          certifications de filière (Fairmined, or recyclé, affineurs accrédités) aux garanties
+          réelles mais partielles. Trois : choisir sa forme d'exposition en connaissance de cause :
+          lingot, ETC ou actions de sociétés minières n'offrent ni la même traçabilité, ni le même
+          levier d'actionnaire, ni la même fiscalité.
         </p>
       </div>
 

@@ -440,10 +440,10 @@ export function Corps() {
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> met les options côte à
         côte selon votre horizon et votre imposition, et notre{" "}
         <a href="/outils/simulateur">simulateur de projection</a> chiffre différentes trajectoires,
-        frais et fiscalité inclus : des pistes fondées sur des hypothèses illustratives, jamais des
-        certitudes : les performances passées ne préjugent pas des performances futures, et les
-        supports en unités de compte, en titres ou en parts de SCPI restent exposés à un risque de
-        perte en capital.
+        frais et fiscalité inclus. Il s'agit de pistes fondées sur des hypothèses illustratives,
+        jamais des certitudes : les performances passées ne préjugent pas des performances futures,
+        et les supports en unités de compte, en titres ou en parts de SCPI restent exposés à un
+        risque de perte en capital.
       </p>
       <p>
         Si vous préférez construire cette répartition avec un regard extérieur plutôt que seul face

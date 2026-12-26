@@ -268,7 +268,7 @@ export function Corps() {
         l'autre. Les études comparant fonds ISR et fonds conventionnels divergent selon les périodes
         et les méthodologies, et un fonds labellisé reste exposé au risque de perte en capital.{" "}
         <strong>La durée</strong> : un logo imprimé a pu être vrai au moment de l'impression et ne
-        plus l'être aujourd'hui : seule la liste officielle en ligne fait foi.
+        plus l'être aujourd'hui. Seule la liste officielle en ligne fait foi.
       </p>
 
       <h2>Label ISR, Greenfin, Finansol, Article 9 : qui promet quoi ?</h2>
