@@ -12,6 +12,7 @@ import type { ComponentType } from "react";
 
 import * as investissementEthiqueGuide from "./articles/investissement-ethique-guide-complet-2026";
 import * as isrEsgDifferences from "./articles/isr-esg-impact-investing-differences";
+import * as venteEntrepriseProduitCession from "./articles/vente-entreprise-placer-produit-de-cession-facon-responsable";
 import * as etfIsrDebutants from "./articles/etf-isr-debutants";
 import * as foncieresImmobilierDurable from "./articles/foncieres-cotees-scpi-immobilier-durable-bourse";
 import * as investirPetitBudget from "./articles/investir-ethique-petit-budget";
@@ -84,6 +85,7 @@ type ArticleModule = {
 const modules: ArticleModule[] = [
   investissementEthiqueGuide,
   isrEsgDifferences,
+  venteEntrepriseProduitCession,
   etfIsrDebutants,
   foncieresImmobilierDurable,
   investirPetitBudget,
