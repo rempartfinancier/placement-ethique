@@ -52,6 +52,7 @@ import * as heritageDonationInvestir from "./articles/heritage-donation-investir
 import * as piegesInvestissementEthique from "./articles/pieges-inconvenients-investissement-ethique";
 import * as avEthiqueOuClassique from "./articles/assurance-vie-ethique-ou-classique-differences";
 import * as quelPerChoisirEthique from "./articles/quel-per-choisir-investir-ethique-criteres";
+import * as capitalUneFoisOuProgressif from "./articles/investir-capital-en-une-fois-ou-progressivement";
 import * as placementEthiqueSolidaire from "./articles/placement-ethique-solidaire-fonds-90-10-livrets";
 import * as choisirConseillerEthique from "./articles/comment-choisir-conseiller-investissement-ethique-questions";
 import * as queFinanceAssuranceVie from "./articles/que-finance-votre-assurance-vie-comment-le-savoir";
@@ -123,6 +124,7 @@ const modules: ArticleModule[] = [
   piegesInvestissementEthique,
   avEthiqueOuClassique,
   quelPerChoisirEthique,
+  capitalUneFoisOuProgressif,
   placementEthiqueSolidaire,
   choisirConseillerEthique,
   queFinanceAssuranceVie,
