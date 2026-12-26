@@ -49,4 +49,4 @@ Date de consultation de toutes les sources : 26 décembre 2026.
 5. **Exonération temporaire logement / rénovation** (31/12/2026) : la phrase sera à passer au passé dès janvier 2027.
 6. **Avis signé du cabinet** : « nous conseillons en général de laisser le choix ouvert » (options du conjoint). À confirmer ou retirer.
 7. **Phrase de conclusion** : « nous regardons avec vous la part financière du sujet […] avant ou après votre rendez-vous chez le notaire ». À confirmer.
-8. L'article existant `transmettre-patrimoine-engage-fonds-partage` indique un droit de retour des parents lié à l'article 914-1 ; non modifié ici, à relire à l'occasion.
+8. L’article existant `transmettre-patrimoine-engage-fonds-partage` cite l’article 914-1 à propos du droit de retour des parents, alors que 914-1 traite de la réserve du conjoint ; non modifié ici, à relire.
