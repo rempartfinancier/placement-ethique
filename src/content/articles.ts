@@ -21,6 +21,7 @@ import * as greenfinVsIsr from "./articles/label-greenfin-vs-label-isr";
 import * as sfdrArticle8ou9 from "./articles/sfdr-article-8-ou-9-ce-que-ca-garantit";
 import * as repererGreenwashing from "./articles/reperer-greenwashing-fonds-vert-methode";
 import * as labelFinansol from "./articles/label-finansol-finance-solidaire";
+import * as avApres70Ans from "./articles/assurance-vie-apres-70-ans-investir-responsable-transmettre";
 import * as taxonomieVerte from "./articles/taxonomie-verte-europeenne-epargne";
 import * as performanceEthique from "./articles/investir-ethique-performance-chiffres";
 import * as obligationsVertes from "./articles/obligations-vertes-vs-obligations-classiques";
@@ -93,6 +94,7 @@ const modules: ArticleModule[] = [
   sfdrArticle8ou9,
   repererGreenwashing,
   labelFinansol,
+  avApres70Ans,
   taxonomieVerte,
   performanceEthique,
   obligationsVertes,
