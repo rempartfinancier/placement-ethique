@@ -46,6 +46,7 @@ import * as metauxPrecieux from "./articles/metaux-precieux-investissement-ethiq
 import * as empreinteCarboneEpargne from "./articles/empreinte-carbone-epargne-pourquoi-mesurer";
 import * as ouPlacerArgentMontant from "./articles/ou-placer-argent-facon-ethique-montant";
 import * as fraisConseillerIndependant from "./articles/frais-conseiller-gestion-patrimoine-independant";
+import * as clauseBeneficiaire from "./articles/clause-beneficiaire-assurance-vie-redaction-erreurs";
 import * as cgpVsConseillerBancaire from "./articles/cgp-independant-vs-conseiller-bancaire-ethique";
 import * as avisContratsCabinet from "./articles/avis-patrimoine-vie-plus-uaf-life-version-absolue";
 import * as heritageDonationInvestir from "./articles/heritage-donation-investir-valeurs";
@@ -117,6 +118,7 @@ const modules: ArticleModule[] = [
   empreinteCarboneEpargne,
   ouPlacerArgentMontant,
   fraisConseillerIndependant,
+  clauseBeneficiaire,
   cgpVsConseillerBancaire,
   avisContratsCabinet,
   heritageDonationInvestir,
