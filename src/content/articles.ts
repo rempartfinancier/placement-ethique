@@ -69,6 +69,7 @@ import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-v
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
 import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
 import * as guideAchatEpargneSolidaire from "./articles/guide-achat-epargne-solidaire-finansol";
+import * as ifiPlacements from "./articles/ifi-impot-fortune-immobiliere-scpi-assurance-vie-placements";
 import * as avIsrCasChiffre from "./articles/assurance-vie-isr-cas-chiffre-100000-euros-15-ans";
 import * as perIsrSimulation from "./articles/per-isr-simulation-20-ans-frais-contre-avantage-fiscal";
 import * as avLuxCoutReel from "./articles/assurance-vie-luxembourgeoise-responsable-cout-reel-cas-300000-euros";
@@ -141,6 +142,7 @@ const modules: ArticleModule[] = [
   guideAchatScpiIsr,
   guideAchatFondsEtfIsr,
   guideAchatEpargneSolidaire,
+  ifiPlacements,
   avIsrCasChiffre,
   perIsrSimulation,
   avLuxCoutReel,
