@@ -40,6 +40,7 @@ import * as dispositifsFiscaux from "./articles/dispositifs-fiscaux-demarche-eth
 import * as preparerRetraite from "./articles/preparer-retraite-epargne-alignee-valeurs";
 import * as retraiteCapitalOuRente from "./articles/retraite-capital-ou-rente-per-ethique";
 import * as donationTransmission from "./articles/donation-transmission-coherence-valeurs";
+import * as legsDonAssociation from "./articles/legs-don-association-testament-donation-assurance-vie";
 import * as patrimoineEngage from "./articles/transmettre-patrimoine-engage-fonds-partage";
 import * as bilanPatrimonial from "./articles/bilan-patrimonial-investissement-ethique-rendez-vous";
 import * as metauxPrecieux from "./articles/metaux-precieux-investissement-ethique";
@@ -111,6 +112,7 @@ const modules: ArticleModule[] = [
   preparerRetraite,
   retraiteCapitalOuRente,
   donationTransmission,
+  legsDonAssociation,
   patrimoineEngage,
   bilanPatrimonial,
   metauxPrecieux,
