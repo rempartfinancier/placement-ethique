@@ -6,7 +6,7 @@ export const meta: ArticleMeta = {
   slug: "assurance-vie-ethique-ou-classique-differences",
   title: "Assurance vie éthique ou classique : quelles différences ?",
   excerpt:
-    "Assurance vie éthique ou classique : même fiscalité, même garantie sur le fonds en euros. Ce qui change vraiment : supports, frais, risque, transparence.",
+    "Assurance vie éthique ou classique : même fiscalité, même garantie sur le fonds en euros. Ce qui change : supports, frais, risque, transparence.",
   readingTime: "12 min",
   category: "Enveloppes",
   date: "2026-09-28",
@@ -39,7 +39,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Comment vérifier qu'un support est vraiment éthique ?",
-      a: "Trois vérifications : la présence du fonds sur la liste officielle du label revendiqué, son document d'informations clés et sa politique d'exclusion, puis son inventaire de portefeuille. Un label certifie une méthode, pas votre définition de l'éthique : l'inventaire montre ce que le fonds détient.",
+      a: "Trois vérifications : la présence du fonds sur la liste officielle du label revendiqué, son document d'informations clés et sa politique d'exclusion, puis son inventaire de portefeuille. Un label certifie une méthode. Pour savoir si elle rejoint votre définition de l'éthique, regardez dans l'inventaire ce que le fonds détient.",
     },
   ],
 };
@@ -49,38 +49,31 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> une assurance vie « éthique » n'est pas une autre enveloppe :
-          c'est une assurance vie ordinaire dont vous choisissez les supports selon des critères
-          responsables. La fiscalité, la disponibilité de l'épargne et la garantie de l'assureur
-          sont identiques à celles d'un contrat classique. Ce qui varie réellement : la profondeur
-          de la gamme labellisée, les frais courants de certains supports, un risque de
-          mésalignement (croire éthique un fonds qui ne l'est pas à vos yeux) et un effet de filtre
-          sur le portefeuille dont le sens sur la performance ne se prédit pas. Le bon comparatif se
-          fait donc contrat par contrat et support par support, pas « éthique contre classique ».
+          Une assurance vie « éthique » est une assurance vie ordinaire dont vous choisissez les
+          supports selon des critères responsables. La fiscalité, la disponibilité de l'épargne et
+          la garantie de l'assureur sont identiques à celles d'un contrat classique. Ce qui varie :
+          la profondeur de la gamme labellisée, les frais courants de certains supports, un risque
+          de mésalignement (croire éthique un fonds qui ne l'est pas à vos yeux) et un effet de
+          filtre sur le portefeuille dont le sens sur la performance ne se prédit pas. Comparez donc
+          contrat par contrat et support par support.
         </p>
       </div>
-
       <p>
         Vous avez tapé « assurance vie éthique » dans un moteur de recherche, et les pages
-        promettent toutes la même chose : épargner « en accord avec vos valeurs ». Reste la question
-        qu'elles éludent : qu'est-ce qui change réellement par rapport à votre contrat actuel ou à
-        celui qu'on vous propose ? Plus de frais ? Plus de risque ? Un rendement rogné ? Et faut-il
-        tout clôturer pour « passer à l'éthique » ?
+        promettent toutes d'épargner « en accord avec vos valeurs ». Elles disent peu ce qui change
+        par rapport à votre contrat actuel ou à celui qu'on vous propose : les frais, le risque, le
+        rendement, et la nécessité ou non de tout clôturer pour « passer à l'éthique ».
       </p>
       <p>
-        Posons les termes. L'assurance vie est une <strong>enveloppe</strong> : un cadre contractuel
-        et fiscal dans lequel vous logez des supports (fonds en euros garanti, unités de compte). «
-        Éthique » qualifie ce que vous mettez dedans, pas l'enveloppe. Cet article compare les deux
-        approches sur supports, frais, risque, rendement, fonds en euros, fiscalité et sortie, avec
-        les inconvénients de chacune, un cas chiffré et une méthode pour faire évoluer un contrat
-        sans le fermer. Pour choisir un contrat, voir notre{" "}
+        L'assurance vie est une <strong>enveloppe</strong> : un cadre contractuel et fiscal dans
+        lequel vous logez des supports (fonds en euros garanti, unités de compte). « Éthique »
+        qualifie ce que vous mettez dedans, pas l'enveloppe. Pour choisir un contrat, voir notre{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           guide pour choisir une assurance vie ISR
         </LienArticle>
         .
       </p>
-
-      <h2>Qu'est-ce qu'une assurance vie éthique, au juste ?</h2>
+      <h2>Qu'est-ce qu'une assurance vie éthique ?</h2>
       <p>
         Le code des assurances n'impose que des exigences de supports : il ne définit pas ce qu'est
         un contrat « éthique ». Depuis la loi Pacte, tout contrat comportant des unités de compte
@@ -95,7 +88,7 @@ export function Corps() {
           article L. 131-1-2 du code des assurances
         </a>
         . L'assureur doit aussi vous communiquer, avant la conclusion du contrat, la proportion
-        d'unités de compte concernées. Concrètement, la fiche officielle{" "}
+        d'unités de compte concernées. La fiche officielle{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F15274"
           target="_blank"
@@ -107,10 +100,10 @@ export function Corps() {
         une solidaire.
       </p>
       <p>
-        Un contrat « classique » propose donc déjà un socle responsable, mais ce socle est un
-        plancher, pas une gamme. En pratique, une « assurance vie éthique » est un contrat dont
-        l'univers de supports labellisés est large et lisible, ou un contrat classique dans lequel{" "}
-        <em>vous</em> choisissez de ne loger que des supports sélectionnés selon vos critères.
+        Un contrat « classique » propose donc déjà un socle responsable, mais ce socle n'est qu'un
+        plancher. En pratique, une « assurance vie éthique » est un contrat dont l'univers de
+        supports labellisés est large et lisible, ou un contrat classique dans lequel <em>vous</em>{" "}
+        choisissez de ne loger que des supports sélectionnés selon vos critères.
       </p>
       <p>
         Qui décide de ce qui est éthique ? Vous, d'abord. Les règles européennes de distribution
@@ -130,7 +123,6 @@ export function Corps() {
         </LienArticle>{" "}
         pour ce qu'il certifie (une méthode auditée) et ce qu'il laisse à votre charge.
       </p>
-
       <h2>Y a-t-il une différence de frais entre un contrat éthique et un contrat classique ?</h2>
       <p>
         Pas au niveau du contrat, en principe. Une assurance vie comporte plusieurs couches de
@@ -157,7 +149,6 @@ export function Corps() {
         personne qui vous propose le contrat est une question à poser dans tous les cas ; à titre
         d'exemple de présentation détaillée, voir la page <a href="/tarifs">tarifs</a> du cabinet.
       </p>
-
       <h3>Ce que 0,3 point de frais change sur 15 ans : un cas chiffré</h3>
       <p>
         <em>
@@ -216,11 +207,10 @@ export function Corps() {
         préjugent pas des performances futures et les unités de compte présentent un risque de perte
         en capital.
       </p>
-
       <h2>Le risque et le rendement sont-ils différents ?</h2>
       <h3>Le risque : dans les supports, pas dans l'étiquette</h3>
       <p>
-        Le risque ne dépend pas du mot « éthique » mais de ce que le contrat contient. Selon{" "}
+        Le risque dépend de ce que le contrat contient. Selon{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F15274"
           target="_blank"
@@ -231,7 +221,7 @@ export function Corps() {
         , sur une unité de compte seul le nombre de parts est garanti par l'assureur, pas leur
         valeur : un fonds actions ISR et un fonds actions classique exposent tous deux à une perte
         en capital. Ce sont la part d'actions, les zones géographiques et l'horizon qui déterminent
-        le risque, pas le label.
+        le risque, et le label n'y change rien.{" "}
       </p>
       <p>
         Deux risques sont propres à l'approche éthique. Le premier est le{" "}
@@ -254,7 +244,6 @@ export function Corps() {
         </LienArticle>
         .
       </p>
-
       <h2>Le fonds en euros d'un contrat éthique est-il différent ?</h2>
       <p>
         Pas dans son mécanisme de garantie : sur le fonds en euros, la valeur des sommes investies
@@ -285,14 +274,12 @@ export function Corps() {
         fonds, mutualisé entre tous les assurés. Depuis votre relevé, vous n'y voyez presque rien.
         Certains assureurs publient un reporting extra-financier de leur actif général ou proposent
         des fonds en euros présentés comme « verts » ; un contrat dit éthique n'en offre pas
-        automatiquement davantage. Le seul critère fiable est un document publié par l'assureur, pas
-        un slogan.
+        automatiquement davantage. Fiez-vous uniquement à un document publié par l'assureur.
       </p>
-
       <h2>Assurance vie éthique ou classique : le tableau comparatif</h2>
       <p>
-        Le tableau met en regard les deux approches, avec les limites réelles de chacune. Les lignes
-        « fiscalité » et « garantie » sont identiques : c'est précisément le message.
+        Le tableau met en regard les deux approches, avec les limites de chacune. Les lignes «
+        fiscalité » et « garantie » sont identiques.
       </p>
       <table>
         <thead>
@@ -419,12 +406,8 @@ export function Corps() {
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> met les options côte à
         côte.
       </p>
-
       <h2>Dans quels cas l'assurance vie classique reste-t-elle un choix cohérent ?</h2>
-      <p>
-        Un comparatif honnête doit dire quand l'approche éthique n'est pas la meilleure réponse.
-        Voici les cas, avec les inconvénients réels qui les fondent.
-      </p>
+      <p>Dans quatre cas, l'approche éthique n'est pas la meilleure réponse.</p>
       <ul>
         <li>
           <strong>Vous détenez un contrat ancien et intéressant.</strong> Si votre contrat a plus de
@@ -434,7 +417,7 @@ export function Corps() {
         </li>
         <li>
           <strong>La gamme responsable du contrat envisagé est squelettique.</strong> Un contrat qui
-          coche le minimum légal vous laisse un choix restreint : un contrat à la gamme riche, dans
+          coche le minimum légal vous laisse un choix restreint. Un contrat à la gamme riche, dans
           lequel vous sélectionnez vous-même vos supports, sert parfois mieux vos objectifs.
         </li>
         <li>
@@ -445,7 +428,7 @@ export function Corps() {
         <li>
           <strong>Vous cherchez un support précis qui n'existe pas en version labellisée.</strong>{" "}
           Un ETF très bon marché sur un univers donné peut ne pas avoir d'équivalent ISR à coût
-          comparable : c'est un vrai arbitrage entre frais et filtre.
+          comparable : il faut alors arbitrer entre frais et filtre.
         </li>
       </ul>
       <p>
@@ -455,12 +438,10 @@ export function Corps() {
         vérification passe par la liste officielle du label, le document d'informations clés et
         l'inventaire du portefeuille.
       </p>
-
       <h2>Comment passer d'un contrat classique à une gestion éthique sans le clôturer ?</h2>
       <p>
-        Vous n'avez presque jamais besoin de fermer votre contrat. Trois portes s'offrent à vous,
-        résumées par la méthode <strong>ATO</strong> :{" "}
-        <strong>Arbitrer, Transformer, Ouvrir</strong>.
+        Vous n'avez presque jamais besoin de fermer votre contrat. Trois voies existent, que résume
+        la méthode <strong>ATO</strong> : arbitrer, transformer, ouvrir.
       </p>
       <ol>
         <li>
@@ -497,42 +478,38 @@ export function Corps() {
         Avant toute décision, notez l'ancienneté de votre contrat, ses gains latents et les frais du
         contrat de destination. Si l'écart de frais mange l'avantage de la nouvelle gamme, «
         Arbitrer » suffit souvent. Refaites ensuite le calcul de Camille avec vos propres chiffres :
-        c'est la seule façon de mesurer ce que l'écart vaut pour vous.
+        vous saurez ce que l'écart vaut pour vous.
       </p>
       <p>
-        Pour le coût fiscal exact de chaque porte, et pour le compte-titres, le PEA et le PER, la
-        suite logique est{" "}
+        Pour le coût fiscal exact de chaque voie, et pour le compte-titres, le PEA et le PER, lisez{" "}
         <LienArticle slug="passer-epargne-isr-fiscalite-par-enveloppe">
           passer son épargne à l'ISR : quelle fiscalité par enveloppe
         </LienArticle>
         , avec un tableau « action, effet fiscal » et un exemple chiffré.
       </p>
-
       <h2>Vos questions sur l'assurance vie éthique et classique</h2>
       <FaqArticle items={meta.faq!} />
-
-      <h2>Éthique ou classique : la vraie question est le contrat et ses supports</h2>
+      <h2>Éthique ou classique : comparez les contrats et leurs supports</h2>{" "}
       <p>
-        <strong>La réponse à votre question.</strong> Une assurance vie éthique diffère peu d'une
-        classique : même fiscalité, mêmes règles de rachat, même garantie de l'assureur sur le fonds
-        en euros. La différence se joue dans les supports, leur profondeur, leurs frais courants et
-        la façon dont vous vérifiez qu'ils correspondent à vos valeurs.
+        {" "}
+        Une assurance vie éthique diffère peu d'une classique : même fiscalité, mêmes règles de
+        rachat, même garantie de l'assureur sur le fonds en euros. La différence se joue dans les
+        supports, leur profondeur, leurs frais courants et la façon dont vous vérifiez qu'ils
+        correspondent à vos valeurs.
       </p>
       <p>
-        <strong>Ce qu'il faut retenir.</strong> Comparez des contrats, pas des étiquettes : annexe
-        de frais, liste des supports, inventaire des fonds. Attendre n'est pas neutre : chaque année
-        passée sur un contrat dont vous ignorez le contenu, votre épargne finance ce que vous n'avez
-        pas choisi.
+        Trois documents permettent cette comparaison : l'annexe de frais, la liste des supports et
+        l'inventaire des fonds. Attendre a un effet : chaque année passée sur un contrat dont vous
+        ignorez le contenu, votre épargne finance ce que vous n'avez pas choisi.
       </p>
       <p>
-        <strong>Votre prochaine étape.</strong> Si vous devez choisir un contrat, commencez par les
-        critères vérifiables du{" "}
+        Si vous devez choisir un contrat, commencez par les critères vérifiables du{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">guide de l'assurance vie ISR</LienArticle>,
         qui donne la méthode de sélection que cet article ne refait pas. Si vous avez déjà un
         contrat, commencez par arbitrer vers les supports labellisés que vous avez vérifiés.
       </p>
       <p>
-        <strong>Si vous préférez être accompagné.</strong> Vous pouvez{" "}
+        Si vous préférez être accompagné, vous pouvez{" "}
         <a href="/cgp-investissement-responsable">
           échanger avec un conseiller en investissement responsable
         </a>{" "}

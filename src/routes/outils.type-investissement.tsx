@@ -112,16 +112,16 @@ const questions: Question[] = [
     q: "Quelle est votre tolérance aux variations de marché ?",
     options: [
       {
-        label: "Faible — je veux limiter les fluctuations",
+        label: "Faible : je veux limiter les fluctuations",
         weight: { solidaire: 3, obligations: 2, av: 1 },
       },
       {
-        label: "Modérée — j'accepte des fluctuations pour un meilleur potentiel",
+        label: "Modérée : j'accepte des fluctuations pour un meilleur potentiel",
         weight: { scpi: 2, av: 2, obligations: 1, immobilier: 1 },
       },
       {
         label:
-          "Forte — je vise la performance long terme, quitte à accepter des baisses temporaires",
+          "Forte : je vise la performance long terme, quitte à accepter des baisses temporaires",
         weight: { etf: 3, per: 1 },
       },
     ],
@@ -135,7 +135,7 @@ const labels: Record<Asset, { name: string; body: string; slug: string }> = {
     slug: "assurance-vie-isr-guide-2026",
   },
   per: {
-    name: "PER — retraite responsable",
+    name: "PER : retraite responsable",
     body: "Un contrat pensé pour la retraite : les versements volontaires réduisent votre revenu imposable l'année où vous les effectuez, en échange d'une épargne bloquée jusque-là, hors cas de déblocage anticipé prévus par la loi.",
     slug: "per-ethique-optimiser-retraite",
   },
@@ -156,7 +156,7 @@ const labels: Record<Asset, { name: string; body: string; slug: string }> = {
   },
   solidaire: {
     name: "Épargne solidaire",
-    body: "Une partie de l'épargne finance directement des structures à utilité sociale ou environnementale (insertion, logement, économie circulaire). Le rendement financier n'est pas l'objectif premier : l'impact l'est.",
+    body: "Une partie de l'épargne finance directement des structures à utilité sociale ou environnementale (insertion, logement, économie circulaire). L'objectif premier est l'impact, avant le rendement financier.",
     slug: "livrets-epargne-solidaire-alternative-livret-a",
   },
   immobilier: {
@@ -175,7 +175,7 @@ const reasons: Record<Asset, string[]> = {
   per: [
     "Réduire votre revenu imposable dès cette année correspond exactement au fonctionnement du PER, à l'entrée.",
     "Votre horizon long, tourné vers la retraite, est cohérent avec une épargne qui reste bloquée jusque-là.",
-    "L'intérêt de cet avantage dépend directement de votre tranche d'imposition — un point à vérifier précisément avant de vous engager.",
+    "L'intérêt de cet avantage dépend directement de votre tranche d'imposition. C'est à vérifier précisément avant de vous engager.",
   ],
   scpi: [
     "Votre recherche de revenus réguliers correspond au modèle de la SCPI, qui distribue les loyers perçus sur son parc.",
@@ -262,7 +262,7 @@ function TypeInvestissementPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Quiz"
+        eyebrow="Outil · Quiz"
         title={
           <>
             Quel type d'investissement{" "}
@@ -272,7 +272,7 @@ function TypeInvestissementPage() {
             pour vous ?
           </>
         }
-        lead="6 questions sur votre objectif, votre horizon, votre fiscalité, votre besoin de liquidité, le montant envisagé et votre tolérance au risque : repartez avec 3 pistes d'enveloppes et de classes d'actifs ISR à approfondir — avant d'en parler avec un conseiller."
+        lead="6 questions sur votre objectif, votre horizon, votre fiscalité, votre besoin de liquidité, le montant envisagé et votre tolérance au risque : repartez avec 3 pistes d'enveloppes et de classes d'actifs ISR à approfondir, avant d'en parler avec un conseiller."
       />
 
       <section className="section">
@@ -361,7 +361,7 @@ function TypeInvestissementPage() {
                 <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
                   Ce sont des pistes indicatives, pas une recommandation : elles se construisent à
                   partir de vos seules réponses à ce quiz. Seul un échange avec un conseiller permet
-                  de vérifier ce qui convient réellement à votre situation complète.
+                  de vérifier ce qui convient à votre situation complète.
                 </p>
               </div>
 
@@ -528,8 +528,8 @@ function TypeInvestissementPage() {
 
       <CTA
         eyebrow="Aller plus loin"
-        title="Un quiz donne une direction, pas une décision"
-        text="Vos pistes tiennent compte de votre objectif, de votre horizon et de votre fiscalité déclarés — pas de votre situation complète. Réservez un premier échange offert pour vérifier ce qui vous correspond vraiment, montant et enveloppe compris."
+        title="Vérifiez ces pistes avec un conseiller"
+        text="Vos pistes tiennent compte de votre objectif, de votre horizon et de votre fiscalité déclarés, sans voir le reste de votre situation. Réservez un premier échange offert pour vérifier ce qui vous correspond, montant et enveloppe compris."
       />
     </SiteLayout>
   );

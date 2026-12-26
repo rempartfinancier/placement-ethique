@@ -22,15 +22,15 @@ import {
 const faq = [
   {
     q: "Le premier échange est-il vraiment gratuit ?",
-    a: "Oui, et il le restera. Nos rendez-vous sont offerts parce que nous sommes rémunérés par nos partenaires (assureurs, sociétés de gestion) en tant qu'apporteurs d'affaires — un modèle assumé, dont la grille complète est publiée en clair sur notre page tarifs. Vous ne recevrez jamais de facture pour un échange avec nous.",
+    a: "Oui, et il le restera. Nos rendez-vous sont offerts parce que nous sommes rémunérés par nos partenaires (assureurs, sociétés de gestion) en tant qu'apporteurs d'affaires. La grille complète est publiée sur notre page tarifs. Vous ne recevrez jamais de facture pour un échange avec nous.",
   },
   {
     q: "Dois-je préparer quelque chose avant l'appel ?",
-    a: "Rien d'obligatoire. Si vous les avez sous la main, vos derniers relevés d'épargne (assurance vie, PER, comptes-titres, livrets) rendent la cartographie plus précise. Sinon, la conversation suffit largement pour un premier tour d'horizon — vous pourrez toujours compléter ensuite.",
+    a: "Rien d'obligatoire. Si vous les avez sous la main, vos derniers relevés d'épargne (assurance vie, PER, comptes-titres, livrets) rendent la cartographie plus précise. Sinon, la conversation suffit pour un premier échange, et vous pourrez compléter ensuite.",
   },
   {
     q: "Faut-il déjà disposer d'un capital ?",
-    a: "Non. Il n'y a aucun seuil pour échanger avec nous : la question de départ est ce que vous voulez faire de votre épargne, pas son montant. Certains placements imposent leurs propres minimums de versement — si c'est le cas pour une piste évoquée, nous vous le dirons explicitement pendant l'échange.",
+    a: "Non. Il n'y a aucun seuil pour échanger avec nous : nous partons de ce que vous voulez faire de votre épargne. Certains placements imposent un minimum de versement ; si c'est le cas pour une piste évoquée, nous vous le dirons pendant l'échange.",
   },
   {
     q: "Vais-je subir des relances commerciales ensuite ?",
@@ -50,12 +50,12 @@ const deroules = [
   {
     n: "01",
     t: "Vous parlez, nous écoutons",
-    d: "Votre parcours, votre épargne existante, vos projets — et ce que « éthique » veut dire pour vous : exclusions non négociables, causes prioritaires, niveau d'exigence. C'est une cartographie, pas un interrogatoire commercial : nous prenons des notes, nous ne vendons rien.",
+    d: "Votre parcours, votre épargne existante, vos projets, et ce que « éthique » veut dire pour vous : exclusions non négociables, causes prioritaires, niveau d'exigence. Nous prenons des notes et nous ne vendons rien ce jour-là.",
   },
   {
     n: "02",
     t: "Nous répondons à vos questions",
-    d: "Sur les labels (ISR, Greenfin, Finansol), les frais, la fiscalité des enveloppes, ce qu'un fonds « vert » garantit vraiment — et ce qu'il ne garantit pas. Sans jargon inutile. Et si nous ne savons pas, nous le disons et nous revenons vers vous après vérification.",
+    d: "Sur les labels (ISR, Greenfin, Finansol), les frais, la fiscalité des enveloppes, ce qu'un fonds « vert » garantit et ce qu'il laisse de côté. Si nous ne savons pas, nous le disons et nous revenons vers vous après vérification.",
   },
   {
     n: "03",
@@ -153,9 +153,7 @@ function ContactPage() {
               }}
             >
               <p className="eyebrow">Message reçu</p>
-              <h2 className="display-3 mt-3">
-                Pas besoin d'attendre notre rappel — choisissez votre créneau.
-              </h2>
+              <h2 className="display-3 mt-3">Vous pouvez choisir votre créneau tout de suite</h2>
               <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
                 Votre message est bien parti. Si vous préférez fixer l'échange tout de suite plutôt
                 que d'attendre notre retour sous 48h, réservez directement ci-dessous.
@@ -196,15 +194,15 @@ function ContactPage() {
             </span>
           </>
         }
-        lead="45 à 60 minutes en visio pour cartographier votre situation, vos objectifs et vos exigences éthiques. Vous en repartez avec des pistes claires et des points de vérification — que nous travaillions ensemble ensuite ou non."
+        lead="45 à 60 minutes en visio pour cartographier votre situation, vos objectifs et vos exigences éthiques. Vous en repartez avec des pistes et des points de vérification, que nous travaillions ensemble ensuite ou non."
       >
         <div className="flex flex-wrap gap-x-7 gap-y-3 text-sm text-muted-foreground">
           <span className="inline-flex items-center gap-2">
             <Clock size={15} style={{ color: "var(--grenat)" }} aria-hidden /> 45 à 60 minutes
           </span>
           <span className="inline-flex items-center gap-2">
-            <HandCoins size={15} style={{ color: "var(--grenat)" }} aria-hidden /> Offert — jamais
-            de facture
+            <HandCoins size={15} style={{ color: "var(--grenat)" }} aria-hidden /> Offert, sans
+            facture
           </span>
           <span className="inline-flex items-center gap-2">
             <ShieldCheck size={15} style={{ color: "var(--grenat)" }} aria-hidden /> Sans
@@ -224,12 +222,10 @@ function ContactPage() {
             }}
           >
             <p className="text-foreground/85 leading-relaxed max-w-3xl">
-              Soyons clairs sur ce qui va se passer :{" "}
-              <strong>ce premier rendez-vous n'est pas un rendez-vous de vente.</strong> Nous
-              écoutons votre situation et vos exigences, nous répondons à vos questions — y compris
-              les plus inconfortables sur les frais, les risques ou les limites réelles des
-              placements « responsables ». Et notre rémunération n'a rien de secret : elle est
-              publiée, ligne par ligne, sur notre{" "}
+              <strong>Ce premier rendez-vous n'est pas un rendez-vous de vente.</strong> Nous
+              écoutons votre situation et vos exigences, puis nous répondons à vos questions, y
+              compris sur les frais, les risques et les limites des placements « responsables ».
+              Notre rémunération est publiée, ligne par ligne, sur notre{" "}
               <Link to="/tarifs" className="underline text-foreground">
                 grille de tarifs
               </Link>
@@ -245,11 +241,11 @@ function ContactPage() {
           <div className="grid md:grid-cols-12 gap-10 items-start">
             <div className="md:col-span-5">
               <p className="eyebrow">Planifiez votre échange</p>
-              <h2 className="display-3 mt-4">Un message, et nous nous occupons du reste.</h2>
+              <h2 className="display-3 mt-4">Écrivez-nous, puis choisissez votre créneau</h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
                 Remplissez ce formulaire avec vos coordonnées et quelques mots sur votre projet.
-                Vous pourrez ensuite choisir vous-même votre créneau — ou nous vous en proposons un
-                sous 48 heures ouvrées si vous préférez attendre notre retour.
+                Vous pourrez ensuite choisir vous-même votre créneau, ou attendre que nous vous en
+                proposions un sous 48 heures ouvrées.
               </p>
               <p className="mt-4 text-muted-foreground leading-relaxed text-sm">
                 Vous pouvez aussi nous écrire directement à{" "}
@@ -272,8 +268,8 @@ function ContactPage() {
                     aria-hidden
                   />
                   <span>
-                    <strong className="text-foreground">45 à 60 minutes</strong> — le temps de ne
-                    pas survoler votre situation
+                    <strong className="text-foreground">45 à 60 minutes</strong>, le temps de ne pas
+                    survoler votre situation
                   </span>
                 </li>
                 <li className="flex gap-3">
@@ -284,7 +280,7 @@ function ContactPage() {
                     aria-hidden
                   />
                   <span>
-                    <strong className="text-foreground">Sans engagement</strong> — et sans relance
+                    <strong className="text-foreground">Sans engagement</strong>, et sans relance
                     insistante ensuite
                   </span>
                 </li>
@@ -296,7 +292,7 @@ function ContactPage() {
                     aria-hidden
                   />
                   <span>
-                    <strong className="text-foreground">En visio</strong> — partout en France et
+                    <strong className="text-foreground">En visio</strong>, partout en France et
                     depuis l'étranger
                   </span>
                 </li>
@@ -308,7 +304,7 @@ function ContactPage() {
                     aria-hidden
                   />
                   <span>
-                    <strong className="text-foreground">Confidentiel</strong> — vos informations ne
+                    <strong className="text-foreground">Confidentiel</strong> : vos informations ne
                     sortent pas du cabinet
                   </span>
                 </li>
@@ -330,7 +326,7 @@ function ContactPage() {
       <section className="section border-t border-border/40">
         <div className="container-prose">
           <p className="eyebrow">À quoi vous attendre</p>
-          <h2 className="display-2 mt-4 max-w-3xl">Les trois temps du premier échange.</h2>
+          <h2 className="display-2 mt-4 max-w-3xl">Comment se passe le premier échange</h2>
 
           <ol className="mt-12 grid md:grid-cols-3 gap-6">
             {deroules.map((s) => (
@@ -348,11 +344,11 @@ function ContactPage() {
           <div className="mt-16 grid md:grid-cols-12 gap-10 items-start">
             <div className="md:col-span-4">
               <p className="eyebrow">Qui vous répond</p>
-              <h3 className="display-3 mt-4">Deux conseillers. Pas de call-center.</h3>
+              <h3 className="display-3 mt-4">Deux conseillers vous répondent</h3>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Vous échangerez avec l'un de nous deux — les mêmes personnes qui écrivent les
-                articles et construisent les outils de ce site. Toute demande écrite reçoit une
-                réponse sous 48 heures ouvrées.
+                Vous échangerez avec l'un de nous deux. Nous écrivons aussi les articles et
+                construisons les outils de ce site. Toute demande écrite reçoit une réponse sous 48
+                heures ouvrées.
               </p>
               <Link to="/a-propos" className="btn-ghost mt-7">
                 Découvrir le cabinet <ArrowRight size={15} />
@@ -410,7 +406,7 @@ function ContactPage() {
         <div className="container-prose">
           <p className="eyebrow">Avant de réserver</p>
           <h2 className="display-2 mt-4 max-w-3xl">
-            Les questions qu'on nous pose avant le premier rendez-vous.
+            Les questions qu'on nous pose avant le premier rendez-vous
           </h2>
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {faq.map((item) => (
@@ -438,12 +434,12 @@ function ContactPage() {
             style={{ background: "var(--gradient-paper)" }}
           >
             <p className="eyebrow">Pas encore prêt ?</p>
-            <h2 className="display-2 mt-4 max-w-3xl">Faites d'abord vos propres vérifications.</h2>
+            <h2 className="display-2 mt-4 max-w-3xl">Faites d'abord vos propres vérifications</h2>
             <p className="lead mt-5 max-w-2xl">
-              Rien ne vous oblige à nous parler pour avancer. Nos outils gratuits — projection
-              d'épargne, décodeur de labels, diagnostic — donnent des pistes sans inscription
-              forcée. Quand vous voudrez confronter ces pistes à votre situation complète, le
-              formulaire ci-dessus sera toujours là.
+              Rien ne vous oblige à nous parler pour avancer. Nos outils gratuits (projection
+              d'épargne, décodeur de labels, diagnostic) donnent des pistes sans inscription forcée.
+              Vous pourrez ensuite les confronter à votre situation complète en nous écrivant par le
+              formulaire ci-dessus.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link to="/outils" className="btn-grenat">

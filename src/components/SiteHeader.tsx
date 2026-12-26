@@ -40,8 +40,8 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-md">
-      <div className="container-prose flex h-16 items-center justify-between md:h-20">
-        <Link to="/" className="flex items-center gap-2.5 group">
+      <div className="container-prose flex h-16 items-center justify-between gap-4 md:h-20">
+        <Link to="/" className="flex shrink-0 items-center gap-2.5 group">
           <span
             className="inline-flex h-9 w-9 items-center justify-center rounded-full font-display text-lg"
             style={{ background: "var(--gradient-grenat)", color: "var(--grenat-foreground)" }}
@@ -53,13 +53,13 @@ export function SiteHeader() {
             <span className="font-display text-lg text-foreground">
               Placement-éthique<span className="text-[var(--grenat)]">.fr</span>
             </span>
-            <span className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">
+            <span className="hidden text-[10px] uppercase tracking-[0.18em] text-muted-foreground sm:block lg:hidden">
               L'investissement éthique, sans le vernis
             </span>
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-7">
+        <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5 whitespace-nowrap">
           {/* Menu déroulant Placements */}
           <div ref={placementsRef} className="relative group py-2">
             <button
@@ -162,14 +162,14 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-4 whitespace-nowrap">
           <Link
             to="/espace"
             className="flex items-center gap-1.5 text-sm text-foreground/80 hover:text-foreground transition-colors"
             activeProps={{ className: "text-foreground font-medium" }}
           >
             <UserRound size={15} aria-hidden />
-            Espace client
+            <span className="sr-only xl:not-sr-only">Espace client</span>
           </Link>
           <Link to="/contact" className="btn-primary">
             Prendre rendez-vous
@@ -177,7 +177,7 @@ export function SiteHeader() {
         </div>
 
         <button
-          className="md:hidden p-2 -mr-2 text-foreground"
+          className="lg:hidden p-2 -mr-2 text-foreground"
           onClick={() => setOpen((v) => !v)}
           aria-label="Menu"
         >
@@ -186,7 +186,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div className="md:hidden border-t border-border bg-background">
+        <div className="lg:hidden border-t border-border bg-background">
           <nav className="container-prose flex flex-col py-4 gap-1">
             <div className="border-b border-border/50">
               <button

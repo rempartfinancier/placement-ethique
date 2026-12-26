@@ -325,7 +325,7 @@ export function ArticleLayout({
       <CTA
         eyebrow="Passer à l'action"
         title="Discutons de vos projets."
-        text="Un premier échange de 30 minutes, sans engagement, pour appliquer concrètement à votre cas ce que vous venez de lire."
+        text="Un premier échange de 30 minutes, sans engagement, pour appliquer à votre cas ce que vous venez de lire."
       />
     </SiteLayout>
   );

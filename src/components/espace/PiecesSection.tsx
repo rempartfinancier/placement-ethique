@@ -133,7 +133,7 @@ export function PiecesSection({
     <div className="card-paper p-6">
       <h2 className="font-display text-xl text-foreground">Pièces justificatives</h2>
       <p className="mt-1 text-sm text-muted-foreground">
-        Optionnel — déposer une pièce prépare l'échange, cela n'engage rien.
+        Optionnel : déposer une pièce prépare l'échange et n'engage rien.
       </p>
 
       {documents.length > 0 && (
@@ -200,8 +200,8 @@ export function PiecesSection({
         <div className="mt-5 rounded-xl border border-border/70 bg-card p-4">
           <p className="text-sm text-muted-foreground">
             Le dépôt de pièces est désactivé : vous n'avez pas donné le consentement dédié lors de
-            la transmission. Vous pouvez l'accorder maintenant — ou simplement remettre vos pièces
-            de vive voix à votre conseiller.
+            la transmission. Vous pouvez l'accorder maintenant, ou remettre vos pièces de vive voix
+            à votre conseiller.
           </p>
           {metaConsent && (
             <label className="mt-3 flex cursor-pointer items-start gap-3">
@@ -282,7 +282,7 @@ export function PiecesSection({
             )}
           </button>
           <p className="w-full text-xs text-muted-foreground">
-            PDF ou image, 10 Mo max. Stockage privé et sécurisé — accessible uniquement par vous et
+            PDF ou image, 10 Mo max. Stockage privé et sécurisé, accessible uniquement par vous et
             votre conseiller.
           </p>
         </div>

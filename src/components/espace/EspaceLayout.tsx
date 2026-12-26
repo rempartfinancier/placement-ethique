@@ -41,8 +41,8 @@ export function EspaceLayout({ children }: { children: ReactNode }) {
             <p className="eyebrow justify-center">Espace client</p>
             <h1 className="display-3 mt-4">Connexion requise</h1>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              Cette page fait partie de votre espace personnel. Le reste du site — articles,
-              simulateurs, prise de rendez-vous — reste entièrement accessible sans compte.
+              Cette page fait partie de votre espace personnel. Le reste du site (articles,
+              simulateurs, prise de rendez-vous) reste accessible sans compte.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link to="/espace/connexion" className="btn-primary">
@@ -95,8 +95,8 @@ export function EspaceLayout({ children }: { children: ReactNode }) {
           <ShieldCheck size={16} className="mt-0.5 shrink-0 text-[var(--grenat)]" aria-hidden />
           <span>
             Aucune souscription ne se fait dans cet espace. Il sert à préparer et suivre votre
-            demande — la décision se prend toujours après un échange avec votre conseiller, et la
-            signature sur les documents officiels du partenaire.
+            demande. La décision se prend toujours après un échange avec votre conseiller, et la
+            signature se fait sur les documents officiels du partenaire.
           </span>
         </p>
       </div>

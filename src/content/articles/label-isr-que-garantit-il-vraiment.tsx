@@ -5,7 +5,7 @@ export const meta: ArticleMeta = {
   slug: "label-isr-que-garantit-il-vraiment",
   title: "Label ISR : garantit-il qu'un fonds est vraiment éthique ?",
   excerpt:
-    "Non : le Label ISR certifie une méthodologie auditée, pas une éthique. Ce que le référentiel 2024 exclut désormais — et ce qu'il ne promet toujours pas.",
+    "Non : le Label ISR certifie une méthodologie auditée, pas une éthique. Ce que le référentiel 2024 exclut désormais, et ce qu'il ne promet toujours pas.",
   readingTime: "11 min",
   category: "Labels & Greenwashing",
   date: "2026-05-08",
@@ -19,39 +19,35 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> non, le Label ISR ne garantit pas qu'un fonds est « éthique »
-          au sens où vous l'entendez. Il certifie autre chose, de plus précis : qu'une méthodologie
-          de sélection ESG existe, qu'elle est formalisée, appliquée et auditée par un organisme
-          certificateur indépendant. Depuis sa réforme — applicable à tous les fonds labellisés
-          depuis le 1er janvier 2025 —, il exclut enfin le charbon, les hydrocarbures non
-          conventionnels et les entreprises qui lancent de nouveaux projets fossiles, et impose
-          d'écarter les 30 % d'émetteurs les moins bien notés de l'univers d'investissement. Mais il
-          ne garantit toujours ni la conformité du portefeuille à vos valeurs personnelles, ni un
-          impact mesuré, ni la performance. Le bon réflexe tient en trois mots : la liste
-          officielle, le document d'informations clés, l'inventaire.
+          <strong>
+            Non, le Label ISR ne garantit pas qu'un fonds est « éthique » au sens où vous
+            l'entendez.
+          </strong>{" "}
+          Il certifie qu'une méthodologie de sélection ESG existe, qu'elle est formalisée, appliquée
+          et auditée par un organisme certificateur indépendant. Depuis sa réforme, applicable à
+          tous les fonds labellisés depuis le 1er janvier 2025, il exclut enfin le charbon, les
+          hydrocarbures non conventionnels et les entreprises qui lancent de nouveaux projets
+          fossiles, et impose d'écarter les 30 % d'émetteurs les moins bien notés de l'univers
+          d'investissement. Mais il ne garantit toujours ni la conformité du portefeuille à vos
+          valeurs personnelles, ni un impact mesuré, ni la performance. Vérifiez la liste
+          officielle, le document d'informations clés et l'inventaire.
         </p>
       </div>
 
       <p>
         Le logo figure sur la brochure de votre assurance vie, sur la fiche du fonds proposé par
         votre banque, parfois en argument principal : « fonds labellisé ISR ». Le message implicite
-        est limpide — ce placement serait vertueux, contrôlé, aligné avec vos valeurs. Et pourtant,
-        un doute persiste : vous avez peut-être lu que des fonds labellisés détenaient des
-        entreprises pétrolières, que le label avait dû être réformé sous la pression, que des
-        sociétés de gestion y avaient renoncé. Alors, ce tampon vaut-il quelque chose ?
+        est limpide : ce placement serait vertueux, contrôlé, aligné avec vos valeurs. Vous avez
+        pourtant peut-être lu que des fonds labellisés détenaient des entreprises pétrolières, que
+        le label avait dû être réformé sous la pression, que des sociétés de gestion y avaient
+        renoncé. Alors, ce tampon vaut-il quelque chose ?
       </p>
       <p>
         Le Label ISR est un label public français créé en 2016 sous l'égide du ministère de
         l'Économie et des Finances, pour identifier les fonds d'investissement socialement
         responsable auprès des épargnants. C'est aujourd'hui le label de finance durable le plus
-        répandu en France — ce qui en fait à la fois un repère utile et une cible privilégiée du
+        répandu en France, ce qui en fait à la fois un repère utile et une cible privilégiée du
         marketing.
-      </p>
-      <p>
-        Dans cet article : ce que le label certifie exactement (et le malentendu fondamental sur ce
-        point), ce que la réforme entrée pleinement en vigueur en 2025 a changé, la liste honnête de
-        ce qu'il ne garantit toujours pas, et une méthode en trois étapes pour vérifier vous-même ce
-        qu'un fonds labellisé contient — sans croire personne sur parole, pas même nous.
       </p>
 
       <h2>Que certifie exactement le Label ISR ?</h2>
@@ -73,7 +69,7 @@ export function Corps() {
         il peut être retiré.
       </p>
       <p>
-        Un peu plus d'un millier de fonds portent le label début 2026 — fonds actions, obligataires,
+        Un peu plus d'un millier de fonds portent le label début 2026 : fonds actions, obligataires,
         diversifiés, mais aussi fonds immobiliers (SCPI, OPCI), le référentiel comportant un volet
         immobilier dédié. La liste officielle, mise à jour régulièrement, est publiée sur{" "}
         <a
@@ -86,13 +82,12 @@ export function Corps() {
         .
       </p>
       <p>
-        Voici maintenant le point qui conditionne tout le reste : ces six piliers décrivent un{" "}
-        <em>processus</em>, pas un résultat. Le label certifie que le gérant fait ce qu'il dit selon
-        une méthode contrôlable — il ne certifie pas que le portefeuille qui en sort correspond à ce
-        que <em>vous</em> appelez éthique. C'est le même principe qu'une certification qualité dans
-        l'industrie : elle prouve que la méthode existe et qu'elle est suivie, pas que le produit
-        final est celui qu'il vous faut. Si les termes ESG, ISR et impact restent flous pour vous,
-        notre article sur{" "}
+        Ces six piliers décrivent un <em>processus</em>, pas un résultat. Le label certifie que le
+        gérant fait ce qu'il dit selon une méthode contrôlable. Il ne certifie pas que le
+        portefeuille qui en sort correspond à ce que <em>vous</em> appelez éthique. C'est le même
+        principe qu'une certification qualité dans l'industrie : elle prouve que la méthode existe
+        et qu'elle est suivie, sans dire que le produit final est celui qu'il vous faut. Si les
+        termes ESG, ISR et impact restent flous pour vous, notre article sur{" "}
         <LienArticle slug="isr-esg-impact-investing-differences">
           les différences réelles entre ISR, ESG et impact investing
         </LienArticle>{" "}
@@ -100,23 +95,22 @@ export function Corps() {
       </p>
       <div className="callout">
         <p>
-          <strong>À retenir :</strong> le Label ISR est un label de <em>méthodologie auditée</em>,
-          pas un certificat d'éthique. Deux fonds labellisés peuvent avoir des portefeuilles très
-          différents — et tous deux respecter parfaitement le référentiel.
+          Le Label ISR est un label de <em>méthodologie auditée</em>. Deux fonds labellisés peuvent
+          avoir des portefeuilles très différents et respecter tous deux parfaitement le
+          référentiel.
         </p>
       </div>
 
       <h2>Le Label ISR exclut-il le pétrole, le tabac ou l'armement ?</h2>
-      <p>La réponse honnête se donne en deux temps, car elle a changé récemment.</p>
+      <p>Depuis mars 2024, en partie oui. La réponse a changé avec la réforme.</p>
       <h3>Avant mars 2024 : aucune exclusion sectorielle obligatoire</h3>
       <p>
         Pendant ses huit premières années, le label n'imposait l'exclusion d'aucun secteur. Un fonds
         labellisé pouvait détenir des compagnies pétrolières, des groupes de tabac ou d'armement,
-        dès lors que sa méthodologie de sélection — le plus souvent en{" "}
-        <strong>best-in-class</strong>, c'est-à-dire en retenant les entreprises les mieux notées de
-        chaque secteur, tous secteurs confondus — était correctement appliquée et documentée.
-        C'était la critique centrale adressée au label : une promesse perçue comme éthique, des
-        exigences purement méthodologiques.
+        dès lors que sa méthodologie de sélection (le plus souvent en <strong>best-in-class</strong>
+        , c'est-à-dire en retenant les entreprises les mieux notées de chaque secteur, tous secteurs
+        confondus) était correctement appliquée et documentée. C'était la critique centrale adressée
+        au label : une promesse perçue comme éthique, des exigences purement méthodologiques.
       </p>
       <h3>Depuis la réforme : des exclusions réelles, mais ciblées</h3>
       <p>
@@ -166,8 +160,7 @@ export function Corps() {
         Ce qui reste possible dans un fonds labellisé, et qu'il faut savoir : les énergies fossiles
         conventionnelles existantes (une entreprise du secteur pétrogazier sans nouveaux projets et
         sous les seuils du référentiel demeure éligible), l'alcool, les jeux d'argent, et plus
-        largement tout secteur que le référentiel n'exclut pas mais que vous excluriez peut-être,
-        vous.
+        largement tout secteur que le référentiel n'exclut pas mais que vous excluriez peut-être.
       </p>
 
       <h2>Pourquoi le label a-t-il dû être réformé ?</h2>
@@ -192,10 +185,10 @@ export function Corps() {
         existants demeurent éligibles, la logique best-in-class subsiste sur les 70 % d'univers
         restants, et les notations ESG sur lesquelles repose la sélectivité divergent fortement
         d'une agence à l'autre. Pour ses défenseurs, le référentiel est devenu l'un des plus
-        exigeants parmi les labels généralistes européens — et durcir davantage aurait réduit
+        exigeants parmi les labels généralistes européens, et durcir davantage aurait réduit
         l'univers investissable au point de marginaliser le label. Les deux raisonnements se
-        tiennent ; le débat porte en réalité sur ce qu'on attend d'un label généraliste : écarter le
-        pire, ou ne retenir que l'exemplaire. Il rejoint celui que nous détaillons dans{" "}
+        tiennent ; le débat porte sur ce qu'on attend d'un label généraliste : écarter le pire, ou
+        ne retenir que l'exemplaire. Il rejoint celui que nous détaillons dans{" "}
         <LienArticle slug="engagement-actionnarial-vs-exclusion">
           « Exclure ou engager : quelle stratégie change vraiment les choses ? »
         </LienArticle>
@@ -203,7 +196,7 @@ export function Corps() {
       </p>
       <p>
         Un fait donne la mesure du changement : au 1er janvier 2025, à l'issue de la période de
-        transition, 939 fonds conservaient le label — soit environ 70 % des fonds labellisés fin
+        transition, 939 fonds conservaient le label, soit environ 70 % des fonds labellisés fin
         2024, selon{" "}
         <a
           href="https://www.lelabelisr.fr/wp-content/uploads/2501-CP-comite-du-label.pdf"
@@ -212,16 +205,15 @@ export function Corps() {
         >
           le comité du label
         </a>
-        . Trois fonds sur dix sont donc sortis — renoncements de sociétés de gestion ou
-        non-conformités — avant que les labellisations ne repartent. Notre grille de lecture,
-        assumée : un label qui fait le tri dans ses propres rangs regagne de la valeur informative.
-        Un tampon que tout le monde obtient ne renseigne personne.
+        . Trois fonds sur dix sont donc sortis (renoncements de sociétés de gestion ou
+        non-conformités) avant que les labellisations ne repartent. À notre avis, un label qui fait
+        le tri dans ses propres rangs regagne de la valeur informative.
       </p>
 
       <h2>Qu'est-ce que le label ne garantit toujours pas ?</h2>
       <p>
-        C'est la question qui vous protège des déconvenues. Le tableau qui suit met en regard ce que
-        le label établit réellement et ce qu'il laisse entièrement à votre charge.
+        Le tableau met en regard ce que le label établit et ce qu'il laisse entièrement à votre
+        charge.
       </p>
       <table>
         <thead>
@@ -249,7 +241,7 @@ export function Corps() {
           </tr>
           <tr>
             <td>L'écartement d'au moins 30 % des émetteurs les moins bien notés de l'univers</td>
-            <td>Que les 70 % restants soient vertueux — la logique best-in-class demeure</td>
+            <td>Que les 70 % restants soient vertueux : la logique best-in-class demeure</td>
           </tr>
           <tr>
             <td>Un reporting ESG et un suivi des indicateurs dans le temps</td>
@@ -258,31 +250,31 @@ export function Corps() {
           <tr>
             <td>Des contrôles dans la durée, avec un label qui peut être retiré</td>
             <td>
-              Que le fonds sera encore labellisé demain — seule la liste officielle à date fait foi
+              Que le fonds sera encore labellisé demain (seule la liste officielle à date fait foi)
             </td>
           </tr>
           <tr>
             <td>Un cadre de transparence sur la stratégie du fonds</td>
-            <td>La performance financière — le risque de perte en capital demeure entier</td>
+            <td>La performance financière : le risque de perte en capital demeure entier</td>
           </tr>
         </tbody>
       </table>
       <p>
         Trois de ces lignes méritent un mot de plus. <strong>L'impact</strong> : le référentiel
-        demande de mesurer et de suivre des indicateurs ESG, pas de prouver un effet dans le monde
-        réel — confondre label et impact est précisément le malentendu que le rapport de
+        demande de mesurer et de suivre des indicateurs ESG, sans exiger la preuve d'un effet dans
+        le monde réel. Confondre label et impact est précisément le malentendu que le rapport de
         l'Inspection générale des finances reprochait à l'ancienne version.{" "}
         <strong>La performance</strong> : le label ne dit rien du rendement, dans un sens comme dans
-        l'autre — les études comparant fonds ISR et fonds conventionnels divergent selon les
-        périodes et les méthodologies, et un fonds labellisé reste exposé au risque de perte en
-        capital. <strong>La durée</strong> : un logo imprimé a pu être vrai au moment de
-        l'impression et ne plus l'être aujourd'hui — seule la liste officielle en ligne fait foi.
+        l'autre. Les études comparant fonds ISR et fonds conventionnels divergent selon les périodes
+        et les méthodologies, et un fonds labellisé reste exposé au risque de perte en capital.{" "}
+        <strong>La durée</strong> : un logo imprimé a pu être vrai au moment de l'impression et ne
+        plus l'être aujourd'hui : seule la liste officielle en ligne fait foi.
       </p>
 
       <h2>Label ISR, Greenfin, Finansol, Article 9 : qui promet quoi ?</h2>
       <p>
-        Le Label ISR n'est qu'un des référentiels que vous croiserez sur les documents d'un fonds —
-        et ils ne mesurent pas la même chose. Ce tableau situe chacun en une ligne.
+        Le Label ISR n'est qu'un des référentiels que vous croiserez sur les documents d'un fonds,
+        et ils ne mesurent pas la même chose.
       </p>
       <table>
         <thead>
@@ -332,7 +324,7 @@ export function Corps() {
             <td>
               Transparence renforcée pour les fonds affichant un objectif d'investissement durable
             </td>
-            <td>Déclaratif, sans audit de labellisation — reclassements massifs fin 2022</td>
+            <td>Déclaratif, sans audit de labellisation ; reclassements massifs fin 2022</td>
           </tr>
         </tbody>
       </table>
@@ -347,7 +339,7 @@ export function Corps() {
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           ce que les Articles 8 et 9 garantissent vraiment
         </LienArticle>{" "}
-        — une classification déclarative n'est pas une certification.
+        : une classification déclarative n'est pas une certification.
       </p>
 
       <h2>Comment vérifier vous-même ce qu'un fonds labellisé contient ?</h2>
@@ -373,20 +365,20 @@ export function Corps() {
           <strong>La Lecture.</strong> Ouvrez le document d'informations clés (DIC) et la politique
           d'exclusion du fonds, publiés par la société de gestion. Cherchez deux réponses : quelles
           exclusions le fonds applique-t-il <em>au-delà</em> du référentiel du label ? Et quelle est
-          son approche dominante — best-in-class, exclusions sectorielles, engagement actionnarial ?
-          C'est là que se joue la compatibilité avec vos valeurs, pas dans le logo.
+          son approche dominante (best-in-class, exclusions sectorielles, engagement actionnarial) ?
+          La compatibilité avec vos valeurs se lit dans ces documents.
         </li>
         <li>
-          <strong>Les Lignes.</strong> Ouvrez l'inventaire du portefeuille — publié périodiquement
-          par la société de gestion — et lisez au minimum les dix premières positions.
-          Correspondent-elles à ce que le mot « ISR » vous avait laissé imaginer ? Ce test de trente
-          secondes est le plus honnête qui existe.
+          <strong>Les Lignes.</strong> Ouvrez l'inventaire du portefeuille, publié périodiquement
+          par la société de gestion, et lisez au minimum les dix premières positions.
+          Correspondent-elles à ce que le mot « ISR » vous avait laissé imaginer ? Ce test prend
+          trente secondes.
         </li>
       </ol>
       <p>
         Pour la première étape, notre <a href="/outils/decodeur-label">décodeur de labels</a> résume
         gratuitement ce que chaque label français garantit, ce qu'il ne garantit pas et où le
-        vérifier. Il vous donne des pistes de lecture — la vérification finale reste toujours le
+        vérifier. Il vous donne des pistes de lecture, la vérification finale reste toujours le
         document officiel du fonds. Pour savoir quels fonds labellisés votre contrat propose, voir{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           comment choisir une assurance vie ISR
@@ -410,12 +402,11 @@ export function Corps() {
 
       <h3>Le Label ISR garantit-il une meilleure performance ?</h3>
       <p>
-        Non — ni meilleure, ni moins bonne. Le label ne porte que sur la méthodologie
-        extra-financière du fonds. Les études comparant la performance des fonds ISR et des fonds
-        conventionnels aboutissent à des conclusions contradictoires selon les périodes, les classes
-        d'actifs et les méthodologies retenues. Un fonds labellisé reste un placement de marché,
-        avec un risque de perte en capital, et les performances passées ne préjugent pas des
-        performances futures.
+        Non, ni meilleure ni moins bonne. Le label ne porte que sur la méthodologie extra-financière
+        du fonds. Les études comparant la performance des fonds ISR et des fonds conventionnels
+        aboutissent à des conclusions contradictoires selon les périodes, les classes d'actifs et
+        les méthodologies retenues. Un fonds labellisé reste un placement de marché, avec un risque
+        de perte en capital, et les performances passées ne préjugent pas des performances futures.
       </p>
 
       <h3>Où vérifier qu'un fonds a vraiment le label aujourd'hui ?</h3>
@@ -437,7 +428,7 @@ export function Corps() {
         Oui : à l'occasion des contrôles de suivi s'il ne respecte plus le référentiel, à l'échéance
         de son cycle de labellisation s'il ne le renouvelle pas, ou par renoncement volontaire de la
         société de gestion. La vérification sur la liste officielle se refait donc à chaque décision
-        d'investissement, pas une fois pour toutes.
+        d'investissement.
       </p>
 
       <h3>Le Label ISR s'applique-t-il aux SCPI ?</h3>
@@ -458,8 +449,8 @@ export function Corps() {
         Les deux ne sont pas comparables terme à terme. Le Label ISR est une certification auditée
         par un organisme indépendant sur un référentiel public ; l'Article 9 du règlement européen
         SFDR est une catégorie déclarative de transparence, choisie par la société de gestion
-        elle-même. Un fonds peut être labellisé sans être Article 9, et inversement — et aucun des
-        deux ne dispense de lire l'inventaire.
+        elle-même. Un fonds peut être labellisé sans être Article 9, et inversement. Aucun des deux
+        ne dispense de lire l'inventaire.
       </p>
 
       <h3>Les fonds labellisés avant la réforme respectent-ils les nouvelles règles ?</h3>
@@ -470,33 +461,30 @@ export function Corps() {
         à la sélectivité renforcée, quelle que soit la date de sa première labellisation.
       </p>
 
-      <h2>Un label utile — à condition de lui demander ce qu'il sait garantir</h2>
+      <h2>Le label filtre la méthode, l'inventaire reste à lire</h2>
       <p>
-        Vous avez maintenant la réponse complète. Le Label ISR ne certifie pas qu'un fonds est
-        éthique : il certifie une méthodologie auditée, considérablement renforcée par la réforme.
-        C'est un vrai filtre de sérieux, qui écarte le pire et documente le reste. Utilisé pour ce
-        qu'il est — un point de départ, jamais une conclusion —, il vous rend un service réel. Pour
-        replacer le label dans l'ensemble des choix d'épargne, voir notre{" "}
-        <a href="/placement-ethique">page de référence sur le placement éthique</a>.
+        Le Label ISR certifie une méthodologie auditée, considérablement renforcée par la réforme.
+        C'est un filtre de sérieux, qui écarte le pire et documente le reste. Utilisé comme point de
+        départ, il rend un vrai service. Pour replacer le label dans l'ensemble des choix d'épargne,
+        voir notre <a href="/placement-ethique">page de référence sur le placement éthique</a>.
       </p>
       <p>
-        L'ignorer a un coût, mais mal le comprendre aussi. Choisir un fonds sur la seule foi du
-        logo, c'est risquer de découvrir un jour, dans l'inventaire, des lignes que vous pensiez
-        précisément avoir exclues. Et repousser le sujet, c'est laisser votre épargne financer, sans
-        aucun filtre, ce que vous n'avez pas choisi. Entre les deux, il y a la vérification — et
-        elle prend dix minutes.
+        Choisir un fonds sur la seule foi du logo, c'est risquer de découvrir un jour, dans
+        l'inventaire, des lignes que vous pensiez précisément avoir exclues. Repousser le sujet,
+        c'est laisser votre épargne financer, sans aucun filtre, ce que vous n'avez pas choisi. La
+        vérification prend dix minutes.
       </p>
       <p>
-        Pour transformer cette lucidité en réflexes, la suite logique est notre{" "}
+        Pour aller plus loin, voyez notre{" "}
         <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
           méthode pour repérer le greenwashing d'un fonds « vert »
-        </LienArticle>{" "}
-        : elle étend les trois L à tous les signaux d'alerte, label ou pas. Et notre{" "}
+        </LienArticle>
+        , qui étend les trois L à tous les signaux d'alerte, label ou pas. Et notre{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> vous donne, gratuitement et sans
         inscription, la fiche de lecture de chaque label français.
       </p>
       <p>
-        Enfin, si vous préférez faire cette vérification à deux, c'est notre métier : vous pouvez{" "}
+        Si vous préférez faire cette vérification à deux, vous pouvez{" "}
         <a href="/cgp-investissement-responsable">
           échanger avec un conseiller en investissement responsable
         </a>{" "}

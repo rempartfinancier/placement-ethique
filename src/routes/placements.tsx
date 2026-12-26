@@ -90,26 +90,27 @@ const classes = [
     body: (
       <>
         L'enveloppe d'épargne la plus utilisée de France : vous y combinez un fonds en euros
-        (capital garanti par l'assureur, dans les conditions du contrat) et des unités de compte —
-        dont des fonds responsables, labellisés ISR ou Greenfin, ou classés Article 8 ou 9 selon la
-        réglementation européenne SFDR. Sa fiscalité s'allège après huit ans de détention, et la
-        clause bénéficiaire en fait aussi un outil de transmission.
+        (capital garanti par l'assureur, dans les conditions du contrat) et des unités de compte,
+        parmi lesquelles des fonds responsables labellisés ISR ou Greenfin, ou classés Article 8 ou
+        9 selon la réglementation européenne SFDR. Sa fiscalité s'allège après huit ans de
+        détention, et la clause bénéficiaire en fait aussi un outil de transmission.
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
     pourquoi: (
       <>
-        C'est dans l'assurance vie que dort l'essentiel de l'épargne longue des Français. Réorienter
-        ses unités de compte vers des supports vérifiés est souvent le premier levier d'une démarche
-        d'investissement éthique — le plus simple à actionner, et l'un des plus massifs.
+        C'est dans l'assurance vie que dort la majeure partie de l'épargne longue des Français.
+        Réorienter ses unités de compte vers des supports vérifiés est souvent le premier levier
+        d'une démarche d'investissement éthique : il est simple à actionner et porte sur des
+        montants parmi les plus massifs.
       </>
     ),
     verifier: [
-      "La liste réelle des supports responsables référencés dans le contrat — pas la plaquette : combien de fonds labellisés ou Article 9 sont effectivement accessibles ?",
-      "L'empilement des frais (gestion du contrat + frais courants de chaque fonds), qui se lit dans le DIC — le document d'informations clés — de chaque support.",
+      "La liste réelle des supports responsables référencés dans le contrat, au-delà de la plaquette : combien de fonds labellisés ou Article 9 sont effectivement accessibles ?",
+      "L'empilement des frais (gestion du contrat + frais courants de chaque fonds), qui se lit dans le DIC (document d'informations clés) de chaque support.",
       "Ce que finance le fonds en euros lui-même : l'actif général de l'assureur est rarement documenté avec la même transparence que les unités de compte.",
     ],
-    risque: "Modulable selon les supports — perte en capital possible sur les unités de compte",
+    risque: "Modulable selon les supports, avec perte en capital possible sur les unités de compte",
     horizon: "8 ans et plus",
     article: { slug: "assurance-vie-isr-guide-2026", label: "Choisir une assurance vie ISR" },
     outil: { to: "/outils/simulateur", label: "Projection d'épargne" },
@@ -118,11 +119,11 @@ const classes = [
     id: "per",
     icon: PiggyBank,
     tag: "Enveloppe · retraite & fiscalité",
-    title: "PER — plan d'épargne retraite",
+    title: "PER : plan d'épargne retraite",
     body: (
       <>
         Le PER permet de déduire vos versements de votre revenu imposable, dans les limites prévues
-        par la loi, en contrepartie d'un capital bloqué jusqu'à la retraite — hors cas de déblocage
+        par la loi, en contrepartie d'un capital bloqué jusqu'à la retraite, hors cas de déblocage
         anticipé prévus par la loi, dont l'acquisition de la résidence principale. À la sortie :
         capital, rente, ou une combinaison des deux.
       </>
@@ -130,15 +131,15 @@ const classes = [
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
     pourquoi: (
       <>
-        L'horizon retraite est le plus long de toute l'épargne — précisément celui où le financement
-        de la transition écologique et sociale prend son sens. Et la déduction fiscale réduit votre
-        effort d'épargne réel : à budget constant, vous investissez davantage.
+        L'horizon retraite est le plus long de toute l'épargne, celui où le financement de la
+        transition écologique et sociale prend son sens. Et la déduction fiscale réduit votre effort
+        d'épargne réel : à budget constant, vous investissez davantage.
       </>
     ),
     verifier: [
-      "L'univers de supports responsables réellement logeable dans le PER — souvent plus étroit que celui de l'assurance vie du même assureur.",
+      "L'univers de supports responsables effectivement logeable dans le PER, souvent plus étroit que celui de l'assurance vie du même assureur.",
       "La gestion pilotée proposée par défaut : vers quels supports désensibilise-t-elle à l'approche de la retraite, et sont-ils eux aussi responsables ?",
-      "La fiscalité de sortie : la déduction à l'entrée a pour contrepartie une imposition à la sortie — l'arbitrage dépend de votre taux d'imposition aujourd'hui et à la retraite.",
+      "La fiscalité de sortie : la déduction à l'entrée a pour contrepartie une imposition à la sortie. L'arbitrage dépend de votre taux d'imposition aujourd'hui et à la retraite.",
     ],
     risque: "Modulable selon les supports et le mode de gestion choisi",
     horizon: "Jusqu'à la retraite",
@@ -155,8 +156,8 @@ const classes = [
     title: "SCPI & immobilier durable",
     body: (
       <>
-        Les sociétés civiles de placement immobilier mutualisent un parc locatif — bureaux, santé,
-        éducation, logistique — dont vous détenez des parts et percevez les revenus, nets de frais.
+        Les sociétés civiles de placement immobilier mutualisent un parc locatif (bureaux, santé,
+        éducation, logistique) dont vous détenez des parts et percevez les revenus, nets de frais.
         Le Label ISR s'applique aussi aux fonds immobiliers : certaines SCPI s'engagent sur une
         trajectoire d'amélioration mesurable de leur parc (consommations d'énergie, plan de travaux,
         confort des occupants).
@@ -165,18 +166,18 @@ const classes = [
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
     pourquoi: (
       <>
-        L'immobilier est l'un des rares actifs où l'exigence environnementale se mesure physiquement
-        : un immeuble consomme, ou ne consomme pas. Améliorer le parc existant — plutôt que
-        d'artificialiser pour construire neuf — est l'un des leviers les plus concrets de la
+        L'immobilier est l'un des rares actifs où l'exigence environnementale se mesure
+        physiquement, à la consommation de l'immeuble. Améliorer le parc existant, plutôt que
+        d'artificialiser pour construire neuf, est l'un des leviers les plus directs de la
         transition.
       </>
     ),
     verifier: [
-      "La trajectoire énergétique réelle du parc dans le rapport annuel : consommations mesurées et plan de travaux chiffré — pas une déclaration d'intention.",
+      "La trajectoire énergétique réelle du parc dans le rapport annuel : consommations mesurées et plan de travaux chiffré. Une déclaration d'intention ne suffit pas.",
       "Les indicateurs suivis au titre du Label ISR immobilier, et leur évolution d'une année sur l'autre.",
       "Les frais d'entrée, le délai de revente des parts (la liquidité n'est pas garantie) et le taux d'occupation du parc.",
     ],
-    risque: "Modéré — revenus et capital non garantis",
+    risque: "Modéré, revenus et capital non garantis",
     horizon: "8 à 10 ans et plus",
     article: { slug: "scpi-isr-environnementales-panorama", label: "Panorama des SCPI ISR" },
     outil: { to: "/outils/type-investissement", label: "Quel type d'investissement pour vous" },
@@ -188,7 +189,7 @@ const classes = [
     title: "Actions & ETF ISR",
     body: (
       <>
-        Des fonds actions gérés activement ou des ETF — fonds indiciels cotés à frais réduits — qui
+        Des fonds actions gérés activement ou des ETF (fonds indiciels cotés à frais réduits) qui
         appliquent un filtre extra-financier : exclusions sectorielles (charbon, tabac, armement
         controversé…), sélection best-in-class (retenir les entreprises les mieux notées ESG de
         chaque secteur) ou indices dédiés. C'est le moteur de performance de long terme d'un
@@ -198,18 +199,17 @@ const classes = [
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
     pourquoi: (
       <>
-        Détenir des actions, c'est être copropriétaire d'entreprises — donc disposer d'un levier :
-        le vote en assemblée générale et l'engagement actionnarial. Encore faut-il que la
-        méthodologie du fonds soit réellement sélective, ce qui varie énormément d'un produit à
-        l'autre.
+        Détenir des actions, c'est être copropriétaire d'entreprises et disposer à ce titre d'un
+        levier : le vote en assemblée générale et l'engagement actionnarial. Encore faut-il que la
+        méthodologie du fonds soit sélective, ce qui varie énormément d'un produit à l'autre.
       </>
     ),
     verifier: [
-      "La méthodologie de l'indice ou du fonds : que retire-t-elle réellement de l'indice classique ? Certains filtres « ESG » n'écartent qu'une poignée de valeurs.",
-      "La classification SFDR (Article 8 ou 9) et sa traduction concrète dans le document précontractuel — pas seulement le nom du produit.",
+      "La méthodologie de l'indice ou du fonds : que retire-t-elle de l'indice classique ? Certains filtres « ESG » n'écartent qu'une poignée de valeurs.",
+      "La classification SFDR (Article 8 ou 9) et sa traduction dans le document précontractuel, au-delà du nom du produit.",
       "La politique de vote et d'engagement de la société de gestion, publiée chaque année : votes exercés, résolutions soutenues.",
     ],
-    risque: "Élevé — volatilité des marchés actions",
+    risque: "Élevé, lié à la volatilité des marchés actions",
     horizon: "8 à 10 ans minimum",
     article: { slug: "etf-isr-debutants", label: "Choisir un ETF ISR quand on débute" },
     outil: { to: "/outils/portefeuilles-types", label: "Portefeuilles types" },
@@ -222,7 +222,7 @@ const classes = [
     body: (
       <>
         Les green bonds sont des obligations dont les fonds levés sont fléchés vers des projets
-        environnementaux identifiés — énergies renouvelables, transports propres, rénovation des
+        environnementaux identifiés : énergies renouvelables, transports propres, rénovation des
         bâtiments. Émises par des États, des collectivités ou des entreprises, elles s'appuient sur
         des référentiels comme les Green Bond Principles et, plus récemment, le standard européen
         EuGB. Dans un portefeuille, elles occupent la poche obligataire : revenus réguliers,
@@ -233,16 +233,16 @@ const classes = [
     pourquoi: (
       <>
         C'est l'un des rares instruments financiers où l'on peut suivre l'argent projet par projet :
-        l'émetteur publie un rapport d'allocation et, souvent, un rapport d'impact. Une traçabilité
-        rare en finance — à condition de la lire.
+        l'émetteur publie un rapport d'allocation et, souvent, un rapport d'impact. Cette
+        traçabilité est rare en finance, à condition de lire les rapports.
       </>
     ),
     verifier: [
       "Le rapport d'allocation publié par l'émetteur : les projets financés existent-ils, et sont-ils à la hauteur de la promesse d'émission ?",
       "La revue externe (« second party opinion ») qui évalue le sérieux du cadre de l'émission.",
-      "La cohérence globale de l'émetteur : une obligation verte finance des projets, elle ne verdit pas la stratégie d'ensemble d'une entreprise. C'est le principal angle mort du produit.",
+      "La cohérence globale de l'émetteur : une obligation verte finance des projets sans verdir la stratégie d'ensemble d'une entreprise. C'est le principal angle mort du produit.",
     ],
-    risque: "Modéré — risque de taux et de crédit",
+    risque: "Modéré (risque de taux et de crédit)",
     horizon: "3 à 8 ans",
     article: {
       slug: "obligations-vertes-vs-obligations-classiques",
@@ -258,11 +258,11 @@ const classes = [
     body: (
       <>
         Une famille de produits où le lien entre votre argent et le projet financé est le plus court
-        : fonds dits « 90/10 » — l'essentiel du portefeuille reste géré de façon classique, souvent
-        ISR, et la fraction restante, celle qui donne son nom au produit, finance des entreprises
-        solidaires agréées ESUS (logement très social, insertion, agriculture durable) —, fonds de
-        partage, qui reversent une partie de leurs revenus en don à des associations, et livrets
-        solidaires. Le label Finansol, porté par l'association{" "}
+        : fonds dits « 90/10 », dont la majeure partie du portefeuille reste gérée de façon
+        classique, souvent ISR, tandis que la fraction restante, celle qui donne son nom au produit,
+        finance des entreprises solidaires agréées ESUS (logement très social, insertion,
+        agriculture durable) ; fonds de partage, qui reversent une partie de leurs revenus en don à
+        des associations ; et livrets solidaires. Le label Finansol, porté par l'association{" "}
         <a
           href="https://www.finance-fair.org"
           target="_blank"
@@ -283,9 +283,9 @@ const classes = [
       </>
     ),
     verifier: [
-      "La part réellement solidaire du fonds : dans un « 90/10 », l'essentiel du portefeuille reste classique — vérifiez aussi comment cette majorité est gérée.",
+      "La part réellement solidaire du fonds : dans un « 90/10 », la plus grande partie du portefeuille reste classique. Vérifiez aussi comment cette majorité est gérée.",
       "Ce que le label Finansol garantit (la réalité du mécanisme solidaire) et ce qu'il ne garantit pas (ni la performance, ni le caractère ISR de la poche classique).",
-      "Le rendement, souvent plus modeste : c'est un choix assumé, à connaître avant de souscrire — pas à découvrir après.",
+      "Le rendement, souvent plus modeste : c'est un choix assumé, à connaître avant de souscrire.",
     ],
     risque: "Faible à modéré selon le support",
     horizon: "3 ans et plus",
@@ -302,26 +302,26 @@ const classes = [
     title: "Immobilier direct responsable",
     body: (
       <>
-        Acheter un logement pour le louer, en faisant de la rénovation énergétique le cœur du projet
-        : viser un bien énergivore, le rénover sérieusement, le louer décemment. Des financements
-        dédiés existent, dont l'éco-PTZ — un prêt sans intérêts destiné aux travaux de rénovation
-        énergétique — et les aides publiques à la rénovation, sous conditions.
+        Acheter un logement pour le louer, en faisant de la rénovation énergétique l'objet principal
+        du projet : viser un bien énergivore, le rénover sérieusement, le louer décemment. Des
+        financements dédiés existent, dont l'éco-PTZ (un prêt sans intérêts destiné aux travaux de
+        rénovation énergétique) et les aides publiques à la rénovation, sous conditions.
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
     pourquoi: (
       <>
         Le parc résidentiel est l'un des premiers gisements d'économies d'énergie du pays. Rénover
-        un logement existant produit un impact mesurable — le DPE avant/après — tout en créant de la
-        valeur patrimoniale et en améliorant concrètement la vie d'un locataire réel.
+        un logement existant produit un impact mesurable (le DPE avant/après) tout en créant de la
+        valeur patrimoniale et en améliorant la vie du locataire.
       </>
     ),
     verifier: [
       "Le DPE et, pour les biens les plus énergivores, un audit énergétique avant l'achat : le calendrier légal restreint progressivement la location des logements les plus mal classés.",
-      "Le coût réel des travaux — des devis d'artisans certifiés, pas une estimation d'annonce — et les conditions exactes des aides mobilisables.",
+      "Le coût réel des travaux, établi sur devis d'artisans certifiés et non sur l'estimation d'une annonce, et les conditions exactes des aides mobilisables.",
       "L'équilibre locatif de l'opération : l'emplacement et la demande locative restent premiers ; la vertu énergétique ne rattrape pas un mauvais achat.",
     ],
-    risque: "Modéré à élevé — actif unique, souvent financé à crédit",
+    risque: "Modéré à élevé : actif unique, souvent financé à crédit",
     horizon: "10 ans et plus",
     article: {
       slug: "investissement-immobilier-responsable-commencer",
@@ -336,10 +336,10 @@ const classes = [
     title: "Métaux précieux",
     body: (
       <>
-        L'or — et dans une moindre mesure l'argent — se détient en physique (pièces, lingots) ou via
+        L'or, et dans une moindre mesure l'argent, se détient en physique (pièces, lingots) ou via
         des supports cotés adossés à du métal. Actif refuge historique, décorrélé des marchés
-        actions, sans risque de défaut d'un émetteur… mais aussi sans rendement : il ne verse ni
-        loyer, ni dividende, ni coupon.
+        actions, sans risque de défaut d'un émetteur, mais sans rendement : il ne verse ni loyer, ni
+        dividende, ni coupon.
       </>
     ),
     pourquoiTitre: "Le débat éthique, posé honnêtement",
@@ -347,18 +347,18 @@ const classes = [
       <>
         Pour : une diversification réelle, une protection historique dans les crises, un actif sans
         dette. Contre : l'extraction minière a une empreinte environnementale et sociale lourde, et
-        l'or stocké ne finance aucun projet. Des filières plus responsables existent — or recyclé,
-        chaînes d'approvisionnement auditées — sans clore le débat. Certains de nos clients en
+        l'or stocké ne finance aucun projet. Des filières plus responsables existent (or recyclé,
+        chaînes d'approvisionnement auditées) sans clore le débat. Certains de nos clients en
         détiennent une part limitée pour la résilience de leur patrimoine ; d'autres l'excluent par
         principe. Les deux positions se défendent, et nous vous aidons à instruire la vôtre.
       </>
     ),
     verifier: [
-      "Pour un support coté : la détention physique réelle du métal, allouée et ségréguée — cela se vérifie dans le prospectus, pas dans le nom du produit.",
+      "Pour un support coté : la détention physique réelle du métal, allouée et ségréguée. Cela se vérifie dans le prospectus, le nom du produit ne le dit pas.",
       "La provenance : part d'or recyclé, adhésion de la chaîne d'approvisionnement à des référentiels de sourcing responsable.",
       "Les frais complets : prime à l'achat, écart entre prix d'achat et de revente, stockage assuré pour le physique.",
     ],
-    risque: "Élevé — cours volatil, aucun revenu courant",
+    risque: "Élevé : cours volatil, aucun revenu courant",
     horizon: "Long terme, en appoint d'un portefeuille diversifié",
     article: {
       slug: "metaux-precieux-investissement-ethique",
@@ -373,28 +373,28 @@ const comparatif = [
     placement: "Assurance vie responsable",
     risque: "Modulable selon supports",
     horizon: "8 ans et +",
-    liquidite: "Bonne — rachat possible à tout moment (délais de traitement)",
-    vigilance: "La liste réelle des supports ISR du contrat, pas la plaquette",
+    liquidite: "Bonne : rachat possible à tout moment (délais de traitement)",
+    vigilance: "La liste réelle des supports ISR inscrits au contrat",
   },
   {
     placement: "PER",
     risque: "Modulable selon supports",
     horizon: "Jusqu'à la retraite",
-    liquidite: "Faible — capital bloqué hors cas légaux de déblocage",
+    liquidite: "Faible : capital bloqué hors cas légaux de déblocage",
     vigilance: "Univers responsable souvent plus étroit qu'en assurance vie",
   },
   {
     placement: "SCPI & immobilier durable",
     risque: "Modéré",
     horizon: "8-10 ans et +",
-    liquidite: "Réduite — délai de revente des parts non garanti",
-    vigilance: "Trajectoire énergétique mesurée du parc, pas l'intention",
+    liquidite: "Réduite : délai de revente des parts non garanti",
+    vigilance: "Trajectoire énergétique mesurée du parc",
   },
   {
     placement: "Actions & ETF ISR",
     risque: "Élevé",
     horizon: "8-10 ans minimum",
-    liquidite: "Très bonne — cotation en continu",
+    liquidite: "Très bonne : cotation en continu",
     vigilance: "Écart réel entre l'indice ISR et son indice parent",
   },
   {
@@ -415,7 +415,7 @@ const comparatif = [
     placement: "Immobilier direct responsable",
     risque: "Modéré à élevé",
     horizon: "10 ans et +",
-    liquidite: "Faible — vente du bien",
+    liquidite: "Faible : vente du bien",
     vigilance: "Ambition réelle des travaux : DPE avant/après, devis",
   },
   {
@@ -431,19 +431,19 @@ const etapesMethode = [
   {
     icon: FileSearch,
     title: "Les documents réglementaires d'abord",
-    body: "DIC, prospectus, annexes SFDR précontractuelles et périodiques : c'est là que les engagements extra-financiers d'un fonds sont opposables. La brochure commerciale, elle, n'est pas contrôlée de la même façon — nous ne fondons rien dessus.",
+    body: "DIC, prospectus, annexes SFDR précontractuelles et périodiques : c'est là que les engagements extra-financiers d'un fonds sont opposables. La brochure commerciale, elle, n'est pas contrôlée de la même façon. Nous ne fondons rien dessus.",
   },
   {
     icon: ListChecks,
     title: "L'inventaire, ligne à ligne",
-    body: "Ce que le fonds détient réellement, position par position — pas seulement les dix premières lignes mises en avant dans le reporting mensuel.",
+    body: "Ce que le fonds détient réellement, position par position, bien au-delà des dix premières lignes mises en avant dans le reporting mensuel.",
   },
   {
     icon: BadgeCheck,
     title: "Le label, vérifié à la source",
     body: (
       <>
-        Présence effective du fonds sur le registre officiel du label — par exemple{" "}
+        Présence effective du fonds sur le registre officiel du label, par exemple{" "}
         <a
           href="https://www.lelabelisr.fr"
           target="_blank"
@@ -452,8 +452,7 @@ const etapesMethode = [
         >
           lelabelisr.fr
         </a>{" "}
-        pour le Label ISR — et lecture de ce que ce label garantit précisément… et de ce qu'il ne
-        garantit pas.
+        pour le Label ISR, puis lecture de ce que ce label garantit et de ce qu'il ne garantit pas.
       </>
     ),
   },
@@ -463,7 +462,7 @@ const etapesMethode = [
     body: (
       <>
         Frais courants du support, frais de l'enveloppe qui les héberge, et notre propre
-        rémunération — publiée ligne par ligne sur la page{" "}
+        rémunération, publiée ligne par ligne sur la page{" "}
         <Link to="/tarifs" className="underline underline-offset-2 hover:text-[var(--grenat)]">
           /tarifs
         </Link>
@@ -474,7 +473,7 @@ const etapesMethode = [
   {
     icon: RefreshCw,
     title: "Le suivi dans le temps",
-    body: "Un fonds peut perdre son label, être reclassé SFDR ou changer de stratégie. La vérification initiale est revue périodiquement — la conformité à vos exigences se maintient, elle ne s'acquiert pas une fois pour toutes.",
+    body: "Un fonds peut perdre son label, être reclassé SFDR ou changer de stratégie. La vérification initiale est revue périodiquement, car la conformité à vos exigences se maintient dans le temps.",
   },
 ];
 
@@ -493,7 +492,7 @@ function PlacementsPage() {
             </span>
           </>
         }
-        lead="Assurance vie ISR, PER, SCPI, actions et ETF, obligations vertes, épargne solidaire, immobilier, métaux précieux : ce que chaque classe d'actifs peut apporter, son niveau de risque — et surtout ce qu'il faut vérifier avant de souscrire. Parce qu'aucun placement n'est responsable par défaut."
+        lead="Assurance vie ISR, PER, SCPI, actions et ETF, obligations vertes, épargne solidaire, immobilier, métaux précieux : ce que chaque classe d'actifs peut apporter, son niveau de risque et surtout ce qu'il faut vérifier avant de souscrire. Parce qu'aucun placement n'est responsable par défaut."
       >
         <nav aria-label="Sommaire de la page" className="flex flex-wrap gap-2">
           {ancres.map((a) => (
@@ -513,16 +512,15 @@ function PlacementsPage() {
         <div className="container-prose">
           <p className="eyebrow">Comment lire ce panorama</p>
           <h2 className="display-2 mt-4 max-w-3xl">
-            Aucune classe d'actifs n'est éthique par nature. Chacune peut le devenir — ou le
+            Aucune classe d'actifs n'est éthique par nature. Chacune peut le devenir, ou le
             prétendre.
           </h2>
           <p className="lead mt-5 max-w-2xl">
             Une SCPI peut rénover son parc ou repeindre sa plaquette ; un ETF « ESG » peut écarter
             la moitié de son indice ou trois valeurs seulement. C'est pourquoi chaque section
-            ci-dessous consacre un encadré à ce qu'il faut <em>vérifier</em> — dans les documents
-            réglementaires, pas dans les brochures. Les niveaux de risque et les horizons indiqués
-            sont qualitatifs et indicatifs : tout investissement présente un risque de perte en
-            capital.
+            ci-dessous consacre un encadré à ce qu'il faut <em>vérifier</em> dans les documents
+            réglementaires. Les niveaux de risque et les horizons indiqués sont qualitatifs et
+            indicatifs : tout investissement présente un risque de perte en capital.
           </p>
         </div>
       </section>
@@ -633,8 +631,8 @@ function PlacementsPage() {
           <p className="eyebrow">Vue d'ensemble</p>
           <h2 className="display-2 mt-4 max-w-3xl">Huit placements, une même grille de lecture</h2>
           <p className="lead mt-5 max-w-2xl">
-            Risque, horizon, liquidité — et pour chaque placement, le point de vigilance éthique
-            numéro un : celui que nous vérifions en premier.
+            Risque, horizon, liquidité et, pour chaque placement, le point de vigilance éthique que
+            nous vérifions en premier.
           </p>
 
           <div className="mt-10 overflow-x-auto rounded-2xl border border-border/60 bg-card shadow-sm">
@@ -663,7 +661,7 @@ function PlacementsPage() {
           </div>
 
           <p className="mt-4 text-xs italic text-muted-foreground">
-            Grille qualitative et indicative, établie à titre pédagogique — elle ne remplace pas la
+            Grille qualitative et indicative, établie à titre pédagogique. Elle ne remplace pas la
             lecture des documents de chaque produit. Tout investissement présente un risque de perte
             en capital ; les performances passées ne préjugent pas des performances futures.
           </p>
@@ -688,8 +686,8 @@ function PlacementsPage() {
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-foreground/80">
               Aucun support n'entre dans nos pistes sur la foi d'une brochure. Notre grille de
-              vérification s'appuie sur les documents réglementaires — les seuls qui engagent
-              réellement la société de gestion.
+              vérification s'appuie sur les documents réglementaires, les seuls qui engagent la
+              société de gestion.
             </p>
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -719,7 +717,7 @@ function PlacementsPage() {
                 <p className="mt-2 text-sm leading-relaxed text-foreground/80">
                   L'univers précis de supports que nous utilisons se présente en rendez-vous,
                   documents réglementaires à l'appui, en fonction de votre contrat et de vos
-                  exigences. Une liste publiée sur un site vieillit mal — un fonds peut changer.
+                  exigences. Une liste publiée sur un site vieillit mal, car un fonds peut changer.
                   Notre grille de vérification, elle, ne change pas.
                 </p>
               </div>
@@ -740,7 +738,7 @@ function PlacementsPage() {
       <CTA
         eyebrow="Et pour vous ?"
         title="Quelle combinaison pour votre situation ?"
-        text="Chaque classe d'actifs a sa logique ; c'est le dosage qui fait la cohérence. Lors d'un premier échange, nous passons en revue votre situation, vos objectifs et vos exigences éthiques — et vous repartez avec des pistes claires et documentées, quoi que vous décidiez ensuite."
+        text="Chaque classe d'actifs a sa logique ; c'est le dosage qui fait la cohérence. Lors d'un premier échange, nous passons en revue votre situation, vos objectifs et vos exigences éthiques. Vous repartez avec des pistes claires et documentées, quoi que vous décidiez ensuite."
       />
     </SiteLayout>
   );

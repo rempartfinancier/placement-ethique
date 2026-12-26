@@ -53,7 +53,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Où vérifier qu'un produit est bien labellisé Finansol ?",
-      a: "Sur le site de l'association FAIR, finance-fair.org, qui publie la liste des produits labellisés. Le label est renouvelé chaque année après contrôle et peut être retiré : un logo sur une brochure ancienne ne prouve rien. Vérifiez le nom exact du produit, et pas seulement celui de l'établissement, car une banque ou un assureur peut distribuer côte à côte des produits labellisés et d'autres qui ne le sont pas.",
+      a: "Sur le site de l'association FAIR, finance-fair.org, qui publie la liste des produits labellisés. Le label est renouvelé chaque année après contrôle et peut être retiré : un logo sur une brochure ancienne ne prouve rien. Vérifiez le nom exact du produit, car une banque ou un assureur peut distribuer côte à côte des produits labellisés et d'autres qui ne le sont pas.",
     },
   ],
 };
@@ -63,26 +63,27 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> acheter de l'épargne solidaire, c'est choisir entre quatre
-          produits qui n'ont ni le même risque ni le même effet. Un livret solidaire garde votre
-          capital garanti et flèche une partie de l'encours ou des intérêts. Un fonds « 90/10 »,
-          désormais « 85/15 », investit 5 à 15 % de son actif dans des entreprises solidaires non
-          cotées et le reste sur les marchés, avec un risque de perte en capital ; vous le logez
-          dans une assurance vie, un plan d'épargne retraite (PER) ou un plan d'épargne salariale.
-          Le choix se fait dans cet ordre : votre horizon, l'enveloppe que vous possédez déjà, la
-          part solidaire réelle, le contenu du reste du fonds, puis les frais cumulés. Le label
-          Finansol écarte les faux produits solidaires ; il ne désigne pas le meilleur.
+          <strong>Quatre produits portent ce nom.</strong> Acheter de l'épargne solidaire, c'est
+          choisir entre des produits qui n'ont ni le même risque ni le même effet. Un livret
+          solidaire garde votre capital garanti et flèche une partie de l'encours ou des intérêts.
+          Un fonds « 90/10 », désormais « 85/15 », investit 5 à 15 % de son actif dans des
+          entreprises solidaires non cotées et le reste sur les marchés, avec un risque de perte en
+          capital ; vous le logez dans une assurance vie, un plan d'épargne retraite (PER) ou un
+          plan d'épargne salariale. Le choix se fait dans cet ordre : votre horizon, l'enveloppe que
+          vous possédez déjà, la part solidaire réelle, le contenu du reste du fonds, puis les frais
+          cumulés. Le label Finansol écarte les faux produits solidaires ; il ne désigne pas le
+          meilleur.
         </p>
       </div>
 
       <p>
         Vous avez décidé qu'une partie de votre épargne devait servir à autre chose qu'à elle-même.
-        Puis vous avez ouvert la liste des supports de votre assurance vie, la brochure de votre
-        banque ou l'espace de votre plan d'épargne entreprise, et le mot « solidaire » y recouvre
-        des produits qui n'ont presque rien en commun. L'un garantit votre capital, l'autre peut
-        baisser nettement une mauvaise année. L'un donne un quart de vos intérêts, l'autre place six
-        centimes par euro dans des entreprises d'insertion. Et personne ne vous dit lequel
-        correspond à ce que vous cherchez.
+        Sur la liste des supports de votre assurance vie, dans la brochure de votre banque ou sur
+        l'espace de votre plan d'épargne entreprise, le mot « solidaire » recouvre des produits qui
+        n'ont presque rien en commun. L'un garantit votre capital, l'autre peut baisser nettement
+        une mauvaise année. L'un donne un quart de vos intérêts, l'autre place six centimes par euro
+        dans des entreprises d'insertion. Et personne ne vous dit lequel correspond à ce que vous
+        cherchez.
       </p>
       <p>
         L'épargne solidaire désigne les placements dont une partie de l'encours, ou une partie des
@@ -101,19 +102,17 @@ export function Corps() {
         petit, où l'offre est dispersée et le conseil souvent approximatif.
       </p>
       <p>
-        Ce guide est construit pour une décision d'achat. Le fonctionnement détaillé des fonds et le
-        référentiel du label sont traités ailleurs sur ce site ; ici, chaque section répond à une
-        question que l'on se pose avant de signer : comment choisir, lequel est le meilleur, quelles
-        différences, quelles alternatives, quel coût, et comment passer à l'acte.
+        Le fonctionnement détaillé des fonds et le référentiel du label sont traités ailleurs sur ce
+        site ; ce guide porte sur la décision d'achat.
       </p>
       <div className="callout">
         <p>
-          <strong>Notre position, pour que vous sachiez d'où nous parlons.</strong> Notre cabinet,
-          EXP Capital, est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Nous pouvons
-          intervenir sur les fonds solidaires logés dans une assurance vie, un contrat de
-          capitalisation ou un PER assurantiel, et nous sommes rémunérés sur ces contrats. Nous ne
-          distribuons ni livrets bancaires ni plans d'épargne salariale : ce que nous en disons ne
-          nous rapporte rien, et il arrive souvent que ce soit par là qu'il faille commencer.
+          <strong>D'où nous parlons.</strong> Notre cabinet, EXP Capital, est mandataire
+          d'intermédiaire d'assurance (ORIAS n° 25005915). Nous pouvons intervenir sur les fonds
+          solidaires logés dans une assurance vie, un contrat de capitalisation ou un PER
+          assurantiel, et nous sommes rémunérés sur ces contrats. Nous ne distribuons ni livrets
+          bancaires ni plans d'épargne salariale : ce que nous en disons ne nous rapporte rien, et
+          il arrive souvent que ce soit par là qu'il faille commencer.
         </p>
       </div>
 
@@ -184,12 +183,11 @@ export function Corps() {
       </p>
       <p>
         Deux mécanismes se cachent derrière ces produits, et ils n'ont pas la même portée.{" "}
-        <strong>L'investissement solidaire</strong> place une fraction de votre argent dans des
-        entreprises solidaires : l'argent reste à vous, il travaille ailleurs.{" "}
-        <strong>Le partage</strong> donne une fraction de vos revenus à des associations : cet
-        argent quitte votre patrimoine. Un même produit peut combiner les deux. Le fonctionnement de
-        la poche solidaire, l'agrément ESUS (entreprise solidaire d'utilité sociale) et l'origine du
-        « 90/10 » sont expliqués pas à pas dans{" "}
+        L'investissement solidaire place une fraction de votre argent dans des entreprises
+        solidaires : l'argent reste à vous, il travaille ailleurs. Le partage donne une fraction de
+        vos revenus à des associations : cet argent quitte votre patrimoine. Un même produit peut
+        combiner les deux. Le fonctionnement de la poche solidaire, l'agrément ESUS (entreprise
+        solidaire d'utilité sociale) et l'origine du « 90/10 » sont expliqués pas à pas dans{" "}
         <LienArticle slug="placement-ethique-solidaire-fonds-90-10-livrets">
           notre article sur les fonds 90/10 et les livrets solidaires
         </LienArticle>
@@ -199,9 +197,8 @@ export function Corps() {
       <h2>Comment choisir un placement d'épargne solidaire ?</h2>
       <p>
         L'erreur la plus courante consiste à partir du produit, parce qu'un conseiller vous le
-        présente ou qu'il figure en tête de liste. La démarche qui évite les regrets part de vous et
-        suit sept critères, dans un ordre qui compte : chaque critère élimine des options avant
-        d'aborder le suivant.
+        présente ou qu'il figure en tête de liste. Partez plutôt de vous, avec les sept critères qui
+        suivent, dans l'ordre : chacun élimine des options avant le suivant.
       </p>
       <h3>1. Quand aurez-vous besoin de cet argent ?</h3>
       <p>
@@ -221,8 +218,8 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Un plan d'épargne entreprise.</strong> Le règlement du plan doit proposer au moins
-          un fonds solidaire (
+          Avec un plan d'épargne entreprise, le règlement du plan doit proposer au moins un fonds
+          solidaire (
           <a
             href="https://code.travail.gouv.fr/code-du-travail/l3332-17"
             target="_blank"
@@ -234,8 +231,8 @@ export function Corps() {
           l'abondement étant un avantage qu'aucune autre enveloppe n'offre.
         </li>
         <li>
-          <strong>Une assurance vie multisupport.</strong> Depuis le 1er janvier 2022, elle doit
-          référencer au moins une unité de compte solidaire (
+          Une assurance vie multisupport doit, depuis le 1er janvier 2022, référencer au moins une
+          unité de compte solidaire (
           <a
             href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049720147"
             target="_blank"
@@ -246,18 +243,16 @@ export function Corps() {
           ). Un simple arbitrage suffit, sans ouvrir de nouveau contrat.
         </li>
         <li>
-          <strong>Un PER.</strong> L'offre solidaire y est variable selon les contrats : l'annexe
-          financière vous dira si un support solidaire est accessible, en gestion libre ou dans une
-          gestion pilotée.
+          Dans un PER, l'offre solidaire est variable selon les contrats : l'annexe financière vous
+          dira si un support solidaire est accessible, en gestion libre ou dans une gestion pilotée.
         </li>
         <li>
-          <strong>Rien de tout cela.</strong> Vous partez d'une page blanche, et le choix de
-          l'enveloppe passe avant celui du fonds. Notre{" "}
-          <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> permet de situer
-          assurance vie, PER et compte-titres selon votre horizon.
+          Si vous n'avez rien de tout cela, et le choix de l'enveloppe passe avant celui du fonds.
+          Notre <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> permet de
+          situer assurance vie, PER et compte-titres selon votre horizon.
         </li>
       </ul>
-      <h3>3. Quelle est la part solidaire réelle, et pas la part annoncée ?</h3>
+      <h3>3. Quelle est la part solidaire réelle ?</h3>
       <p>
         La loi autorise une poche de 5 à 15 %. La pratique se situe près du plancher : sur 47 fonds
         labellisés Finansol étudiés par FAIR, la part solidaire moyenne était de 6,2 % au 31
@@ -277,27 +272,26 @@ export function Corps() {
       </p>
       <h3>4. Que contiennent les 85 à 95 % restants ?</h3>
       <p>
-        C'est l'essentiel de votre argent, et c'est lui qui décide du risque et du rendement. Trois
+        C'est le gros de votre argent, et c'est lui qui décide du risque et du rendement. Trois
         vérifications dans le document d'informations clés (DIC) et le prospectus :
       </p>
       <ul>
         <li>
-          <strong>La classe d'actifs</strong> : monétaire, obligataire, diversifié ou actions.
-          L'indicateur de risque, de 1 à 7, résume le niveau de variation attendu.
+          La classe d'actifs : monétaire, obligataire, diversifié ou actions. L'indicateur de
+          risque, de 1 à 7, résume le niveau de variation attendu.
         </li>
         <li>
-          <strong>La démarche extra-financière de la poche cotée</strong> : le fonds porte-t-il
-          aussi le Label ISR ? Comment est-il classé au titre du règlement européen SFDR (Article 8
-          ou Article 9) ? Un fonds solidaire n'a aucune obligation légale d'appliquer des critères
-          ESG à sa poche cotée. Dans l'échantillon de FAIR, 60 % des fonds cumulaient au moins un
-          autre label, ce qui laisse une part significative de fonds où la poche cotée n'est pas
-          labellisée. Depuis le 1er janvier 2025, le règlement du label Finansol impose toutefois
-          aux fonds de type 90/10 des exclusions sur l'ensemble du portefeuille, détaillées plus
-          bas.
+          La démarche extra-financière de la poche cotée : le fonds porte-t-il aussi le Label ISR ?
+          Comment est-il classé au titre du règlement européen SFDR (Article 8 ou Article 9) ? Un
+          fonds solidaire n'a aucune obligation légale d'appliquer des critères ESG à sa poche
+          cotée. Dans l'échantillon de FAIR, 60 % des fonds cumulaient au moins un autre label, ce
+          qui laisse une part significative de fonds où la poche cotée n'est pas labellisée. Depuis
+          le 1er janvier 2025, le règlement du label Finansol impose toutefois aux fonds de type
+          90/10 des exclusions sur l'ensemble du portefeuille, détaillées plus bas.
         </li>
         <li>
-          <strong>L'inventaire</strong> : les dix premières lignes du portefeuille vous en disent
-          plus que la plaquette. Si une ligne vous surprend, mieux vaut le découvrir avant.
+          L'inventaire : les dix premières lignes du portefeuille vous en disent plus que la
+          plaquette. Si une ligne vous surprend, mieux vaut le découvrir avant.
         </li>
       </ul>
       <p>
@@ -343,9 +337,7 @@ export function Corps() {
         <li>
           Le produit figure, sous son nom exact, sur la liste des produits labellisés Finansol.
         </li>
-        <li>
-          Je connais la part solidaire constatée au dernier reporting, pas seulement la cible.
-        </li>
+        <li>Je connais la part solidaire constatée au dernier reporting, en plus de la cible.</li>
         <li>
           Je sais dans quelle classe d'actifs est investi le reste, et quel est l'indicateur de
           risque.
@@ -361,41 +353,38 @@ export function Corps() {
       <h3>Les pièges les plus fréquents</h3>
       <ul>
         <li>
-          <strong>Croire que « solidaire » veut dire « sans risque ».</strong> Seuls les livrets
-          garantissent le capital. Un fonds solidaire actions baisse quand les actions baissent.
+          Croire que « solidaire » veut dire « sans risque ». Seuls les livrets garantissent le
+          capital. Un fonds solidaire actions baisse quand les actions baissent.
         </li>
         <li>
-          <strong>Croire que tout le fonds est solidaire.</strong> La poche est minoritaire par
+          Croire que tout le fonds est solidaire, alors que la poche est minoritaire par
           construction, pour une raison de liquidité : les titres non cotés ne se revendent pas du
           jour au lendemain.
         </li>
         <li>
-          <strong>Confondre le fonds et le contrat.</strong> Un contrat d'assurance vie qui
-          référence une unité de compte solidaire n'est pas un contrat solidaire. Le label s'attache
-          au support, sauf rares contrats labellisés dans leur ensemble.
+          Confondre le fonds et le contrat : un contrat d'assurance vie qui référence une unité de
+          compte solidaire n'est pas un contrat solidaire. Le label s'attache au support, sauf rares
+          contrats labellisés dans leur ensemble.
         </li>
         <li>
-          <strong>Ouvrir un contrat cher pour accéder à un fonds déjà disponible ailleurs.</strong>{" "}
-          Si votre plan d'épargne entreprise ou votre contrat actuel propose un fonds comparable, un
-          nouveau contrat ajoute des frais sans ajouter d'impact.
+          Ouvrir un contrat cher pour accéder à un fonds déjà disponible ailleurs. Si votre plan
+          d'épargne entreprise ou votre contrat actuel propose un fonds comparable, un nouveau
+          contrat ajoute des frais sans ajouter d'impact.
         </li>
         <li>
-          <strong>Renoncer à un abondement.</strong> Placer sur une assurance vie une somme que
-          votre employeur aurait abondée sur le plan d'épargne entreprise est rarement un bon
-          calcul.
+          Renoncer à un abondement : placer sur une assurance vie une somme que votre employeur
+          aurait abondée sur le plan d'épargne entreprise est rarement un bon calcul.
         </li>
-        <li>
-          <strong>Se fier à un logo ancien.</strong> Un label se perd. Seule la liste à jour compte.
-        </li>
+        <li>Se fier à un logo ancien. Un label se perd, seule la liste à jour compte.</li>
       </ul>
 
       <h2>Quel est le meilleur placement solidaire ?</h2>
       <p>
         Il n'y en a pas, et un classement qui prétendrait le contraire mélangerait des produits qui
         ne se comparent pas. Un livret et un fonds actions ne concourent pas dans la même catégorie.
-        Nous ne publions donc pas de palmarès. En revanche, on peut dire sans tricher quel type de
-        produit convient à quelle situation, et sur quels critères départager deux produits d'une
-        même famille.
+        Nous ne publions donc pas de palmarès. En revanche, on peut dire quel type de produit
+        convient à quelle situation, et sur quels critères départager deux produits d'une même
+        famille.
       </p>
       <h3>Quel produit solidaire pour quelle situation ?</h3>
       <div className="callout">
@@ -496,35 +485,29 @@ export function Corps() {
       </p>
       <ol>
         <li>
-          <strong>L'adéquation de la classe d'actifs à votre horizon.</strong> Un excellent fonds
-          dans la mauvaise catégorie de risque reste un mauvais choix.
+          L'adéquation de la classe d'actifs à votre horizon : un excellent fonds dans la mauvaise
+          catégorie de risque reste un mauvais choix.
         </li>
         <li>
-          <strong>La part solidaire constatée et sa stabilité.</strong> C'est la raison d'être du
-          produit.
+          La part solidaire constatée et sa stabilité, puisque c'est la raison d'être du produit.
         </li>
         <li>
-          <strong>La qualité de la poche cotée</strong> : labels complémentaires, politique
-          d'exclusion, politique de vote et d'engagement actionnarial.
+          La qualité de la poche cotée : labels complémentaires, politique d'exclusion, politique de
+          vote et d'engagement actionnarial.
         </li>
+        <li>Les frais courants, comparés à ceux de fonds de la même catégorie.</li>
+        <li>La précision du rapport d'impact.</li>
         <li>
-          <strong>Les frais courants</strong>, comparés à ceux de fonds de la même catégorie.
-        </li>
-        <li>
-          <strong>La précision du rapport d'impact.</strong>
-        </li>
-        <li>
-          <strong>La performance passée par rapport à l'indice de référence du DIC</strong>, sur
-          cinq ans au moins, en dernier : elle renseigne sur la régularité de la gestion, pas sur
-          l'avenir.
+          La performance passée par rapport à l'indice de référence du DIC, sur cinq ans au moins,
+          en dernier : elle renseigne sur la régularité de la gestion, pas sur l'avenir.
         </li>
       </ol>
       <p>
-        Nous plaçons la performance passée en dernier pour une raison précise. FAIR a comparé les
-        fonds de son échantillon à des indices sur 2022-2024 et précise elle-même que ces indices ne
-        reflètent pas la composition des fonds (poche solidaire, exclusions). Les études sur la
-        performance de l'investissement responsable se contredisent selon la période et la méthode
-        retenues, comme le montre{" "}
+        La performance passée vient en dernier parce que FAIR, qui a comparé les fonds de son
+        échantillon à des indices sur 2022-2024, précise elle-même que ces indices ne reflètent pas
+        la composition des fonds (poche solidaire, exclusions). Les études sur la performance de
+        l'investissement responsable se contredisent selon la période et la méthode retenues, comme
+        le montre{" "}
         <LienArticle slug="investir-ethique-performance-chiffres">
           notre revue des chiffres sur la performance de l'investissement éthique
         </LienArticle>
@@ -645,14 +628,14 @@ export function Corps() {
         Unité de compte solidaire ou contrat d'assurance vie solidaire : est-ce la même chose ?
       </h3>
       <p>
-        Non, et la nuance pèse sur ce que vous achetez. Dans le cas général, votre contrat est
-        ordinaire et vous y sélectionnez une unité de compte solidaire : seule la somme placée sur
-        ce support est concernée. Il existe aussi quelques contrats labellisés Finansol dans leur
-        ensemble. Le règlement du label exige alors que le fonds en euros et toutes les unités de
-        compte, hors supports labellisés ISR ou Greenfin, soient eux-mêmes labellisés Finansol ; le
-        fonds en euros doit être investi à hauteur de 2,5 % au moins dans des activités à impact
-        social, dont 1 % au minimum dans des structures agréées ESUS. Ces contrats sont rares : fin
-        2025, FAIR en recensait deux, celui de la MAIF et celui de Generali Vie, cités dans son{" "}
+        Non, et cela change ce que vous achetez. Dans le cas général, votre contrat est ordinaire et
+        vous y sélectionnez une unité de compte solidaire : seule la somme placée sur ce support est
+        concernée. Il existe aussi quelques contrats labellisés Finansol dans leur ensemble. Le
+        règlement du label exige alors que le fonds en euros et toutes les unités de compte, hors
+        supports labellisés ISR ou Greenfin, soient eux-mêmes labellisés Finansol ; le fonds en
+        euros doit être investi à hauteur de 2,5 % au moins dans des activités à impact social, dont
+        1 % au minimum dans des structures agréées ESUS. Ces contrats sont rares : fin 2025, FAIR en
+        recensait deux, celui de la MAIF et celui de Generali Vie, cités dans son{" "}
         <a
           href="https://www.finance-fair.org/sites/default/files/2025-12/FAIR_Zoom2025_art5_WEB.pdf"
           target="_blank"
@@ -665,32 +648,31 @@ export function Corps() {
         liste a pu changer depuis.
       </p>
       <p>
-        La différence d'effet est réelle. Un fonds en euros « solidaire » garde un capital garanti
-        par l'assureur, mais sa part solidaire minimale est faible (2,5 %). Une unité de compte
+        L'effet diffère aussi. Un fonds en euros « solidaire » garde un capital garanti par
+        l'assureur, mais sa part solidaire minimale est faible (2,5 %). Une unité de compte
         solidaire porte une poche plus importante (5 à 15 %), sans garantie du capital. Le premier
         répond à une recherche de sécurité, la seconde à une recherche de financement plus marqué.
       </p>
       <h3>Solidaire, ISR, Greenfin, fonds à impact : comment s'y retrouver ?</h3>
       <ul>
         <li>
-          <strong>Solidaire (label Finansol)</strong> : une part de l'argent finance directement des
-          structures d'utilité sociale non cotées. La question posée est « que finance mon épargne
-          en plus ? ».
+          Solidaire (label Finansol) : une part de l'argent finance directement des structures
+          d'utilité sociale non cotées. La question posée est « que finance mon épargne en plus ? ».
         </li>
         <li>
-          <strong>ISR (Label ISR)</strong> : une méthode de sélection des titres cotés selon des
-          critères environnementaux, sociaux et de gouvernance. La question est « que mon fonds
-          accepte-t-il de détenir ? ».
+          ISR (Label ISR) : une méthode de sélection des titres cotés selon des critères
+          environnementaux, sociaux et de gouvernance. La question est « que mon fonds accepte-t-il
+          de détenir ? ».
         </li>
         <li>
-          <strong>Greenfin</strong> : une part du portefeuille orientée vers la transition
-          écologique, avec des exclusions sur les énergies fossiles.
+          Greenfin : une part du portefeuille orientée vers la transition écologique, avec des
+          exclusions sur les énergies fossiles.
         </li>
         <li>
-          <strong>Fonds « à impact »</strong> : une appellation de gestion, souvent associée à la
-          classification SFDR Article 9, qui n'est pas un label. Elle suppose une intention, une
-          mesure et, en principe, une additionnalité, c'est-à-dire un effet qui n'aurait pas eu lieu
-          sans l'investissement. La démonstration varie beaucoup d'un fonds à l'autre.
+          Fonds « à impact » : une appellation de gestion, souvent associée à la classification SFDR
+          Article 9, qui n'est pas un label. Elle suppose une intention, une mesure et, en principe,
+          une additionnalité, c'est-à-dire un effet qui n'aurait pas eu lieu sans l'investissement.
+          La démonstration varie beaucoup d'un fonds à l'autre.
         </li>
       </ul>
       <p>
@@ -717,10 +699,7 @@ export function Corps() {
         Faut-il loger son épargne solidaire dans une assurance vie, un PER ou un plan d'épargne
         salariale ?
       </h2>
-      <p>
-        Le fonds solidaire est une brique ; l'enveloppe est la maison. La même brique n'a pas le
-        même intérêt selon la maison où vous la posez.
-      </p>
+      <p>Un même fonds solidaire n'a pas le même intérêt selon l'enveloppe qui le contient.</p>
       <table>
         <thead>
           <tr>
@@ -812,28 +791,28 @@ export function Corps() {
       <p>Trois raisonnements reviennent souvent, à adapter à votre cas.</p>
       <ul>
         <li>
-          <strong>L'abondement d'abord.</strong> Quand un employeur complète vos versements, le plan
-          d'épargne entreprise bénéficie d'un avantage que les frais d'aucune autre enveloppe ne
-          compensent. La lecture de la liste des fonds et les cas de déblocage sont traités dans{" "}
+          L'abondement passe d'abord. Quand un employeur complète vos versements, le plan d'épargne
+          entreprise bénéficie d'un avantage que les frais d'aucune autre enveloppe ne compensent.
+          La lecture de la liste des fonds et les cas de déblocage sont traités dans{" "}
           <LienArticle slug="epargne-salariale-solidaire-isr-pee-per-collectif">
             notre article sur l'épargne salariale ISR et solidaire
           </LienArticle>
           .
         </li>
         <li>
-          <strong>L'assurance vie pour la souplesse.</strong> Elle reste disponible, permet de
-          changer de support sans fiscalité et de combiner fonds solidaire, fonds labellisés ISR ou
-          Greenfin et fonds en euros. C'est l'enveloppe la plus simple pour faire évoluer une
-          répartition dans le temps ; le choix du contrat lui-même fait l'objet de{" "}
+          L'assurance vie apporte la souplesse : elle reste disponible, permet de changer de support
+          sans fiscalité et de combiner fonds solidaire, fonds labellisés ISR ou Greenfin et fonds
+          en euros. C'est l'enveloppe la plus simple pour faire évoluer une répartition dans le
+          temps ; le choix du contrat lui-même fait l'objet de{" "}
           <LienArticle slug="guide-achat-assurance-vie-isr">
             notre guide d'achat de l'assurance vie ISR
           </LienArticle>
           , à lire avant d'ouvrir un contrat pour y loger un fonds solidaire.
         </li>
         <li>
-          <strong>Le PER si la déduction vous est utile et le blocage acceptable.</strong> L'intérêt
-          dépend de votre tranche d'imposition aujourd'hui et à la retraite. Les critères de
-          sélection, les coûts et les alternatives sont dans{" "}
+          Le PER convient si la déduction vous est utile et le blocage acceptable. L'intérêt dépend
+          de votre tranche d'imposition aujourd'hui et à la retraite. Les critères de sélection, les
+          coûts et les alternatives sont dans{" "}
           <LienArticle slug="guide-achat-per-isr">notre guide d'achat du PER ISR</LienArticle>, et
           l'arbitrage entre les deux enveloppes dans{" "}
           <LienArticle slug="per-vs-assurance-vie-isr">
@@ -842,9 +821,9 @@ export function Corps() {
           .
         </li>
         <li>
-          <strong>Le contrat luxembourgeois pour les patrimoines importants.</strong> Les supports
-          solidaires de droit français n'y sont pas toujours référencés : si cette enveloppe vous
-          concerne, posez la question avant de souscrire, en vous aidant de{" "}
+          Pour les patrimoines importants, il y a le contrat luxembourgeois. Les supports solidaires
+          de droit français n'y sont pas toujours référencés : si cette enveloppe vous concerne,
+          posez la question avant de souscrire, en vous aidant de{" "}
           <LienArticle slug="guide-achat-assurance-vie-luxembourgeoise-responsable">
             notre guide d'achat de l'assurance vie luxembourgeoise responsable
           </LienArticle>
@@ -982,12 +961,11 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Deux enseignements. D'abord, les frais annuels cumulés peuvent représenter une part notable
-        de la somme effectivement dirigée vers le solidaire : c'est une raison de plus pour regarder
-        la part solidaire réelle et les frais ensemble, jamais séparément. Ensuite, un écart d'un
-        demi-point de frais entre deux contrats, répété pendant quinze ans, pèse davantage sur le
-        résultat que la plupart des différences entre deux fonds solidaires. La méthode pour
-        additionner toutes les couches est détaillée dans{" "}
+        Les frais annuels cumulés peuvent représenter une part notable de la somme effectivement
+        dirigée vers le solidaire : c'est une raison de plus pour regarder la part solidaire réelle
+        et les frais ensemble. Et un écart d'un demi-point de frais entre deux contrats, répété
+        pendant quinze ans, pèse davantage sur le résultat que la plupart des différences entre deux
+        fonds solidaires. La méthode pour additionner toutes les couches est détaillée dans{" "}
         <LienArticle slug="assurance-vie-isr-frais-reels-combien-ca-coute">
           notre article sur les frais réels d'une assurance vie ISR
         </LienArticle>
@@ -998,50 +976,48 @@ export function Corps() {
       <h2>Quels sont les risques d'un placement solidaire ?</h2>
       <ul>
         <li>
-          <strong>Le risque de marché.</strong> Il porte sur 85 à 95 % d'un fonds solidaire. Le
-          capital peut être entamé, parfois durablement.
+          Le risque de marché porte sur 85 à 95 % d'un fonds solidaire. Le capital peut être entamé,
+          parfois durablement.
         </li>
         <li>
-          <strong>Le risque de la poche non cotée.</strong> Les entreprises solidaires peuvent
-          connaître des difficultés ; leurs titres n'ont pas de marché pour être revendus. La
-          diversification entre plusieurs structures limite ce risque sans le supprimer.
+          Dans la poche non cotée, les entreprises solidaires peuvent connaître des difficultés ;
+          leurs titres n'ont pas de marché pour être revendus. La diversification entre plusieurs
+          structures limite ce risque sans le supprimer.
         </li>
         <li>
-          <strong>Le risque de liquidité.</strong> En cas de retraits massifs, un fonds vend d'abord
-          ses actifs cotés ; la part non cotée grimpe alors mécaniquement. C'est la raison du
-          plafond légal de 15 %.
+          Risque de liquidité : en cas de retraits massifs, un fonds vend d'abord ses actifs cotés ;
+          la part non cotée grimpe alors mécaniquement. C'est la raison du plafond légal de 15 %.
         </li>
         <li>
-          <strong>Le risque de l'enveloppe.</strong> Une unité de compte n'est pas garantie par
-          l'assureur en valeur, seulement en nombre de parts. En cas de défaillance de l'assureur,
-          la garantie du fonds de garantie des assurances de personnes est limitée à 70 000 € par
-          assuré et par assureur.
+          L'enveloppe a aussi son risque. Une unité de compte n'est pas garantie par l'assureur en
+          valeur, seulement en nombre de parts. En cas de défaillance de l'assureur, la garantie du
+          fonds de garantie des assurances de personnes est limitée à 70 000 € par assuré et par
+          assureur.
         </li>
         <li>
-          <strong>Le risque de déception.</strong> Découvrir après coup que la part solidaire est de
-          5 %, que la poche cotée contient des titres que vous n'auriez pas choisis, ou que le fonds
-          a perdu son label. Ce risque se réduit par la lecture des documents, pas par la confiance.
+          Vous pouvez être déçu en découvrant après coup que la part solidaire est de 5 %, que la
+          poche cotée contient des titres que vous n'auriez pas choisis, ou que le fonds a perdu son
+          label. La lecture des documents avant de souscrire réduit ce risque.
         </li>
         <li>
-          <strong>Le risque de rémunération.</strong> Sur un livret non réglementé, la banque peut
-          modifier le taux. Sur un produit de partage, vous renoncez par contrat à une partie de vos
-          intérêts.
+          La rémunération peut changer : sur un livret non réglementé, la banque peut modifier le
+          taux. Sur un produit de partage, vous renoncez par contrat à une partie de vos intérêts.
         </li>
       </ul>
       <p>
-        Un débat mérite d'être posé sans le trancher à votre place. Certains jugent la poche
-        solidaire trop faible pour justifier l'appellation, et préfèrent donner directement ou
-        souscrire au capital d'une entreprise solidaire. D'autres répondent que ces 5 à 15 %,
-        multipliés par des milliards d'euros d'encours, apportent aux entreprises solidaires des
-        capitaux patients qu'elles trouveraient difficilement ailleurs : 848 millions d'euros de
-        financements solidaires en 2025 selon le baromètre de FAIR, tous canaux confondus. Les deux
-        lectures se tiennent ; elles conduisent simplement à des produits différents.
+        La taille de la poche solidaire fait débat. Certains jugent la poche solidaire trop faible
+        pour justifier l'appellation, et préfèrent donner directement ou souscrire au capital d'une
+        entreprise solidaire. D'autres répondent que ces 5 à 15 %, multipliés par des milliards
+        d'euros d'encours, apportent aux entreprises solidaires des capitaux patients qu'elles
+        trouveraient difficilement ailleurs : 848 millions d'euros de financements solidaires en
+        2025 selon le baromètre de FAIR, tous canaux confondus. Les deux lectures se tiennent et
+        conduisent à des produits différents.
       </p>
 
       <h2>Quelles sont les alternatives à l'épargne solidaire ?</h2>
       <p>
         Si votre but est de mettre votre argent en accord avec vos convictions, l'épargne solidaire
-        n'est qu'une voie parmi d'autres. Chacune a ses avantages et ses limites.
+        n'est qu'une voie parmi d'autres.
       </p>
       <table>
         <thead>
@@ -1162,32 +1138,32 @@ export function Corps() {
       <h3>Dans quels cas vaut-il mieux ne pas souscrire de fonds solidaire ?</h3>
       <ul>
         <li>
-          <strong>Vous n'avez pas d'épargne de précaution.</strong> Commencez par un livret,
-          solidaire si vous le souhaitez.
+          Vous n'avez pas d'épargne de précaution : commencez par un livret, solidaire si vous le
+          souhaitez.
         </li>
         <li>
-          <strong>Vous aurez besoin de la somme à court terme.</strong> Un fonds exposé aux marchés
-          n'est pas fait pour cela.
+          Vous aurez besoin de la somme à court terme, et un fonds exposé aux marchés n'est pas fait
+          pour cela.
         </li>
         <li>
-          <strong>Vous ne supportez pas l'idée d'une baisse.</strong> Mieux vaut un livret de
-          partage ou un don qu'un fonds que vous revendrez au plus mauvais moment.
+          Vous ne supportez pas l'idée d'une baisse. Mieux vaut un livret de partage ou un don qu'un
+          fonds que vous revendrez au plus mauvais moment.
         </li>
         <li>
-          <strong>Vous attendez que 100 % de votre argent soit solidaire.</strong> Un fonds 90/10
-          vous décevra ; l'actionnariat solidaire ou le don correspondent mieux à cette attente.
+          Vous attendez que 100 % de votre argent soit solidaire : un fonds 90/10 vous décevra ;
+          l'actionnariat solidaire ou le don correspondent mieux à cette attente.
         </li>
         <li>
-          <strong>Votre priorité est environnementale et précise.</strong> Un fonds Greenfin ou un
-          fonds thématique documenté répondra plus directement.
+          Votre priorité est environnementale et précise. Un fonds Greenfin ou un fonds thématique
+          documenté répondra plus directement.
         </li>
         <li>
-          <strong>Le seul accès passe par un contrat coûteux ou inadapté.</strong> Les frais d'une
-          mauvaise enveloppe effacent l'intérêt du support.
+          Le seul accès passe par un contrat coûteux ou inadapté, dont les frais d'une mauvaise
+          enveloppe effacent l'intérêt du support.
         </li>
         <li>
-          <strong>Vous n'obtenez pas les documents.</strong> Pas de DIC, pas de part solidaire
-          chiffrée, pas de reporting : passez votre chemin.
+          Vous n'obtenez pas les documents. Pas de DIC, pas de part solidaire chiffrée, pas de
+          reporting : passez votre chemin.
         </li>
       </ul>
 
@@ -1265,10 +1241,9 @@ export function Corps() {
         Un constat de FAIR invite à la prudence sur le conseil reçu. Lors d'entretiens « client
         mystère » menés en 2025 auprès d'une quinzaine de conseillers bancaires et d'assureurs, la
         majorité n'évoquaient jamais spontanément les supports ISR, Greenfin ou solidaires pourtant
-        obligatoires dans chaque contrat, et un seul connaissait précisément les trois labels. La
-        conséquence pratique est simple : demandez explicitement le support solidaire, par son nom
-        si vous l'avez repéré dans l'annexe financière. Pour comparer les canaux de distribution
-        point par point, voir{" "}
+        obligatoires dans chaque contrat, et un seul connaissait précisément les trois labels.
+        Demandez donc explicitement le support solidaire, par son nom si vous l'avez repéré dans
+        l'annexe financière. Pour comparer les canaux de distribution point par point, voir{" "}
         <LienArticle slug="ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp">
           où souscrire une assurance vie ISR : banque, courtier en ligne ou conseiller
         </LienArticle>
@@ -1276,30 +1251,29 @@ export function Corps() {
       </p>
       <h3>Comment souscrire, selon le produit ?</h3>
       <p>
-        La démarche tient en cinq temps, que l'on peut résumer ainsi :{" "}
-        <strong>Inventorier → Vérifier → Comparer → Souscrire → Suivre</strong>.
+        Cinq étapes valent pour tous les produits ; la démarche de souscription, elle, change de
+        l'un à l'autre.
       </p>
       <ol>
         <li>
-          <strong>Inventorier.</strong> Relevez les fonds solidaires déjà accessibles dans votre
-          plan d'épargne salariale, votre assurance vie et votre PER. Notez leur nom exact et leur
-          code ISIN.
+          Relevez les fonds solidaires déjà accessibles dans votre plan d'épargne salariale, votre
+          assurance vie et votre PER. Notez leur nom exact et leur code ISIN.
         </li>
         <li>
-          <strong>Vérifier.</strong> Liste du label Finansol, DIC, part solidaire constatée, labels
-          de la poche cotée, dernier rapport d'impact.
+          Vérifiez chacun : liste du label Finansol, DIC, part solidaire constatée, labels de la
+          poche cotée, dernier rapport d'impact.
         </li>
         <li>
-          <strong>Comparer.</strong> Frais du fonds et frais de l'enveloppe, par écrit. Si vous
-          envisagez un nouveau contrat, comparez-en deux ou trois sur les mêmes critères.
+          Comparez par écrit les frais du fonds et ceux de l'enveloppe. Si vous envisagez un nouveau
+          contrat, comparez-en deux ou trois sur les mêmes critères.
         </li>
         <li>
-          <strong>Souscrire.</strong> La démarche dépend du produit, comme le montre le tableau
+          Souscrivez, selon une démarche qui dépend du produit, comme le montre le tableau
           ci-dessous.
         </li>
         <li>
-          <strong>Suivre.</strong> Une fois par an : le fonds est-il toujours labellisé ? La part
-          solidaire a-t-elle bougé ? La stratégie ou les frais ont-ils changé ?
+          Suivez ensuite, une fois par an : le fonds est-il toujours labellisé ? La part solidaire
+          a-t-elle bougé ? La stratégie ou les frais ont-ils changé ?
         </li>
       </ol>
       <table>
@@ -1427,40 +1401,38 @@ export function Corps() {
       <h2>Vos questions sur l'achat d'un placement solidaire</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Épargne solidaire : que retenir avant de vous décider ?</h2>
+      <h2>Épargne solidaire : livret pour la précaution, fonds pour le long terme</h2>
       <p>
-        <strong>L'essentiel.</strong> Choisir une épargne solidaire revient à répondre à cinq
-        questions dans l'ordre : quand aurai-je besoin de cet argent, quelle enveloppe ai-je déjà,
-        quelle part du produit est réellement solidaire, que contient le reste, et combien coûte
-        l'ensemble. Le livret convient à la précaution, le fonds solidaire à l'épargne longue,
-        l'actionnariat solidaire et le don à ceux qui veulent un effet intégral. Le label Finansol
-        vérifie que le mécanisme existe ; il ne choisit pas à votre place.
+        Choisir une épargne solidaire revient à répondre à cinq questions dans l'ordre : quand
+        aurai-je besoin de cet argent, quelle enveloppe ai-je déjà, quelle part du produit est
+        solidaire, que contient le reste, et combien coûte l'ensemble. Le livret convient à la
+        précaution, le fonds solidaire à l'épargne longue, l'actionnariat solidaire et le don à ceux
+        qui veulent un effet intégral. Le label Finansol vérifie que le mécanisme existe ; il ne
+        choisit pas à votre place.
       </p>
       <p>
-        <strong>Ce qu'il en coûte de ne rien vérifier.</strong> Sans ces vérifications, deux
-        situations se répètent. Soit vous payez les frais d'un nouveau contrat pour un fonds qui
-        dormait déjà dans votre plan d'épargne entreprise ou votre assurance vie. Soit vous
-        découvrez, des années plus tard, que le support « solidaire » consacrait 5 % de son actif à
-        ce que vous pensiez financer en totalité.
+        Sans ces vérifications, deux situations se répètent. Soit vous payez les frais d'un nouveau
+        contrat pour un fonds qui dormait déjà dans votre plan d'épargne entreprise ou votre
+        assurance vie. Soit vous découvrez, des années plus tard, que le support « solidaire »
+        consacrait 5 % de son actif à ce que vous pensiez financer en totalité.
       </p>
       <p>
-        <strong>La suite.</strong> Faites l'inventaire de vos enveloppes cette semaine : la liste
-        des fonds de votre plan d'épargne salariale et l'annexe financière de votre assurance vie.
-        Puis passez les supports repérés dans notre{" "}
-        <a href="/outils/decodeur-label">décodeur de labels</a>, qui rappelle ce que chaque label
-        français garantit et où le vérifier. Si vous hésitez encore sur l'enveloppe,{" "}
+        Faites l'inventaire de vos enveloppes cette semaine : la liste des fonds de votre plan
+        d'épargne salariale et l'annexe financière de votre assurance vie. Puis passez les supports
+        repérés dans notre <a href="/outils/decodeur-label">décodeur de labels</a>, qui rappelle ce
+        que chaque label français garantit et où le vérifier. Si vous hésitez encore sur
+        l'enveloppe,{" "}
         <LienArticle slug="quelle-enveloppe-investissement-ethique">
           notre comparaison des enveloppes pour investir de façon éthique
         </LienArticle>{" "}
         est la lecture suivante.
       </p>
       <p>
-        <strong>Notre rôle.</strong> Notre cabinet, EXP Capital, est mandataire d'intermédiaire
-        d'assurance (ORIAS n° 25005915, vérifiable sur orias.fr). Nous intervenons sur l'assurance
-        vie, les contrats de capitalisation et le PER, pas sur les livrets ni sur l'épargne
-        salariale. Le premier échange est offert et sans engagement :{" "}
-        <a href="/contact">vous pouvez le demander ici</a>, et consulter au préalable notre page{" "}
-        <a href="/tarifs">tarifs</a> ainsi que{" "}
+        Notre cabinet, EXP Capital, est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915,
+        vérifiable sur orias.fr). Nous intervenons sur l'assurance vie, les contrats de
+        capitalisation et le PER, pas sur les livrets ni sur l'épargne salariale. Le premier échange
+        est offert et sans engagement : <a href="/contact">vous pouvez le demander ici</a>, et
+        consulter au préalable notre page <a href="/tarifs">tarifs</a> ainsi que{" "}
         <a href="/cgp-investissement-responsable">l'accompagnement proposé</a>.
       </p>
       <p>

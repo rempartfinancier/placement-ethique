@@ -342,9 +342,9 @@ function NouveauDossier() {
         <div className="card-paper mx-auto max-w-lg p-8 text-center">
           <h1 className="font-display text-2xl text-foreground">Ce dossier a été transmis</h1>
           <p className="mt-3 text-muted-foreground">
-            Un dossier transmis ne se modifie plus depuis l'espace — c'est ce qui garantit que ce
-            que votre conseiller lit est bien ce que vous avez validé. Vous pouvez le suivre, y
-            déposer des pièces, ou le retirer.
+            Un dossier transmis ne se modifie plus depuis l'espace : votre conseiller lit ainsi
+            exactement ce que vous avez validé. Vous pouvez le suivre, y déposer des pièces, ou le
+            retirer.
           </p>
           <Link
             to="/espace/dossiers/$dossierId"
@@ -390,7 +390,7 @@ function NouveauDossier() {
         navigate({ to: "/espace/nouveau", search: { dossier: row.id }, replace: true });
       }
       queryClient.invalidateQueries({ queryKey: ["espace"] });
-      if (!silencieux) toast.success("Brouillon enregistré — rien n'a été transmis.");
+      if (!silencieux) toast.success("Brouillon enregistré. Rien n'a été transmis.");
       return row.id;
     } catch (e) {
       toast.error(e instanceof Error ? e.message : "Enregistrement impossible.");
@@ -436,7 +436,7 @@ function NouveauDossier() {
       });
       queryClient.invalidateQueries({ queryKey: ["espace"] });
       queryClient.invalidateQueries({ queryKey: ["dossier", id] });
-      toast.success("Demande transmise. Votre conseiller vous recontacte — rien n'est engagé.");
+      toast.success("Demande transmise. Votre conseiller vous recontacte. Rien n'est engagé.");
       navigate({ to: "/espace/dossiers/$dossierId", params: { dossierId: id } });
     } catch (e) {
       toast.error(e instanceof Error ? e.message : "La transmission a échoué.");
@@ -450,8 +450,8 @@ function NouveauDossier() {
       <p className="eyebrow">{dossierIdParam ? "Reprendre mon brouillon" : "Nouveau dossier"}</p>
       <h1 className="display-3 mt-4">Préparons votre échange conseiller.</h1>
       <p className="lead mt-4 max-w-2xl">
-        Cinq étapes, aucune obligation de tout remplir : ce que vous préférez garder pour l'oral,
-        dites-le simplement de vive voix. Rien n'est transmis avant la dernière étape.
+        Cinq étapes, aucune obligation de tout remplir : vous pouvez garder certains points pour
+        l'échange de vive voix. Rien n'est transmis avant la dernière étape.
       </p>
 
       {/* Fil d'Ariane des étapes */}
@@ -482,7 +482,7 @@ function NouveauDossier() {
           <div className="space-y-7">
             <Champ
               label="Titre du dossier"
-              aide="Pour vous y retrouver — ex. « Préparer ma retraite »"
+              aide="Pour vous y retrouver (ex. « Préparer ma retraite »)"
             >
               <Input
                 value={form.titre}
@@ -508,7 +508,7 @@ function NouveauDossier() {
             </Champ>
             <Champ
               label="Montant que vous envisagez d'investir"
-              aide="Une tranche suffit — le montant précis se discute de vive voix."
+              aide="Une tranche suffit. Le montant précis se discute de vive voix."
             >
               <OptionPills
                 options={MONTANTS}
@@ -525,7 +525,7 @@ function NouveauDossier() {
               <Info size={16} className="mt-0.5 shrink-0 text-[var(--grenat)]" aria-hidden />
               <span>
                 Ces informations servent uniquement à préparer l'échange. Chaque question propose «
-                Je préfère en parler de vive voix » — c'est une réponse parfaitement valable.
+                Je préfère en parler de vive voix », une réponse aussi valable que les autres.
               </span>
             </p>
             <Champ label="Votre situation professionnelle">
@@ -581,7 +581,7 @@ function NouveauDossier() {
             </Champ>
             <Champ
               label="Votre rapport au risque, en première intention"
-              aide="Indicatif — le vrai profil réglementaire sera établi avec le conseiller."
+              aide="Indicatif : le profil réglementaire sera établi avec le conseiller."
             >
               <OptionPills
                 options={TOLERANCES}
@@ -609,8 +609,8 @@ function NouveauDossier() {
         {etape === 2 && (
           <div className="space-y-5">
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Sélectionner une piste veut dire « j'aimerais en parler » — pas « je souscris ».
-              Chaque catégorie précise où s'arrête la démarche en ligne et ce qui doit
+              Sélectionner une piste veut dire « j'aimerais en parler » et n'engage aucune
+              souscription. Chaque catégorie précise où s'arrête la démarche en ligne et ce qui doit
               obligatoirement passer par votre conseiller.
             </p>
 
@@ -752,8 +752,9 @@ function NouveauDossier() {
                 l'échange conseiller. Aucun ordre, aucune souscription — le
                 choix « avec mon conseiller » est proposé en premier. */}
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Deux façons de préparer la suite — aussi légitimes l'une que l'autre. Dans les deux
-              cas, l'allocation finale se décide avec votre conseiller, jamais ici.
+              Vous avez deux façons de préparer la suite, aussi légitimes l'une que l'autre. Dans
+              les deux cas, l'allocation finale se décide avec votre conseiller, en dehors de cet
+              espace.
             </p>
 
             <div className="grid gap-3 md:grid-cols-2">
@@ -806,8 +807,8 @@ function NouveauDossier() {
                 <span className="mt-1.5 block text-sm leading-relaxed text-muted-foreground">
                   Choisissez une enveloppe et un contrat pressenti ; les supports de l'univers ISR
                   du cabinet s'ajouteront ici au fur et à mesure de leur publication. C'est une
-                  esquisse de travail : votre conseiller la challengera avec vous — ce n'est ni une
-                  instruction d'investissement, ni une souscription.
+                  esquisse de travail, que votre conseiller discutera avec vous. Elle ne vaut ni
+                  instruction d'investissement ni souscription.
                 </span>
               </button>
             </div>
@@ -849,7 +850,7 @@ function NouveauDossier() {
 
                 <Champ
                   label="Contrat pressenti"
-                  aide="Frais affichés en toute transparence — notre rémunération (rétrocessions) est incluse dans ces frais, détail sur la page Tarifs."
+                  aide="Notre rémunération (rétrocessions) est incluse dans les frais affichés, détail sur la page Tarifs."
                 >
                   <div className="grid gap-3 md:grid-cols-3">
                     {CHOIX_CONTRATS.map((contrat) => {
@@ -911,7 +912,7 @@ function NouveauDossier() {
                         Je ne sais pas encore
                       </span>
                       <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">
-                        Le contrat se choisit très bien pendant l'échange — vous verrez alors tous
+                        Le contrat se choisit très bien pendant l'échange. Vous verrez alors tous
                         les supports des deux contrats.
                       </span>
                     </button>
@@ -923,7 +924,7 @@ function NouveauDossier() {
                     L'univers de fonds ISR référencés sur nos contrats n'est pas encore publié par
                     le cabinet : l'esquisse se limite pour l'instant au choix de l'enveloppe et du
                     contrat pressenti. Les supports concrets (avec leur SRI, leur classification
-                    SFDR et leurs labels) apparaîtront ici dès qu'ils seront communiqués — vous
+                    SFDR et leurs labels) apparaîtront ici dès qu'ils seront communiqués. Vous
                     pouvez aussi laisser votre conseiller construire l'allocation complète avec
                     vous, de vive voix.
                   </p>
@@ -931,8 +932,8 @@ function NouveauDossier() {
                   <p className="rounded-xl bg-muted/60 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
                     Aucun support à afficher : sélectionnez au moins une piste « Actions & ETF ISR
                     », « Obligations vertes & obligataire ISR », « Épargne solidaire » ou « SCPI &
-                    immobilier durable » à l'étape précédente — ou laissez simplement votre
-                    conseiller construire l'allocation avec vous.
+                    immobilier durable » à l'étape précédente, ou laissez votre conseiller
+                    construire l'allocation avec vous.
                   </p>
                 ) : (
                   <div>
@@ -941,7 +942,7 @@ function NouveauDossier() {
                         Supports de l'univers ISR du cabinet
                       </p>
                       <p className="text-xs text-muted-foreground">
-                        Poids indicatifs, optionnels — total{" "}
+                        Poids indicatifs, optionnels. Total{" "}
                         <strong
                           className={totalEsquisse > 100 ? "text-destructive" : "text-foreground"}
                         >
@@ -1057,7 +1058,7 @@ function NouveauDossier() {
                     </div>
                     {totalEsquisse > 100 && (
                       <p className="mt-3 rounded-xl border border-destructive/40 bg-destructive/5 px-4 py-3 text-sm text-destructive">
-                        Le total dépasse 100 % — ajustez les poids pour continuer.
+                        Le total dépasse 100 % : ajustez les poids pour continuer.
                       </p>
                     )}
                     <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
@@ -1123,7 +1124,7 @@ function NouveauDossier() {
                   <dd className="mt-0.5 font-medium text-foreground">
                     {produitsSelectionnes.length > 0
                       ? produitsSelectionnes.map((p) => p.nom).join(", ")
-                      : "Aucune — sélectionnez-en au moins une à l'étape 3"}
+                      : "Aucune. Sélectionnez-en au moins une à l'étape 3"}
                   </dd>
                 </div>
                 {form.allocation.mode && (
@@ -1150,7 +1151,7 @@ function NouveauDossier() {
 
             <Champ
               label="Quand préférez-vous être rappelé ?"
-              aide="Votre conseiller vous recontacte après la transmission — indiquez le moment qui vous arrange."
+              aide="Votre conseiller vous recontacte après la transmission. Indiquez le moment qui vous arrange."
             >
               <OptionPills
                 options={CRENEAUX_RAPPEL}
@@ -1162,7 +1163,7 @@ function NouveauDossier() {
             <div>
               <h2 className="font-display text-xl text-foreground">Vos consentements, un par un</h2>
               <p className="mt-1.5 text-sm text-muted-foreground">
-                Un consentement par catégorie de donnée — aucun n'est pré-coché, et le libellé exact
+                Un consentement par catégorie de donnée. Aucun n'est pré-coché, et le libellé exact
                 de chacun est archivé avec sa date dans votre espace (Profil &amp; données). Détail
                 des traitements dans notre{" "}
                 <Link to="/confidentialite" className="underline">
@@ -1191,7 +1192,7 @@ function NouveauDossier() {
               style={{ borderColor: "color-mix(in oklch, var(--grenat) 50%, transparent)" }}
             >
               <h3 className="font-medium text-foreground">
-                Ce que « transmettre » veut dire — et ne veut pas dire
+                Ce que déclenche la transmission, et ce qu'elle ne fait pas
               </h3>
               <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-muted-foreground">
                 <li className="flex gap-2">
@@ -1239,8 +1240,8 @@ function NouveauDossier() {
                   />
                   <span>
                     Aucune recommandation n'est produite automatiquement : elle sera formalisée par
-                    écrit par votre conseiller, après votre échange — et la signature éventuelle se
-                    fera sur les documents officiels du partenaire, jamais dans cet espace.
+                    écrit par votre conseiller, après votre échange. La signature éventuelle se fera
+                    sur les documents officiels du partenaire, en dehors de cet espace.
                   </span>
                 </li>
               </ul>
@@ -1294,7 +1295,7 @@ function NouveauDossier() {
               onClick={() => void transmettre()}
             >
               <SendHorizonal size={15} aria-hidden />
-              {busy === "transmit" ? "Transmission…" : "Transmettre ma demande — sans engagement"}
+              {busy === "transmit" ? "Transmission…" : "Transmettre ma demande, sans engagement"}
             </button>
           )}
         </div>

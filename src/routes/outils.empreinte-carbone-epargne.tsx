@@ -83,7 +83,7 @@ const POCHES: Poche[] = [
     icon: LineChart,
     intensite: 3,
     intensiteNote:
-      "Très hétérogène : l'intensité reproduit le poids des secteurs réellement détenus — énergie fossile, industrie lourde, aviation, mais aussi services numériques ou santé — au prorata de leur part dans le fonds ou l'indice suivi.",
+      "Très hétérogène : l'intensité reproduit le poids des secteurs détenus (énergie fossile, industrie lourde, aviation, mais aussi services numériques ou santé), au prorata de leur part dans le fonds ou l'indice suivi.",
     levier: 3,
     levierNote:
       "C'est la classe d'actifs où le choix du fonds change le plus la donne. Selon la méthodologie du PCAF (Partnership for Carbon Accounting Financials), l'épargnant se voit attribuer une part des émissions d'une entreprise proportionnelle à la part qu'il détient dans sa valeur totale : exclusions sectorielles, sélection « best-in-class » ou fonds affichant une trajectoire de décarbonation documentée peuvent réduire fortement cette part.",
@@ -113,10 +113,10 @@ const POCHES: Poche[] = [
     icon: Building2,
     intensite: 2,
     intensiteNote:
-      "Portée essentiellement par l'énergie consommée par les bâtiments détenus (chauffage, électricité) — donc par leur étiquette de performance énergétique (DPE) plus que par une « activité économique » au sens classique.",
+      "Portée essentiellement par l'énergie consommée par les bâtiments détenus (chauffage, électricité), donc par leur étiquette de performance énergétique (DPE) plus que par une « activité économique » au sens classique.",
     levier: 2,
     levierNote:
-      "Le principal levier est la rénovation énergétique du parc détenu, ou le choix d'actifs récents et performants — davantage que le seul intitulé « SCPI ISR » de la société de gestion.",
+      "Le principal levier est la rénovation énergétique du parc détenu, ou le choix d'actifs récents et performants, davantage que le seul intitulé « SCPI ISR » de la société de gestion.",
     typeMarche:
       "Parc bâti hétérogène, sans filtre sur la performance énergétique des actifs détenus.",
     basCarbone:
@@ -128,14 +128,14 @@ const POCHES: Poche[] = [
     icon: PiggyBank,
     intensite: null,
     intensiteNote:
-      "Non mesurée à l'échelle du produit à ce jour : le standard PCAF ne couvre pas encore les dépôts bancaires de détail comme il couvre les actions ou les obligations cotées. L'argent déposé suit la politique de financement globale de l'établissement — ce que documentent, à l'échelle des banques (pas du produit individuel), des travaux comme ceux de Carbon4 Finance pour Oxfam France.",
+      "Non mesurée à l'échelle du produit à ce jour : le standard PCAF ne couvre pas encore les dépôts bancaires de détail comme il couvre les actions ou les obligations cotées. L'argent déposé suit la politique de financement globale de l'établissement. C'est ce que documentent, à l'échelle des banques (pas du produit individuel), des travaux comme ceux de Carbon4 Finance pour Oxfam France.",
     levier: null,
     levierNote:
-      "« Liquide » ne veut pas dire « neutre en carbone » : cela signifie surtout que la donnée n'est pas mesurée à l'échelle du produit. Pour les livrets réglementés (Livret A, LDDS), une part est centralisée par la loi à la Caisse des Dépôts, notamment pour financer le logement social — le reste suit la politique de financement générale de la banque.",
+      "« Liquide » ne veut pas dire « neutre en carbone » : cela signifie surtout que la donnée n'est pas mesurée à l'échelle du produit. Pour les livrets réglementés (Livret A, LDDS), une part est centralisée par la loi à la Caisse des Dépôts, notamment pour financer le logement social. Le reste suit la politique de financement générale de la banque.",
     typeMarche:
       "Politique de financement de l'établissement, non choisie ni connue de l'épargnant.",
     basCarbone:
-      "Établissements publiant une politique de financement engagée (ex. sortie progressive du financement des énergies fossiles) — à vérifier établissement par établissement, la donnée n'étant pas encore normée pour ce type de produit.",
+      "Établissements publiant une politique de financement engagée (ex. sortie progressive du financement des énergies fossiles). C'est à vérifier établissement par établissement, la donnée n'étant pas encore normée pour ce type de produit.",
   },
 ];
 
@@ -228,7 +228,7 @@ function EmpreinteCarboneePage() {
           Répartition indicative par grande poche
         </p>
         <p className="text-xs text-muted-foreground mb-4 leading-relaxed">
-          Une estimation à la louche suffit — inutile d'aller chercher le détail de chaque support.
+          Une estimation à la louche suffit, inutile d'aller chercher le détail de chaque support.
         </p>
         <div className="space-y-5">
           <SliderField
@@ -275,7 +275,7 @@ function EmpreinteCarboneePage() {
         >
           Total renseigné : <strong>{pct(sommePct, 0)} %</strong>
           {sommePct !== 100
-            ? " — les montants ci-contre sont recalculés au prorata pour totaliser 100 %."
+            ? " : les montants ci-contre sont recalculés au prorata pour totaliser 100 %."
             : "."}
         </p>
       </div>
@@ -285,19 +285,19 @@ function EmpreinteCarboneePage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Empreinte carbone"
+        eyebrow="Outil · Empreinte carbone"
         title={
           <>
             L'empreinte carbone de votre épargne :{" "}
             <span className="italic" style={{ color: "var(--grenat)" }}>
-              ordre de grandeur, pas audit
+              un ordre de grandeur
             </span>
           </>
         }
-        lead="Renseignez votre épargne et sa répartition indicative entre grandes poches (actions, obligations, immobilier, livrets). L'outil ne produit pas un chiffre en kgCO2 — il situe, poche par poche, où le choix d'un fonds ISR ou bas-carbone change réellement la donne, et où il ne la change pas."
+        lead="Renseignez votre épargne et sa répartition indicative entre grandes poches (actions, obligations, immobilier, livrets). L'outil ne produit pas un chiffre en kgCO2. Il situe, poche par poche, où le choix d'un fonds ISR ou bas-carbone change la donne, et où il ne la change pas."
       >
         <span className="badge-verifie">
-          <BadgeCheck size={13} aria-hidden /> Méthodologie sourcée — PCAF, ADEME, Oxfam France /
+          <BadgeCheck size={13} aria-hidden /> Méthodologie sourcée : PCAF, ADEME, Oxfam France /
           Carbon4 Finance
         </span>
       </PageHero>
@@ -475,10 +475,9 @@ function EmpreinteCarboneePage() {
               Même poche, deux logiques de sélection très différentes
             </h2>
             <p className="mt-4 text-muted-foreground leading-relaxed max-w-2xl">
-              À répartition égale entre les quatre poches, ce n'est pas le nom de l'enveloppe qui
-              fait varier l'empreinte carbone financée, mais la méthode de sélection des supports
-              qui la composent. Voici, poche par poche, ce que change concrètement une sélection
-              ISR/bas-carbone par rapport à une sélection générique.
+              À répartition égale entre les quatre poches, l'empreinte carbone financée varie avec
+              la méthode de sélection des supports qui les composent, quel que soit le nom de
+              l'enveloppe.
             </p>
             <div className="mt-8 overflow-x-auto">
               <table className="w-full text-sm border-collapse">
@@ -516,10 +515,10 @@ function EmpreinteCarboneePage() {
                 Il n'existe pas, à notre connaissance, de coefficient officiel et audité
                 convertissant « 1 € placé en actions » ou « 1 € placé en obligations » en un nombre
                 de kgCO2e valable pour tout épargnant : l'empreinte réelle dépend entièrement des
-                sociétés, États ou biens immobiliers effectivement détenus par les fonds choisis —
-                pas de la seule catégorie d'actif. C'est pourquoi cet outil raisonne en échelle
-                qualitative (faible / moyenne / forte, et fort / modéré / limité pour le levier du
-                choix ISR) plutôt qu'en chiffre inventé.
+                sociétés, États ou biens immobiliers effectivement détenus par les fonds choisis, et
+                la seule catégorie d'actif ne permet pas de la connaître. C'est pourquoi cet outil
+                raisonne en échelle qualitative (faible / moyenne / forte, et fort / modéré / limité
+                pour le levier du choix ISR) plutôt qu'en chiffre inventé.
               </p>
               <p>
                 Cette échelle s'appuie sur la logique de trois références publiques :{" "}
@@ -555,20 +554,20 @@ function EmpreinteCarboneePage() {
                   « Banques et climat : le désaccord de Paris »
                 </a>{" "}
                 d'Oxfam France (octobre 2021), qui applique la méthodologie Carbon Impact Analytics
-                de Carbon4 Finance aux six principales banques françaises et illustre concrètement
-                que l'argent déposé — y compris sur des produits d'épargne réglementée — finance des
-                émissions qui ne sont pas nulles, même si elles restent aujourd'hui peu visibles
-                pour l'épargnant individuel.
+                de Carbon4 Finance aux six principales banques françaises et montre que l'argent
+                déposé (y compris sur des produits d'épargne réglementée) finance des émissions qui
+                ne sont pas nulles, même si elles restent aujourd'hui peu visibles pour l'épargnant
+                individuel.
               </p>
               <p>
                 Limites à garder en tête : ces trois références mesurent des empreintes à l'échelle
-                d'un fonds, d'un secteur ou d'une banque — jamais celle de « votre épargne » prise
-                isolément, qui dépendrait du détail exact des supports que vous détenez, du document
-                d'informations clés (DIC) de chacun et du rapport SFDR du fonds. Les méthodes
-                d'attribution elles-mêmes font débat (par exemple, pour la dette souveraine,
-                l'attribution « par PIB » ou « par dette » ne donnent pas le même résultat), et une
-                approche qui rapporterait un stock d'épargne à un flux annuel d'émissions
-                macroéconomiques — sans tenir compte de ce que finance réellement chaque support —
+                d'un fonds, d'un secteur ou d'une banque. Elles ne mesurent jamais celle de « votre
+                épargne » prise isolément, qui dépendrait du détail exact des supports que vous
+                détenez, du document d'informations clés (DIC) de chacun et du rapport SFDR du
+                fonds. Les méthodes d'attribution elles-mêmes font débat (par exemple, pour la dette
+                souveraine, l'attribution « par PIB » ou « par dette » ne donnent pas le même
+                résultat), et une approche qui rapporterait un stock d'épargne à un flux annuel
+                d'émissions macroéconomiques, sans tenir compte de ce que finance chaque support,
                 est elle-même contestée méthodologiquement. Cet outil ne calcule donc aucun chiffre
                 de ce type.
               </p>
@@ -593,8 +592,8 @@ function EmpreinteCarboneePage() {
                     détenu.
                   </li>
                   <li>
-                    Il ne note pas vos placements actuels comme « bons » ou « mauvais » — il situe
-                    des ordres de grandeur qualitatifs, jamais un verdict.
+                    Il ne note pas vos placements actuels comme « bons » ou « mauvais ». Il situe
+                    des ordres de grandeur qualitatifs, sans rendre de verdict.
                   </li>
                   <li>
                     Il ne remplace pas un bilan carbone réalisé par un professionnel indépendant
@@ -611,8 +610,7 @@ function EmpreinteCarboneePage() {
           </div>
 
           <p className="mt-10 text-sm text-muted-foreground leading-relaxed max-w-3xl">
-            Pour comprendre ce que garantit vraiment un fonds « vert » avant de changer votre
-            répartition,{" "}
+            Pour comprendre ce que garantit un fonds « vert » avant de changer votre répartition,{" "}
             <Link
               to="/outils/decodeur-label"
               className="text-foreground underline underline-offset-4"
@@ -631,7 +629,7 @@ function EmpreinteCarboneePage() {
       <CTA
         eyebrow="Aller plus loin"
         title="Discutons de ce que financent vos placements actuels"
-        text="Cet outil situe des ordres de grandeur qualitatifs. Un échange avec un conseiller permet de regarder le détail réel de vos contrats et d'obtenir des pistes de réallocation, sans engagement."
+        text="Cet outil situe des ordres de grandeur qualitatifs. Un échange avec un conseiller permet de regarder le détail de vos contrats et d'obtenir des pistes de réallocation, sans engagement."
       />
     </SiteLayout>
   );

@@ -27,7 +27,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Un fonds qui n'a plus « ESG » dans son nom est-il devenu moins responsable ?",
-      a: "Pas nécessairement. Le changement de nom peut signaler que le fonds ne remplissait pas les critères pour garder le mot, ou qu'un gérant a préféré un autre vocabulaire en gardant sa stratégie. L'annexe précontractuelle et l'inventaire du portefeuille disent ce que le fonds fait réellement.",
+      a: "Pas nécessairement. Le changement de nom peut signaler que le fonds ne remplissait pas les critères pour garder le mot, ou qu'un gérant a préféré un autre vocabulaire en gardant sa stratégie. L'annexe précontractuelle et l'inventaire du portefeuille disent ce que le fonds fait.",
     },
     {
       q: "Les règles de l'ESMA sur les noms de fonds concernent-elles mon assurance vie ou mon PER ?",
@@ -45,16 +45,18 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> à la date de rédaction (28 septembre 2026), la réforme du
-          SFDR n'est pas en vigueur : les catégories « Article 6, 8 et 9 » s'appliquent toujours. La
-          Commission a proposé en novembre 2025 de les remplacer par trois catégories définies par
-          des critères, le Conseil a arrêté son mandat de négociation le 24 juin 2026 et la
-          commission des affaires économiques du Parlement a voté le sien le 10 septembre 2026. Le
-          texte final et la date d'application ne sont pas arrêtés. En revanche, les orientations de
-          l'ESMA sur les noms de fonds s'appliquent déjà : elles attendent d'un fonds qui affiche «
-          ESG », « durable » ou « transition » dans son nom un seuil de 80 % et des exclusions. Ce
-          que vous devez lire sur un fonds ne change pas : son nom, son annexe SFDR, son
-          portefeuille.
+          <strong>
+            La réforme n'est pas en vigueur, les règles sur les noms de fonds le sont :
+          </strong>{" "}
+          à la date de rédaction (28 septembre 2026), le nouveau SFDR ne s'applique pas et les
+          catégories « Article 6, 8 et 9 » s'appliquent toujours. La Commission a proposé en
+          novembre 2025 de les remplacer par trois catégories définies par des critères, le Conseil
+          a arrêté son mandat de négociation le 24 juin 2026 et la commission des affaires
+          économiques du Parlement a voté le sien le 10 septembre 2026. Le texte final et la date
+          d'application ne sont pas arrêtés. En revanche, les orientations de l'ESMA sur les noms de
+          fonds s'appliquent déjà : elles attendent d'un fonds qui affiche « ESG », « durable » ou «
+          transition » dans son nom un seuil de 80 % et des exclusions. Ce que vous devez lire sur
+          un fonds ne change pas : son nom, son annexe SFDR, son portefeuille.
         </p>
       </div>
 
@@ -70,9 +72,10 @@ export function Corps() {
         oblige les acteurs financiers à publier des informations de durabilité. « SFDR 2.0 » n'est
         pas une appellation officielle : c'est le surnom de sa révision, en discussion. Les
         orientations de l'ESMA, l'autorité européenne des marchés financiers, sont un texte à part,
-        qui encadre l'usage de termes comme « ESG » ou « durable » dans le nom même d'un fonds. Cet
-        article distingue, sources officielles à l'appui, ce qui est établi, ce qui est proposé et
-        ce qui reste ouvert, puis donne une méthode de lecture valable avant comme après la réforme.
+        qui encadre l'usage de termes comme « ESG » ou « durable » dans le nom même d'un fonds. Nous
+        distinguons ci-dessous, sources officielles à l'appui, ce qui est établi, ce qui est proposé
+        et ce qui reste ouvert, puis donnons une méthode de lecture valable avant comme après la
+        réforme.
       </p>
 
       <h2>Qu'est-ce que le SFDR aujourd'hui, et pourquoi la Commission veut-elle le réformer ?</h2>
@@ -90,7 +93,7 @@ export function Corps() {
         .
       </p>
       <p>
-        C'est précisément ce que la Commission européenne met en cause. Dans son{" "}
+        La Commission européenne met précisément ce point en cause. Dans son{" "}
         <a
           href="https://finance.ec.europa.eu/news/commission-proposes-improvements-sfdr-2025-11-21_en"
           target="_blank"
@@ -175,7 +178,7 @@ export function Corps() {
         indique que la position du Parlement en première lecture est encore attendue, et ne liste
         aucun vote en séance plénière ni aucune négociation à trois (« trilogue ») entre Parlement,
         Conseil et Commission. Le texte final, la date d'entrée en vigueur et le délai d'application
-        ne sont donc pas arrêtés : toute date avancée à ce stade est une anticipation, pas un fait.
+        ne sont donc pas arrêtés : toute date avancée à ce stade est une anticipation.
       </p>
       <h3>Deux visions déjà visibles : le cas des énergies fossiles</h3>
       <p>
@@ -212,8 +215,8 @@ export function Corps() {
         </a>{" "}
         s'appliquent depuis le 21 novembre 2024 aux fonds créés après cette date, et depuis le 21
         mai 2025 aux fonds qui existaient déjà. Ce sont des orientations, adressées aux sociétés de
-        gestion et aux autorités nationales, qui les prennent en compte dans leur supervision : ce
-        n'est pas un label, mais un cadre de contrôle des noms.
+        gestion et aux autorités nationales, qui les prennent en compte dans leur supervision. Elles
+        forment un cadre de contrôle des noms et ne constituent pas un label.
       </p>
       <table>
         <thead>
@@ -258,13 +261,13 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Trois lectures à retenir. Les 80 % mesurent la part des investissements qui respecte les
-        éléments contraignants de la stratégie publiés dans l'annexe SFDR : c'est la stratégie du
-        fonds, pas un barème externe, avec une marge de 20 % et une liberté méthodologique. Les
-        exclusions sont une obligation distincte, qui renvoie aux règles des indices de référence
-        climatiques de l'UE (leurs seuils chiffrés se lisent dans le règlement délégué lui-même).
-        Enfin, un écart temporaire est traité comme un dépassement passif, à corriger dans l'intérêt
-        des investisseurs.
+        Trois points de lecture. Les 80 % mesurent la part des investissements qui respecte les
+        éléments contraignants de la stratégie publiés dans l'annexe SFDR : la référence est la
+        stratégie du fonds lui-même, sans barème externe, avec une marge de 20 % et une liberté
+        méthodologique. Les exclusions sont une obligation distincte, qui renvoie aux règles des
+        indices de référence climatiques de l'UE (leurs seuils chiffrés se lisent dans le règlement
+        délégué lui-même). Enfin, un écart temporaire est traité comme un dépassement passif, à
+        corriger dans l'intérêt des investisseurs.
       </p>
 
       <h3>Quel effet ces règles ont-elles eu sur le marché ?</h3>
@@ -294,7 +297,7 @@ export function Corps() {
         a abandonné sa démarche, et sa présence ne dit pas qu'il l'a tenue.
       </p>
 
-      <h2>Qu'est-ce que ça change concrètement pour votre épargne ?</h2>
+      <h2>Qu'est-ce que ça change pour votre épargne ?</h2>
       <p>
         Rien dans votre contrat ne change du fait de la réforme, puisqu'elle n'est pas adoptée ; ce
         qui a déjà changé, ce sont les noms de fonds. Le tableau distingue ce qui est en vigueur, ce
@@ -389,12 +392,13 @@ export function Corps() {
           <strong>Nom.</strong> Repérez les termes (« ESG », « durable », « transition », « impact
           », « climat »…) : ils déclenchent, selon les orientations, un seuil de 80 % et des
           exclusions précises. Un fonds sans aucun de ces termes n'est pas soumis à ces règles de
-          nom.
-        </li>
+          nom.{" "}
+        </li>{" "}
         <li>
+          {" "}
           <strong>Annexe.</strong> Ouvrez l'annexe précontractuelle SFDR : la stratégie
           contraignante, la part minimale d'investissements alignés et les exclusions volontaires y
-          sont écrites. C'est là que le seuil de 80 % prend son sens concret.
+          sont écrites. Le seuil de 80 % s'y lit sur des engagements précis.
         </li>
         <li>
           <strong>Portefeuille.</strong> Confrontez ces engagements à l'inventaire publié : les
@@ -402,7 +406,7 @@ export function Corps() {
         </li>
       </ol>
       <p>
-        <strong>Un exemple de calcul.</strong>{" "}
+        Voici un exemple de calcul.{" "}
         <em>
           Situation type construite pour illustrer le calcul, à partir de paramètres réalistes :
           aucun fonds réel n'est visé.
@@ -426,14 +430,14 @@ export function Corps() {
         Il n'y a pas de réponse universelle, et les deux positions se défendent. Pour attendre : les
         critères et le vocabulaire des fonds vont évoluer, et choisir sur une étiquette appelée à
         changer peut sembler prématuré. Pour agir : le calendrier n'est pas arrêté, l'attente peut
-        durer, et ce que vous détenez réellement, avec ses frais, compte plus que l'étiquette qui
-        l'accompagne. Deux repères aident à trancher. Une nouvelle étiquette ne dit pas, à elle
-        seule, ce qu'un fonds détient. Et changer de support plus tard peut avoir un coût (frais
-        d'arbitrage, fiscalité, délais), à vérifier dans les conditions de votre enveloppe. Ce qui
-        ne dépend pas de la réforme peut se faire dès maintenant : lire les documents de vos
-        supports actuels, comme nous l'expliquons dans notre article{" "}
+        durer, et ce que vous détenez, avec ses frais, compte plus que l'étiquette qui l'accompagne.
+        Deux repères aident à trancher. Une nouvelle étiquette ne dit pas, à elle seule, ce qu'un
+        fonds détient. Et changer de support plus tard peut avoir un coût (frais d'arbitrage,
+        fiscalité, délais), à vérifier dans les conditions de votre enveloppe. Ce qui ne dépend pas
+        de la réforme peut se faire dès maintenant : lire les documents de vos supports actuels,
+        comme nous l'expliquons dans notre article{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
-          Label ISR : ce qu'il garantit vraiment
+          Label ISR : ce qu'il garantit
         </LienArticle>
         , qui complète le SFDR par un label public audité.
       </p>
@@ -441,20 +445,19 @@ export function Corps() {
       <h2>Vos questions sur la réforme du SFDR et les noms de fonds</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Ce qu'il faut retenir de la réforme du SFDR, et par où commencer</h2>
+      <h2>Vérifiez vos fonds sans attendre la réforme du SFDR</h2>
       <p>
-        <strong>La réponse à votre question :</strong> non, la réforme du SFDR ne change pas encore
-        ce que vous lisez sur vos fonds, puisqu'elle n'est pas adoptée. Les règles sur les noms de
-        fonds, elles, s'appliquent déjà et ont modifié les fiches et les noms de nombreux fonds.
+        La réforme du SFDR ne change pas encore ce que vous lisez sur vos fonds, puisqu'elle n'est
+        pas adoptée. Les règles sur les noms de fonds, elles, s'appliquent déjà et ont modifié les
+        fiches et les noms de nombreux fonds.
       </p>
       <p>
-        <strong>Ce qu'il faut garder en tête :</strong> un nom, une catégorie ou un seuil ne sont
-        que le sommaire d'un fonds. Attendre la réforme pour vérifier vos supports reviendrait à
-        repousser une lecture possible dès aujourd'hui, avec les mêmes documents.
+        Un nom, une catégorie ou un seuil ne sont que le sommaire d'un fonds. Attendre la réforme
+        pour vérifier vos supports reviendrait à repousser une lecture possible dès aujourd'hui,
+        avec les mêmes documents.
       </p>
       <p>
-        <strong>La suite logique :</strong> reprenez la mécanique du régime actuel avec notre
-        article{" "}
+        Pour la suite, reprenez la mécanique du régime actuel avec notre article{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           Article 8 ou 9 : ce que la classification garantit
         </LienArticle>

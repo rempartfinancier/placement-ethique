@@ -83,8 +83,8 @@ function ConnexionPage() {
               .
             </h1>
             <p className="lead mt-5">
-              Saisissez votre email : vous recevez un lien de connexion sécurisé. Première visite ?
-              Le même lien crée votre espace — rien d'autre à remplir.
+              Saisissez votre email : vous recevez un lien de connexion sécurisé. Lors d'une
+              première visite, le même lien crée votre espace, sans rien d'autre à remplir.
             </p>
 
             {state === "sent" ? (
@@ -97,7 +97,7 @@ function ConnexionPage() {
                   />
                   <span>
                     <strong>Lien envoyé à {email}.</strong> Ouvrez l'email et cliquez sur le lien
-                    pour accéder à votre espace. Pensez à vérifier vos spams — l'email vient de
+                    pour accéder à votre espace. Pensez à vérifier vos spams : l'email vient de
                     notre prestataire d'authentification.
                   </span>
                 </p>
@@ -135,8 +135,8 @@ function ConnexionPage() {
                 <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
                   Votre email sert ici uniquement à vous authentifier et à gérer votre espace.
                   Aucune inscription à une newsletter, aucun démarchage. Chaque usage de vos données
-                  dans l'espace fera l'objet d'un consentement séparé, jamais pré-coché — détail
-                  dans notre{" "}
+                  dans l'espace fera l'objet d'un consentement séparé, jamais pré-coché. Détail dans
+                  notre{" "}
                   <Link to="/confidentialite" className="underline">
                     politique de confidentialité
                   </Link>
@@ -167,8 +167,8 @@ function ConnexionPage() {
                     prise de rendez-vous
                   </Link>{" "}
                   restent accessibles sans espace client. Celui-ci sert uniquement à préparer et
-                  suivre un dossier — et rien ne s'y souscrit : toute décision passe par un échange
-                  avec votre conseiller.
+                  suivre un dossier. Rien ne s'y souscrit : toute décision passe par un échange avec
+                  votre conseiller.
                 </span>
               </p>
             </div>

@@ -5,7 +5,7 @@ export const meta: ArticleMeta = {
   slug: "etf-isr-debutants",
   title: "ETF ISR pour débutants : choisir en quatre documents",
   excerpt:
-    "Le vrai choix d'un ETF ISR se joue dans l'indice qu'il réplique, pas dans son nom. La méthode en quatre documents pour vérifier avant d'acheter.",
+    "Le choix d'un ETF ISR se joue dans l'indice qu'il réplique, plus que dans son nom. La méthode en quatre documents pour vérifier avant d'acheter.",
   readingTime: "11 min",
   category: "Fondamentaux",
   date: "2026-04-24",
@@ -25,10 +25,10 @@ export function Corps() {
           <strong>La réponse courte :</strong> un ETF ISR est un fonds indiciel coté qui réplique un
           indice boursier filtré selon des critères environnementaux, sociaux et de gouvernance
           (ESG). Deux produits étiquetés « ISR » peuvent pourtant contenir des portefeuilles très
-          différents : tout se joue dans la méthode de construction de l'indice répliqué, pas dans
-          le nom du produit. Avant d'acheter, lisez quatre documents — la fiche méthodologique de
-          l'indice, l'inventaire du portefeuille, la classification réglementaire SFDR et le DIC. Ce
-          réflexe prend une demi-heure et vous protège de l'essentiel du greenwashing.
+          différents : tout se joue dans la méthode de construction de l'indice répliqué. Avant
+          d'acheter, lisez quatre documents : la fiche méthodologique de l'indice, l'inventaire du
+          portefeuille, la classification réglementaire SFDR et le DIC. Ce réflexe prend une
+          demi-heure et vous protège de la plus grande partie du greenwashing.
         </p>
       </div>
 
@@ -41,13 +41,12 @@ export function Corps() {
         recouvrent.
       </p>
       <p>
-        La bonne nouvelle : un ETF (<em>exchange traded fund</em>, ou fonds indiciel coté) est
-        justement l'un des placements les plus transparents qui existent, parce que sa règle du jeu
-        est publiée à l'avance. Sa version « ISR » (investissement socialement responsable) réplique
-        un indice dont l'univers a été filtré selon des critères ESG. Cet article vous donne la
-        grille de lecture complète : quelles familles d'indices existent, comment vérifier ce qu'un
-        ETF contient réellement, dans quelle enveloppe le loger et quels pièges éviter — sans exiger
-        de vous la moindre expertise préalable.
+        Un ETF (<em>exchange traded fund</em>, ou fonds indiciel coté) est l'un des placements les
+        plus transparents qui existent, parce que sa règle est publiée à l'avance. Sa version « ISR
+        » (investissement socialement responsable) réplique un indice dont l'univers a été filtré
+        selon des critères ESG. Aucune expertise préalable n'est nécessaire pour comprendre les
+        familles d'indices, vérifier ce qu'un ETF contient, choisir son enveloppe et éviter les
+        pièges.
       </p>
 
       <h2>Un ETF ISR, c'est quoi exactement ?</h2>
@@ -55,25 +54,24 @@ export function Corps() {
         Un ETF est un fonds d'investissement coté en bourse dont l'unique mission est de répliquer
         un indice : si l'indice monte de 2 %, l'ETF vise de monter de 2 %, frais déduits. Personne
         n'y sélectionne des titres « au feeling » : la composition du portefeuille découle
-        mécaniquement de la règle de construction de l'indice. C'est ce qui rend les ETF peu coûteux
-        — il n'y a pas d'équipe de gérants à rémunérer pour choisir les titres — et c'est aussi ce
-        qui les rend vérifiables.
+        mécaniquement de la règle de construction de l'indice. Les ETF sont peu coûteux pour cette
+        raison (il n'y a pas d'équipe de gérants à rémunérer pour choisir les titres), et
+        vérifiables aussi.
       </p>
       <p>
         Un ETF ISR fonctionne exactement pareil, à une différence près : l'indice répliqué n'est pas
         l'indice « brut » du marché, mais une version filtrée. Le fournisseur d'indice (MSCI, FTSE,
-        S&amp;P et quelques autres) applique des critères ESG — environnement, social, gouvernance —
+        S&amp;P et quelques autres) applique des critères ESG (environnement, social, gouvernance)
         pour exclure certaines entreprises, en surpondérer d'autres, ou ne retenir que les mieux
         notées.
       </p>
       <p>
-        D'où le principe central de cet article :{" "}
+        D'où un principe :{" "}
         <strong>
           la question « cet ETF est-il vraiment responsable ? » se traduit toujours en « la
           méthodologie de son indice correspond-elle à mes exigences ? »
         </strong>
-        . Vous n'achetez pas la promesse d'un gérant, vous achetez une règle de construction — et
-        cette règle est publique.
+        . Vous achetez une règle de construction, et cette règle est publique.
       </p>
       <p>
         Précision de vocabulaire importante : dans le langage courant, « ISR » désigne l'approche
@@ -89,10 +87,10 @@ export function Corps() {
         méthodologies, d'exigence très variable. Les deux grandes logiques sont l'
         <strong>exclusion sectorielle</strong> (retirer des activités jugées incompatibles :
         armement controversé, tabac, charbon…) et le <strong>best-in-class</strong> (conserver, dans
-        chaque secteur, les entreprises les mieux notées ESG — y compris dans des secteurs que vous
+        chaque secteur, les entreprises les mieux notées ESG, y compris dans des secteurs que vous
         pensiez peut-être exclus). Une compagnie pétrolière bien notée sur ses pratiques peut ainsi
         figurer dans un indice best-in-class large : ce n'est pas une anomalie, c'est un choix
-        méthodologique documenté. À vous de savoir s'il vous convient — et de mesurer ce que change
+        méthodologique documenté. À vous de savoir s'il vous convient, et de mesurer ce que change
         chaque logique, comme le détaille notre article sur{" "}
         <LienArticle slug="engagement-actionnarial-vs-exclusion">
           l'exclusion et l'engagement actionnarial
@@ -108,13 +106,13 @@ export function Corps() {
           <tr>
             <th>Famille (mots-clés dans le nom)</th>
             <th>Méthode de filtrage</th>
-            <th>Conséquence concrète</th>
+            <th>Conséquence sur le portefeuille</th>
             <th>Pour quel débutant</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Exclusions simples — « Screened »</td>
+            <td>Exclusions simples : « Screened »</td>
             <td>
               Retire les activités les plus controversées (armes controversées, tabac, charbon
               thermique, violations de normes internationales)
@@ -123,7 +121,7 @@ export function Corps() {
             <td>Vous voulez d'abord répliquer le marché, en écartant le pire</td>
           </tr>
           <tr>
-            <td>Best-in-class large — « ESG », « Leaders »</td>
+            <td>Best-in-class large : « ESG », « Leaders »</td>
             <td>
               Conserve les entreprises les mieux notées ESG de chaque secteur, sur une large part de
               l'univers de départ
@@ -135,7 +133,7 @@ export function Corps() {
             <td>Vous cherchez un compromis entre filtre et diversification</td>
           </tr>
           <tr>
-            <td>Sélectif — « SRI »</td>
+            <td>Sélectif : « SRI »</td>
             <td>
               Ne conserve qu'environ un quart de la capitalisation de chaque secteur, les
               entreprises les mieux notées
@@ -146,7 +144,7 @@ export function Corps() {
             </td>
           </tr>
           <tr>
-            <td>Climat — « PAB », « CTB », « Climate »</td>
+            <td>Climat : « PAB », « CTB », « Climate »</td>
             <td>
               Cadre réglementaire européen : intensité carbone fortement réduite, puis trajectoire
               de décarbonation annuelle imposée
@@ -179,16 +177,16 @@ export function Corps() {
           règlement délégué (UE) 2020/1818
         </a>{" "}
         impose aux indices « accord de Paris » (PAB) une intensité carbone inférieure d'au moins 50
-        % à celle de l'univers d'investissement — 30 % pour les indices « transition climatique »
-        (CTB) — puis une décarbonation d'environ 7 % par an. C'est l'un des rares cas où « vert »
-        correspond à une obligation chiffrée, contrôlable, et non à un argument marketing.
+        % à celle de l'univers d'investissement (30 % pour les indices « transition climatique »,
+        CTB), puis une décarbonation d'environ 7 % par an. C'est l'un des rares cas où « vert »
+        correspond à une obligation chiffrée et contrôlable.
       </p>
 
       <h2>Comment vérifier ce qu'un ETF ISR contient vraiment ?</h2>
       <p>
-        C'est la partie que la plupart des débutants sautent — et c'est pourtant la seule qui
-        compte. Nous l'appelons <strong>la lecture en quatre documents</strong> : indice,
-        inventaire, étiquette, DIC. Comptez une demi-heure la première fois, dix minutes ensuite.
+        La plupart des débutants sautent cette partie, alors que c'est la seule qui compte. Nous
+        l'appelons <strong>la lecture en quatre documents</strong> : indice, inventaire, étiquette,
+        DIC. Comptez une demi-heure la première fois, dix minutes ensuite.
       </p>
       <ol>
         <li>
@@ -202,16 +200,16 @@ export function Corps() {
           <strong>L'inventaire du portefeuille.</strong> Contrairement à beaucoup de fonds
           classiques, un ETF publie la liste complète de ses positions, souvent quotidiennement, sur
           le site de son émetteur. Les dix premières lignes vous disent déjà beaucoup : cherchez-y
-          les entreprises qui vous poseraient problème. C'est le test le plus honnête qui soit — on
+          les entreprises qui vous poseraient problème. C'est le test le plus honnête qui soit : on
           ne discute pas avec un inventaire.
         </li>
         <li>
           <strong>L'étiquette réglementaire et les labels.</strong> Tout fonds européen est classé
           au titre du règlement SFDR : Article 6 (pas de démarche de durabilité particulière),
           Article 8 (promotion de caractéristiques ESG) ou Article 9 (objectif d'investissement
-          durable). Cette classification est déclarative et ne vaut pas certification —{" "}
+          durable). Cette classification est déclarative et ne vaut pas certification :{" "}
           <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
-            nous détaillons ce qu'Article 8 et Article 9 garantissent vraiment
+            nous détaillons ce qu'Article 8 et Article 9 garantissent
           </LienArticle>{" "}
           dans un article dédié. Côté labels, certains fonds indiciels détiennent le{" "}
           <a href="https://www.lelabelisr.fr/" target="_blank" rel="noreferrer">
@@ -222,7 +220,7 @@ export function Corps() {
           celles qui lancent de nouveaux projets d'exploration ou d'exploitation d'énergies
           fossiles.{" "}
           <LienArticle slug="label-isr-que-garantit-il-vraiment">
-            Ce que le Label ISR garantit — et ne garantit pas
+            Ce que le Label ISR garantit, et ne garantit pas,
           </LienArticle>{" "}
           mérite sa propre lecture avant de lui accorder une confiance aveugle. Notre{" "}
           <a href="/outils/decodeur-label">décodeur de labels</a> vous donne des pistes de
@@ -231,8 +229,8 @@ export function Corps() {
         <li>
           <strong>Le DIC (document d'informations clés).</strong> Ce document réglementaire de
           quelques pages, obligatoire avant toute souscription, récapitule les frais courants,
-          l'indicateur de risque et le mode de réplication. C'est là — et pas dans la brochure
-          commerciale — que se lisent les chiffres qui engagent.
+          l'indicateur de risque et le mode de réplication. Les chiffres qui engagent se lisent là,
+          et la brochure commerciale ne les remplace pas.
         </li>
       </ol>
 
@@ -266,8 +264,8 @@ export function Corps() {
           <tr>
             <td>Assurance vie</td>
             <td>
-              Dépend de la liste d'unités de compte du contrat — elle varie fortement d'un assureur
-              à l'autre
+              Dépend de la liste d'unités de compte du contrat, qui varie fortement d'un assureur à
+              l'autre
             </td>
             <td>Fiscalité allégée après 8 ans de détention, atouts pour la transmission</td>
             <td>Les frais du contrat s'ajoutent aux frais propres de l'ETF</td>
@@ -283,8 +281,8 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Les règles du PEA — plafond de 150 000 € de versements, exonération d'impôt sur le revenu
-        sur les gains après cinq ans — sont détaillées sur{" "}
+        Les règles du PEA (plafond de 150 000 € de versements, exonération d'impôt sur le revenu sur
+        les gains après cinq ans) sont détaillées sur{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2385"
           target="_blank"
@@ -293,8 +291,8 @@ export function Corps() {
           service-public.gouv.fr
         </a>
         . En assurance vie, vérifiez la liste exacte des unités de compte avant d'ouvrir un contrat
-        : c'est elle, et non la plaquette, qui dit si vous pourrez réellement construire une
-        allocation responsable (voir{" "}
+        : c'est elle qui dit, mieux que la plaquette, si vous pourrez construire une allocation
+        responsable (voir{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           comment choisir une assurance vie ISR
         </LienArticle>{" "}
@@ -315,22 +313,22 @@ export function Corps() {
       <h2>Quels pièges guettent le débutant avec un ETF ISR ?</h2>
       <h3>Le nom du produit n'est pas un contrat</h3>
       <p>
-        « ESG » ou « Sustainable » dans un nom commercial ne dit presque rien du filtre réel. Seule
-        la méthodologie de l'indice fait foi. Deux ETF au nom quasi identique peuvent appartenir à
-        deux familles différentes du tableau ci-dessus.
+        « ESG » ou « Sustainable » dans un nom commercial ne dit presque rien du filtre appliqué.
+        Seule la méthodologie de l'indice fait foi. Deux ETF au nom quasi identique peuvent
+        appartenir à deux familles différentes du tableau ci-dessus.
       </p>
       <h3>« ISR » ne veut pas dire « sans énergies fossiles »</h3>
       <p>
         Beaucoup d'indices best-in-class conservent des producteurs d'énergies fossiles bien notés
         sur leurs pratiques ESG. Si l'exclusion des fossiles est votre critère décisif, vérifiez-le
-        explicitement dans la liste d'exclusions de la méthodologie — ou orientez-vous vers les
+        explicitement dans la liste d'exclusions de la méthodologie, ou orientez-vous vers les
         familles qui l'imposent par construction.
       </p>
       <h3>Le filtre le plus strict n'est pas gratuit</h3>
       <p>
         Plus l'indice est sélectif, plus le portefeuille est concentré et plus il peut s'écarter du
-        marché, dans un sens comme dans l'autre. Ce n'est ni un défaut ni une qualité en soi : c'est
-        un arbitrage entre exigence du filtre et diversification, à faire consciemment.
+        marché, dans un sens comme dans l'autre. C'est un arbitrage entre exigence du filtre et
+        diversification, à faire consciemment.
       </p>
       <h3>Les frais s'empilent en silence</h3>
       <p>
@@ -343,17 +341,17 @@ export function Corps() {
         Signaux d'alerte génériques : une promesse d'« impact » sans mécanisme expliqué, une
         méthodologie introuvable ou réservée aux professionnels, une communication qui met en scène
         trois lignes vertueuses du portefeuille en passant les autres sous silence. Aucun de ces
-        signaux ne prouve une tromperie — mais chacun justifie de retourner à l'inventaire avant
+        signaux ne prouve une tromperie, mais chacun justifie de retourner à l'inventaire avant
         d'acheter.
       </p>
 
-      <h2>Combien coûte un ETF ISR — et avec combien peut-on commencer ?</h2>
+      <h2>Combien coûte un ETF ISR, et avec combien peut-on commencer ?</h2>
       <p>
         Les frais courants d'un ETF ISR figurent noir sur blanc dans son DIC. Ils comptent parmi les
         plus bas du marché des fonds : généralement une fraction de ceux d'un fonds à gestion active
         comparable, même si les versions filtrées ESG sont souvent un peu plus chères que l'indice
         brut équivalent. Sur des décennies, cet écart de frais pèse davantage que bien des
-        subtilités de méthodologie — c'est l'une des raisons pour lesquelles les ETF sont une porte
+        subtilités de méthodologie. C'est l'une des raisons pour lesquelles les ETF sont une porte
         d'entrée sérieuse vers l'investissement responsable. Si vous hésitez encore avec un fonds
         géré par une équipe,{" "}
         <LienArticle slug="etf-isr-ou-fonds-isr-actif-lequel-choisir">
@@ -364,7 +362,7 @@ export function Corps() {
       <p>
         Côté ticket d'entrée, une part d'ETF se négocie souvent pour quelques dizaines ou centaines
         d'euros, et la plupart des contrats d'assurance vie acceptent des versements programmés
-        modestes. Autrement dit, il n'existe pas de seuil de fortune à franchir pour commencer —{" "}
+        modestes. Il n'existe pas de seuil de fortune à franchir pour commencer :{" "}
         <LienArticle slug="investir-ethique-petit-budget">
           nous avons consacré un article entier à l'investissement éthique avec un petit budget
         </LienArticle>
@@ -404,8 +402,8 @@ export function Corps() {
       <p>
         Certains fonds indiciels le détiennent, d'autres non : le label est attribué fonds par
         fonds, sur candidature de la société de gestion, pas à un indice. La liste officielle des
-        fonds labellisés est consultable publiquement sur le site du label — c'est la seule source
-        qui fasse foi.
+        fonds labellisés est consultable publiquement sur le site du label, seule source qui fasse
+        foi.
       </p>
       <h3>Puis-je mettre un ETF monde ISR dans mon PEA ?</h3>
       <p>
@@ -424,34 +422,35 @@ export function Corps() {
       <h3>Faut-il un seul ETF ISR ou plusieurs ?</h3>
       <p>
         Pour débuter, un seul ETF très diversifié peut suffire : multiplier les lignes similaires
-        crée surtout des doublons. La vraie question est celle de votre allocation globale — quelle
-        part en actions, pour quel horizon —, et elle dépend de votre situation, pas du produit.
+        crée surtout des doublons. La question porte plutôt sur votre allocation globale : quelle
+        part en actions, pour quel horizon ? La réponse dépend de votre situation davantage que du
+        produit.
       </p>
 
-      <h2>Par où commencer, concrètement ?</h2>
+      <h2>Par où commencer avec un ETF ISR ?</h2>
       <p>
-        Retenez ceci : choisir un ETF ISR n'exige pas d'être analyste financier. C'est un exercice
-        de lecture — quatre documents, une demi-heure — à la portée de n'importe quel débutant
-        décidé à ne pas acheter une étiquette les yeux fermés. La famille d'indice fait le filtre,
-        l'inventaire fait la preuve, l'enveloppe fait la fiscalité.
+        Choisir un ETF ISR n'exige pas d'être analyste financier. C'est un exercice de lecture
+        (quatre documents, une demi-heure) à la portée de n'importe quel débutant décidé à ne pas
+        acheter une étiquette les yeux fermés. La famille d'indice détermine le filtre, l'inventaire
+        montre le résultat et l'enveloppe fixe la fiscalité.
       </p>
       <p>
-        Le coût de l'attente, lui, est bien réel : chaque année passée à chercher le produit parfait
-        est une année où votre épargne dort sur des comptes dont vous ignorez ce qu'ils financent,
-        sans travailler ni pour vos projets ni pour vos convictions. Mieux vaut un choix vérifié et
-        perfectible aujourd'hui qu'un choix idéal indéfiniment reporté.
+        Attendre a aussi un coût : chaque année passée à chercher le produit parfait est une année
+        où votre épargne dort sur des comptes dont vous ignorez ce qu'ils financent, sans travailler
+        ni pour vos projets ni pour vos convictions. Mieux vaut un choix vérifié et perfectible
+        aujourd'hui qu'un choix idéal indéfiniment reporté.
       </p>
       <p>
         Pour la suite logique : passez les tampons au crible avec notre{" "}
-        <a href="/outils/decodeur-label">décodeur de labels</a> — c'est le complément direct de
-        l'étape 3 de la lecture en quatre documents — puis situez votre tolérance au risque avec le{" "}
+        <a href="/outils/decodeur-label">décodeur de labels</a> (il complète directement l'étape 3
+        de la lecture en quatre documents), puis situez votre tolérance au risque avec le{" "}
         <a href="/outils/profil-investisseur">test de profil investisseur</a>, qui vous donnera des
         pistes sur la part d'actions cohérente avec votre horizon.
       </p>
       <p>
-        Et si vous préférez ne pas faire cette lecture seul, c'est précisément le métier de{" "}
+        Et si vous préférez ne pas faire cette lecture seul, c'est le métier de{" "}
         <a href="/cgp-investissement-responsable">notre cabinet</a> : vérifier les documents avec
-        vous et vous expliquer ce que nous y trouvons. Le premier échange est offert — venez avec le
+        vous et vous expliquer ce que nous y trouvons. Le premier échange est offert : venez avec le
         nom de l'ETF qui vous intrigue, nous le décortiquerons ensemble, méthodologie et inventaire
         à l'appui.
       </p>

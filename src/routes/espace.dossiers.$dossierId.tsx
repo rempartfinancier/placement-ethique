@@ -46,9 +46,9 @@ function libelleEvent(event: Tables<"dossier_events">): string {
       return `Statut : ${vers}`;
     }
     case "document_ajoute":
-      return `Pièce déposée — ${event.detail ?? ""}`;
+      return `Pièce déposée : ${event.detail ?? ""}`;
     case "document_supprime":
-      return `Pièce supprimée — ${event.detail ?? ""}`;
+      return `Pièce supprimée : ${event.detail ?? ""}`;
     default:
       return event.type;
   }
@@ -174,8 +174,8 @@ function DossierDetail() {
               {resumeAllocation(dossier.allocation as AllocationDossier).length > 0 && (
                 <div className="md:col-span-2">
                   <dt className="text-muted-foreground">
-                    Esquisse d'allocation — support de discussion, l'allocation finale se décide
-                    avec votre conseiller
+                    Esquisse d'allocation (support de discussion : l'allocation finale se décide
+                    avec votre conseiller)
                   </dt>
                   <dd className="mt-0.5 space-y-0.5 font-medium text-foreground">
                     {resumeAllocation(dossier.allocation as AllocationDossier).map((ligne, i) => (
@@ -233,7 +233,7 @@ function DossierDetail() {
             <div className="card-paper p-6">
               <h2 className="font-display text-lg text-foreground">Votre brouillon</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Rien n'a été transmis. Reprenez-le quand vous voulez, ou supprimez-le — il n'en
+                Rien n'a été transmis. Reprenez-le quand vous voulez, ou supprimez-le : il n'en
                 restera rien.
               </p>
               <div className="mt-4 flex flex-col gap-2.5">
@@ -273,7 +273,7 @@ function DossierDetail() {
               <h2 className="font-display text-lg text-foreground">Prochaine étape : l'échange</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Votre conseiller vous recontacte à partir de votre dossier. Vous pouvez aussi
-                choisir directement un créneau — même calendrier, même échange.
+                réserver vous-même un créneau dans le même calendrier, pour le même échange.
               </p>
               <Link to="/contact" className="btn-primary mt-4 w-full justify-center">
                 <CalendarPlus size={15} aria-hidden /> Choisir un créneau
@@ -287,10 +287,10 @@ function DossierDetail() {
                 Votre décision, sans pression
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Vous avez reçu une recommandation individualisée écrite. Deux chemins, aussi
-                légitimes l'un que l'autre : donner suite — c'est votre conseiller qui engagera
-                alors la souscription sur les documents officiels du partenaire — ou en rester là,
-                en retirant simplement votre demande ci-dessous.
+                Vous avez reçu une recommandation individualisée écrite. Vous pouvez donner suite
+                (votre conseiller engagera alors la souscription sur les documents officiels du
+                partenaire) ou en rester là, en retirant votre demande ci-dessous. Les deux choix
+                sont aussi légitimes l'un que l'autre.
               </p>
               <Link to="/contact" className="btn-primary mt-4 w-full justify-center">
                 Échanger avec mon conseiller
@@ -319,7 +319,7 @@ function DossierDetail() {
                     onChange={(e) => setMotif(e.target.value)}
                     maxLength={1000}
                     rows={3}
-                    placeholder="Un mot sur la raison ? (optionnel — cela nous aide à nous améliorer)"
+                    placeholder="Un mot sur la raison ? (optionnel, cela nous aide à nous améliorer)"
                     className="bg-card"
                   />
                   <div className="mt-3 flex gap-2">
@@ -357,7 +357,7 @@ function DossierDetail() {
             <div className="card-paper p-6">
               <h2 className="font-display text-lg text-foreground">Votre interlocuteur</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                À ce stade, tout passe par votre conseiller — y compris un éventuel renoncement dans
+                À ce stade, tout passe par votre conseiller, y compris un éventuel renoncement dans
                 les délais légaux de rétractation. Écrivez-nous à{" "}
                 <a href="mailto:contact@placement-ethique.fr" className="underline">
                   contact@placement-ethique.fr
@@ -374,7 +374,7 @@ function DossierDetail() {
             <div className="card-paper p-6">
               <h2 className="font-display text-lg text-foreground">Et maintenant ?</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Ce dossier est clos — aucune souscription n'a eu lieu. Vous pouvez en ouvrir un
+                Ce dossier est clos et aucune souscription n'a eu lieu. Vous pouvez en ouvrir un
                 nouveau quand vous voulez, ou simplement continuer à explorer le site.
               </p>
               <Link to="/espace/nouveau" className="btn-ghost mt-4 w-full justify-center">

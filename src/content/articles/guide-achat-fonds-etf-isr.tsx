@@ -62,9 +62,9 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En bref :</strong> un fonds ISR ou un ETF ISR en unités de compte se choisit en
-          quatre temps, dans cet ordre : ce que vous refusez de financer, ce que votre contrat
-          référence réellement, ce que le fonds s'engage par écrit à faire (label, annexe SFDR,
+          <strong>Vos exclusions d'abord, les frais en dernier.</strong> Un fonds ISR ou un ETF ISR
+          en unités de compte se choisit dans cet ordre : ce que vous refusez de financer, ce que
+          votre contrat référence, ce que le fonds s'engage par écrit à faire (label, annexe SFDR,
           règle de l'indice), puis ce que l'ensemble coûte chaque année, frais du contrat compris.
           Aucun repère ne suffit seul : le Label ISR certifie une méthode auditée, Greenfin une part
           d'activités vertes sans énergies fossiles, les mentions « Article 8 » et « Article 9 » une
@@ -80,8 +80,8 @@ export function Corps() {
         Vous ouvrez la liste des supports de votre assurance vie. Trois cents lignes, parfois six
         cents. Des logos, des sigles, des noms en anglais : « Sustainable », « SRI », « Climate », «
         Impact ». Vous voulez que votre épargne cesse de financer ce que vous désapprouvez, sans
-        pour autant payer trois fois le prix pour un fonds qui ressemble à tous les autres. Et vous
-        ne savez pas par quel bout prendre la liste.
+        pour autant payer trois fois le prix pour un fonds qui ressemble à tous les autres. Reste à
+        savoir par quel bout prendre la liste.
       </p>
       <div className="callout">
         <p>
@@ -99,10 +99,8 @@ export function Corps() {
         le plus souvent une part de fonds. Un <strong>fonds ISR</strong> (investissement socialement
         responsable) sélectionne ses titres en tenant compte de critères environnementaux, sociaux
         et de gouvernance (ESG). Un <strong>ETF ISR</strong> fait la même chose en reproduisant un
-        indice filtré selon ces critères, sans équipe qui choisit les titres un à un. Ce guide suit
-        l'ordre d'une décision d'achat : comprendre ce que l'on achète, choisir, comparer, chiffrer,
-        regarder les autres solutions, puis souscrire ou arbitrer. Il ne désigne aucun fonds gagnant
-        : aucun classement honnête ne peut le faire à votre place.
+        indice filtré selon ces critères, sans équipe qui choisit les titres un à un. Nous ne
+        désignons aucun fonds gagnant : aucun classement honnête ne peut le faire à votre place.
       </p>
 
       <h2>Qu'achète-t-on exactement avec un fonds ISR ou un ETF ISR en unités de compte ?</h2>
@@ -256,9 +254,9 @@ export function Corps() {
       </table>
       <p>Trois précisions évitent les contresens les plus fréquents.</p>
       <p>
-        <strong>Un label certifie une méthode, pas un portefeuille conforme à vos valeurs.</strong>{" "}
-        Deux fonds labellisés ISR peuvent détenir des entreprises très différentes. Le référentiel
-        en vigueur, appliqué aux nouvelles candidatures depuis le 1er mars 2024 et à tous les fonds
+        Un label certifie une méthode, sans garantir un portefeuille conforme à vos valeurs. Deux
+        fonds labellisés ISR peuvent détenir des entreprises très différentes. Le référentiel en
+        vigueur, appliqué aux nouvelles candidatures depuis le 1er mars 2024 et à tous les fonds
         labellisés depuis le 1er janvier 2025 selon{" "}
         <a
           href="https://www.tresor.economie.gouv.fr/Articles/2023/12/11/label-isr-publication-du-nouveau-referentiel"
@@ -275,17 +273,17 @@ export function Corps() {
         , à lire si ce logo est votre principal critère.
       </p>
       <p>
-        <strong>Greenfin et Label ISR ne répondent pas à la même question.</strong> Le premier porte
-        sur le contenu vert du portefeuille et l'absence d'énergies fossiles, le second sur une
-        démarche ESG d'ensemble. Si votre priorité est le climat,{" "}
+        Greenfin et Label ISR ne répondent pas à la même question. Le premier porte sur le contenu
+        vert du portefeuille et l'absence d'énergies fossiles, le second sur une démarche ESG
+        d'ensemble. Si votre priorité est le climat,{" "}
         <LienArticle slug="label-greenfin-vs-label-isr">
           notre comparatif entre Greenfin et le Label ISR
         </LienArticle>{" "}
         détaille les points où les deux référentiels divergent, nucléaire compris.
       </p>
       <p>
-        <strong>La classification SFDR n'est ni un label ni une note.</strong> L'Autorité des
-        marchés financiers (AMF) l'a écrit en toutes lettres dans{" "}
+        La classification SFDR n'est ni un label ni une note. L'Autorité des marchés financiers
+        (AMF) l'a écrit en toutes lettres dans{" "}
         <a
           href="https://www.amf-france.org/sites/institutionnel/files/private/2023-02/AMF%20SFDR%20minimum%20standards%20FR_0.pdf"
           target="_blank"
@@ -317,8 +315,8 @@ export function Corps() {
 
       <h2>Comment choisir un fonds ISR ou un ETF ISR en unités de compte ?</h2>
       <p>
-        En partant de vos exigences et de votre contrat, pas de la liste des fonds : huit critères,
-        à examiner dans l'ordre, les quatre premiers étant éliminatoires.
+        Partez de vos exigences et de votre contrat avant d'ouvrir la liste des fonds. Voici huit
+        critères, à examiner dans l'ordre, les quatre premiers étant éliminatoires.
       </p>
       <h3>1. Vos exclusions et vos priorités, écrites noir sur blanc</h3>
       <p>
@@ -339,7 +337,7 @@ export function Corps() {
         <a href="/outils/profil-investisseur">questionnaire de profil investisseur</a> donne un
         premier repère, qui ne vaut pas recommandation.
       </p>
-      <h3>3. Ce que votre contrat référence réellement</h3>
+      <h3>3. Ce que votre contrat référence</h3>
       <p>
         Le meilleur fonds du marché ne vous sert à rien s'il n'est pas dans la liste des supports de
         votre contrat. Depuis le 1er janvier 2022, la loi Pacte impose aux contrats multisupports de
@@ -391,9 +389,9 @@ export function Corps() {
       <p>
         Un ETF applique une règle connue d'avance pour un coût faible ; un fonds actif applique un
         jugement, peut vendre une entreprise après une controverse et mener un dialogue
-        actionnarial, pour un coût plus élevé. La question utile : le fonds actif prouve-t-il, par
-        son rapport de vote et d'engagement et par un portefeuille distinct de l'indice, ce que son
-        surcoût finance ? Le comparatif détaillé sur sept critères figure dans{" "}
+        actionnarial, pour un coût plus élevé. Vérifiez que le fonds actif montre, par son rapport
+        de vote et d'engagement et par un portefeuille distinct de l'indice, ce que son surcoût
+        finance. Le comparatif détaillé sur sept critères figure dans{" "}
         <LienArticle slug="etf-isr-ou-fonds-isr-actif-lequel-choisir">
           notre article « ETF ISR ou fonds ISR actif : lequel choisir ? »
         </LienArticle>
@@ -402,31 +400,30 @@ export function Corps() {
       <h3>8. Les critères techniques, pour départager deux finalistes</h3>
       <ul>
         <li>
-          <strong>Taille et ancienneté du fonds.</strong> Un fonds très petit ou très récent court
-          davantage le risque d'être fusionné ou fermé ; l'opération vous est notifiée par
-          l'assureur, qui propose un support de remplacement.
+          Taille et ancienneté : un fonds très petit ou très récent court davantage le risque d'être
+          fusionné ou fermé ; l'opération vous est notifiée par l'assureur, qui propose un support
+          de remplacement.
         </li>
         <li>
-          <strong>Devise et couverture de change.</strong> Un fonds actions monde expose au dollar ;
-          certaines parts sont couvertes contre le risque de change, avec un coût.
+          Devise et couverture de change : un fonds actions monde expose au dollar ; certaines parts
+          sont couvertes contre le risque de change, avec un coût.
         </li>
         <li>
-          <strong>Capitalisation ou distribution.</strong> En unités de compte, la plupart des
-          supports capitalisent leurs revenus ; vérifiez-le sur la fiche.
+          Capitalisation ou distribution : en unités de compte, la plupart des supports capitalisent
+          leurs revenus ; vérifiez-le sur la fiche.
         </li>
         <li>
-          <strong>Pour un ETF : mode de réplication et écart de suivi.</strong> Réplication physique
-          (le fonds détient les titres) ou synthétique (par contrat d'échange), et écart constaté
-          avec l'indice sur plusieurs années.
+          Pour un ETF, le mode de réplication, physique (le fonds détient les titres) ou synthétique
+          (par contrat d'échange), et l'écart de suivi constaté avec l'indice sur plusieurs années.
         </li>
         <li>
-          <strong>Pour un fonds actif : commission de surperformance.</strong> Elle s'ajoute aux
-          frais de gestion quand le fonds bat son indicateur de référence ; ses conditions figurent
-          dans le prospectus.
+          Pour un fonds actif, la commission de surperformance. Elle s'ajoute aux frais de gestion
+          quand le fonds bat son indicateur de référence ; ses conditions figurent dans le
+          prospectus.
         </li>
         <li>
-          <strong>Stabilité du label.</strong> Un label s'obtient pour une durée limitée et peut
-          être perdu ; un fonds peut aussi changer de nom ou de catégorie SFDR.
+          La stabilité du label : il s'obtient pour une durée limitée et peut être perdu ; un fonds
+          peut aussi changer de nom ou de catégorie SFDR.
         </li>
       </ul>
       <h3>La liste de contrôle avant de valider un support</h3>
@@ -457,29 +454,27 @@ export function Corps() {
       <h3>Les pièges les plus courants au moment de choisir</h3>
       <ul>
         <li>
-          <strong>Choisir sur la performance des trois dernières années.</strong> Elle reflète
-          surtout la zone géographique et les secteurs en vogue sur la période. Les performances
-          passées ne préjugent pas des performances futures.
+          Choisir sur la performance des trois dernières années, qui reflète surtout la zone
+          géographique et les secteurs en vogue sur la période. Les performances passées ne
+          préjugent pas des performances futures.
         </li>
         <li>
-          <strong>Prendre un mot du nom pour un label.</strong> « SRI », « ESG » ou « Sustainable »
-          décrivent une méthode d'indice ou un positionnement, pas l'obtention du Label ISR.
+          Prendre un mot du nom pour un label. « SRI », « ESG » ou « Sustainable » décrivent une
+          méthode d'indice ou un positionnement, pas l'obtention du Label ISR.
         </li>
         <li>
-          <strong>Empiler cinq fonds qui détiennent les mêmes entreprises.</strong> Cinq fonds
-          actions monde responsables ne diversifient pas davantage qu'un seul ; ils multiplient les
-          lignes à suivre.
+          Empiler cinq fonds qui détiennent les mêmes entreprises : cinq fonds actions monde
+          responsables ne diversifient pas davantage qu'un seul ; ils multiplient les lignes à
+          suivre.
         </li>
         <li>
-          <strong>Confondre fonds thématique et fonds diversifié.</strong> Un fonds « eau » ou «
-          énergies renouvelables » concentre le risque sur un secteur. Il peut compléter un socle,
-          rarement le remplacer.
+          Confondre fonds thématique et fonds diversifié. Un fonds « eau » ou « énergies
+          renouvelables » concentre le risque sur un secteur. Il peut compléter un socle, rarement
+          le remplacer.
         </li>
         <li>
-          <strong>
-            Accepter une gestion pilotée « responsable » sans connaître les fonds qu'elle contient.
-          </strong>{" "}
-          Le mandat ajoute des frais de contrat ; demandez la composition et le coût total. Le sujet
+          Accepter une gestion pilotée « responsable » sans connaître les fonds qu'elle contient. Le
+          mandat ajoute des frais de contrat ; demandez la composition et le coût total. Le sujet
           est traité dans{" "}
           <LienArticle slug="gestion-pilotee-ou-gestion-libre-assurance-vie-isr">
             notre comparatif entre gestion pilotée et gestion libre en assurance vie ISR
@@ -487,8 +482,8 @@ export function Corps() {
           .
         </li>
         <li>
-          <strong>Croire que le prix mesure le sérieux.</strong> Des frais élevés rémunèrent une
-          gestion et une distribution ; ils ne prouvent pas un degré d'exigence éthique.
+          Croire que le prix mesure le sérieux : des frais élevés rémunèrent une gestion et une
+          distribution ; ils ne prouvent pas un degré d'exigence éthique.
         </li>
       </ul>
 
@@ -496,7 +491,7 @@ export function Corps() {
       <p>
         Il n'existe pas de meilleur fonds ISR dans l'absolu : le fonds adapté dépend de vos
         exclusions, de votre horizon, des supports de votre contrat et du coût que vous acceptez. Un
-        classement qui prétend le contraire classe en réalité autre chose.
+        classement qui prétend le contraire classe autre chose.
       </p>
       <h3>Pourquoi les palmarès ne répondent pas à la question</h3>
       <p>
@@ -866,17 +861,17 @@ export function Corps() {
         rapportera davantage : il dit que, pour arriver au même résultat, le fonds actif doit
         produire environ 1,5 point de performance avant frais de plus chaque année pendant quinze
         ans. Certains fonds y parviennent sur certaines périodes, d'autres non, et rien ne permet de
-        le savoir d'avance. Le surcoût, lui, est connu le jour de la signature. Pour refaire le
-        calcul avec vos montants, le <a href="/outils/simulateur">simulateur d'épargne</a> donne des
-        ordres de grandeur à partir d'hypothèses que vous fixez ; ses résultats sont des pistes, pas
-        des prévisions.
+        le savoir d'avance. Le surcoût est connu le jour de la signature. Pour refaire le calcul
+        avec vos montants, le <a href="/outils/simulateur">simulateur d'épargne</a> donne des ordres
+        de grandeur à partir d'hypothèses que vous fixez ; ses résultats sont des pistes, pas des
+        prévisions.
       </p>
       <p>
         Pour Claire, la situation type du début, ce tableau transforme une impression en question
         précise : la gestion pilotée « responsable » que lui suggère sa banque justifie-t-elle
         environ 1,8 point de frais annuels de plus que les deux ETF déjà présents dans son contrat ?
         La réponse dépend de ce que contient le mandat et de ce qu'elle attend d'une délégation.
-        Elle seule peut trancher, mais elle le fera désormais avec le prix sous les yeux.
+        Elle seule peut trancher, avec le prix sous les yeux.
       </p>
 
       <h2>Quels sont les risques d'un fonds ISR ou d'un ETF ISR en unités de compte ?</h2>
@@ -887,43 +882,43 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Risque de marché.</strong> La valeur des parts peut baisser fortement et
-          durablement. L'assureur ne garantit pas la valeur des unités de compte.
+          Risque de marché : la valeur des parts peut baisser fortement et durablement. L'assureur
+          ne garantit pas la valeur des unités de compte.
         </li>
         <li>
-          <strong>Risque d'écart avec le marché.</strong> Un fonds qui exclut des secteurs entiers
-          ne se comporte pas comme l'indice classique : il peut faire mieux ou moins bien, parfois
-          plusieurs années de suite. Plus le filtre est strict, plus l'écart possible est grand.
+          Un fonds qui exclut des secteurs entiers ne se comporte pas comme l'indice classique : il
+          peut faire mieux ou moins bien, parfois plusieurs années de suite. Plus le filtre est
+          strict, plus cet écart avec le marché peut être grand.
         </li>
         <li>
-          <strong>Risque de concentration.</strong> Un fonds thématique ou très sélectif détient
-          moins d'entreprises et moins de secteurs.
+          Risque de concentration : un fonds thématique ou très sélectif détient moins d'entreprises
+          et moins de secteurs.
         </li>
         <li>
-          <strong>Risque lié à l'étiquette.</strong> Un fonds peut perdre son label, changer de
-          catégorie SFDR ou de nom. Fin 2022, plusieurs centaines de fonds européens sont passés de
-          l'Article 9 à l'Article 8 à l'initiative de leurs sociétés de gestion. Votre support peut
-          donc ne plus correspondre à la promesse initiale sans que vous ayez rien fait.
+          L'étiquette peut changer : un fonds peut perdre son label, changer de catégorie SFDR ou de
+          nom. Fin 2022, plusieurs centaines de fonds européens sont passés de l'Article 9 à
+          l'Article 8 à l'initiative de leurs sociétés de gestion. Votre support peut donc ne plus
+          correspondre à la promesse initiale sans que vous ayez rien fait.
         </li>
         <li>
-          <strong>Risque de change.</strong> Un fonds investi hors zone euro subit les variations
-          des devises, sauf part couverte.
+          Risque de change : un fonds investi hors zone euro subit les variations des devises, sauf
+          part couverte.
         </li>
         <li>
-          <strong>Risque de déception sur l'impact.</strong> Acheter des actions déjà émises ne
-          finance pas directement l'entreprise ; l'effet d'un fonds coté passe surtout par le vote,
-          le dialogue et le signal envoyé. Le débat sur l'efficacité respective de l'exclusion et de
-          l'engagement n'est pas tranché ; nous en exposons les deux lectures dans{" "}
+          L'impact peut décevoir, car acheter des actions déjà émises ne finance pas directement
+          l'entreprise ; l'effet d'un fonds coté passe surtout par le vote, le dialogue et le signal
+          envoyé. Le débat sur l'efficacité respective de l'exclusion et de l'engagement n'est pas
+          tranché ; nous en exposons les deux lectures dans{" "}
           <LienArticle slug="engagement-actionnarial-vs-exclusion">
             notre comparatif entre engagement actionnarial et exclusion
           </LienArticle>
           .
         </li>
         <li>
-          <strong>Risques propres au contrat.</strong> Les délais d'exécution d'un arbitrage ou d'un
-          rachat sont ceux des conditions générales. En cas de défaillance de l'assureur, le Fonds
-          de garantie des assurances de personnes intervient dans la limite de 70 000 € par assuré
-          et par assureur. Dans des circonstances exceptionnelles, les autorités peuvent limiter
+          Le contrat a ses propres risques. Les délais d'exécution d'un arbitrage ou d'un rachat
+          sont ceux des conditions générales. En cas de défaillance de l'assureur, le Fonds de
+          garantie des assurances de personnes intervient dans la limite de 70 000 € par assuré et
+          par assureur. Dans des circonstances exceptionnelles, les autorités peuvent limiter
           temporairement certaines opérations sur les contrats.
         </li>
       </ul>
@@ -1020,7 +1015,7 @@ export function Corps() {
         <LienArticle slug="scpi-isr-vs-scpi-classique">
           notre comparatif entre SCPI ISR et SCPI classique
         </LienArticle>{" "}
-        précise ce que le label change réellement dans ce secteur. Pour la dette,{" "}
+        précise ce que le label change dans ce secteur. Pour la dette,{" "}
         <LienArticle slug="obligations-vertes-vs-obligations-classiques">
           notre article sur les obligations vertes et les obligations classiques
         </LienArticle>{" "}
@@ -1035,28 +1030,28 @@ export function Corps() {
       <h3>Dans quels cas vaut-il mieux ne pas souscrire d'unités de compte ISR ?</h3>
       <ul>
         <li>
-          <strong>Vous aurez besoin de cette somme dans les deux ou trois ans.</strong> Un support
-          en actions peut être en baisse au moment où vous devrez vendre.
+          Vous aurez besoin de cette somme dans les deux ou trois ans, et un support en actions peut
+          être en baisse au moment où vous devrez vendre.
         </li>
         <li>
-          <strong>Vous n'avez pas d'épargne de précaution.</strong> Quelques mois de dépenses sur
-          des livrets passent avant tout placement risqué.
+          Vous n'avez pas d'épargne de précaution : quelques mois de dépenses sur des livrets
+          passent avant tout placement risqué.
         </li>
         <li>
-          <strong>Vous remboursez un crédit à la consommation coûteux.</strong> Le rembourser
-          rapporte, de façon certaine, le taux du crédit.
+          Vous remboursez un crédit à la consommation coûteux. Le rembourser rapporte, de façon
+          certaine, le taux du crédit.
         </li>
         <li>
-          <strong>Vous ne supporteriez pas de voir votre épargne baisser.</strong> L'étiquette ISR
-          n'amortit pas les baisses de marché.
+          Vous ne supporteriez pas de voir votre épargne baisser : l'étiquette ISR n'amortit pas les
+          baisses de marché.
         </li>
         <li>
-          <strong>Aucun support du contrat ne respecte vos exclusions.</strong> Mieux vaut changer
-          d'enveloppe, ou attendre, que choisir par défaut le fonds le moins éloigné.
+          Aucun support du contrat ne respecte vos exclusions. Mieux vaut changer d'enveloppe, ou
+          attendre, que choisir par défaut le fonds le moins éloigné.
         </li>
         <li>
-          <strong>Le total des frais dépasse ce que vous jugez raisonnable.</strong> Un contrat
-          chargé peut absorber une part importante de la performance espérée d'un support prudent.
+          Le total des frais dépasse ce que vous jugez raisonnable, sachant qu'un contrat chargé
+          peut absorber une part importante de la performance espérée d'un support prudent.
         </li>
       </ul>
 
@@ -1142,46 +1137,46 @@ export function Corps() {
       <h3>Les étapes d'une souscription ou d'un arbitrage, dans l'ordre</h3>
       <ol>
         <li>
-          <strong>Vous répondez à un questionnaire.</strong> Le distributeur doit recueillir votre
-          situation, vos objectifs, votre connaissance des marchés, votre tolérance au risque et vos
-          préférences en matière de durabilité. Répondez précisément : ce document fonde le conseil
-          qui vous sera donné.{" "}
+          Vous répondez à un questionnaire. Le distributeur doit recueillir votre situation, vos
+          objectifs, votre connaissance des marchés, votre tolérance au risque et vos préférences en
+          matière de durabilité. Répondez précisément : ce document fonde le conseil qui vous sera
+          donné.{" "}
           <LienArticle slug="questionnaire-durabilite-assurance-vie-comment-repondre">
             Notre article sur le questionnaire de durabilité
           </LienArticle>{" "}
           explique comment traduire vos exclusions dans les termes du formulaire.
         </li>
         <li>
-          <strong>Vous recevez les documents précontractuels.</strong> Le document d'informations
-          clés du contrat, la note d'information ou les conditions générales, et pour chaque support
-          envisagé son DIC ou son document d'informations spécifiques, ainsi que l'annexe SFDR.
+          Vous recevez les documents précontractuels : le document d'informations clés du contrat,
+          la note d'information ou les conditions générales, et pour chaque support envisagé son DIC
+          ou son document d'informations spécifiques, ainsi que l'annexe SFDR.
         </li>
         <li>
-          <strong>Vous faites écrire le coût total.</strong> Frais sur versement, frais de gestion
-          du contrat, frais courants de chaque support, frais d'arbitrage, frais propres aux ETF, en
-          pourcentage et en euros.
+          Vous faites écrire le coût total : frais sur versement, frais de gestion du contrat, frais
+          courants de chaque support, frais d'arbitrage, frais propres aux ETF, en pourcentage et en
+          euros.
         </li>
         <li>
-          <strong>Vous choisissez la répartition.</strong> Part du fonds en euros, part de chaque
-          unité de compte, mode de gestion libre ou pilotée, et éventuellement des versements
-          programmés pour entrer progressivement sur les marchés.
+          Vous choisissez la répartition : part du fonds en euros, part de chaque unité de compte,
+          mode de gestion libre ou pilotée, et éventuellement des versements programmés pour entrer
+          progressivement sur les marchés.
         </li>
         <li>
-          <strong>Vous rédigez la clause bénéficiaire</strong> s'il s'agit d'une assurance vie ou
-          d'un PER assurantiel. Elle détermine qui recevra les capitaux en cas de décès.
+          Vous rédigez la clause bénéficiaire s'il s'agit d'une assurance vie ou d'un PER
+          assurantiel. Elle détermine qui recevra les capitaux en cas de décès.
         </li>
         <li>
-          <strong>Vous signez et versez.</strong> Signature électronique ou papier, versement par
-          virement ou prélèvement depuis un compte à votre nom.
+          Vous signez, sur papier ou électroniquement, et versez par virement ou prélèvement depuis
+          un compte à votre nom.
         </li>
         <li>
-          <strong>L'assureur investit.</strong> Les sommes sont placées sur les supports choisis à
-          la date de valorisation prévue par le contrat ; certains contrats les laissent sur un
-          support d'attente pendant le délai de renonciation.
+          L'assureur investit. Les sommes sont placées sur les supports choisis à la date de
+          valorisation prévue par le contrat ; certains contrats les laissent sur un support
+          d'attente pendant le délai de renonciation.
         </li>
         <li>
-          <strong>Vous contrôlez l'avis d'opération,</strong> puis vous relisez vos supports une
-          fois par an : label toujours en vigueur, frais, composition.
+          Vous contrôlez l'avis d'opération, puis vous relisez vos supports une fois par an : label
+          toujours en vigueur, frais, composition.
         </li>
       </ol>
       <h3>Quels documents faut-il réunir ?</h3>
@@ -1242,26 +1237,25 @@ export function Corps() {
       <h2>Vos questions sur les fonds ISR et les ETF ISR en unités de compte</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Fonds ISR ou ETF ISR en unités de compte : ce qu'il faut retenir avant d'acheter</h2>
+      <h2>Fonds ISR ou ETF ISR en unités de compte : partez de vos exclusions et du coût total</h2>
       <p>
-        <strong>L'essentiel.</strong> Un support ISR se choisit en partant de vos exclusions et de
-        la gamme de votre contrat, puis en vérifiant la preuve écrite de la promesse et le coût
-        total annuel. Le Label ISR et Greenfin apportent un contrôle externe sur des points précis ;
-        les mentions Article 8 et Article 9 sont des déclarations à lire dans le détail. Entre un
-        ETF et un fonds actif, la performance future est inconnue ; l'écart de frais, lui, est connu
-        d'avance. Dans tous les cas, le capital investi en unités de compte n'est pas garanti.
+        Un support ISR se choisit en partant de vos exclusions et de la gamme de votre contrat, puis
+        en vérifiant la preuve écrite de la promesse et le coût total annuel. Le Label ISR et
+        Greenfin apportent un contrôle externe sur des points précis ; les mentions Article 8 et
+        Article 9 sont des déclarations à lire dans le détail. Entre un ETF et un fonds actif,
+        l'écart de frais est connu d'avance, à la différence de la performance future. Dans tous les
+        cas, le capital investi en unités de compte n'est pas garanti.
       </p>
       <p>
-        <strong>Ce qu'il en coûte de ne rien regarder.</strong> Vous pouvez payer pendant quinze ans
-        un point et demi de frais annuels de plus sans savoir ce qu'il finance (environ 10 500 €
-        pour 30 000 € dans notre exemple illustratif), ou détenir un fonds dont le nom vous rassure
-        et dont le portefeuille contient ce que vous pensiez avoir écarté.
+        Faute de regarder, vous pouvez payer pendant quinze ans un point et demi de frais annuels de
+        plus sans savoir ce qu'il finance (environ 10 500 € pour 30 000 € dans notre exemple
+        illustratif), ou détenir un fonds dont le nom vous rassure et dont le portefeuille contient
+        ce que vous pensiez avoir écarté.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Écrivez vos exclusions, demandez à votre assureur la
-        liste des supports labellisés et des ETF de votre contrat, puis passez deux ou trois fonds
-        au crible de la liste de contrôle ci-dessus. Si votre contrat ne propose rien de
-        satisfaisant,{" "}
+        Écrivez vos exclusions, demandez à votre assureur la liste des supports labellisés et des
+        ETF de votre contrat, puis passez deux ou trois fonds au crible de la liste de contrôle
+        ci-dessus. Si votre contrat ne propose rien de satisfaisant,{" "}
         <LienArticle slug="guide-achat-assurance-vie-isr">
           notre guide d'achat de l'assurance vie ISR
         </LienArticle>{" "}
@@ -1270,13 +1264,13 @@ export function Corps() {
         même pour l'épargne retraite.
       </p>
       <p>
-        <strong>Notre rôle.</strong> Ce site est édité par EXP Capital, mandataire d'intermédiaire
-        d'assurance (ORIAS n° 25005915). Le cabinet distribue des contrats d'assurance vie, de
-        capitalisation et des PER : il est donc juge et partie, et sa rémunération est décrite sur
-        la page <a href="/tarifs">tarifs</a>. Si vous souhaitez passer en revue les supports de
-        votre contrat ou comparer une proposition, vous pouvez{" "}
-        <a href="/contact">prendre rendez-vous</a> ; le premier échange est sans engagement et ne
-        constitue pas un conseil personnalisé tant que votre situation n'a pas été étudiée.
+        Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n°
+        25005915). Le cabinet distribue des contrats d'assurance vie, de capitalisation et des PER :
+        il est donc juge et partie, et sa rémunération est décrite sur la page{" "}
+        <a href="/tarifs">tarifs</a>. Si vous souhaitez passer en revue les supports de votre
+        contrat ou comparer une proposition, vous pouvez <a href="/contact">prendre rendez-vous</a>{" "}
+        ; le premier échange est sans engagement et ne constitue pas un conseil personnalisé tant
+        que votre situation n'a pas été étudiée.
       </p>
     </>
   );

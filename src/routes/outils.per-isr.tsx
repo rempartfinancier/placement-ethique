@@ -123,7 +123,7 @@ function PerIsrPage() {
             value: eur(Math.round(result.sortie.totalImpots)),
           },
         ],
-        note: "Capital net calculé à hypothèse de TMI de sortie identique à la TMI actuelle — une hypothèse prudente : si votre TMI baisse à la retraite, l'avantage réel est supérieur.",
+        note: "Capital net calculé à hypothèse de TMI de sortie identique à la TMI actuelle. L'hypothèse est prudente : si votre TMI baisse à la retraite, l'avantage réel est supérieur.",
       },
       {
         heading: "Bénéfices au-delà de l'impôt",
@@ -164,7 +164,7 @@ function PerIsrPage() {
           max={37680}
           step={100}
           unit="€"
-          hint="Plafond indicatif pour un salarié en 2026 : 10 % des revenus professionnels nets de 2025, dans la limite de 37 680 €, avec un plancher de 4 710 € si celui-ci vous est plus favorable — majorable des plafonds non utilisés des années précédentes."
+          hint="Plafond indicatif pour un salarié en 2026 : 10 % des revenus professionnels nets de 2025, dans la limite de 37 680 €, avec un plancher de 4 710 € si celui-ci vous est plus favorable. Il est majorable des plafonds non utilisés des années précédentes."
         />
         <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed">
           Source :{" "}
@@ -175,8 +175,8 @@ function PerIsrPage() {
             className="underline underline-offset-2 hover:text-foreground"
           >
             service-public.fr
-          </a>{" "}
-          — retrouvez votre plafond exact sur votre avis d'imposition, ligne « plafond épargne
+          </a>
+          . Retrouvez votre plafond exact sur votre avis d'imposition, ligne « plafond épargne
           retraite ».
         </p>
       </div>
@@ -262,10 +262,10 @@ function PerIsrPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Retraite & fiscalité"
+        eyebrow="Outil · Retraite & fiscalité"
         title={
           <>
-            PER ISR —{" "}
+            PER ISR :{" "}
             <span className="italic" style={{ color: "var(--grenat)" }}>
               économie d'impôt et capital
             </span>
@@ -279,10 +279,9 @@ function PerIsrPage() {
           {!submitted && !emailRequested && (
             <div className="space-y-6">
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Le PER n'est pas qu'un outil fiscal : c'est aussi un choix d'allocation sur 15, 20
-                ou 30 ans. Ce simulateur calcule l'économie d'impôt et le capital projeté — pour
-                vérifier ce que garantissent réellement les supports ISR d'un contrat, direction
-                notre{" "}
+                Au-delà de son effet fiscal, le PER engage un choix d'allocation sur 15, 20 ou 30
+                ans. Ce simulateur calcule l'économie d'impôt et le capital projeté. Pour vérifier
+                ce que garantissent les supports ISR d'un contrat, voyez notre{" "}
                 <Link
                   to="/outils/decodeur-label"
                   className="underline underline-offset-2 hover:text-foreground"
@@ -303,7 +302,7 @@ function PerIsrPage() {
                   }}
                 >
                   <p className="font-display text-lg text-foreground">
-                    Et si l'impôt n'était pas votre seul objectif ?
+                    Le PER sert aussi à protéger vos proches
                   </p>
                   <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
                     À TMI {tmi} %, l'économie fiscale est limitée. Le PER reste toutefois un outil
@@ -368,9 +367,8 @@ function PerIsrPage() {
                   <p className="font-display text-lg text-foreground">Au-delà de l'impôt</p>
                   <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground leading-relaxed">
                     <li>
-                      <strong className="text-foreground">Transmission hors succession :</strong>{" "}
-                      sur un PER assurantiel, en cas de décès avant 70 ans, les capitaux transmis
-                      bénéficient d'un{" "}
+                      Transmission hors succession : sur un PER assurantiel, en cas de décès avant
+                      70 ans, les capitaux transmis bénéficient d'un{" "}
                       <a
                         href="https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees"
                         target="_blank"
@@ -382,14 +380,12 @@ function PerIsrPage() {
                       , hors succession (art. 990 I du CGI).
                     </li>
                     <li>
-                      <strong className="text-foreground">Résidence principale :</strong> les
-                      versements volontaires peuvent être débloqués avant la retraite pour l'achat
-                      de votre résidence principale.
+                      Résidence principale : les versements volontaires peuvent être débloqués avant
+                      la retraite pour l'achat de votre résidence principale.
                     </li>
                     <li>
-                      <strong className="text-foreground">Indépendants :</strong> l'épargne logée
-                      dans un PER est, en principe, insaisissable pendant la phase d'épargne — une
-                      protection utile pour les entrepreneurs.
+                      Indépendants : l'épargne logée dans un PER est, en principe, insaisissable
+                      pendant la phase d'épargne, une protection utile pour les entrepreneurs.
                     </li>
                   </ul>
                 </div>
@@ -448,7 +444,7 @@ function PerIsrPage() {
                     </dl>
                     <p className="text-xs text-white/60 mt-3 leading-relaxed">
                       Capital net calculé à TMI de sortie supposée identique à votre TMI actuelle (
-                      {tmi} %) — une hypothèse prudente. Rendement non garanti : risque de perte en
+                      {tmi} %), une hypothèse prudente. Rendement non garanti : risque de perte en
                       capital sur les unités de compte. Les performances passées ne préjugent pas
                       des performances futures.
                     </p>
