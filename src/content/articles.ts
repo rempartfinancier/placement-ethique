@@ -31,6 +31,7 @@ import * as perVsAssuranceVie from "./articles/per-vs-assurance-vie-isr";
 import * as guideAchatPerIsr from "./articles/guide-achat-per-isr";
 import * as perProtectionFamiliale from "./articles/per-protection-familiale";
 import * as perEthiqueRetraite from "./articles/per-ethique-optimiser-retraite";
+import * as fondsEurosResponsables from "./articles/fonds-euros-responsables-existent-ils";
 import * as quelleEnveloppe from "./articles/quelle-enveloppe-investissement-ethique";
 import * as assuranceVieEnfants from "./articles/assurance-vie-enfants-transmettre-valeurs";
 import * as scpiIsrPanorama from "./articles/scpi-isr-environnementales-panorama";
@@ -102,6 +103,7 @@ const modules: ArticleModule[] = [
   perVsAssuranceVie,
   perProtectionFamiliale,
   perEthiqueRetraite,
+  fondsEurosResponsables,
   quelleEnveloppe,
   assuranceVieEnfants,
   scpiIsrPanorama,
