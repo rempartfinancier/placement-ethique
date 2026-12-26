@@ -37,22 +37,22 @@ const obtenir = [
   "La checklist des 8 documents à réunir (DIC, annexe SFDR, rapport périodique, historique de classification, détail des frais, justificatif de label...) avec, pour chacun, où le trouver et ce qu'il révèle.",
   "Le modèle d'email prêt à copier-coller pour réclamer en une seule fois les documents que votre assureur ne vous a pas transmis spontanément.",
   "La grille de notation sur 40, en 4 catégories de 5 critères : classification réglementaire, méthodologie d'exclusion réelle, coûts et alignement d'intérêt, reporting et preuve d'impact.",
-  "La feuille de score à remplir, et la grille de lecture de votre résultat — avec ce qu'un score bas signifie, et ce qu'il ne signifie pas.",
+  "La feuille de score à remplir et la grille de lecture de votre résultat, qui précise ce qu'un score bas signifie et les limites de ce qu'on peut en conclure.",
   "Un cas illustratif chiffré, entièrement fictif, qui montre la méthode appliquée pas à pas sur un contrat type.",
 ];
 
 const faq = [
   {
     q: "Un score bas veut-il dire que je dois vendre mon contrat ?",
-    a: "Non. Un score bas signale un manque de transparence documentaire, pas nécessairement une mauvaise performance — mais il justifie de creuser avant de renforcer la ligne, pas de la liquider dans la foulée.",
+    a: "Non. Un score bas signale un manque de transparence documentaire, sans que la performance soit forcément mauvaise. Il justifie de creuser avant de renforcer la ligne, sans la liquider dans la foulée.",
   },
   {
     q: "Mon assureur refuse de répondre à ma demande de documents, que faire ?",
-    a: "Le guide détaille la marche à suivre (relance qualifiée de réclamation écrite, délais réglementaires, saisine de la Médiation de l'Assurance) — et explique pourquoi une non-réponse est déjà, en soi, une information à noter dans votre grille.",
+    a: "Le guide détaille la marche à suivre (relance qualifiée de réclamation écrite, délais réglementaires, saisine de la Médiation de l'Assurance). Il explique aussi pourquoi une non-réponse est déjà une information à noter dans votre grille.",
   },
   {
     q: "Ce score remplace-t-il l'avis d'un conseiller ?",
-    a: "Non. Il vous donne de quoi poser les bonnes questions à un conseiller, pas de quoi vous en passer : le diagnostic évalue la transparence documentaire, pas ce qu'il faut en conclure pour votre situation patrimoniale propre.",
+    a: "Non. Il vous donne de quoi poser les bonnes questions à un conseiller. Le diagnostic évalue la transparence documentaire ; les conclusions à en tirer pour votre situation patrimoniale se discutent avec lui.",
   },
 ];
 
@@ -60,9 +60,9 @@ function GuidePage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Guide gratuit — 16 pages, format PDF"
+        eyebrow="Guide gratuit · 16 pages, format PDF"
         title={<>Assurance vie et PER « ISR »&nbsp;: le diagnostic documentaire noté sur 40</>}
-        lead="Savez-vous en 30 minutes si votre contrat étiqueté « ISR » est réellement transparent — ou juste bien marketé ? Que vous ayez déjà vos documents en main ou aucun d'entre eux, ce guide vous donne la méthode complète pour vérifier, noter, et savoir où creuser."
+        lead="Ce guide vous permet de savoir en 30 minutes si votre contrat étiqueté « ISR » est transparent ou seulement bien marketé. Que vous ayez déjà vos documents en main ou aucun d'entre eux, vous y trouvez la méthode complète pour vérifier, noter et repérer où creuser."
       >
         <LeadMagnetForm buttonText="Recevoir le PDF gratuitement" />
       </PageHero>
@@ -75,7 +75,7 @@ function GuidePage() {
           </h2>
           <p className="lead mt-5 max-w-2xl">
             Ce PDF fusionne la checklist documentaire, le modèle de relance et la grille de notation
-            en un seul outil autosuffisant — vous pouvez commencer même si vous n'avez encore reçu
+            en un seul outil autosuffisant. Vous pouvez commencer même si vous n'avez encore reçu
             aucun document de votre assureur.
           </p>
           <ul className="mt-10 grid gap-5 md:grid-cols-2">
@@ -110,8 +110,8 @@ function GuidePage() {
               Ce n'est ni une notation extra-financière, ni un conseil en investissement
               personnalisé : la grille mesure la disponibilité et la cohérence de l'information
               documentaire de votre contrat, pas la qualité intrinsèque du fonds. Quel que soit
-              votre score, le diagnostic vous dit où chercher — pas ce qu'il faut en conclure pour
-              votre situation propre. C'est l'objet du premier échange offert.
+              votre score, le diagnostic vous dit où chercher. Les conclusions à tirer pour votre
+              situation propre sont l'objet du premier échange offert.
             </p>
           </div>
         </div>

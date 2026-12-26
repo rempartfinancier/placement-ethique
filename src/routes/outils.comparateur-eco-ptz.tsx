@@ -63,18 +63,18 @@ type Categorie = {
 const CATEGORIES: Categorie[] = [
   {
     id: "1-vitrage",
-    label: "1 action — parois vitrées",
+    label: "1 action : parois vitrées",
     plafond: 7000,
     dureeMax: 15,
     detail: "Remplacement de fenêtres ou portes-fenêtres, seul, sans autre action de travaux.",
   },
   {
     id: "1-autre",
-    label: "1 action — autre nature",
+    label: "1 action : autre nature",
     plafond: 15000,
     dureeMax: 15,
     detail:
-      "Isolation des combles, changement de chaudière ou de mode de chauffage, etc. — une seule action.",
+      "Isolation des combles, changement de chaudière ou de mode de chauffage, etc. (une seule action).",
   },
   {
     id: "2-actions",
@@ -103,7 +103,7 @@ const CATEGORIES: Categorie[] = [
     plafond: 10000,
     dureeMax: 15,
     detail:
-      "Réhabilitation d'un système d'assainissement individuel — pas de qualification RGE exigée ici.",
+      "Réhabilitation d'un système d'assainissement individuel. Pas de qualification RGE exigée ici.",
   },
 ];
 
@@ -113,7 +113,7 @@ const ELIGIBILITE: { q: string; a: ReactNode }[] = [
     a: (
       <>
         Un logement achevé depuis plus de deux ans à la date de début des travaux, qui constitue ou
-        est destiné à constituer une résidence principale — occupée dans les six mois suivant la
+        est destiné à constituer une résidence principale, occupée dans les six mois suivant la
         clôture du prêt. Vous pouvez être propriétaire occupant ou propriétaire bailleur.
       </>
     ),
@@ -123,7 +123,7 @@ const ELIGIBILITE: { q: string; a: ReactNode }[] = [
     a: (
       <>
         Non. Contrairement à MaPrimeRénov', dont le montant varie selon vos revenus, l'éco-PTZ est
-        attribué sans aucune condition de ressources — c'est l'un des points qui le distingue.
+        attribué sans aucune condition de ressources.
       </>
     ),
   },
@@ -176,7 +176,7 @@ const ELIGIBILITE: { q: string; a: ReactNode }[] = [
         Sous conditions, oui : un éco-PTZ complémentaire peut être souscrit dans les cinq ans
         suivant l'émission du premier, à condition de financer des travaux différents et de rester
         sous le plafond cumulé applicable (jusqu'à 50 000 € si l'un des deux prêts relève de la
-        rénovation globale). Ce plafond s'apprécie par logement, et non par emprunteur — les
+        rénovation globale). Ce plafond s'apprécie par logement, et non par emprunteur. Les
         modalités précises sont à vérifier auprès de votre banque, seule décisionnaire.
       </>
     ),
@@ -186,9 +186,8 @@ const ELIGIBILITE: { q: string; a: ReactNode }[] = [
     a: (
       <>
         Non. L'éco-PTZ reste un prêt bancaire : l'établissement prêteur instruit votre dossier,
-        vérifie les devis et les qualifications RGE, et reste libre de l'accorder ou non. L'État se
-        contente de compenser l'absence d'intérêts auprès de la banque — il ne garantit pas l'octroi
-        du prêt.
+        vérifie les devis et les qualifications RGE, et reste libre de l'accorder ou non. L'État
+        compense l'absence d'intérêts auprès de la banque, sans garantir l'octroi du prêt.
       </>
     ),
   },
@@ -274,7 +273,7 @@ function ComparateurEcoPtzPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Financer une rénovation"
+        eyebrow="Outil · Financer une rénovation"
         title={
           <>
             Éco-PTZ ou prêt travaux classique :{" "}
@@ -284,10 +283,10 @@ function ComparateurEcoPtzPage() {
             ?
           </>
         }
-        lead="L'éco-prêt à taux zéro finance une partie de vos travaux de rénovation énergétique sans un centime d'intérêts, dans la limite d'un plafond qui dépend du nombre d'actions réalisées. Comparez-le à un prêt travaux classique, mensualité par mensualité."
+        lead="L'éco-prêt à taux zéro finance une partie de vos travaux de rénovation énergétique sans intérêts, dans la limite d'un plafond qui dépend du nombre d'actions réalisées. Comparez-le à un prêt travaux classique, mensualité par mensualité."
       >
         <span className="badge-verifie">
-          <BadgeCheck size={13} aria-hidden /> Plafonds et durées vérifiés le 8 juillet 2026 —
+          <BadgeCheck size={13} aria-hidden /> Plafonds et durées vérifiés le 8 juillet 2026 sur
           service-public.gouv.fr, france-renov.gouv.fr, anil.org
         </span>
       </PageHero>
@@ -296,7 +295,7 @@ function ComparateurEcoPtzPage() {
         <div className="container-prose max-w-6xl">
           <p className="eyebrow">Le simulateur</p>
           <h2 className="display-2 mt-4 max-w-2xl">
-            Fixez le montant, la durée — comparez les deux financements
+            Fixez le montant et la durée, puis comparez les deux financements
           </h2>
 
           <div className="mt-10 grid md:grid-cols-12 gap-8">
@@ -513,8 +512,8 @@ function ComparateurEcoPtzPage() {
           <p className="eyebrow">Avant de vous décider</p>
           <h2 className="display-2 mt-4">Les conditions d'éligibilité de l'éco-PTZ</h2>
           <p className="lead mt-5">
-            Sept questions directes pour vérifier que votre projet coche les cases — plafonds,
-            durées et cumul avec MaPrimeRénov' inclus.
+            Sept questions pour vérifier l'éligibilité de votre projet, plafonds, durées et cumul
+            avec MaPrimeRénov' compris.
           </p>
 
           <div className="mt-8 rounded-2xl border border-border bg-card px-6 divide-y divide-border">
@@ -561,8 +560,8 @@ function ComparateurEcoPtzPage() {
               className="underline underline-offset-2 hover:text-foreground"
             >
               anil.org
-            </a>{" "}
-            — consultées le 8 juillet 2026. Ces paramètres réglementaires évoluent par arrêté :
+            </a>
+            , consultées le 8 juillet 2026. Ces paramètres réglementaires évoluent par arrêté :
             revérifiez-les avant toute décision.
           </p>
 
@@ -576,16 +575,16 @@ function ComparateurEcoPtzPage() {
             <p className="text-sm text-muted-foreground leading-relaxed">
               Ce comparateur est un outil pédagogique gratuit, sans lien avec une offre de crédit :
               EXP Capital n'intervient pas sur le financement bancaire de vos travaux. Il donne une
-              piste de coût comparé — l'offre de prêt chiffrée, ferme et définitive, ne peut venir
+              piste de coût comparé. L'offre de prêt chiffrée, ferme et définitive, ne peut venir
               que d'une banque. Si cette rénovation s'inscrit dans un projet patrimonial plus large,
               échangez avec un conseiller pour la resituer dans votre stratégie globale (fiscalité,
-              épargne, autres objectifs) —{" "}
+              épargne, autres objectifs).{" "}
               <Link
                 to="/articles/$slug"
                 params={{ slug: "dispositifs-fiscaux-demarche-ethique" }}
                 className="font-medium text-foreground underline underline-offset-2 hover:text-[var(--grenat)]"
               >
-                notre article sur les dispositifs fiscaux compatibles avec une démarche éthique
+                Notre article sur les dispositifs fiscaux compatibles avec une démarche éthique
               </Link>{" "}
               détaille comment l'éco-PTZ s'articule avec d'autres leviers comme le Denormandie ou le
               Girardin.
@@ -597,7 +596,7 @@ function ComparateurEcoPtzPage() {
       <CTA
         eyebrow="Rénovation et stratégie patrimoniale"
         title="Une rénovation énergétique se pense rarement seule"
-        text="Fiscalité, épargne de précaution, autres objectifs patrimoniaux : échangez avec un conseiller pour voir comment ce financement s'articule avec le reste de votre stratégie — sans frais, sans engagement."
+        text="Fiscalité, épargne de précaution, autres objectifs patrimoniaux : échangez avec un conseiller pour voir comment ce financement s'articule avec le reste de votre stratégie, sans frais ni engagement."
       />
     </SiteLayout>
   );

@@ -3,8 +3,8 @@ import { ArrowRight } from "lucide-react";
 
 export function CTA({
   eyebrow = "Prochaine étape",
-  title = "Parlons de ce que votre épargne finance vraiment",
-  text = "Un premier échange de 30 minutes, sans engagement, pour cartographier votre situation, vos objectifs et vos exigences — et identifier les leviers les plus pertinents pour vous.",
+  title = "Parlons de ce que votre épargne finance",
+  text = "Un premier échange de 30 minutes, sans engagement, pour faire le point sur votre situation, vos objectifs et vos exigences. Vous repartez avec des pistes et la liste de ce qu'il reste à vérifier.",
 }: {
   eyebrow?: string;
   title?: string;

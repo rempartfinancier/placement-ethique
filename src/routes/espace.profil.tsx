@@ -99,7 +99,7 @@ function ProfilPage() {
                 className="bg-muted/50"
               />
               <p className="mt-1 text-xs text-muted-foreground">
-                Affiché pour information — pour le changer, contactez le cabinet (vérification
+                Affiché pour information. Pour le changer, contactez le cabinet (vérification
                 d'identité oblige).
               </p>
             </div>
@@ -176,15 +176,14 @@ function ProfilPage() {
               et les données associées, écrivez-nous à{" "}
               <a href="mailto:contact@placement-ethique.fr" className="underline">
                 contact@placement-ethique.fr
-              </a>{" "}
-              — nous confirmons sous 30 jours, sous réserve des obligations légales de conservation
+              </a>
+              . Nous confirmons sous 30 jours, sous réserve des obligations légales de conservation
               propres aux intermédiaires financiers.
             </li>
             <li>
               <strong className="text-foreground">Aucun autre usage :</strong> pas de newsletter
               sans opt-in séparé, pas de transmission à un tiers commercial, pas de profilage
-              automatisé — les recommandations sont écrites par un conseiller, pas par un
-              algorithme.
+              automatisé. Les recommandations sont écrites par un conseiller.
             </li>
           </ul>
         </div>
@@ -194,14 +193,14 @@ function ProfilPage() {
       <div className="card-paper mt-6 p-6">
         <h2 className="font-display text-xl text-foreground">Registre de vos consentements</h2>
         <p className="mt-1.5 text-sm text-muted-foreground">
-          Chaque consentement donné lors d'une transmission de dossier est archivé ici — libellé
-          exact, version, date. C'est votre trace autant que la nôtre.
+          Chaque consentement donné lors d'une transmission de dossier est archivé ici avec son
+          libellé exact, sa version et sa date.
         </p>
         {consents.isLoading ? (
           <div className="mt-5 h-16 animate-pulse rounded-xl bg-muted" />
         ) : !consents.data || consents.data.length === 0 ? (
           <p className="mt-5 rounded-xl bg-muted/50 px-4 py-3 text-sm text-muted-foreground">
-            Aucun consentement enregistré pour l'instant — vous n'avez encore transmis aucun
+            Aucun consentement enregistré pour l'instant : vous n'avez encore transmis aucun
             dossier.
           </p>
         ) : (
@@ -236,8 +235,8 @@ function ProfilPage() {
         ou{" "}
         <Link to="/contact" className="underline">
           écrivez-nous
-        </Link>{" "}
-        — un humain répond.
+        </Link>
+        . Un humain vous répond.
       </p>
     </div>
   );

@@ -30,7 +30,7 @@ export function NewsletterSignup() {
     return (
       <p className="mt-5 flex items-center gap-2 text-sm text-white/80">
         <CheckCircle2 size={16} style={{ color: "var(--grenat-clair)" }} aria-hidden /> Inscription
-        confirmée — à bientôt.
+        confirmée. À bientôt.
       </p>
     );
   }

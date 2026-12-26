@@ -109,7 +109,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
     if (avecEnveloppe && contratPreset && contratPreset.statut === "À VALIDER") {
       liste.push({
         code: "frais-a-valider" as const,
-        message: `Frais du contrat ${contratPreset.libelle} repris de la simulation de référence du cabinet — à confirmer en rendez-vous avant toute décision. ${contratPreset.modaliteSouscription}`,
+        message: `Frais du contrat ${contratPreset.libelle} repris de la simulation de référence du cabinet, à confirmer en rendez-vous avant toute décision. ${contratPreset.modaliteSouscription}`,
       });
     }
     return liste;
@@ -185,7 +185,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
           {
             label: "Frais",
             value: avecEnveloppe
-              ? `${pct(etat.fraisEntreePct)} % d'entrée · ${pct(etat.fraisGestionUcPct, 2)} %/an UC${avecFondsEuros ? ` · ${pct(etat.fraisGestionFondsEurosPct, 2)} %/an fonds euros` : ""}${contratPreset ? ` (préréglage ${contratPreset.libelle}${contratPreset.statut === "À VALIDER" ? " — à confirmer en rendez-vous" : ""})` : ""} — hors frais d'arbitrage et de sortie éventuels`
+              ? `${pct(etat.fraisEntreePct)} % d'entrée · ${pct(etat.fraisGestionUcPct, 2)} %/an UC${avecFondsEuros ? ` · ${pct(etat.fraisGestionFondsEurosPct, 2)} %/an fonds euros` : ""}${contratPreset ? ` (préréglage ${contratPreset.libelle}${contratPreset.statut === "À VALIDER" ? ", à confirmer en rendez-vous" : ""})` : ""}, hors frais d'arbitrage et de sortie éventuels`
               : `${pct(etat.fraisGestionUcPct)} %/an de gestion (pas de frais d'entrée en épargne libre)`,
           },
           ...(etat.enveloppe === "av"
@@ -262,7 +262,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
             ? [
                 {
                   label: "Économie d'impôt à l'entrée (PER)",
-                  value: `${eur(Math.round(resultat.fiscal.economieImpotEntree))} — affichée à part, non capitalisée`,
+                  value: `${eur(Math.round(resultat.fiscal.economieImpotEntree))} (affichée à part, non capitalisée)`,
                 },
               ]
             : []),
@@ -271,7 +271,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
       {
         heading: "Trajectoire année par année",
         rows: resultat.lignes.map((l) => ({
-          label: `Année ${l.annee} — versé ${eur(l.cumulVerseBrut)}`,
+          label: `Année ${l.annee} · versé ${eur(l.cumulVerseBrut)}`,
           value: `${eur(Math.round(l.capitalFinAnnee))}${avecEnveloppe ? ` (net si rachat : ${eur(Math.round(l.capitalNetSiRachat))})` : ""}`,
         })),
         note: "Versements bruts, produits nets de frais de gestion. Aucun rachat en cours de contrat dans cette version.",
@@ -376,7 +376,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
               ℹ Le fonds en euros classique est majoritairement investi en obligations (souveraines
               et d'entreprises) : sa composition extra-financière dépend de l'assureur et n'est
               généralement pas labellisée ISR. Si l'alignement de cette poche avec vos exigences
-              compte pour vous, le sujet se vérifie contrat par contrat — parlez-en à votre
+              compte pour vous, le sujet se vérifie contrat par contrat. Parlez-en à votre
               conseiller.
             </div>
           )}
@@ -392,7 +392,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
           max={RENDEMENTS.uc.maxPct}
           step={0.1}
           unit="%"
-          hint="Hypothèse librement modifiable, non contractuelle — net des frais internes des supports, avant frais de gestion du contrat. Les performances passées ne préjugent pas des performances futures."
+          hint="Hypothèse librement modifiable, non contractuelle. Le rendement s'entend net des frais internes des supports et avant frais de gestion du contrat. Les performances passées ne préjugent pas des performances futures."
         />
         <div className="mt-2 flex flex-wrap items-center gap-2">
           {PRESETS_TAUX_UC.map((p) => (
@@ -421,7 +421,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
           max={RENDEMENTS.fondsEuros.maxPct}
           step={0.1}
           unit="%"
-          hint="Hypothèse non contractuelle — le rendement réellement servi par l'assureur varie chaque année."
+          hint="Hypothèse non contractuelle. Le rendement servi par l'assureur varie chaque année."
         />
       )}
 
@@ -454,8 +454,8 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                     <p className="font-medium text-sm text-foreground">{contrat.libelle}</p>
                     <p className="text-xs text-muted-foreground mt-1">
                       {contrat.assureur}
-                      {grille ? ` — ${pct(grille.gestionUcPct, 2)} %/an` : ""}
-                      {contrat.statut === "À VALIDER" ? " — frais à confirmer" : ""}
+                      {grille ? ` · ${pct(grille.gestionUcPct, 2)} %/an` : ""}
+                      {contrat.statut === "À VALIDER" ? ", frais à confirmer" : ""}
                     </p>
                   </button>
                 );
@@ -484,7 +484,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
               unit="%"
             />
             <SliderField
-              label="Frais de gestion annuels — supports (UC)"
+              label="Frais de gestion annuels : supports (UC)"
               value={etat.fraisGestionUcPct}
               onChange={(v) => dispatch({ type: "FRAIS_GESTION_UC", valeur: v })}
               min={0}
@@ -494,7 +494,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
             />
             {avecFondsEuros && (
               <SliderField
-                label="Frais de gestion annuels — fonds en euros"
+                label="Frais de gestion annuels : fonds en euros"
                 value={etat.fraisGestionFondsEurosPct}
                 onChange={(v) => dispatch({ type: "FRAIS_GESTION_FONDS_EUROS", valeur: v })}
                 min={0}
@@ -578,7 +578,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
       <details className="rounded-xl border border-border bg-card">
         <summary className="cursor-pointer select-none px-4 py-3 text-sm font-medium text-foreground">
           Options avancées{" "}
-          <span className="text-muted-foreground font-normal">— indexation, inflation</span>
+          <span className="text-muted-foreground font-normal">(indexation, inflation)</span>
         </summary>
         <div className="px-4 pb-5 pt-4 space-y-6 border-t border-border/60">
           <SliderField
@@ -671,7 +671,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                   }}
                 >
                   <p className="eyebrow" style={{ color: "oklch(0.8 0.08 82)" }}>
-                    Projection à {etat.dureeAnnees} ans — {LIBELLE_ENVELOPPE[etat.enveloppe]}
+                    Projection à {etat.dureeAnnees} ans · {LIBELLE_ENVELOPPE[etat.enveloppe]}
                   </p>
                   <p className="font-display text-5xl mt-3" style={{ color: "var(--grenat)" }}>
                     {eur(Math.round(resultat.capitalNet))}
@@ -681,7 +681,7 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                       ? "net de frais et de fiscalité de sortie"
                       : "net de frais (aucune fiscalité appliquée)"}
                     {resultat.capitalNetReel !== null &&
-                      ` — soit ${eur(Math.round(resultat.capitalNetReel))} en euros d'aujourd'hui`}
+                      `, soit ${eur(Math.round(resultat.capitalNetReel))} en euros d'aujourd'hui`}
                   </p>
                   <dl className="mt-6 space-y-3 text-sm">
                     <Row k="Versements bruts cumulés" v={eur(resultat.versementsBrutsCumules)} />
@@ -727,8 +727,8 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                   {resultat.fiscal && resultat.fiscal.economieImpotEntree > 0 && (
                     <p className="text-xs mt-4 text-white/70 leading-relaxed">
                       Économie d'impôt à l'entrée (PER) :{" "}
-                      {eur(Math.round(resultat.fiscal.economieImpotEntree))} — affichée à part, non
-                      capitalisée dans la projection.
+                      {eur(Math.round(resultat.fiscal.economieImpotEntree))} (affichée à part, non
+                      capitalisée dans la projection).
                     </p>
                   )}
                   <Link to="/contact" className="btn-grenat mt-8 w-full justify-center">
@@ -782,14 +782,13 @@ export function ProjectionPlacement({ etatInitial }: Props) {
                 </div>
 
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  Envie de voir à quoi ressemble un portefeuille responsable réel ?{" "}
                   <Link
                     to="/outils/portefeuilles-types"
                     className="text-foreground underline underline-offset-4"
                   >
                     Consultez nos exemples de portefeuilles types
-                  </Link>{" "}
-                  — présentés à titre d'illustration, jamais comme une recommandation.
+                  </Link>
+                  , présentés à titre d'illustration, jamais comme une recommandation.
                 </p>
 
                 <p className="text-xs text-muted-foreground leading-relaxed border-t border-border/60 pt-4">

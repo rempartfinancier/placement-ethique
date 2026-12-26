@@ -187,7 +187,7 @@ const RISK_SUMMARIES: Record<ProfileLabel, string> = {
   Équilibré:
     "Vos réponses indiquent une tolérance modérée à la volatilité, en échange d'un potentiel de rendement supérieur à celui d'un support garanti. Un équilibre entre poche obligataire et poche actions correspond généralement à ce profil.",
   Dynamique:
-    "Vos réponses indiquent un horizon long et une réelle capacité à traverser un creux de marché sans céder à la panique. Une allocation cohérente avec ce profil peut faire une large place aux actions.",
+    "Vos réponses indiquent un horizon long et une capacité à traverser un creux de marché sans céder à la panique. Une allocation cohérente avec ce profil peut faire une large place aux actions.",
 };
 
 /* ─────────────────── Les 2 questions facultatives (préférences) ─────────────────── */
@@ -261,7 +261,7 @@ function ScoreGauge({ label, score }: { label: string; score: number }) {
       <div className="flex items-baseline justify-between gap-3">
         <p className="text-sm font-medium text-foreground">{label}</p>
         <p className="text-sm text-muted-foreground">
-          <span className="font-semibold text-foreground">{score}</span>/15 — {bandOf(score)}
+          <span className="font-semibold text-foreground">{score}</span>/15 · {bandOf(score)}
         </p>
       </div>
       <div className="relative mt-2 h-2 rounded-full bg-border overflow-hidden">
@@ -337,7 +337,7 @@ function ProfilInvestisseurPage() {
   }, [answers, scores, priorites, exclusions]);
 
   const buildDoc = (): PdfDoc => ({
-    title: "Profil investisseur — piste indicative",
+    title: "Profil investisseur : piste indicative",
     subtitle: `Profil ${scores.label} · capacité ${scores.capacity}/15 · tolérance ${scores.tolerance}/15`,
     source: "profil-investisseur",
     sections: [
@@ -396,13 +396,13 @@ function ProfilInvestisseurPage() {
       },
     ],
     disclaimer:
-      "Outil pédagogique et indicatif. Ce quiz ne calcule ni un conseil en investissement ni une allocation personnalisée : il vous donne une première piste de lecture. L'examen complet de votre situation et toute allocation vous concernant réellement ne se construisent qu'en rendez-vous, avec un conseiller.",
+      "Outil pédagogique et indicatif. Ce quiz ne calcule ni un conseil en investissement ni une allocation personnalisée : il vous donne une première piste de lecture. L'examen complet de votre situation et toute allocation vous concernant ne se construisent qu'en rendez-vous, avec un conseiller.",
   });
 
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Quiz"
+        eyebrow="Outil · Quiz"
         title={
           <>
             Quel{" "}
@@ -412,7 +412,7 @@ function ProfilInvestisseurPage() {
             êtes-vous ?
           </>
         }
-        lead="Dix questions pour mesurer séparément votre capacité de risque (votre situation) et votre tolérance au risque (votre tempérament) — puis deux questions facultatives pour amorcer l'échange sur vos priorités extra-financières. Environ 3 minutes ; le résultat est une piste, pas une allocation."
+        lead="Dix questions pour mesurer séparément votre capacité de risque (votre situation) et votre tolérance au risque (votre tempérament), puis deux questions facultatives pour amorcer l'échange sur vos priorités extra-financières. Environ 3 minutes ; le résultat est une piste, pas une allocation."
       />
 
       <section className="section">
@@ -533,12 +533,12 @@ function ProfilInvestisseurPage() {
                 </div>
 
                 <p className="mt-6 text-xs text-muted-foreground leading-relaxed border-t border-border/60 pt-4">
-                  Important : ces réponses ne filtrent et ne sélectionnent aucun fonds
-                  automatiquement. Un cabinet qui vérifie ce que les labels garantissent avant d'en
-                  parler doit vérifier de la même façon ce qu'un fonds exclut réellement — fonds par
-                  fonds, sur la base du document d'informations clés (DIC) et du reporting SFDR,
-                  jamais sur une promesse marketing. Vos réponses ici ouvrent cette vérification en
-                  rendez-vous, elles ne la remplacent pas.
+                  Ces réponses ne filtrent et ne sélectionnent aucun fonds automatiquement. Un
+                  cabinet qui vérifie ce que les labels garantissent avant d'en parler doit vérifier
+                  de la même façon ce qu'un fonds exclut, fonds par fonds, sur la base du document
+                  d'informations clés (DIC) et du reporting SFDR, sans se fier aux promesses
+                  marketing. Vos réponses ici ouvrent cette vérification en rendez-vous sans la
+                  remplacer.
                 </p>
               </div>
 
@@ -622,7 +622,7 @@ function ProfilInvestisseurPage() {
                 className="rounded-2xl border p-8 md:p-10"
                 style={{ borderColor: "var(--grenat)" }}
               >
-                <p className="eyebrow">Piste — votre profil de risque</p>
+                <p className="eyebrow">Piste : votre profil de risque</p>
                 <h2 className="font-display text-4xl mt-3 text-foreground">{scores.label}</h2>
                 <p className="mt-6 text-foreground/85 leading-relaxed">
                   {RISK_SUMMARIES[scores.label]}
@@ -641,7 +641,7 @@ function ProfilInvestisseurPage() {
 
               <div className="rounded-2xl border border-border bg-card p-8">
                 <div className="flex flex-wrap items-center gap-3">
-                  <p className="eyebrow mb-0">Piste — exemple de portefeuille type</p>
+                  <p className="eyebrow mb-0">Piste · exemple de portefeuille type</p>
                   {profilType.statut === "SOURCÉ" ? (
                     <span className="badge-verifie">
                       <CheckCircle2 size={13} aria-hidden /> Vérifié
@@ -666,8 +666,8 @@ function ProfilInvestisseurPage() {
                 <p className="eyebrow">Vos priorités à évoquer avec le conseiller</p>
                 {priorites.length === 0 && exclusions.length === 0 ? (
                   <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                    Vous n'avez renseigné aucune priorité extra-financière particulière — nous en
-                    parlerons directement en rendez-vous.
+                    Vous n'avez renseigné aucune priorité extra-financière particulière. Nous en
+                    parlerons en rendez-vous.
                   </p>
                 ) : (
                   <div className="mt-3 space-y-2.5 text-sm">

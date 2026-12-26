@@ -20,9 +20,8 @@ export function SiteFooter() {
           </div>
           <p className="mt-5 text-sm leading-relaxed text-white/70">
             Cabinet de conseil en gestion de patrimoine spécialisé dans l'investissement éthique et
-            responsable. Nous accompagnons les épargnants qui veulent que leur argent serve leurs
-            valeurs — en vérifiant ce que les labels garantissent vraiment, plutôt qu'en croyant les
-            brochures sur parole.
+            responsable. Avant de proposer un support, nous vérifions ce que son label garantit et
+            ce qu'il détient.
           </p>
           <h4 className="font-display text-base mt-8 mb-1 text-[var(--grenat-clair)]">
             La newsletter

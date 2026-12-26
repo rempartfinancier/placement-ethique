@@ -46,7 +46,7 @@ const conseillers = [
     nom: "Sébastien Petrisot",
     role: "Responsable relations investisseurs",
     linkedin: "https://www.linkedin.com/in/s%C3%A9bastien-p%C3%A9trisot-a94832111/",
-    bio: "Sébastien n'a pas choisi ce métier pour parler de finance en théorie, mais pour aider les épargnants à prendre de meilleures décisions. Ce qu'il exige d'un placement responsable tient en deux mots : des règles claires et des actifs tangibles. Une méthodologie qui se lit noir sur blanc, des critères qui se retrouvent dans le portefeuille — pas une promesse posée sur une plaquette.",
+    bio: "Sébastien fait ce métier pour aider les épargnants à prendre de meilleures décisions. D'un placement responsable, il attend des règles claires et des actifs tangibles : une méthodologie écrite noir sur blanc et des critères que l'on retrouve dans le portefeuille.",
   },
   {
     img: "/alexandre.jpg",
@@ -54,7 +54,7 @@ const conseillers = [
     nom: "Alexandre Pollet",
     role: "Communication, contenu et partenariats",
     linkedin: "https://www.linkedin.com/in/alexandre-pollet-98704ba1/",
-    bio: "Alexandre veille à ce que la pédagogie reste au centre de notre démarche. Il décortique les offres du marché — méthodologies des labels, documents réglementaires, reportings —, structure nos comparatifs et s'assure que nos partenaires acceptent le niveau d'exigence que nous affichons ici : transparence sur les frais, réponses claires aux questions qui fâchent.",
+    bio: "Alexandre lit les offres du marché (méthodologies des labels, documents réglementaires, reportings) et en tire nos comparatifs. Il s'assure aussi que nos partenaires acceptent ce que nous exigeons ici : des frais publiés et des réponses nettes aux questions qui fâchent.",
   },
 ];
 
@@ -62,13 +62,12 @@ const valeurs = [
   {
     icon: SearchCheck,
     titre: "Vérification",
-    phrase: "Nous sourçons avant d'affirmer — jamais l'inverse.",
+    phrase: "Nous cherchons la source avant d'écrire une affirmation.",
   },
   {
     icon: Eye,
     titre: "Transparence sur la rémunération",
-    phrase:
-      "Qui nous paie, combien et pourquoi : notre grille est publiée en clair, chiffre par chiffre.",
+    phrase: "Qui nous paie et combien : notre grille est publiée, chiffre par chiffre.",
   },
   {
     icon: Scale,
@@ -80,7 +79,7 @@ const valeurs = [
     icon: CalendarCheck,
     titre: "Constance dans la durée",
     phrase:
-      "L'accompagnement ne s'arrête pas à la signature : nous vérifions dans le temps que vos placements restent alignés avec vos exigences.",
+      "Après la signature, nous vérifions dans le temps que vos placements correspondent encore à vos exigences.",
   },
 ];
 
@@ -100,7 +99,7 @@ function AProposPage() {
             .
           </>
         }
-        lead="Derrière ce site, pas d'algorithme ni de plateau téléphonique : deux conseillers indépendants qui pensent qu'un placement responsable doit être lisible, vérifiable et cohérent avec vos valeurs — et que cette cohérence se démontre, pièces à l'appui, plutôt qu'elle ne se proclame."
+        lead="Ce site est tenu par deux conseillers en gestion de patrimoine. Nous jugeons un placement responsable sur ses documents, et nous montrons les nôtres : qui nous sommes, comment nous sommes payés, pour qui nous travaillons."
       />
 
       {/* 1. Qui sommes-nous ? */}
@@ -109,7 +108,7 @@ function AProposPage() {
           <div className="text-center mb-14">
             <p className="eyebrow justify-center">Qui sommes-nous ?</p>
             <h2 className="display-2 mt-4">
-              Deux personnes réelles, joignables, responsables de ce qu'elles écrivent
+              Deux personnes joignables, qui signent ce qu'elles écrivent
             </h2>
           </div>
 
@@ -163,37 +162,31 @@ function AProposPage() {
                 <p>
                   Labels qui se multiplient, fonds reclassés du jour au lendemain vers des
                   catégories réglementaires moins exigeantes, promesses d'impact rarement vérifiées
-                  : l'investissement responsable a un problème de confiance — et il l'a bien
-                  cherché. Beaucoup d'épargnants qui veulent que leur argent serve leurs valeurs
-                  finissent par renoncer, non par manque de produits, mais faute de savoir à qui se
-                  fier.
+                  : l'investissement responsable a un problème de confiance, et il l'a mérité.
+                  Beaucoup d'épargnants qui veulent que leur argent serve leurs valeurs finissent
+                  par renoncer, faute de savoir à qui se fier.
                 </p>
                 <p>
-                  Placement-ethique.fr est né pour répondre à cette défiance avec la même rigueur
-                  qu'un gestionnaire de patrimoine applique à la fiscalité ou à l'allocation
-                  d'actifs : vérifier avant d'affirmer, sourcer avant de proposer, et dire
-                  clairement ce qui est solide — et ce qui ne l'est pas. Nous lisons les documents
-                  réglementaires plutôt que les brochures, et nous écrivons publiquement ce que nous
-                  en concluons.
+                  Placement-ethique.fr répond à cette défiance avec la rigueur qu'un gestionnaire de
+                  patrimoine applique à la fiscalité ou à l'allocation d'actifs. Nous lisons les
+                  documents réglementaires avant les brochures, et nous écrivons publiquement ce que
+                  nous en concluons.
                 </p>
                 <div className="my-6 border-l-2 py-1 pl-6" style={{ borderColor: "var(--grenat)" }}>
                   <p className="text-[15px] leading-relaxed text-foreground/85">
-                    Soyons clairs sur un point : nous ne prétendons pas détenir une vérité
-                    définitive sur ce qui est « vraiment » éthique. Il n'existe pas de référentiel
-                    unique et incontesté en la matière, et quiconque affirme le contraire cherche
-                    surtout à vous vendre le sien. Notre métier est de vérifier les faits — ce qu'un
-                    label garantit, ce qu'un fonds détient, ce qu'un reporting publie. Là où
-                    plusieurs lectures légitimes coexistent — exclure les secteurs controversés ou y
-                    rester pour peser en tant qu'actionnaire, se satisfaire d'un label ou exiger
-                    davantage — nous vous présentons les options et leurs nuances, plutôt que
-                    d'imposer la nôtre.
+                    Nous ne prétendons pas savoir mieux que vous ce qui est éthique. Il n'existe pas
+                    de référentiel unique et incontesté, et quiconque affirme le contraire cherche
+                    surtout à vous vendre le sien. Notre métier est de vérifier des faits : ce qu'un
+                    label garantit, ce qu'un fonds détient, ce qu'un reporting publie. Quand
+                    plusieurs lectures se défendent (exclure les secteurs controversés ou y rester
+                    pour peser comme actionnaire, se satisfaire d'un label ou exiger davantage),
+                    nous vous présentons les options sans imposer la nôtre.
                   </p>
                 </div>
                 <p>
-                  Notre indépendance se mesure à un fait simple : nous n'avons aucun fonds « maison
-                  » à défendre, aucune banque ni société de gestion actionnaire de notre structure.
-                  Nos liens commerciaux existent — ils sont décrits plus bas et chiffrés sur notre
-                  page de tarifs, pas dissimulés en bas de page.
+                  Nous n'avons aucun fonds « maison » à défendre, et aucune banque ni société de
+                  gestion n'est actionnaire de notre structure. Nous avons en revanche des liens
+                  commerciaux : ils sont décrits plus bas et chiffrés sur notre page de tarifs.
                 </p>
               </div>
             </div>
@@ -228,18 +221,18 @@ function AProposPage() {
       <section className="section border-b border-border/40">
         <div className="container-prose max-w-3xl text-center">
           <p className="eyebrow justify-center">Notre approche éditoriale</p>
-          <h2 className="display-2 mt-4">Éclairer d'abord. Vendre, jamais.</h2>
+          <h2 className="display-2 mt-4">Ce que nous publions, et pourquoi</h2>
           <div className="mt-6 space-y-4 text-[16px] leading-relaxed text-foreground/80">
             <p>
-              Nous publions, en clair, les réponses aux questions que les épargnants se posent
-              réellement : ce que coûte un placement, ce qu'un label garantit — et ne garantit pas
-              —, les limites d'un produit, les comparaisons que l'industrie préfère éviter. Ce que
-              d'autres réservent à un rendez-vous commercial, nous le mettons en ligne.
+              Nous publions les réponses aux questions que les épargnants nous posent : ce que coûte
+              un placement, ce qu'un label garantit et ce qu'il laisse de côté, les limites d'un
+              produit, les comparaisons que le secteur évite. Ce que d'autres réservent à un
+              rendez-vous commercial est ici en ligne.
             </p>
             <p>
-              Notre conviction : un épargnant bien informé prend de meilleures décisions — et
-              devient, le moment venu, un client serein. C'est aussi une question de cohérence : on
-              ne peut pas reprocher au marché son opacité et cultiver la sienne.
+              Un épargnant bien informé décide mieux, et nous préférons des clients qui savent ce
+              qu'ils signent. On ne peut pas non plus reprocher au marché son opacité et cultiver la
+              sienne.
             </p>
           </div>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -247,7 +240,7 @@ function AProposPage() {
               Parcourir nos articles <ArrowRight size={15} />
             </Link>
             <Link to="/questions" className="btn-ghost">
-              Lire nos réponses franches <ArrowRight size={15} />
+              Lire nos réponses <ArrowRight size={15} />
             </Link>
           </div>
         </div>
@@ -264,25 +257,23 @@ function AProposPage() {
             }}
           >
             <p className="eyebrow" style={{ color: "var(--grenat)" }}>
-              Transparence radicale
+              Notre rémunération
             </p>
             <h2 className="display-3 mt-3 font-display">Comment sommes-nous rémunérés ?</h2>
             <div className="mt-6 space-y-5 text-[16px] leading-relaxed text-foreground/85">
               <p>
-                La question mérite une réponse franche — c'est la première que nous posons aux
-                acteurs que nous examinons, elle vaut donc aussi pour nous. Nos rendez-vous sont
-                offerts, sans engagement.
+                C'est la première question que nous posons aux acteurs que nous examinons ; elle
+                vaut aussi pour nous. Nos rendez-vous sont offerts et sans engagement.
               </p>
               <p>
                 Si vous décidez d'investir par notre intermédiaire, nous sommes rémunérés par les
-                partenaires dont nous distribuons les solutions — assureurs, sociétés de gestion,
-                plateformes — sous forme de commissions et de rétrocessions sur les frais. C'est le
-                modèle classique du courtage et de l'apport d'affaires : nous l'assumons, et nous le
-                documentons.
+                partenaires dont nous distribuons les solutions (assureurs, sociétés de gestion,
+                plateformes), sous forme de commissions et de rétrocessions sur les frais. C'est le
+                modèle habituel du courtage et de l'apport d'affaires.
               </p>
               <p className="font-medium text-foreground">
-                Plutôt que de l'écrire en petits caractères, nous avons publié notre grille de
-                rémunération, solution par solution, chiffre par chiffre.
+                Notre grille de rémunération est publiée, solution par solution et chiffre par
+                chiffre.
               </p>
             </div>
             <Link to="/tarifs" className="btn-primary mt-8">
@@ -323,8 +314,8 @@ function AProposPage() {
           <h2 className="display-2 text-white">Le Réseau EXP Capital</h2>
           <div className="mt-8 space-y-5 text-[16px] leading-relaxed text-white/80">
             <p>
-              Un site qui vous demande de vérifier qui se cache derrière chaque promesse vous doit
-              la même clarté sur sa propre structure. La voici.
+              Nous vous demandons de vérifier qui se trouve derrière chaque promesse. Voici qui se
+              trouve derrière ce site.
             </p>
             <ul className="mt-4 space-y-4">
               <li className="flex gap-3">
@@ -372,7 +363,7 @@ function AProposPage() {
                 <span>
                   Les contenus de ce site sont informatifs et éducatifs : ils ne constituent pas un
                   conseil en investissement. Tout ce qui touche à votre situation personnelle se
-                  décide de vive voix, avec votre conseiller — jamais depuis une page web.
+                  décide de vive voix, avec votre conseiller, et jamais depuis une page web.
                 </span>
               </li>
             </ul>
@@ -384,7 +375,7 @@ function AProposPage() {
       <CTA
         eyebrow="Faisons connaissance"
         title="Vérifions ensemble ce que votre épargne finance"
-        text="Un premier échange offert, sans engagement, pour faire le point sur vos placements actuels, vos objectifs et vos exigences — et repartir avec des pistes claires, expliquées et sourcées."
+        text="Un premier échange offert, sans engagement, pour faire le point sur vos placements actuels, vos objectifs et vos exigences. Vous repartez avec des pistes expliquées et sourcées."
       />
     </SiteLayout>
   );

@@ -53,39 +53,39 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> un « PER ISR » n'est pas une catégorie officielle. C'est un
-          plan d'épargne retraite ordinaire dont les supports sont, en tout ou partie, labellisés
-          (Label ISR, Greenfin, Finansol) ou classés Article 8 ou 9 au sens du règlement européen
-          SFDR. Le bon contrat se choisit dans cet ordre : d'abord vérifier que le PER est la bonne
-          enveloppe pour vous (tranche d'imposition, horizon, épargne de précaution), ensuite
-          mesurer ce que contient réellement la gestion pilotée, puis additionner les frais, enfin
-          regarder la sortie et le transfert. Il n'existe pas de meilleur PER ISR dans l'absolu,
-          seulement un contrat adapté à un profil. Comptez trois niveaux de frais cumulés, un délai
-          de renonciation de 30 jours pour un PER d'assurance, et une épargne bloquée jusqu'à la
-          retraite hors cas légaux. Les unités de compte présentent un risque de perte en capital.
+          <strong>Un plan ordinaire, des supports responsables.</strong> Un « PER ISR » n'est pas
+          une catégorie officielle. C'est un plan d'épargne retraite ordinaire dont les supports
+          sont, en tout ou partie, labellisés (Label ISR, Greenfin, Finansol) ou classés Article 8
+          ou 9 au sens du règlement européen SFDR. Le bon contrat se choisit dans cet ordre :
+          d'abord vérifier que le PER est la bonne enveloppe pour vous (tranche d'imposition,
+          horizon, épargne de précaution), ensuite mesurer ce que contient la gestion pilotée, puis
+          additionner les frais, enfin regarder la sortie et le transfert. Il n'existe pas de
+          meilleur PER ISR dans l'absolu, seulement un contrat adapté à un profil. Comptez trois
+          niveaux de frais cumulés, un délai de renonciation de 30 jours pour un PER d'assurance, et
+          une épargne bloquée jusqu'à la retraite hors cas légaux. Les unités de compte présentent
+          un risque de perte en capital.
         </p>
       </div>
 
       <p>
         Vous êtes décidé à ouvrir un PER, ou presque. Vous avez compris l'avantage fiscal, vous
         savez que l'argent sera bloqué longtemps, et vous tenez à ce que cette épargne ne finance
-        pas n'importe quoi pendant vingt ou trente ans. Il vous reste à signer, et c'est là que le
-        doute s'installe : chaque établissement affiche un « PER responsable », les brochures se
+        pas n'importe quoi pendant vingt ou trente ans. Il vous reste à signer, et le doute
+        s'installe : chaque établissement affiche un « PER responsable », les brochures se
         ressemblent, les frais sont présentés de dix façons différentes, et personne ne vous dit
-        clairement lequel prendre ni comment s'y prendre.
+        lequel prendre ni comment s'y prendre.
       </p>
       <p>
-        Cette hésitation est fondée. Un PER est le produit d'épargne sur lequel une erreur coûte le
-        plus cher, parce qu'on ne peut pas en sortir avant la retraite. On peut seulement le
-        transférer. Un mauvais contrat, ce sont des frais prélevés pendant des décennies et des
-        entreprises financées sans que vous les ayez choisies.
+        Un PER est le produit d'épargne sur lequel une erreur coûte le plus cher, parce qu'on ne
+        peut pas en sortir avant la retraite. On peut seulement le transférer. Un mauvais contrat,
+        ce sont des frais prélevés pendant des décennies et des entreprises financées sans que vous
+        les ayez choisies.
       </p>
       <p>
-        Rappelons de quoi il s'agit. Le plan d'épargne retraite (PER), créé par la loi Pacte de
-        2019, est une enveloppe de long terme : les versements volontaires sont déductibles du
-        revenu imposable dans la limite d'un plafond, l'épargne est bloquée jusqu'à la retraite sauf
-        exceptions, et la sortie se fait en capital, en rente ou en combinant les deux, comme le
-        détaille{" "}
+        Le plan d'épargne retraite (PER), créé par la loi Pacte de 2019, est une enveloppe de long
+        terme : les versements volontaires sont déductibles du revenu imposable dans la limite d'un
+        plafond, l'épargne est bloquée jusqu'à la retraite sauf exceptions, et la sortie se fait en
+        capital, en rente ou en combinant les deux, comme le détaille{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
           target="_blank"
@@ -99,14 +99,11 @@ export function Corps() {
         remplie de supports responsables.
       </p>
       <p>
-        Ce guide suit le chemin d'une décision d'achat : comment choisir, quel contrat pour quel
-        profil, ce qui distingue un PER ISR des autres PER, quelles sont les alternatives, puis ce
-        que proposent les acteurs du marché, à quel coût et comment souscrire. Les sept critères de
-        comparaison sont détaillés un à un dans{" "}
+        Les sept critères de comparaison sont détaillés un à un dans{" "}
         <LienArticle slug="quel-per-choisir-investir-ethique-criteres">
           notre article sur les critères de choix d'un PER éthique
         </LienArticle>{" "}
-        ; nous les reprenons ici sous l'angle de la décision, sans les redévelopper.
+        ; nous les reprenons ici sous l'angle de la décision.
       </p>
 
       <h2>Qu'est-ce qu'un PER ISR, et que garantit vraiment cette appellation ?</h2>
@@ -123,7 +120,7 @@ export function Corps() {
         </a>{" "}
         est publique, et c'est elle qui fait foi. Un établissement peut donc appeler « PER
         responsable » un contrat qui référence trois fonds labellisés au milieu de deux cents
-        supports classiques. Ce n'est pas illégal. C'est simplement peu informatif.
+        supports classiques. C'est légal et peu informatif.
       </p>
       <p>
         Autre point souvent ignoré : l'obligation faite aux contrats d'assurance vie multisupports
@@ -222,21 +219,20 @@ export function Corps() {
         si la brochure met surtout en avant cette classification.
       </p>
       <p>
-        Un débat traverse tous ces repères, et il est honnête de le signaler avant d'acheter. Pour
-        une partie des épargnants et des associations, un fonds responsable doit d'abord exclure :
-        ne pas détenir certains secteurs est la seule cohérence lisible. Pour d'autres, rester
-        actionnaire et peser sur les décisions par le vote et le dialogue change davantage les
-        pratiques que de vendre ses titres à un investisseur moins regardant. Les deux lectures se
-        défendent, et aucune étude ne tranche définitivement. Ce qui compte pour votre achat, c'est
-        de savoir laquelle vous préférez, puis de vérifier que les fonds du contrat la pratiquent
-        réellement.
+        Un débat traverse tous ces repères. Pour une partie des épargnants et des associations, un
+        fonds responsable doit d'abord exclure : ne pas détenir certains secteurs est la seule
+        cohérence lisible. Pour d'autres, rester actionnaire et peser sur les décisions par le vote
+        et le dialogue change davantage les pratiques que de vendre ses titres à un investisseur
+        moins regardant. Les deux lectures se défendent, et aucune étude ne tranche définitivement.
+        Pour votre achat, décidez laquelle vous préférez, puis vérifiez que les fonds du contrat la
+        pratiquent.
       </p>
 
       <h2>Comment choisir un PER ISR ?</h2>
       <p>
-        En procédant dans l'ordre. La plupart des déceptions viennent d'un contrat choisi sur un
-        seul argument, la déduction fiscale ou le logo d'un label, sans avoir vérifié le reste. Cinq
-        étapes suffisent, de la plus éliminatoire à la plus fine.
+        Dans l'ordre. La plupart des déceptions viennent d'un contrat choisi sur un seul argument,
+        la déduction fiscale ou le logo d'un label, sans avoir vérifié le reste. Cinq étapes
+        suffisent, de la plus éliminatoire à la plus fine.
       </p>
 
       <h3>Étape 1 : vérifier que le PER est la bonne enveloppe pour vous</h3>
@@ -329,8 +325,8 @@ export function Corps() {
 
       <h3>Étape 3 : mesurer le contenu responsable, en commençant par la gestion pilotée</h3>
       <p>
-        C'est l'étape qui sépare un PER ISR d'un PER simplement décoré. La gestion pilotée à horizon
-        est le mode de gestion par défaut du PER : si vous ne précisez rien, c'est elle qui investit
+        Cette étape sépare un PER ISR d'un PER simplement décoré. La gestion pilotée à horizon est
+        le mode de gestion par défaut du PER : si vous ne précisez rien, c'est elle qui investit
         votre épargne, avec le profil « équilibré horizon retraite ». Demandez la composition exacte
         de la grille pour votre profil et votre horizon, et calculez la part des fonds labellisés ou
         classés Article 9. Trois situations se rencontrent : une grille entièrement composée de
@@ -430,13 +426,12 @@ export function Corps() {
       <h2>Quel est le meilleur PER ISR ?</h2>
       <p>
         Il n'y en a pas un, et tout classement qui prétend le contraire doit être lu avec prudence.
-        Trois raisons à cela. Les contrats évoluent chaque année : gamme, frais, grilles. Un
-        classement dépend entièrement du poids donné à chaque critère, et ce poids n'est pas le même
-        pour un cadre de 35 ans et pour un indépendant de 58 ans. Enfin, beaucoup de palmarès
-        publiés en ligne sont financés par les commissions que versent les contrats classés, ce qui
-        ne les rend pas faux, mais mérite d'être su. Nous sommes nous-mêmes un cabinet qui distribue
-        des contrats : nous ne publions donc pas de palmarès, et nous vous donnons la méthode pour
-        établir le vôtre.
+        D'abord, les contrats évoluent chaque année : gamme, frais, grilles. Un classement dépend
+        entièrement du poids donné à chaque critère, et ce poids n'est pas le même pour un cadre de
+        35 ans et pour un indépendant de 58 ans. Enfin, beaucoup de palmarès publiés en ligne sont
+        financés par les commissions que versent les contrats classés, ce qui ne les rend pas faux,
+        mais mérite d'être su. Nous sommes nous-mêmes un cabinet qui distribue des contrats : nous
+        ne publions donc pas de palmarès, et nous vous donnons la méthode pour établir le vôtre.
       </p>
       <p>
         Le « meilleur » PER ISR est celui qui obtient la meilleure note sur les critères qui
@@ -445,32 +440,31 @@ export function Corps() {
       </p>
       <ol>
         <li>
-          <strong>La part responsable de la gestion effectivement appliquée</strong>, pilotée ou
-          libre, mesurée sur la grille et non sur la brochure.
+          La part responsable de la gestion effectivement appliquée, pilotée ou libre, mesurée sur
+          la grille et non sur la brochure.
         </li>
         <li>
-          <strong>Le total des frais annuels</strong>, contrat et supports confondus, auquel
-          s'ajoutent les frais sur versements.
+          Le total des frais annuels, contrat et supports confondus, auquel s'ajoutent les frais sur
+          versements.
         </li>
         <li>
-          <strong>La profondeur de la gamme labellisée</strong> : nombre de fonds, classes d'actifs
-          couvertes, présence de fonds indiciels à bas coût.
+          La profondeur de la gamme labellisée : nombre de fonds, classes d'actifs couvertes,
+          présence de fonds indiciels à bas coût.
         </li>
         <li>
-          <strong>La qualité de la phase de sécurisation</strong> : supports utilisés, politique du
-          fonds en euros.
+          La qualité de la phase de sécurisation : supports utilisés, politique du fonds en euros.
         </li>
         <li>
-          <strong>Les conditions de sortie</strong> : options de rente, frais sur arrérages,
-          fractionnement du capital.
+          Les conditions de sortie : options de rente, frais sur arrérages, fractionnement du
+          capital.
         </li>
         <li>
-          <strong>La transparence</strong> : documents accessibles avant la souscription, reporting
-          annuel, réponses obtenues à vos questions.
+          La transparence : documents accessibles avant la souscription, reporting annuel, réponses
+          obtenues à vos questions.
         </li>
         <li>
-          <strong>La solidité et le service</strong> du gestionnaire : délais de traitement, outils
-          de suivi, interlocuteur.
+          La solidité et le service du gestionnaire : délais de traitement, outils de suivi,
+          interlocuteur.
         </li>
       </ol>
       <p>
@@ -547,10 +541,9 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Un mot sur la performance, puisque la question est toujours posée. Aucun élément solide ne
-        permet d'affirmer qu'un PER investi en supports ISR rapportera plus, ou moins, qu'un PER
-        classique : les études se contredisent selon la période et la méthode, comme nous le
-        montrons dans{" "}
+        Sur la performance, aucun élément solide ne permet d'affirmer qu'un PER investi en supports
+        ISR rapportera plus, ou moins, qu'un PER classique : les études se contredisent selon la
+        période et la méthode, comme nous le montrons dans{" "}
         <LienArticle slug="investir-ethique-performance-chiffres">
           notre analyse des chiffres de performance de l'investissement éthique
         </LienArticle>
@@ -632,8 +625,8 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        La différence entre les <em>formes</em> de PER est, elle, bien réelle. Elle détermine la
-        gamme accessible, la protection de vos proches et la liberté de choix.
+        Les <em>formes</em> de PER, en revanche, diffèrent. La forme choisie détermine la gamme
+        accessible, la protection de vos proches et la liberté de choix.
       </p>
       <table>
         <thead>
@@ -722,21 +715,19 @@ export function Corps() {
         <LienArticle slug="per-protection-familiale">PER et décès</LienArticle>.
       </p>
       <p>
-        Reste la distinction entre gestion pilotée et gestion libre, qui n'est pas une différence de
-        produit mais de réglage : le même contrat propose en général les deux. La gestion pilotée
-        vous décharge des décisions et sécurise automatiquement l'épargne, au prix d'un contrôle
-        faible sur le contenu. La gestion libre vous donne la main sur chaque support, à condition
-        d'y consacrer un point sérieux par an et de sécuriser vous-même le plan à l'approche de la
-        retraite.
+        Reste la distinction entre gestion pilotée et gestion libre, qui relève du réglage : le même
+        contrat propose en général les deux. La gestion pilotée vous décharge des décisions et
+        sécurise automatiquement l'épargne, au prix d'un contrôle faible sur le contenu. La gestion
+        libre vous donne la main sur chaque support, à condition d'y consacrer un point sérieux par
+        an et de sécuriser vous-même le plan à l'approche de la retraite.
       </p>
       <p>
-        Un cas particulier mérite une ligne : vous détenez déjà un PERP, un contrat Madelin ou un
-        PER ouvert il y a quelques années, et sa gamme responsable est pauvre. Vous n'avez pas à
-        choisir entre le garder et repartir de zéro. Le transfert vers un PER mieux fourni est prévu
-        par la loi, et il n'entraîne pas d'imposition au moment où il est réalisé. Avant de le
-        demander, vérifiez toutefois si l'ancien contrat comporte un avantage que le nouveau ne
-        reprendrait pas, par exemple un taux garanti ou une table de mortalité figée pour le calcul
-        de la rente.
+        Vous détenez peut-être déjà un PERP, un contrat Madelin ou un PER ouvert il y a quelques
+        années, dont la gamme responsable est pauvre. Vous n'avez pas à choisir entre le garder et
+        repartir de zéro. Le transfert vers un PER mieux fourni est prévu par la loi, et il
+        n'entraîne pas d'imposition au moment où il est réalisé. Avant de le demander, vérifiez
+        toutefois si l'ancien contrat comporte un avantage que le nouveau ne reprendrait pas, par
+        exemple un taux garanti ou une table de mortalité figée pour le calcul de la rente.
       </p>
 
       <h2>Quelles sont les alternatives au PER ISR ?</h2>
@@ -828,29 +819,28 @@ export function Corps() {
       <h3>Dans quels cas vaut-il mieux ne pas souscrire de PER ?</h3>
       <ul>
         <li>
-          <strong>Vous êtes non imposable ou dans la tranche à 11 %.</strong> L'avantage d'entrée
-          est faible ou nul, et vous risquez d'être imposé à la sortie dans une tranche égale ou
-          supérieure.
+          Vous êtes non imposable ou dans la tranche à 11 %. L'avantage d'entrée est faible ou nul,
+          et vous risquez d'être imposé à la sortie dans une tranche égale ou supérieure.
         </li>
         <li>
-          <strong>Vous n'avez pas d'épargne de précaution.</strong> Bloquer votre seule épargne est
-          une source de difficultés au premier imprévu.
+          Vous n'avez pas d'épargne de précaution : bloquer votre seule épargne est une source de
+          difficultés au premier imprévu.
         </li>
         <li>
-          <strong>Vous avez un projet à moyen terme</strong> autre que l'achat de votre résidence
-          principale : création d'entreprise, études des enfants, travaux.
+          Vous avez un projet à moyen terme autre que l'achat de votre résidence principale :
+          création d'entreprise, études des enfants, travaux.
         </li>
         <li>
-          <strong>Vous avez 70 ans ou plus.</strong> Les nouveaux versements ne sont plus
-          déductibles depuis 2026.
+          Vous avez 70 ans ou plus, alors que les nouveaux versements ne sont plus déductibles
+          depuis 2026.
         </li>
         <li>
-          <strong>Vous prévoyez des revenus plus élevés à la retraite qu'aujourd'hui</strong>, par
-          exemple en début de carrière ou en année de faibles revenus.
+          Vous prévoyez des revenus plus élevés à la retraite qu'aujourd'hui, par exemple en début
+          de carrière ou en année de faibles revenus.
         </li>
         <li>
-          <strong>La transmission est votre objectif principal.</strong> L'assurance vie obéit à des
-          règles souvent plus favorables lorsque les versements sont faits avant 70 ans.
+          La transmission est votre objectif principal. L'assurance vie obéit à des règles souvent
+          plus favorables lorsque les versements sont faits avant 70 ans.
         </li>
       </ul>
 
@@ -1093,46 +1083,46 @@ export function Corps() {
       </p>
       <ol>
         <li>
-          <strong>Relever votre plafond.</strong> Il figure sur votre dernier avis d'imposition, à
-          la rubrique « plafond épargne retraite ». Pour les versements de 2026, il est égal à 10 %
-          des revenus professionnels de 2025, avec un minimum de 4 710 € et un maximum de 37 680 €
-          pour un salarié (calculés sur le plafond de la sécurité sociale de 2025 ;
-          service-public.gouv.fr affiche un maximum de 38 448 €, qui correspond au plafond de 2026 :
-          c'est votre avis d'imposition qui fait foi) ; les indépendants disposent d'un mode de
-          calcul spécifique, plus élevé. Les plafonds non utilisés des années précédentes s'y
-          ajoutent, et les couples soumis à imposition commune peuvent mutualiser les leurs.
+          Relevez votre plafond. Il figure sur votre dernier avis d'imposition, à la rubrique «
+          plafond épargne retraite ». Pour les versements de 2026, il est égal à 10 % des revenus
+          professionnels de 2025, avec un minimum de 4 710 € et un maximum de 37 680 € pour un
+          salarié (calculés sur le plafond de la sécurité sociale de 2025 ; service-public.gouv.fr
+          affiche un maximum de 38 448 €, qui correspond au plafond de 2026 : c'est votre avis
+          d'imposition qui fait foi) ; les indépendants disposent d'un mode de calcul spécifique,
+          plus élevé. Les plafonds non utilisés des années précédentes s'y ajoutent, et les couples
+          soumis à imposition commune peuvent mutualiser les leurs.
         </li>
         <li>
-          <strong>Présélectionner deux ou trois contrats</strong> et réunir pour chacun la notice,
-          le tableau standardisé des frais, la liste des supports et la grille de gestion pilotée.
+          Présélectionnez deux ou trois contrats et réunissez pour chacun la notice, le tableau
+          standardisé des frais, la liste des supports et la grille de gestion pilotée.
         </li>
         <li>
-          <strong>Remplir la grille de comparaison</strong> ligne à ligne. Une case que le
-          gestionnaire ne sait pas renseigner est une information.
+          Remplissez la grille de comparaison ligne à ligne. Une case que le gestionnaire ne sait
+          pas renseigner est une information.
         </li>
         <li>
-          <strong>Répondre au questionnaire de l'intermédiaire.</strong> Il porte sur votre
-          situation, vos connaissances, votre tolérance au risque et, depuis 2022, vos préférences
-          de durabilité. Répondez précisément : c'est sur cette base que la proposition doit être
-          construite. Notre article sur{" "}
+          Répondez au questionnaire de l'intermédiaire. Il porte sur votre situation, vos
+          connaissances, votre tolérance au risque et, depuis 2022, vos préférences de durabilité.
+          Répondez précisément : c'est sur cette base que la proposition doit être construite. Notre
+          article sur{" "}
           <LienArticle slug="questionnaire-durabilite-assurance-vie-comment-repondre">
             le questionnaire de durabilité
           </LienArticle>{" "}
           explique comment formuler vos exigences, et la démarche est la même pour un PER.
         </li>
         <li>
-          <strong>Signer et effectuer le premier versement.</strong> Vous choisissez à ce moment le
-          mode de gestion, la répartition, la clause bénéficiaire et, pour chaque versement, la
-          déduction ou la renonciation à la déduction.
+          Signez et effectuez le premier versement. Vous choisissez à ce moment le mode de gestion,
+          la répartition, la clause bénéficiaire et, pour chaque versement, la déduction ou la
+          renonciation à la déduction.
         </li>
         <li>
-          <strong>Contrôler l'exécution.</strong> À réception des conditions particulières, vérifiez
-          que les supports et le mode de gestion correspondent à ce que vous avez demandé.
+          Contrôlez l'exécution : à réception des conditions particulières, vérifiez que les
+          supports et le mode de gestion correspondent à ce que vous avez demandé.
         </li>
       </ol>
       <p>
-        Sur le report des plafonds, une précision s'impose. La loi de finances pour 2026 a porté de
-        trois à cinq ans la durée pendant laquelle un plafond non utilisé peut être reporté. D'après{" "}
+        Sur le report des plafonds, la loi de finances pour 2026 a porté de trois à cinq ans la
+        durée pendant laquelle un plafond non utilisé peut être reporté. D'après{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
           target="_blank"
@@ -1219,8 +1209,8 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Le risque de perte en capital.</strong> Les unités de compte ne sont pas garanties
-          : leur valeur varie à la hausse comme à la baisse. Seul le fonds en euros bénéficie d'une
+          Le capital peut être perdu en partie. Les unités de compte ne sont pas garanties : leur
+          valeur varie à la hausse comme à la baisse. Seul le fonds en euros bénéficie d'une
           garantie de l'assureur. L'
           <a
             href="https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/plan-depargne-retraite-comprendre-la-gestion-pilotee-horizon"
@@ -1232,28 +1222,26 @@ export function Corps() {
           que la gestion pilotée ne garantit pas non plus le capital.
         </li>
         <li>
-          <strong>L'indisponibilité.</strong> Hors cas légaux de déblocage, vous ne récupérez rien
-          avant la retraite.
+          L'argent est indisponible : hors cas légaux de déblocage, vous ne récupérez rien avant la
+          retraite.
         </li>
         <li>
-          <strong>Le risque fiscal.</strong> Les règles changent : en 2026, la déduction a été
-          supprimée après 70 ans et les prélèvements sociaux sur les gains sont passés à 18,6 %.
-          Vous vous engagez pour plusieurs décennies sur une fiscalité de sortie que personne ne
-          connaît.
+          Les règles fiscales changent : en 2026, la déduction a été supprimée après 70 ans et les
+          prélèvements sociaux sur les gains sont passés à 18,6 %. Vous vous engagez pour plusieurs
+          décennies sur une fiscalité de sortie que personne ne connaît.
         </li>
         <li>
-          <strong>Le risque de concentration.</strong> Un portefeuille thématique, centré sur la
-          transition énergétique par exemple, est moins diversifié qu'un portefeuille généraliste et
-          peut connaître des variations plus marquées.
+          Un portefeuille thématique, centré sur la transition énergétique par exemple, est moins
+          diversifié qu'un portefeuille généraliste et peut connaître des variations plus marquées,
+          du fait de sa concentration.
         </li>
         <li>
-          <strong>Le risque d'écart entre la promesse et le contenu.</strong> Les labels et les
-          classifications évoluent ; un fonds peut perdre son label ou être reclassé. D'où l'intérêt
-          d'un point annuel.
+          La promesse et le contenu peuvent diverger : les labels et les classifications évoluent ;
+          un fonds peut perdre son label ou être reclassé. D'où l'intérêt d'un point annuel.
         </li>
         <li>
-          <strong>Le risque de liquidité</strong> sur les supports immobiliers et non cotés, dont la
-          revente peut être différée.
+          Risque de liquidité sur les supports immobiliers et non cotés, dont la revente peut être
+          différée.
         </li>
       </ul>
 
@@ -1268,8 +1256,8 @@ export function Corps() {
         <a href="https://www.orias.fr/" target="_blank" rel="noreferrer">
           Orias
         </a>
-        , demandez-lui comment il est rémunéré et combien de contrats il a réellement comparés pour
-        vous. Notre article{" "}
+        , demandez-lui comment il est rémunéré et combien de contrats il a comparés pour vous. Notre
+        article{" "}
         <LienArticle slug="comment-choisir-conseiller-investissement-ethique-questions">
           comment choisir un conseiller en investissement éthique
         </LienArticle>{" "}
@@ -1278,26 +1266,27 @@ export function Corps() {
       <p>
         Quel que soit l'interlocuteur, apportez les mêmes pièces : votre avis d'imposition, le
         relevé de vos contrats existants, et la liste de ce que vous refusez de financer. Un avis
-        sérieux commence par vos documents, pas par une brochure.
+        sérieux commence par vos documents.
       </p>
 
       <h2>Vos questions sur l'achat d'un PER ISR</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Un PER ISR se choisit comme on signe un engagement de vingt ans</h2>
+      <h2>
+        PER ISR : avant de signer, vérifiez l'enveloppe, la gestion, les frais et le transfert
+      </h2>
       <p>
-        L'essentiel tient en quelques lignes. Le « PER ISR » n'existe pas en droit : il existe des
-        PER, et des supports plus ou moins responsables à l'intérieur. Le bon contrat est celui dont
-        la gestion réellement appliquée correspond à vos exigences, dont les frais cumulés restent
-        raisonnables et dont vous pouvez sortir par transfert sans difficulté. Et le PER lui-même
-        n'est le bon outil que si votre imposition, votre horizon et votre épargne disponible s'y
-        prêtent.
+        Le « PER ISR » n'existe pas en droit : il existe des PER, et des supports plus ou moins
+        responsables à l'intérieur. Le bon contrat est celui dont la gestion appliquée correspond à
+        vos exigences, dont les frais cumulés restent raisonnables et dont vous pouvez sortir par
+        transfert sans difficulté. Et le PER lui-même n'est le bon outil que si votre imposition,
+        votre horizon et votre épargne disponible s'y prêtent.
       </p>
       <p>
-        Ne rien vérifier a un prix, qui ne se voit pas tout de suite. Ce sont des frais prélevés
-        année après année sur une épargne que vous ne pouvez pas retirer, et un argent qui finance
-        pendant des décennies des activités que vous n'avez pas choisies. À l'inverse, souscrire
-        trop vite pour profiter d'une déduction de fin d'année expose aux mêmes regrets.
+        Ne rien vérifier a un prix différé : des frais prélevés année après année sur une épargne
+        que vous ne pouvez pas retirer, et un argent qui finance pendant des décennies des activités
+        que vous n'avez pas choisies. À l'inverse, souscrire trop vite pour profiter d'une déduction
+        de fin d'année expose aux mêmes regrets.
       </p>
       <p>
         La suite logique dépend de votre avancement. Si vous hésitez encore sur l'enveloppe, lisez{" "}

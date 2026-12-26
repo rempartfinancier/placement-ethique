@@ -49,47 +49,47 @@ const checks: CheckItem[] = [
   {
     category: "Patrimonial",
     q: "J'ai étudié mon intérêt réel à ouvrir un PER, au-delà du seul argument de la déduction fiscale.",
-    tip: "La déduction à l'entrée n'a de sens que mise en regard de votre imposition à la sortie et de vos objectifs de transmission — un point à vérifier avant d'ouvrir ou d'écarter le produit.",
+    tip: "La déduction à l'entrée n'a de sens que mise en regard de votre imposition à la sortie et de vos objectifs de transmission. C'est à vérifier avant d'ouvrir ou d'écarter le produit.",
   },
   {
     category: "Patrimonial",
-    q: "J'ai désigné des bénéficiaires précis sur mes contrats (et pas seulement « mes héritiers »).",
-    tip: "Une clause bénéficiaire précise, revue régulièrement, conditionne la transmission hors succession — jusqu'à 152 500 € par bénéficiaire pour les primes versées avant 70 ans (article 990 I du Code général des impôts).",
+    q: "J'ai désigné des bénéficiaires précis sur mes contrats (plutôt que la seule mention « mes héritiers »).",
+    tip: "Une clause bénéficiaire précise, revue régulièrement, conditionne la transmission hors succession, à hauteur de 152 500 € par bénéficiaire pour les primes versées avant 70 ans (article 990 I du Code général des impôts).",
   },
   {
     category: "Patrimonial",
     q: "Je connais mes objectifs patrimoniaux à 5, 10 et 20 ans.",
-    tip: "Sans objectif clair (achat, retraite, transmission), il n'y a pas d'allocation pertinente — seulement des produits achetés au coup par coup.",
+    tip: "Sans objectif clair (achat, retraite, transmission), aucune allocation n'est pertinente et l'on achète des produits au coup par coup.",
   },
   {
     category: "Cohérence valeurs",
     q: "Je sais précisément ce que financent mes placements actuels (quels secteurs, quelles entreprises).",
-    tip: "Le nom d'un fonds ou d'un contrat ne dit rien de ce qu'il détient réellement — seuls l'inventaire de portefeuille et le reporting SFDR le montrent.",
+    tip: "Le nom d'un fonds ou d'un contrat ne dit rien de ce qu'il détient. Seuls l'inventaire de portefeuille et le reporting SFDR le montrent.",
   },
   {
     category: "Cohérence valeurs",
-    q: "Les fonds « responsables » de mon contrat portent un label que j'ai vérifié (Label ISR, Greenfin, Finansol), pas seulement un nom évocateur.",
-    tip: "« Vert », « durable », « engagé » sont des mots libres. Seul un label vérifié — et toujours valide — garantit une méthodologie contrôlée.",
+    q: "Les fonds « responsables » de mon contrat portent un label que j'ai vérifié (Label ISR, Greenfin, Finansol).",
+    tip: "« Vert », « durable », « engagé » sont des mots libres. Seul un label vérifié (et toujours valide) garantit une méthodologie contrôlée.",
   },
   {
     category: "Cohérence valeurs",
     q: "Mon épargne ne dort pas, pour l'essentiel, sur des livrets réglementés ou un fonds euros classique.",
-    tip: "Un Livret A ou un fonds euros ne finance pas un projet identifiable aligné avec vos valeurs : c'est un support liquide, pas un choix engagé.",
+    tip: "Un Livret A ou un fonds euros ne finance pas un projet identifiable aligné avec vos valeurs : c'est un support de liquidité.",
   },
   {
     category: "Cohérence valeurs",
     q: "Je connais la classification SFDR (Article 6, 8 ou 9) des supports que je détiens.",
-    tip: "Article 6 : pas d'engagement extra-financier structurant. Article 8 : caractéristiques ESG promues. Article 9 : objectif d'investissement durable assumé — trois niveaux d'exigence très différents.",
+    tip: "Article 6 : pas d'engagement extra-financier structurant. Article 8 : caractéristiques ESG promues. Article 9 : objectif d'investissement durable assumé. Les trois niveaux d'exigence sont très différents.",
   },
   {
     category: "Cohérence valeurs",
-    q: "Mon assurance vie ou mon PER actuel donne réellement accès à des supports ISR, pas seulement en théorie.",
-    tip: "Certains contrats anciens n'ouvrent l'accès aux unités de compte ISR qu'à la marge, voire pas du tout — un point à vérifier dans la liste des supports éligibles.",
+    q: "Mon assurance vie ou mon PER actuel donne réellement accès à des supports ISR.",
+    tip: "Certains contrats anciens n'ouvrent l'accès aux unités de compte ISR qu'à la marge, voire pas du tout. C'est à vérifier dans la liste des supports éligibles.",
   },
   {
     category: "Cohérence valeurs",
     q: "J'ai vérifié la conformité de mes supports (label, classification SFDR) au cours des 12 derniers mois.",
-    tip: "Un fonds peut perdre son label, changer de stratégie ou être reclassé d'un article à l'autre sans préavis visible : la vérification se fait dans la durée, pas une fois pour toutes.",
+    tip: "Un fonds peut perdre son label, changer de stratégie ou être reclassé d'un article à l'autre sans préavis visible : la vérification est à répéter dans la durée.",
   },
 ];
 
@@ -112,11 +112,11 @@ type ActionItem = { text: string; priority: 1 | 2 | 3; link?: ActionLink };
 const checkActions: ActionItem[] = [
   {
     priority: 1,
-    text: "Urgence — sans matelas de précaution, tout placement devient un pari sur le mauvais moment pour en sortir.",
+    text: "Urgence : sans matelas de précaution, vous risquez de devoir sortir d'un placement au mauvais moment.",
   },
   {
     priority: 2,
-    text: "Ouvrez une assurance vie dès maintenant pour faire courir l'antériorité fiscale — chaque année compte.",
+    text: "Ouvrez une assurance vie dès maintenant pour faire courir l'antériorité fiscale : chaque année compte.",
     link: {
       kind: "article",
       slug: "assurance-vie-isr-guide-2026",
@@ -130,7 +130,7 @@ const checkActions: ActionItem[] = [
   },
   {
     priority: 3,
-    text: "Étudiez votre intérêt réel à ouvrir un PER, fiscalité et transmission comprises.",
+    text: "Étudiez votre intérêt à ouvrir un PER, fiscalité et transmission comprises.",
     link: { kind: "page", to: "/outils/per-isr", label: "Simulateur PER ISR" },
   },
   {
@@ -149,7 +149,7 @@ const checkActions: ActionItem[] = [
   },
   {
     priority: 1,
-    text: "Vos placements actuels financent probablement des secteurs que vous n'avez jamais vérifiés — commencez par un ordre de grandeur.",
+    text: "Vos placements actuels financent probablement des secteurs que vous n'avez jamais vérifiés. Commencez par un ordre de grandeur.",
     link: {
       kind: "page",
       to: "/outils/empreinte-carbone-epargne",
@@ -163,7 +163,7 @@ const checkActions: ActionItem[] = [
   },
   {
     priority: 2,
-    text: "Un fonds euros ou un livret réglementé ne finance rien d'identifiable — à faire sortir en priorité de votre logique d'alignement.",
+    text: "Un fonds euros ou un livret réglementé ne finance rien d'identifiable : à faire sortir en priorité de votre logique d'alignement.",
     link: {
       kind: "article",
       slug: "livrets-epargne-solidaire-alternative-livret-a",
@@ -181,7 +181,7 @@ const checkActions: ActionItem[] = [
   },
   {
     priority: 3,
-    text: "Vérifiez que votre contrat actuel donne bien accès à des supports ISR — pas seulement en théorie.",
+    text: "Vérifiez que votre contrat actuel donne bien accès à des supports ISR.",
     link: { kind: "page", to: "/outils/comparateur-enveloppes", label: "Comparer les enveloppes" },
   },
   {
@@ -219,16 +219,16 @@ function subScoreReading(sub: number, kind: "patrimonial" | "valeurs"): string {
   const ratio = sub / SUB_MAX;
   if (kind === "patrimonial") {
     if (ratio >= 0.75)
-      return "Votre structuration patrimoniale est solide — place aux optimisations fines.";
+      return "Votre structuration patrimoniale est solide : place aux optimisations fines.";
     if (ratio >= 0.5)
       return "Les bases sont posées, mais plusieurs briques structurantes restent à consolider.";
     return "Les fondations restent à construire : épargne de précaution, enveloppes, objectifs.";
   }
   if (ratio >= 0.75)
-    return "Votre épargne est largement vérifiée et alignée — maintenez le rythme de vérification.";
+    return "Votre épargne est largement vérifiée et alignée : maintenez le rythme de vérification.";
   if (ratio >= 0.5)
     return "La démarche est engagée : plusieurs supports méritent encore une vérification (label, classification SFDR).";
-  return "Une part importante de votre épargne n'a probablement jamais été vérifiée sur le fond — ce qu'elle finance reste à éclaircir.";
+  return "Une part importante de votre épargne n'a probablement jamais été vérifiée sur le fond. Ce qu'elle finance reste à éclaircir.";
 }
 
 const urgencyGroups: Array<{ priority: 1 | 2 | 3; label: string; tier: Tier }> = [
@@ -311,7 +311,7 @@ function DiagnosticPage() {
     return {
       tier,
       label: "Patrimoine et cohérence à construire",
-      text: "Beaucoup de leviers ne sont pas encore activés — c'est une situation très courante. Une feuille de route claire permet d'avancer point par point, dans l'ordre qui compte le plus.",
+      text: "Beaucoup de leviers ne sont pas encore activés. C'est une situation très courante. Une feuille de route claire permet d'avancer point par point, dans l'ordre qui compte le plus.",
     };
   }, [score, max]);
 
@@ -344,17 +344,17 @@ function DiagnosticPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Diagnostic"
+        eyebrow="Outil · Diagnostic"
         title={
           <>
-            Votre épargne est-elle solide — et vraiment{" "}
+            Votre épargne est-elle solide et{" "}
             <span className="italic" style={{ color: "var(--grenat)" }}>
               alignée avec vos valeurs
             </span>{" "}
             ?
           </>
         }
-        lead="12 questions pour croiser la santé de votre patrimoine (épargne de précaution, enveloppes, transmission) et la cohérence réelle de vos placements (labels, classification SFDR, ce qu'ils financent). Résultat immédiat dans votre navigateur : ce diagnostic donne des pistes, la lecture complète de votre situation se fait ensuite, de vive voix."
+        lead="12 questions pour croiser la santé de votre patrimoine (épargne de précaution, enveloppes, transmission) et la cohérence de vos placements (labels, classification SFDR, ce qu'ils financent). Résultat immédiat dans votre navigateur : ce diagnostic donne des pistes, la lecture complète de votre situation se fait ensuite, de vive voix."
       />
 
       <section className="section">
@@ -550,7 +550,7 @@ function DiagnosticPage() {
                     />
                     <p className="text-foreground/85">
                       Tous les points sont validés. Vous êtes prêt(e) pour une revue d'optimisation
-                      avancée — et un point de vérification annuel pour la maintenir.
+                      avancée, avec un point de vérification annuel pour la maintenir.
                     </p>
                   </div>
                 ) : (
@@ -572,8 +572,8 @@ function DiagnosticPage() {
                                 action.answer === "partial" ? "text-amber-600" : "text-red-600";
                               const prefix =
                                 action.answer === "partial"
-                                  ? "À consolider — "
-                                  : "À mettre en place — ";
+                                  ? "À consolider : "
+                                  : "À mettre en place : ";
                               return (
                                 <li key={i} className="flex items-start gap-3">
                                   <Icon size={18} className={`mt-0.5 shrink-0 ${iconClass}`} />

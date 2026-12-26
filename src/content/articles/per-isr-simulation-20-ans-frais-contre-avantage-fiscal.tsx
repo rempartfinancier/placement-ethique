@@ -50,25 +50,28 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> un PER « responsable » vous fait économiser de l'impôt
-          aujourd'hui et vous en demandera demain. Dans notre simulation, 3 000 € versés chaque
-          année pendant 20 ans, par un contribuable imposé à 30 %, génèrent environ 18 000 €
-          d'économie d'impôt, dont 11 400 € de gain net si l'on est imposé à 11 % à la retraite. Or
-          l'écart de frais entre un PER sobre et un PER cher, à gestion identique, représente à lui
-          seul environ 7 500 € d'épargne en moins, soit environ 5 200 € après impôt sur les gains :
-          près de la moitié de cet avantage. Avant de comparer des logos de label, additionnez donc
-          les frais, vérifiez le contenu réel de la gestion pilotée et demandez la composition de la
-          poche non cotée. Les unités de compte présentent un risque de perte en capital, et
-          l'épargne est bloquée jusqu'à la retraite hors cas légaux.
+          <strong>
+            Sur 20 ans, les frais peuvent reprendre près de la moitié de l'avantage fiscal.
+          </strong>{" "}
+          Un PER « responsable » vous fait économiser de l'impôt aujourd'hui et vous en demandera
+          demain. Dans notre simulation, 3 000 € versés chaque année pendant 20 ans, par un
+          contribuable imposé à 30 %, génèrent environ 18 000 € d'économie d'impôt, dont 11 400 € de
+          gain net si l'on est imposé à 11 % à la retraite. Or l'écart de frais entre un PER sobre
+          et un PER cher, à gestion identique, représente à lui seul environ 7 500 € d'épargne en
+          moins, soit environ 5 200 € après impôt sur les gains : près de la moitié de cet avantage.
+          Avant de comparer des logos de label, additionnez donc les frais, vérifiez le contenu réel
+          de la gestion pilotée et demandez la composition de la poche non cotée. Les unités de
+          compte présentent un risque de perte en capital, et l'épargne est bloquée jusqu'à la
+          retraite hors cas légaux.
         </p>
       </div>
 
       <p>
         Le plan d'épargne retraite est vendu sur un argument : « vous économisez de l'impôt ». C'est
-        exact, et c'est insuffisant. Ce que l'on vous économise à l'entrée, on vous le reprend en
-        partie à la sortie, et entre les deux, vingt ans de frais prélèvent leur part. Ajoutez le
-        mot « responsable » sur la brochure et la discussion se déplace vers la sélection des fonds,
-        alors que le coût du contrat décide souvent de l'issue.
+        exact mais incomplet. Ce que l'on vous économise à l'entrée, on vous le reprend en partie à
+        la sortie, et entre les deux, vingt ans de frais prélèvent leur part. Ajoutez le mot «
+        responsable » sur la brochure et la discussion se déplace vers la sélection des fonds, alors
+        que le coût du contrat décide souvent de l'issue.
       </p>
       <p>
         Le PER est une enveloppe de long terme : les versements volontaires sont déductibles du
@@ -82,15 +85,13 @@ export function Corps() {
           service-public.gouv.fr
         </a>
         . L'investissement socialement responsable (ISR) désigne une sélection des entreprises
-        financées selon des critères environnementaux, sociaux et de gouvernance. Un « PER ISR »
-        n'est pas une catégorie officielle : c'est un PER dont tout ou partie des supports sont
-        labellisés ou classés Article 8 ou 9.
+        financées selon des critères environnementaux, sociaux et de gouvernance. Il n'existe pas de
+        catégorie officielle « PER ISR » : on appelle ainsi un PER dont tout ou partie des supports
+        sont labellisés ou classés Article 8 ou 9.
       </p>
       <p>
-        Cet article ne vous dit pas quel contrat souscrire et ne cite aucun produit. Il pose une
-        simulation, montre ce que les frais font à l'avantage fiscal, décrit les pièges propres à la
-        gestion pilotée « responsable » et indique quoi demander avant de signer. Le parcours
-        complet de souscription est dans{" "}
+        Nous ne citons aucun produit et ne disons pas quel contrat souscrire. Le parcours complet de
+        souscription est dans{" "}
         <LienArticle slug="guide-achat-per-isr">notre guide d'achat du PER ISR</LienArticle>.
       </p>
 
@@ -98,7 +99,7 @@ export function Corps() {
       <p>
         L'économie d'impôt à l'entrée est le produit de votre versement par votre tranche marginale
         d'imposition. Elle est automatique, immédiate et visible sur l'avis d'imposition de l'année
-        suivante. Elle n'est pas une exonération : c'est un report.
+        suivante. Il s'agit d'un report d'impôt et non d'une exonération.
       </p>
       <table>
         <thead>
@@ -235,13 +236,13 @@ export function Corps() {
         .
       </p>
 
-      <h2>La gestion pilotée « responsable » : ce qu'elle cache souvent</h2>
+      <h2>La gestion pilotée « responsable » : ce qu'il faut vérifier</h2>
       <p>
         À défaut d'indication contraire, votre PER est placé en gestion pilotée à horizon retraite.
         C'est donc la grille de cette gestion, et non la gamme de fonds du contrat, qui détermine ce
         que votre argent finance. Quatre vérifications s'imposent, trop rarement faites.
       </p>
-      <h3>Quelle part de la grille est réellement labellisée ?</h3>
+      <h3>Quelle part de la grille est labellisée ?</h3>
       <p>
         « À dominante responsable » ne signifie pas 100 %. Demandez le pourcentage de fonds
         labellisés ISR, Greenfin ou classés Article 9, pour votre profil et votre horizon, puis
@@ -425,24 +426,22 @@ export function Corps() {
       <h2>Vos questions sur le coût et la fiscalité d'un PER responsable</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Un PER se juge sur vingt ans, pas sur sa déduction de l'année</h2>
+      <h2>Jugez un PER sur ses frais et ses vingt ans de détention</h2>
       <p>
-        L'essentiel tient en trois points. L'avantage fiscal d'un PER est un report dont le gain net
-        dépend de l'écart entre votre tranche d'aujourd'hui et celle de demain. Les frais sont la
-        variable que vous maîtrisez, et ils peuvent absorber une large part de cet avantage. Le
-        caractère responsable se vérifie dans la grille réelle de gestion pilotée, pas dans le nom
-        du contrat.
+        L'avantage fiscal d'un PER est un report dont le gain net dépend de l'écart entre votre
+        tranche d'aujourd'hui et celle de demain. Les frais sont la variable que vous maîtrisez, et
+        ils peuvent absorber une large part de cet avantage. Le caractère responsable se vérifie
+        dans la grille de gestion pilotée, quel que soit le nom du contrat.
       </p>
       <p>
         Ne pas faire ce travail coûte discrètement : un contrat trop cher se paie chaque année, sans
         facture, sur une épargne que vous ne pouvez pas retirer.
       </p>
       <p>
-        La prochaine étape est simple : refaites le tableau de simulation avec vos chiffres, deux
-        contrats et vos propres frais, puis lisez{" "}
-        <LienArticle slug="guide-achat-per-isr">le guide d'achat</LienArticle> pour la souscription.
-        EXP Capital, mandataire d'intermédiaire d'assurance immatriculé à l'Orias sous le n°
-        25005915, peut relire une proposition de PER à partir de vos documents : vous pouvez{" "}
+        Refaites le tableau de simulation avec vos chiffres, deux contrats et vos propres frais,
+        puis lisez <LienArticle slug="guide-achat-per-isr">le guide d'achat</LienArticle> pour la
+        souscription. EXP Capital, mandataire d'intermédiaire d'assurance immatriculé à l'Orias sous
+        le n° 25005915, peut relire une proposition de PER à partir de vos documents : vous pouvez{" "}
         <a href="/contact">prendre rendez-vous</a> ; les conditions d'intervention figurent sur la
         page <a href="/tarifs">tarifs</a>.
       </p>

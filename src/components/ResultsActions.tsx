@@ -111,8 +111,7 @@ export function ResultsActions({ source, buildDoc }: Props) {
         Télécharger ou recevoir par email
       </h3>
       <p className="text-sm text-muted-foreground mt-2">
-        Recevez un récapitulatif PDF propre — pour vos archives, ou pour le présenter à votre
-        conseiller.
+        Recevez un récapitulatif PDF, à garder dans vos archives ou à présenter à votre conseiller.
       </p>
 
       <div className="mt-5 grid sm:grid-cols-2 gap-3">

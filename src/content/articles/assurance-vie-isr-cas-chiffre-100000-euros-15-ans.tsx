@@ -40,7 +40,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Un fonds labellisé ISR est-il garanti « vert » ?",
-      a: "Non. Le Label ISR atteste d'une méthode de sélection ESG documentée et auditée, pas d'un portefeuille composé uniquement d'entreprises vertueuses. Il reste généraliste. Lisez les principales lignes en portefeuille et la politique d'exclusion avant de conclure.",
+      a: "Non. Le Label ISR atteste d'une méthode de sélection ESG documentée et auditée, sans garantir un portefeuille composé uniquement d'entreprises vertueuses. Il reste généraliste. Lisez les principales lignes en portefeuille et la politique d'exclusion avant de conclure.",
     },
   ],
 };
@@ -50,24 +50,23 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> sur un cas simplifié de 100 000 € investis pendant 15 ans, à
-          rendement brut identique de 4 % par an avant frais, deux contrats d'assurance vie
-          présentés comme « responsables » aboutissent à des capitaux séparés d'environ 22 000 €
-          avant impôt et d'environ 17 000 € après impôt, uniquement à cause de leurs frais cumulés.
-          Le label d'un fonds n'explique pas cet écart ; la structure de frais, si. Pour choisir,
-          additionnez les quatre couches de frais, vérifiez ce que le contrat finance réellement,
-          connaissez la fiscalité au rachat après 8 ans et gardez en tête que les unités de compte
-          présentent un risque de perte en capital. Ce cas est une illustration arithmétique, pas
-          une prévision.
+          Sur un cas simplifié de 100 000 € investis pendant 15 ans, à rendement brut identique de 4
+          % par an avant frais, deux contrats d'assurance vie présentés comme « responsables »
+          aboutissent à des capitaux séparés d'environ 22 000 € avant impôt et d'environ 17 000 €
+          après impôt, uniquement à cause de leurs frais cumulés. Cet écart vient de la structure de
+          frais, sans lien avec le label des fonds. Pour choisir, additionnez les quatre couches de
+          frais, vérifiez ce que le contrat finance, connaissez la fiscalité au rachat après 8 ans
+          et gardez en tête que les unités de compte présentent un risque de perte en capital. Ce
+          cas est une illustration arithmétique, pas une prévision.
         </p>
       </div>
 
       <p>
         Vous avez comparé deux propositions d'assurance vie « responsable ». Les deux affichent un
-        logo ISR, les deux parlent de transition et d'impact, les deux promettent une gestion sur
-        mesure. Une seule ligne les distingue vraiment, et elle est écrite en petits caractères :
-        les frais. Or sur quinze ans, cette ligne pèse plus lourd que la plupart des débats sur la
-        meilleure thématique ou le dernier fonds à la mode.
+        logo ISR, les deux parlent de transition et d'impact, les deux promettent une gestion
+        adaptée à votre profil. La ligne qui les distingue est écrite en petits caractères : les
+        frais. Sur quinze ans, elle pèse plus lourd que la plupart des débats sur la meilleure
+        thématique ou le dernier fonds à la mode.
       </p>
       <p>
         L'assurance vie est une enveloppe fiscale et successorale dans laquelle on place de l'argent
@@ -78,18 +77,16 @@ export function Corps() {
         contenu.
       </p>
       <p>
-        Cet article ne compare pas des produits nommés et n'établit aucun classement. Il montre, sur
-        un cas chiffré, comment deux contrats d'apparence voisine divergent, quelle fiscalité
-        s'applique à la sortie, quels pièges de lecture reviennent, et quoi vérifier avant de
-        signer. Le guide pratique de souscription se trouve dans{" "}
+        Aucun produit n'est nommé ni classé ici : le cas est construit pour le calcul. Le guide
+        pratique de souscription se trouve dans{" "}
         <LienArticle slug="guide-achat-assurance-vie-isr">
           notre guide d'achat de l'assurance vie ISR
         </LienArticle>{" "}
-        ; ici, nous partons du principe que vous avez déjà deux candidats et que vous voulez savoir
+        . Nous partons du principe que vous avez déjà deux candidats et que vous voulez savoir
         lequel vous coûtera moins cher, pour quel niveau d'exigence responsable.
       </p>
 
-      <h2>Combien coûte réellement une assurance vie ISR sur 15 ans ?</h2>
+      <h2>Combien coûte une assurance vie ISR sur 15 ans ?</h2>
       <p>
         Le coût d'un contrat ne se résume pas à ses « frais de gestion ». Quatre couches se
         cumulent, et chacune est présentée à un endroit différent de la documentation.
@@ -156,7 +153,7 @@ export function Corps() {
         <LienArticle slug="assurance-vie-isr-frais-reels-combien-ca-coute">
           notre article sur les frais réels d'une assurance vie ISR
         </LienArticle>
-        . Ici, nous franchissons l'étape suivante : transformer ces pourcentages en euros.
+        . Le cas qui suit transforme ces pourcentages en euros.
       </p>
 
       <h2>Le cas chiffré : deux contrats, 100 000 €, 15 ans</h2>
@@ -164,8 +161,8 @@ export function Corps() {
         Hypothèses du cas, volontairement simples. Vous versez 100 000 € en une fois. Les deux
         contrats investissent dans des unités de compte dont le rendement brut, avant tous frais,
         serait de 4 % par an, de façon strictement identique. Aucun versement complémentaire, aucun
-        rachat avant la quinzième année. Cette hypothèse de 4 % est un chiffre d'école, pas une
-        prévision de marché : le rendement réel peut être inférieur, supérieur ou négatif.
+        rachat avant la quinzième année. Cette hypothèse de 4 % est un chiffre d'école sans valeur
+        de prévision : le rendement réel peut être inférieur, supérieur ou négatif.
       </p>
       <table>
         <thead>
@@ -238,10 +235,9 @@ export function Corps() {
         Les deux contrats sont, dans la brochure, « responsables ». Le contrat B peut même avoir une
         gamme labellisée plus étoffée. Mais un point de frais annuels supplémentaire, plus deux
         points à l'entrée, coûte plus du quart de la plus-value que le placement aurait produite
-        sans aucun frais (environ 80 000 €). L'enseignement n'est pas que le contrat A est
-        préférable : il peut avoir une gamme plus pauvre, un assureur moins solide ou un service
-        moins bon. L'enseignement est que le débat sur le caractère responsable ne dispense jamais
-        de poser l'addition.
+        sans aucun frais (environ 80 000 €). Cela ne suffit pas à préférer le contrat A, qui peut
+        avoir une gamme plus pauvre, un assureur moins solide ou un service moins bon. Mais le débat
+        sur le caractère responsable ne dispense jamais de poser l'addition.
       </p>
       <p>
         Une réserve de méthode. Dans la réalité, les frais de gestion du contrat s'appliquent
@@ -263,7 +259,7 @@ export function Corps() {
         >
           service-public.gouv.fr
         </a>
-        . En synthèse, pour un contrat de plus de 8 ans :
+        . Pour un contrat de plus de 8 ans :
       </p>
       <ul>
         <li>
@@ -350,11 +346,11 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Deux leçons. La première : la fiscalité réduit l'écart sans l'effacer, parce que l'impôt est
-        proportionnel aux gains, et que des frais élevés diminuent les gains. La seconde : le rachat
-        total n'est pas la seule option. Un rachat partiel programmé, en tirant chaque année juste
-        ce qui tient dans l'abattement, réduit l'impôt dû. Cette optimisation se prépare, et la
-        fiscalité par enveloppe est détaillée dans{" "}
+        La fiscalité réduit l'écart sans l'effacer, parce que l'impôt est proportionnel aux gains et
+        que des frais élevés diminuent les gains. Par ailleurs, le rachat total n'est pas la seule
+        option. Un rachat partiel programmé, en tirant chaque année juste ce qui tient dans
+        l'abattement, réduit l'impôt dû. Cette optimisation se prépare, et la fiscalité par
+        enveloppe est détaillée dans{" "}
         <LienArticle slug="passer-epargne-isr-fiscalite-par-enveloppe">
           notre article sur le passage à l'épargne ISR et la fiscalité par enveloppe
         </LienArticle>
@@ -362,16 +358,13 @@ export function Corps() {
       </p>
 
       <h2>Les pièges de lecture d'un contrat « responsable »</h2>
-      <p>
-        Le greenwashing en assurance vie prend moins la forme d'un mensonge que d'un raccourci.
-        Voici les plus courants.
-      </p>
-      <h3>« Contrat éthique » : un adjectif, pas un cahier des charges</h3>
+      <p>Le greenwashing en assurance vie prend moins la forme d'un mensonge que d'un raccourci.</p>
+      <h3>« Contrat éthique » : un adjectif sans cahier des charges</h3>
       <p>
         Aucune définition légale ne régit « contrat éthique », « contrat vert » ou « contrat
         responsable ». Ce qui compte, c'est ce que contient la liste de supports et ce que finance
         le fonds en euros. Les contrats d'assurance vie multisupports doivent proposer au moins une
-        unité de compte ISR, une verte et une solidaire : c'est un minimum légal, pas un indice de
+        unité de compte ISR, une verte et une solidaire : ce minimum légal ne dit rien de la
         qualité. Un contrat de 250 supports qui en compte trois labellisés satisfait la loi, sans
         être pour autant « responsable ».
       </p>
@@ -412,7 +405,7 @@ export function Corps() {
         l'absence de sociétés controversées dans le portefeuille. Un fonds peut être labellisé et
         détenir des entreprises que vous préféreriez éviter, parce que le label reste généraliste. À
         l'inverse, un fonds non labellisé peut être sérieusement géré : la labellisation a un coût
-        et n'est pas toujours demandée. Pour un tour d'horizon honnête, voyez{" "}
+        et n'est pas toujours demandée. Pour aller plus loin, voyez{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
           ce que garantit vraiment le Label ISR
         </LienArticle>{" "}
@@ -422,7 +415,7 @@ export function Corps() {
         </LienArticle>
         .
       </p>
-      <h3>Article 8 ou 9 : une déclaration, pas une certification</h3>
+      <h3>Article 8 ou 9 : des déclarations de la société de gestion</h3>
       <p>
         Le règlement européen SFDR oblige les sociétés de gestion à classer leurs fonds, notamment
         en Article 8 (promotion de caractéristiques environnementales ou sociales) et Article 9
@@ -473,7 +466,7 @@ export function Corps() {
         </li>
         <li>
           <strong>
-            Quelle part de mon épargne sera réellement sur des supports labellisés ou Article 9 ?
+            Quelle part de mon épargne sera sur des supports labellisés ou Article 9 ?
           </strong>{" "}
           En gestion pilotée, demandez la grille. En gestion libre, comptez les fonds labellisés
           disponibles.
@@ -507,7 +500,7 @@ export function Corps() {
 
       <h2>Et si vous avez déjà un contrat ?</h2>
       <p>
-        Une assurance vie existante n'est pas à jeter pour changer de contrat. Le point crucial est
+        Une assurance vie existante n'est pas à jeter pour changer de contrat. Regardez d'abord
         l'antériorité fiscale : un contrat de plus de 8 ans bénéficie de l'abattement et des taux
         réduits décrits ci-dessus, et un nouveau contrat repart à zéro, même si la date d'ouverture
         fiscale d'un contrat peut être préservée dans certains cas de transfert entre contrats d'un
@@ -528,11 +521,10 @@ export function Corps() {
 
       <h2>Poser l'addition avant de choisir le logo</h2>
       <p>
-        Retenons trois choses. Un contrat responsable se juge à ce qu'il contient, y compris sa
-        poche sécurisée, et non à son adjectif. Sur quinze ans, un point de frais annuels en plus
-        coûte environ 20 000 € sur 100 000 € investis dans les hypothèses de ce cas, sans que la
-        dimension responsable y gagne quoi que ce soit. Enfin, la fiscalité après 8 ans est
-        favorable, mais elle ne corrige pas un contrat trop cher.
+        Un contrat responsable se juge à ce qu'il contient, y compris sa poche sécurisée. Sur quinze
+        ans, un point de frais annuels en plus coûte environ 20 000 € sur 100 000 € investis dans
+        les hypothèses de ce cas, sans que la dimension responsable y gagne quoi que ce soit. Enfin,
+        la fiscalité après 8 ans est favorable, mais elle ne corrige pas un contrat trop cher.
       </p>
       <p>
         Ne pas faire ce calcul a un coût que vous ne verrez pas : il ne figurera sur aucun relevé.
@@ -540,9 +532,8 @@ export function Corps() {
         aurait produit.
       </p>
       <p>
-        Pour passer à l'action, commencez par demander à chaque distributeur le tableau standardisé
-        des frais et la grille de gestion pilotée, puis refaites le calcul ci-dessus avec vos
-        chiffres. Notre{" "}
+        Commencez par demander à chaque distributeur le tableau standardisé des frais et la grille
+        de gestion pilotée, puis refaites le calcul ci-dessus avec vos chiffres. Notre{" "}
         <LienArticle slug="guide-achat-assurance-vie-isr">guide d'achat</LienArticle> détaille
         ensuite les étapes de souscription et{" "}
         <LienArticle slug="souscrire-assurance-vie-isr-etapes-documents-delais">

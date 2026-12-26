@@ -30,8 +30,7 @@ function TableauDeBord() {
         Bonjour{data?.profil?.prenom ? ` ${data.profil.prenom}` : ""}.
       </h1>
       <p className="lead mt-4 max-w-2xl">
-        Vos dossiers, leur statut réel, et rien d'autre. Chaque étape vous dit honnêtement où vous
-        en êtes — jamais plus, jamais moins.
+        Vous trouvez ici vos dossiers et leur statut. Chaque étape vous indique où vous en êtes.
       </p>
 
       {isLoading && (
@@ -76,15 +75,12 @@ function TableauDeBord() {
 
           {data.dossiers.length === 0 ? (
             <div className="card-paper mt-6 p-8">
-              <h3 className="font-display text-xl text-foreground">
-                Aucun dossier pour l'instant — et c'est très bien comme ça.
-              </h3>
+              <h3 className="font-display text-xl text-foreground">Aucun dossier pour l'instant</h3>
               <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
                 Un dossier sert à préparer votre échange avec un conseiller : votre projet, votre
                 situation (par tranches), les pistes de placements qui vous intéressent. Vous le
-                transmettez quand vous êtes prêt — c'est une demande d'échange,{" "}
-                <strong className="text-foreground">jamais une souscription</strong>. Et vous pouvez
-                le retirer à tout moment.
+                transmettez quand vous êtes prêt. Il s'agit d'une demande d'échange, qui ne vaut pas
+                souscription, et vous pouvez le retirer à tout moment.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link to="/espace/nouveau" className="btn-primary">
@@ -121,7 +117,7 @@ function TableauDeBord() {
                       </p>
                       <p className="mt-1 text-xs text-muted-foreground">
                         Mis à jour le{" "}
-                        {format(new Date(dossier.updated_at), "d MMMM yyyy", { locale: fr })} —{" "}
+                        {format(new Date(dossier.updated_at), "d MMMM yyyy", { locale: fr })} ·{" "}
                         {STATUTS[dossier.statut].description.split(".")[0]}.
                       </p>
                     </div>
@@ -138,7 +134,7 @@ function TableauDeBord() {
               <CalendarClock size={20} className="text-[var(--grenat)]" aria-hidden />
               <h3 className="mt-3 font-medium text-foreground">Avancez à votre rythme</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                Renseignez votre situation et vos pistes quand vous voulez, en plusieurs fois — le
+                Renseignez votre situation et vos pistes quand vous voulez, en plusieurs fois : le
                 brouillon vous attend.
               </p>
             </div>
@@ -147,7 +143,7 @@ function TableauDeBord() {
               <h3 className="mt-3 font-medium text-foreground">Un humain décide avec vous</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
                 Transmettre un dossier déclenche un échange avec votre conseiller, puis une
-                recommandation écrite — pas un contrat.
+                recommandation écrite. Aucun contrat n'est créé à ce stade.
               </p>
             </div>
             <div className="rounded-2xl border border-border/70 bg-card p-5">

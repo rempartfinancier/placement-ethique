@@ -49,17 +49,16 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> oui, votre épargne salariale peut être investie de façon
-          responsable ou solidaire, et la loi vous y aide : le règlement d'un plan d'épargne
-          d'entreprise doit permettre d'investir dans un fonds solidaire et dans au moins un fonds
-          labellisé (ISR, Greenfin, Finansol, Relance ou label du comité intersyndical de l'épargne
-          salariale), et un PER d'entreprise doit proposer une allocation équivalente. Mais «
-          proposer » ne veut pas dire « être investi dedans » : c'est vous qui choisissez, dans une
-          liste fixée par votre employeur. Une fois vos fonds identifiés, il reste à vérifier ce
-          qu'ils contiennent, car un fonds solidaire n'est solidaire que pour une petite fraction de
-          son actif. Et gardez en tête le prix de l'épargne salariale : elle est bloquée (cinq ans
-          minimum en PEE, jusqu'à la retraite en PER collectif), sauf cas de déblocage prévus par la
-          loi.
+          <strong>Oui,</strong> votre épargne salariale peut être investie de façon responsable ou
+          solidaire, et la loi vous y aide : le règlement d'un plan d'épargne d'entreprise doit
+          permettre d'investir dans un fonds solidaire et dans au moins un fonds labellisé (ISR,
+          Greenfin, Finansol, Relance ou label du comité intersyndical de l'épargne salariale), et
+          un PER d'entreprise doit proposer une allocation équivalente. Le fonds proposé ne reçoit
+          votre argent que si vous le choisissez, dans une liste fixée par votre employeur. Une fois
+          vos fonds identifiés, il reste à vérifier ce qu'ils contiennent, car un fonds solidaire
+          n'est solidaire que pour une petite fraction de son actif. Et gardez en tête le prix de
+          l'épargne salariale : elle est bloquée (cinq ans minimum en PEE, jusqu'à la retraite en
+          PER collectif), sauf cas de déblocage prévus par la loi.
         </p>
       </div>
 
@@ -78,15 +77,10 @@ export function Corps() {
         favorable : le plan d'épargne entreprise (PEE), le plan d'épargne retraite d'entreprise
         collectif (PER collectif), et les sommes qui les alimentent (participation, intéressement,
         abondement de l'employeur, versements volontaires). C'est une enveloppe à part, avec ses
-        propres règles de choix des fonds — différentes de celles d'une assurance vie ou d'un PER
-        que vous ouvririez vous-même.
+        propres règles de choix des fonds, différentes de celles d'une assurance vie ou d'un PER que
+        vous ouvririez vous-même.
       </p>
-      <p>
-        Dans cet article : ce que ces plans contiennent, ce que la loi impose à votre employeur en
-        matière de fonds solidaires et labellisés, comment lire la liste qu'il vous propose, ce
-        qu'un fonds solidaire finance réellement (avec un exemple chiffré), et ce que vous pouvez
-        faire d'une épargne bloquée. Chaque affirmation légale est liée à sa source officielle.
-      </p>
+      <p>Chaque affirmation légale ci-dessous est liée à sa source officielle.</p>
 
       <h2>
         Qu'est-ce que l'épargne salariale : PEE, PER collectif, participation, intéressement ?
@@ -148,11 +142,11 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Le circuit est simple : la participation et l'intéressement que vous touchez peuvent être
-        versés directement sur votre compte, ou placés dans un PEE ou un PER collectif. C'est ce
-        placement qui vous fait entrer dans l'univers des fonds. Le livret d'épargne salariale que
-        l'employeur doit vous remettre à l'embauche présente les dispositifs en vigueur dans votre
-        entreprise, comme le prévoit l'
+        La participation et l'intéressement que vous touchez peuvent être versés directement sur
+        votre compte, ou placés dans un PEE ou un PER collectif. C'est ce placement qui vous fait
+        entrer dans l'univers des fonds. Le livret d'épargne salariale que l'employeur doit vous
+        remettre à l'embauche présente les dispositifs en vigueur dans votre entreprise, comme le
+        prévoit l'
         <a
           href="https://code.travail.gouv.fr/code-du-travail/l3341-6"
           target="_blank"
@@ -164,7 +158,7 @@ export function Corps() {
       </p>
 
       <h2>Y a-t-il des fonds ISR ou solidaires dans votre PEE ou votre PER collectif ?</h2>
-      <p>En principe oui, et pour une raison légale, pas seulement commerciale.</p>
+      <p>En principe oui, parce que la loi l'exige.</p>
       <h3>Ce que la loi impose au règlement du plan</h3>
       <p>
         Pour un PEE, l'
@@ -250,14 +244,13 @@ export function Corps() {
       </p>
       <ol>
         <li>
-          <strong>Liste.</strong> Récupérez la liste complète des fonds de chaque plan auprès de
-          votre teneur de compte (l'espace en ligne, ou le livret d'épargne salariale). Notez, pour
-          chaque fonds, sa classe d'actifs : monétaire, obligataire, actions, diversifié,
-          actionnariat salarié.
+          Récupérez la liste complète des fonds de chaque plan auprès de votre teneur de compte
+          (l'espace en ligne, ou le livret d'épargne salariale). Notez, pour chaque fonds, sa classe
+          d'actifs : monétaire, obligataire, actions, diversifié, actionnariat salarié.
         </li>
         <li>
-          <strong>Label.</strong> Repérez ceux qui portent l'un des labels cités plus haut. Pour le
-          Label ISR, comparez le nom du fonds à la{" "}
+          Repérez ceux qui portent l'un des labels cités plus haut. Pour le Label ISR, comparez le
+          nom du fonds à la{" "}
           <a
             href="https://www.lelabelisr.fr/comment-investir/fonds-labellises/"
             target="_blank"
@@ -269,8 +262,8 @@ export function Corps() {
           vous aide à interpréter ce que chaque label certifie.
         </li>
         <li>
-          <strong>DIC.</strong> Ouvrez le document d'informations clés de chaque fonds retenu :
-          stratégie, indicateur de risque, frais courants, part éventuelle de titres solidaires.
+          Ouvrez le document d'informations clés de chaque fonds retenu : stratégie, indicateur de
+          risque, frais courants, part éventuelle de titres solidaires.
         </li>
       </ol>
       <p>
@@ -298,9 +291,9 @@ export function Corps() {
               Que le portefeuille corresponde à vos valeurs, ni un impact mesuré, ni la performance
               (voir{" "}
               <LienArticle slug="label-isr-que-garantit-il-vraiment">
-                ce que garantit vraiment le Label ISR
-              </LienArticle>
-              )
+                ce que garantit le Label ISR{" "}
+              </LienArticle>{" "}
+              ){" "}
             </td>
           </tr>
           <tr>
@@ -377,11 +370,11 @@ export function Corps() {
         objectif inscrit dans les statuts.
       </p>
       <p>
-        Le vocabulaire mérite un mot : « 90/10 » désigne l'ordre de grandeur d'origine, et il est
-        encore très utilisé, mais le texte en vigueur parle d'une fourchette, pas d'un chiffre fixe.
-        Le pourcentage effectif de votre fonds figure dans son règlement et son DIC : demandez-le.
+        « 90/10 » désigne l'ordre de grandeur d'origine, et il est encore très utilisé ; le texte en
+        vigueur fixe une fourchette. Le pourcentage effectif de votre fonds figure dans son
+        règlement et son DIC : demandez-le.
       </p>
-      <h3>Que finance-t-on vraiment ? Un exemple chiffré</h3>
+      <h3>Que finance-t-on ? Un exemple chiffré</h3>
       <p>
         <em>
           Situation type construite pour illustrer le calcul, à partir de paramètres réalistes. Elle
@@ -420,19 +413,19 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Ce que Camille en retient : le fonds solidaire finance vraiment des entreprises solidaires,
-        mais son effet reste modeste à l'échelle de l'ensemble de son plan. Le fonds labellisé, lui,
+        Ce que Camille en retient : le fonds solidaire finance bien des entreprises solidaires, mais
+        son effet reste modeste à l'échelle de l'ensemble de son plan. Le fonds labellisé, lui,
         oriente 40 % de son épargne selon un cadre ESG, sans la garantie d'un portefeuille aligné
-        sur ses valeurs. Aucun des deux n'est un choix « faux » : le point est de savoir ce qu'on
-        finance, et de proportionner son attente à la réalité. Les montants et pourcentages
-        ci-dessus sont des hypothèses illustratives ; les performances passées ne préjugent pas des
-        performances futures, et tous ces fonds comportent un risque de perte en capital.
+        sur ses valeurs. Aucun des deux n'est un choix « faux » : il faut savoir ce qu'on finance et
+        proportionner son attente. Les montants et pourcentages ci-dessus sont des hypothèses
+        illustratives ; les performances passées ne préjugent pas des performances futures, et tous
+        ces fonds comportent un risque de perte en capital.
       </p>
 
       <h2>PEE ou PER collectif : quelles différences de blocage, de fiscalité et d'abondement ?</h2>
       <p>
-        Les deux plans se ressemblent par leur mécanique collective, mais diffèrent sur un point
-        décisif : ce que vous pouvez faire de l'argent, et quand.
+        Les deux plans se ressemblent par leur mécanique collective, mais diffèrent sur ce que vous
+        pouvez faire de l'argent, et quand.
       </p>
       <table>
         <thead>
@@ -565,9 +558,9 @@ export function Corps() {
       </p>
       <p>
         Pour la plupart des cas, la demande se fait dans les six mois suivant l'événement, avec
-        justificatifs ; certains cas peuvent être invoqués à tout moment. Ces cas ne sont pas
-        anodins : c'est le principal inconvénient de l'épargne salariale, à peser avant d'y placer
-        une somme dont vous pourriez avoir besoin.
+        justificatifs ; certains cas peuvent être invoqués à tout moment. Le blocage est le
+        principal inconvénient de l'épargne salariale, à peser avant d'y placer une somme dont vous
+        pourriez avoir besoin.
       </p>
       <h3>Transférer vers un support plus responsable</h3>
       <p>
@@ -599,8 +592,8 @@ export function Corps() {
         en cas de départ de l'entreprise ou de changement de plan), mais les conditions varient :
         demandez-les par écrit à votre teneur de compte avant d'agir. Le transfert d'un PER
         collectif vers un PER individuel est pertinent si vous voulez élargir votre gamme
-        responsable — à condition de comparer les frais du plan actuel et ceux du nouveau contrat,
-        ainsi que la gamme de fonds qu'ils donnent réellement accès.
+        responsable, à condition de comparer les frais du plan actuel et ceux du nouveau contrat,
+        ainsi que la gamme de fonds auxquels ils donnent accès.
       </p>
       <p>Quelques questions à poser, par écrit, à votre employeur ou à votre teneur de compte :</p>
       <ul>
@@ -618,23 +611,21 @@ export function Corps() {
 
       <h2>Épargne salariale responsable : par où commencer dès cette semaine ?</h2>
       <p>
-        <strong>La réponse à votre question de départ est rassurante :</strong> oui, votre PEE ou
-        votre PER collectif doit en principe proposer des fonds solidaires et labellisés, parce que
-        la loi l'exige. Ce n'est pas parce qu'ils sont proposés qu'ils suffisent : c'est à vous de
-        choisir, de lire le DIC et de vérifier ce que le fonds contient.
+        Votre PEE ou votre PER collectif doit en principe proposer des fonds solidaires et
+        labellisés, parce que la loi l'exige. Leur présence ne suffit pas : c'est à vous de choisir,
+        de lire le DIC et de vérifier ce que le fonds contient.
       </p>
       <p>
-        <strong>Le coût de l'inaction est concret :</strong> une épargne qui reste sur l'affectation
-        par défaut, parfois pendant des années, dans des fonds que vous n'avez jamais examinés,
-        alors même que l'argent est bloqué et que chaque année de blocage rend un changement plus
-        important à préparer.
+        Ne rien faire a un coût : une épargne qui reste sur l'affectation par défaut, parfois
+        pendant des années, dans des fonds que vous n'avez jamais examinés, alors même que l'argent
+        est bloqué et que chaque année de blocage rend un changement plus important à préparer.
       </p>
       <p>
-        <strong>Pour la suite,</strong> deux lectures s'imposent. Notre article sur{" "}
+        Pour la suite, notre article sur{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
-          ce que garantit vraiment le Label ISR
+          ce que garantit le Label ISR{" "}
         </LienArticle>{" "}
-        vous aide à ne pas surestimer un fonds simplement parce qu'il est labellisé ; et le{" "}
+        vous aide à ne pas surestimer un fonds simplement parce qu'il est labellisé ; le{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> vous donne une grille de lecture
         rapide pour chaque logo croisé dans votre liste.
       </p>

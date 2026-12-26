@@ -61,42 +61,40 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> une SCPI ISR se choisit dans cet ordre : d'abord votre
-          horizon et votre besoin de liquidité, ensuite la solidité immobilière et financière du
-          véhicule, puis les frais, puis la preuve extra-financière, enfin l'enveloppe (parts en
-          direct, assurance vie ou PER). Il n'existe pas de « meilleure SCPI ISR » valable pour tout
-          le monde : la bonne est celle dont le patrimoine, les frais et la fiscalité correspondent
-          à votre situation, et dont la démarche se vérifie dans un rapport publié chaque année. Le
-          label ISR atteste une méthode auditée ; il ne garantit ni le rendement, ni le capital, ni
-          la possibilité de revendre vite. Comptez au moins huit à dix ans de détention.
+          <strong>L'horizon d'abord, l'enveloppe en dernier.</strong> Une SCPI ISR se choisit dans
+          cet ordre : d'abord votre horizon et votre besoin de liquidité, ensuite la solidité
+          immobilière et financière du véhicule, puis les frais, puis la preuve extra-financière,
+          enfin l'enveloppe (parts en direct, assurance vie ou PER). Il n'existe pas de « meilleure
+          SCPI ISR » valable pour tout le monde : la bonne est celle dont le patrimoine, les frais
+          et la fiscalité correspondent à votre situation, et dont la démarche se vérifie dans un
+          rapport publié chaque année. Le label ISR atteste une méthode auditée ; il ne garantit ni
+          le rendement, ni le capital, ni la possibilité de revendre vite. Comptez au moins huit à
+          dix ans de détention.
         </p>
       </div>
 
       <p>
         Vous avez une somme à placer, vous voulez qu'elle finance des immeubles mieux gérés, et vous
-        êtes sur le point de choisir. C'est le moment où les doutes arrivent. Les comparateurs ne
-        classent pas les mêmes SCPI. Les taux de distribution affichés se ressemblent. Presque tous
-        les véhicules portent un label. Et vous avez lu que des associés attendaient, parfois
-        longtemps, de pouvoir revendre leurs parts.
+        êtes sur le point de choisir. Or les comparateurs ne classent pas les mêmes SCPI. Les taux
+        de distribution affichés se ressemblent. Presque tous les véhicules portent un label. Et
+        vous avez lu que des associés attendaient, parfois longtemps, de pouvoir revendre leurs
+        parts.
       </p>
       <p>
-        Ces doutes sont fondés. Une SCPI (société civile de placement immobilier) est un placement
-        qu'on achète cher à l'entrée, qu'on garde longtemps et qu'on revend à un rythme que l'on ne
-        maîtrise pas. Une erreur de choix se paie donc pendant des années. Une SCPI ISR est une SCPI
-        qui détient le label ISR, le label d'État de l'investissement socialement responsable,
-        décliné pour les fonds immobiliers depuis 2020. Ce label encadre la manière dont la société
-        de gestion note, améliore et suit ses immeubles sur des critères environnementaux, sociaux
-        et de gouvernance (ESG).
+        Une SCPI (société civile de placement immobilier) est un placement qu'on achète cher à
+        l'entrée, qu'on garde longtemps et qu'on revend à un rythme que l'on ne maîtrise pas. Une
+        erreur de choix se paie donc pendant des années. Une SCPI ISR est une SCPI qui détient le
+        label ISR, le label d'État de l'investissement socialement responsable, décliné pour les
+        fonds immobiliers depuis 2020. Ce label encadre la manière dont la société de gestion note,
+        améliore et suit ses immeubles sur des critères environnementaux, sociaux et de gouvernance
+        (ESG).
       </p>
       <p>
-        Ce guide suit l'ordre d'une décision d'achat : comment choisir, laquelle retenir selon votre
-        profil, ce qui distingue une SCPI ISR des placements voisins, quand préférer autre chose,
-        puis combien cela coûte et comment souscrire. Si vous cherchez d'abord à comprendre l'offre,
-        notre{" "}
+        Si vous cherchez d'abord à comprendre l'offre, notre{" "}
         <LienArticle slug="scpi-isr-environnementales-panorama">
           panorama des familles de SCPI ISR
         </LienArticle>{" "}
-        la cartographie ; ici, il s'agit de trancher.
+        la cartographie.
       </p>
 
       <h2>Comment choisir une SCPI ISR ?</h2>
@@ -105,18 +103,12 @@ export function Corps() {
         il ne sert à rien d'étudier le rapport extra-financier d'une SCPI que votre horizon de
         placement exclut déjà.
       </p>
-      <div className="callout">
-        <p>
-          <strong>Les cinq filtres, dans l'ordre :</strong> votre besoin → l'immobilier et les
-          comptes → les frais → la preuve extra-financière → l'enveloppe et la fiscalité.
-        </p>
-      </div>
 
       <h3>
         Premier filtre : votre horizon, votre besoin de liquidité, la part de votre patrimoine
       </h3>
       <p>
-        Trois questions, à trancher avant de regarder le moindre véhicule. Pouvez-vous laisser cette
+        Répondez à ces questions avant de regarder le moindre véhicule. Pouvez-vous laisser cette
         somme investie huit à dix ans ? Disposez-vous, à côté, d'une épargne de précaution
         disponible ? Quelle part de votre patrimoine financier l'immobilier collectif
         représentera-t-il après cet achat ? Si la première réponse est non, arrêtez-vous là : une
@@ -135,37 +127,36 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Le patrimoine</strong> : types d'immeubles (bureaux, commerces, santé, logistique,
-          résidentiel), pays, nombre d'actifs et de locataires. Une SCPI concentrée sur un seul type
-          d'immeuble ou sur quelques locataires porte un risque plus élevé.
+          Le patrimoine : types d'immeubles (bureaux, commerces, santé, logistique, résidentiel),
+          pays, nombre d'actifs et de locataires. Une SCPI concentrée sur un seul type d'immeuble ou
+          sur quelques locataires porte un risque plus élevé.
         </li>
         <li>
-          <strong>Le taux d'occupation financier</strong> et la durée résiduelle des baux : ils
-          disent si les loyers d'aujourd'hui ont des chances d'être encore là dans trois ans.
+          Le taux d'occupation financier et la durée résiduelle des baux, qui disent si les loyers
+          d'aujourd'hui ont des chances d'être encore là dans trois ans.
         </li>
         <li>
-          <strong>Le prix de la part comparé à la valeur de reconstitution</strong> : la
-          réglementation impose que le prix de souscription reste dans une fourchette de plus ou
-          moins 10 % autour de cette valeur. Une part vendue nettement au-dessus de la valeur de
-          reconstitution est plus exposée à une baisse de prix.
+          Le prix de la part comparé à la valeur de reconstitution. La réglementation impose que le
+          prix de souscription reste dans une fourchette de plus ou moins 10 % autour de cette
+          valeur. Une part vendue nettement au-dessus de la valeur de reconstitution est plus
+          exposée à une baisse de prix.
         </li>
         <li>
-          <strong>L'endettement</strong> : une SCPI qui emprunte augmente son revenu quand tout va
-          bien et sa fragilité quand les taux montent ou que les valeurs baissent.
+          L'endettement : une SCPI qui emprunte augmente son revenu quand tout va bien et sa
+          fragilité quand les taux montent ou que les valeurs baissent.
         </li>
         <li>
-          <strong>Les réserves</strong> (report à nouveau) et la provision pour gros entretien : une
-          SCPI qui distribue tout et ne met rien de côté aura du mal à financer les travaux que sa
-          démarche ISR annonce.
+          Les réserves (report à nouveau) et la provision pour gros entretien : une SCPI qui
+          distribue tout et ne met rien de côté aura du mal à financer les travaux que sa démarche
+          ISR annonce.
         </li>
         <li>
-          <strong>Les parts en attente de retrait</strong> : leur volume, rapporté à la
-          capitalisation, et son évolution sur quatre trimestres. C'est l'indicateur de liquidité le
-          plus direct.
+          Les parts en attente de retrait : leur volume, rapporté à la capitalisation, et son
+          évolution sur quatre trimestres. C'est l'indicateur de liquidité le plus direct.
         </li>
         <li>
-          <strong>L'historique du prix de part</strong> : une baisse passée n'est pas disqualifiante
-          en soi (elle peut signaler une valorisation réaliste), mais vous devez la connaître.
+          L'historique du prix de part : une baisse passée n'est pas disqualifiante en soi (elle
+          peut signaler une valorisation réaliste), mais vous devez la connaître.
         </li>
       </ul>
 
@@ -198,30 +189,26 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>L'approche retenue.</strong> « Best-in-class » : la SCPI achète des immeubles déjà
-          bien notés et s'engage à les maintenir. « Best-in-progress » : elle achète des immeubles
-          moyens ou médiocres et s'engage à les améliorer. Beaucoup mêlent les deux. Aucune approche
-          n'est supérieure ; elles ne répondent pas à la même attente. Voulez-vous détenir un parc
-          sobre, ou financer la rénovation d'un parc qui ne l'est pas encore ?
+          L'approche retenue. En « best-in-class », la SCPI achète des immeubles déjà bien notés et
+          s'engage à les maintenir. En « best-in-progress », elle achète des immeubles moyens ou
+          médiocres et s'engage à les améliorer. Beaucoup mêlent les deux. Aucune approche n'est
+          supérieure ; elles ne répondent pas à la même attente. À vous de dire si vous voulez
+          détenir un parc sobre ou financer la rénovation d'un parc qui ne l'est pas encore.
         </li>
         <li>
-          <strong>La part du patrimoine réellement notée</strong> et la note moyenne, comparée à la
-          note seuil que la société de gestion s'est fixée.
+          La part du patrimoine notée et la note moyenne, comparée à la note seuil que la société de
+          gestion s'est fixée.
         </li>
         <li>
-          <strong>Les indicateurs physiques publiés</strong> : consommation d'énergie en kWh par m²
-          et par an, émissions de gaz à effet de serre en kg de CO₂ équivalent par m², et leur
-          évolution d'une année sur l'autre. Une trajectoire se juge sur au moins deux ou trois
-          exercices.
+          Les indicateurs physiques publiés : consommation d'énergie en kWh par m² et par an,
+          émissions de gaz à effet de serre en kg de CO₂ équivalent par m², et leur évolution d'une
+          année sur l'autre. Une trajectoire se juge sur au moins deux ou trois exercices.
         </li>
+        <li>Le budget de travaux associé aux plans d'amélioration, et son financement.</li>
         <li>
-          <strong>Le budget de travaux</strong> associé aux plans d'amélioration, et son
-          financement.
-        </li>
-        <li>
-          <strong>La classification européenne</strong> (SFDR) et la part d'alignement à la
-          taxonomie verte déclarée dans l'annexe précontractuelle. Ce sont des déclarations de la
-          société de gestion, non un audit ; elles indiquent ce qu'elle s'engage à publier.
+          La classification européenne (SFDR) et la part d'alignement à la taxonomie verte déclarée
+          dans l'annexe précontractuelle. Ce sont des déclarations de la société de gestion, non un
+          audit ; elles indiquent ce qu'elle s'engage à publier.
         </li>
       </ul>
       <p>
@@ -249,10 +236,10 @@ export function Corps() {
           nouveaux candidats à partir du 1ᵉʳ janvier 2027 et un délai d'un an laissé aux fonds déjà
           labellisés pour s'y conformer. Le texte renforce le volet climat : une part croissante des
           actifs (15 % en 2028, 25 % en 2029, 35 % en 2030, selon la même source) devra suivre une
-          stratégie de décarbonation étayée par une trajectoire d'au moins dix ans. Conséquence
-          pratique pour vous : demandez à la société de gestion sous quelle version du référentiel
-          la SCPI est labellisée, et à quelle date tombe son prochain audit de renouvellement. Les
-          modalités exactes de transition sont à vérifier dans les documents publiés par le label.
+          stratégie de décarbonation étayée par une trajectoire d'au moins dix ans. Demandez donc à
+          la société de gestion sous quelle version du référentiel la SCPI est labellisée, et à
+          quelle date tombe son prochain audit de renouvellement. Les modalités exactes de
+          transition sont à vérifier dans les documents publiés par le label.
         </p>
       </div>
 
@@ -268,30 +255,30 @@ export function Corps() {
       <h3>Quels pièges éviter au moment de choisir ?</h3>
       <ul>
         <li>
-          <strong>Choisir sur le seul taux de distribution.</strong> Il rapporte le revenu au prix
-          de la part ; une part dont le prix a baissé affiche mécaniquement un taux plus élevé.
-          Regardez aussi l'évolution du prix de part.
+          Choisir sur le seul taux de distribution. Il rapporte le revenu au prix de la part ; une
+          part dont le prix a baissé affiche mécaniquement un taux plus élevé. Regardez aussi
+          l'évolution du prix de part.
         </li>
         <li>
-          <strong>Prendre le label pour un tri.</strong> Quand une large part du marché est
-          labellisée, le label vous dit qu'une méthode existe, pas qu'elle est exigeante.
+          Prendre le label pour un tri : quand une large part du marché est labellisée, le label
+          vous dit qu'une méthode existe, sans dire qu'elle est exigeante.
         </li>
         <li>
-          <strong>Oublier le délai de jouissance.</strong> Vos parts ne produisent de revenus qu'au
-          bout de quelques mois (souvent trois à six) après la souscription.
+          Oublier le délai de jouissance : vos parts ne produisent de revenus qu'au bout de quelques
+          mois (souvent trois à six) après la souscription.
         </li>
         <li>
-          <strong>Confondre stabilité du prix et sécurité.</strong> Le prix d'une part de SCPI bouge
-          peu parce qu'il est fixé par la société de gestion à partir d'expertises, pas parce que
-          les immeubles ne peuvent pas perdre de valeur.
+          Confondre stabilité du prix et sécurité. Le prix d'une part de SCPI bouge peu parce qu'il
+          est fixé par la société de gestion à partir d'expertises ; les immeubles, eux, peuvent
+          perdre de la valeur.
         </li>
         <li>
-          <strong>Acheter à crédit sans marge.</strong> Les mensualités sont fixes, les revenus de
-          la SCPI ne le sont pas.
+          Acheter à crédit sans marge : les mensualités sont fixes, les revenus de la SCPI ne le
+          sont pas.
         </li>
         <li>
-          <strong>Se fier aux mots « verte », « durable », « à impact ».</strong> Aucun n'est une
-          catégorie réglementée pour une SCPI. Notre{" "}
+          Se fier aux mots « verte », « durable », « à impact ». Aucun n'est une catégorie
+          réglementée pour une SCPI. Notre{" "}
           <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
             méthode pour repérer le greenwashing
           </LienArticle>{" "}
@@ -417,7 +404,7 @@ export function Corps() {
       <h3>Quelle SCPI ISR pour quel profil ?</h3>
       <p>
         Les situations ci-dessous sont des cas types, décrits pour montrer comment les critères se
-        combinent. Elles ne remplacent pas l'examen de votre situation réelle.
+        combinent. Elles ne remplacent pas l'examen de votre situation.
       </p>
       <table>
         <thead>
@@ -471,10 +458,10 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Une règle simple se dégage de ce tableau : plus votre tranche marginale d'imposition est
-        élevée, plus l'enveloppe pèse dans le résultat, parfois davantage que le choix de la SCPI
-        elle-même. Notre <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a>{" "}
-        permet de poser un premier ordre de grandeur.
+        Plus votre tranche marginale d'imposition est élevée, plus l'enveloppe pèse dans le
+        résultat, parfois davantage que le choix de la SCPI elle-même. Notre{" "}
+        <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> permet de poser un
+        premier ordre de grandeur.
       </p>
 
       <h3>Faut-il en choisir une seule ou plusieurs ?</h3>
@@ -488,9 +475,9 @@ export function Corps() {
 
       <h2>Quelle est la différence entre une SCPI ISR et les placements voisins ?</h2>
       <p>
-        On compare souvent la SCPI ISR à la SCPI sans label. La comparaison utile est plus large :
-        elle inclut les autres manières de détenir de l'immobilier collectif, et la même SCPI selon
-        qu'elle est logée ou non dans un contrat.
+        On compare souvent la SCPI ISR à la SCPI sans label. La comparaison est à élargir aux autres
+        manières de détenir de l'immobilier collectif, et à la même SCPI selon qu'elle est logée ou
+        non dans un contrat.
       </p>
 
       <h3>SCPI ISR, SCPI sans label, SCPI « article 8 ou 9 » : quelles différences ?</h3>
@@ -714,12 +701,12 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Deux précisions sur la colonne assurance vie. D'abord, la « liquidité assurée par l'assureur
-        » s'entend dans les limites du contrat : lisez les conditions générales et l'annexe propre
-        aux supports immobiliers, qui peuvent prévoir une pénalité en cas de sortie dans les
-        premières années ou des restrictions en période de tension. Ensuite, la part des revenus
-        reversée varie d'un assureur à l'autre : demandez le chiffre par écrit. Pour choisir le
-        contrat lui-même, voir notre{" "}
+        Sur la colonne assurance vie, la « liquidité assurée par l'assureur » s'entend dans les
+        limites du contrat : lisez les conditions générales et l'annexe propre aux supports
+        immobiliers, qui peuvent prévoir une pénalité en cas de sortie dans les premières années ou
+        des restrictions en période de tension. Par ailleurs, la part des revenus reversée varie
+        d'un assureur à l'autre : demandez le chiffre par écrit. Pour choisir le contrat lui-même,
+        voir notre{" "}
         <LienArticle slug="guide-achat-assurance-vie-isr">
           guide d'achat de l'assurance vie ISR
         </LienArticle>
@@ -905,8 +892,8 @@ export function Corps() {
       </table>
       <p>
         Quel que soit le canal, le prix de la part est le même : il est fixé par la société de
-        gestion. Ce qui change, c'est l'étendue du choix, la qualité de l'analyse et, parfois, une
-        rétrocession d'une partie de la commission. Vérifiez l'immatriculation de votre
+        gestion. Les différences portent sur l'étendue du choix, la qualité de l'analyse et,
+        parfois, une rétrocession d'une partie de la commission. Vérifiez l'immatriculation de votre
         interlocuteur sur le registre de l'ORIAS, et posez toujours la même question : comment
         êtes-vous rémunéré sur ce produit ? Notre article{" "}
         <LienArticle slug="comment-choisir-conseiller-investissement-ethique-questions">
@@ -974,12 +961,11 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Ce tableau montre deux choses. Avec 10 % de commission d'entrée, il faut plusieurs années de
-        revenus pour simplement retrouver la mise : c'est la raison arithmétique de la durée de
-        détention conseillée. Et l'assurance vie n'est pas gratuite : elle échange une fiscalité
-        plus douce contre des frais annuels et, parfois, une fraction des revenus. Le point
-        d'équilibre dépend de votre tranche d'imposition. Pour le détail des frais d'un contrat,
-        voir{" "}
+        Avec 10 % de commission d'entrée, il faut plusieurs années de revenus pour retrouver la mise
+        : c'est la raison arithmétique de la durée de détention conseillée. Et l'assurance vie n'est
+        pas gratuite : elle échange une fiscalité plus douce contre des frais annuels et, parfois,
+        une fraction des revenus. Le point d'équilibre dépend de votre tranche d'imposition. Pour le
+        détail des frais d'un contrat, voir{" "}
         <LienArticle slug="assurance-vie-isr-frais-reels-combien-ca-coute">
           combien coûte réellement une assurance vie ISR
         </LienArticle>
@@ -989,8 +975,8 @@ export function Corps() {
       <h3>Quelle fiscalité s'applique en 2026 ?</h3>
       <ul>
         <li>
-          <strong>En direct, en pleine propriété.</strong> Les revenus sont des revenus fonciers,
-          soumis au barème de l'impôt sur le revenu et aux prélèvements sociaux. D'après{" "}
+          En direct et en pleine propriété, les revenus sont des revenus fonciers, soumis au barème
+          de l'impôt sur le revenu et aux prélèvements sociaux. D'après{" "}
           <a
             href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2329"
             target="_blank"
@@ -1006,36 +992,35 @@ export function Corps() {
           intérêts d'un emprunt.
         </li>
         <li>
-          <strong>SCPI investies hors de France.</strong> Les loyers de source étrangère sont
-          imposés selon les conventions fiscales, avec un mécanisme qui évite la double imposition
-          et, en principe, sans prélèvements sociaux français. La déclaration est plus complexe ; la
+          Pour les SCPI investies hors de France, les loyers de source étrangère sont imposés selon
+          les conventions fiscales, avec un mécanisme qui évite la double imposition et, en
+          principe, sans prélèvements sociaux français. La déclaration est plus complexe ; la
           société de gestion fournit chaque année un relevé fiscal.
         </li>
         <li>
-          <strong>Revente des parts en direct.</strong> La plus-value relève du régime des
-          plus-values immobilières, avec des abattements selon la durée de détention.
+          À la revente de parts en direct, la plus-value relève du régime des plus-values
+          immobilières, avec des abattements selon la durée de détention.
         </li>
         <li>
-          <strong>Nue-propriété.</strong> Vous achetez les parts avec une décote et ne percevez
-          aucun revenu pendant la durée du démembrement, donc aucun impôt sur ces revenus. Vous
-          récupérez la pleine propriété au terme. La contrepartie : une immobilisation ferme et un
-          marché de revente très étroit.
+          En nue-propriété, vous achetez les parts avec une décote et ne percevez aucun revenu
+          pendant la durée du démembrement, donc aucun impôt sur ces revenus. Vous récupérez la
+          pleine propriété au terme. La contrepartie est une immobilisation ferme et un marché de
+          revente très étroit.
         </li>
         <li>
-          <strong>Assurance vie.</strong> Aucune imposition tant que vous ne rachetez pas. Au
-          rachat, seule la part de gains est imposée, avec un abattement annuel après huit ans. Les
-          prélèvements sociaux sur l'assurance vie restent eux aussi de 17,2 % en 2026, d'après la
-          même source.
+          En assurance vie, aucune imposition tant que vous ne rachetez pas. Au rachat, seule la
+          part de gains est imposée, avec un abattement annuel après huit ans. Les prélèvements
+          sociaux sur l'assurance vie restent eux aussi de 17,2 % en 2026, d'après la même source.
         </li>
         <li>
-          <strong>PER.</strong> Les versements sont déductibles du revenu imposable dans la limite
-          d'un plafond ; la sortie est imposée. L'intérêt dépend de l'écart entre votre tranche
+          Dans un PER, les versements sont déductibles du revenu imposable dans la limite d'un
+          plafond ; la sortie est imposée. L'intérêt dépend de l'écart entre votre tranche
           d'imposition aujourd'hui et à la retraite.
         </li>
         <li>
-          <strong>Impôt sur la fortune immobilière.</strong> Les parts de SCPI entrent dans
-          l'assiette pour leur fraction immobilière, y compris, en principe, lorsqu'elles sont
-          détenues dans un contrat d'assurance vie rachetable.
+          Pour l'impôt sur la fortune immobilière, les parts de SCPI entrent dans l'assiette pour
+          leur fraction immobilière, y compris, en principe, lorsqu'elles sont détenues dans un
+          contrat d'assurance vie rachetable.
         </li>
       </ul>
       <p>
@@ -1050,45 +1035,40 @@ export function Corps() {
 
       <h3>Quelles sont les étapes pour souscrire des parts de SCPI ISR ?</h3>
       <ol>
+        <li>Fixer le montant et l'horizon, après avoir isolé votre épargne de précaution.</li>
         <li>
-          <strong>Fixer le montant et l'horizon</strong>, après avoir isolé votre épargne de
-          précaution.
+          Choisir l'enveloppe : direct, assurance vie ou PER, selon votre fiscalité et votre besoin
+          de revenus.
         </li>
         <li>
-          <strong>Choisir l'enveloppe</strong> : direct, assurance vie ou PER, selon votre fiscalité
-          et votre besoin de revenus.
+          Constituer une liste courte de deux à quatre SCPI à l'aide des cinq filtres, à partir de
+          la liste officielle des fonds labellisés.
         </li>
         <li>
-          <strong>Constituer une liste courte</strong> de deux à quatre SCPI à l'aide des cinq
-          filtres, à partir de la liste officielle des fonds labellisés.
+          Demander et lire les documents : document d'informations clés, note d'information visée
+          par l'Autorité des marchés financiers (AMF), statuts, dernier rapport annuel, dernier
+          bulletin d'information, rapport extra-financier, annexe SFDR.
         </li>
         <li>
-          <strong>Demander et lire les documents</strong> : document d'informations clés, note
-          d'information visée par l'Autorité des marchés financiers (AMF), statuts, dernier rapport
-          annuel, dernier bulletin d'information, rapport extra-financier, annexe SFDR.
-        </li>
-        <li>
-          <strong>Répondre aux questionnaires réglementaires</strong> : connaissance et expérience,
-          situation financière, objectifs, préférences en matière de durabilité. Notre article sur{" "}
+          Répondre aux questionnaires réglementaires : connaissance et expérience, situation
+          financière, objectifs, préférences en matière de durabilité. Notre article sur{" "}
           <LienArticle slug="questionnaire-durabilite-assurance-vie-comment-repondre">
             le questionnaire de durabilité
           </LienArticle>{" "}
           explique comment y répondre sans vous fermer de portes.
         </li>
         <li>
-          <strong>Signer le bulletin de souscription</strong> (ou l'avenant d'arbitrage dans un
-          contrat) et fournir les pièces.
+          Signer le bulletin de souscription (ou l'avenant d'arbitrage dans un contrat) et fournir
+          les pièces.
+        </li>
+        <li>Verser les fonds par virement depuis un compte à votre nom.</li>
+        <li>
+          Recevoir l'attestation de parts, puis attendre la fin du délai de jouissance pour le
+          premier revenu.
         </li>
         <li>
-          <strong>Verser les fonds</strong> par virement depuis un compte à votre nom.
-        </li>
-        <li>
-          <strong>Recevoir l'attestation de parts</strong>, puis attendre la fin du délai de
-          jouissance pour le premier revenu.
-        </li>
-        <li>
-          <strong>Suivre</strong> : bulletin périodique, rapport annuel, rapport extra-financier,
-          renouvellement du label. Une lecture par an suffit, à date fixe.
+          Suivre : bulletin périodique, rapport annuel, rapport extra-financier, renouvellement du
+          label. Une lecture par an suffit, à date fixe.
         </li>
       </ol>
 
@@ -1116,8 +1096,8 @@ export function Corps() {
       <p>
         En assurance vie et en PER assurantiel, vous disposez de 30 jours calendaires pour renoncer
         au contrat à compter du moment où vous êtes informé de sa conclusion. Ce droit porte sur le
-        contrat, pas sur un arbitrage réalisé plus tard à l'intérieur. Pour des parts achetées en
-        direct, il n'existe pas de délai de renonciation général équivalent. Des règles
+        contrat et ne couvre pas un arbitrage réalisé plus tard à l'intérieur. Pour des parts
+        achetées en direct, il n'existe pas de délai de renonciation général équivalent. Des règles
         particulières existent en cas de démarchage ou de crédit affecté : faites-vous préciser par
         écrit, avant de signer, celles qui s'appliquent à votre souscription. Une fois les parts
         enregistrées, revenir en arrière signifie les revendre, à la valeur de retrait, donc en
@@ -1126,47 +1106,42 @@ export function Corps() {
 
       <h2>Quels sont les risques d'une SCPI ISR ?</h2>
       <p>
-        Le label ne supprime aucun des risques d'une SCPI. Il en modifie un : l'exposition aux
+        Le label ne supprime aucun des risques d'une SCPI et n'en modifie qu'un, l'exposition aux
         obligations de rénovation.
       </p>
       <ul>
         <li>
-          <strong>Risque de perte en capital.</strong> La valeur des immeubles peut baisser, et le
-          prix de la part avec elle. Plusieurs SCPI ont abaissé leur prix de part ces dernières
-          années, après la remontée des taux d'intérêt.
+          Risque de perte en capital : la valeur des immeubles peut baisser, et le prix de la part
+          avec elle. Plusieurs SCPI ont abaissé leur prix de part ces dernières années, après la
+          remontée des taux d'intérêt.
         </li>
         <li>
-          <strong>Risque de liquidité.</strong> La revente dépend de l'arrivée de nouveaux
-          souscripteurs ou d'acheteurs sur le marché secondaire. Des associés de certaines SCPI ont
-          dû patienter de longs mois. Aucune société de gestion ne garantit le rachat.
+          Risque de liquidité : la revente dépend de l'arrivée de nouveaux souscripteurs ou
+          d'acheteurs sur le marché secondaire. Des associés de certaines SCPI ont dû patienter de
+          longs mois. Aucune société de gestion ne garantit le rachat.
         </li>
         <li>
-          <strong>Risque de revenu.</strong> Les distributions suivent les loyers encaissés : départ
-          d'un locataire, renégociation de bail, travaux, tout cela les réduit.
+          Les distributions suivent les loyers encaissés : départ d'un locataire, renégociation de
+          bail, travaux les réduisent.
         </li>
         <li>
-          <strong>Risque de taux et d'endettement.</strong> La hausse des taux pèse sur la valeur
-          des immeubles et sur le coût de la dette de la SCPI, comme sur celui de votre propre
-          crédit.
+          La hausse des taux pèse sur la valeur des immeubles et sur le coût de la dette de la SCPI,
+          comme sur celui de votre propre crédit.
         </li>
         <li>
-          <strong>Risque lié aux travaux.</strong> Une SCPI qui s'engage à améliorer un parc ancien
-          devra financer ces travaux. Si les budgets sont sous-estimés, le revenu distribué en
-          pâtit. À l'inverse, un parc non rénové s'expose à une perte de valeur locative.
+          Une SCPI qui s'engage à améliorer un parc ancien devra financer ces travaux. Si les
+          budgets sont sous-estimés, le revenu distribué en pâtit. À l'inverse, un parc non rénové
+          s'expose à une perte de valeur locative.
         </li>
         <li>
-          <strong>Risque de perte du label.</strong> Le label est accordé pour une durée limitée. Un
-          non-renouvellement n'entraîne aucune indemnisation et ne vous donne aucun droit de sortie
-          particulier.
+          Le label est accordé pour une durée limitée. Un non-renouvellement n'entraîne aucune
+          indemnisation et ne vous donne aucun droit de sortie particulier.
         </li>
         <li>
-          <strong>Risque de déception sur le sens.</strong> Le référentiel porte sur la gestion des
-          immeubles. Il ne dit rien de l'activité des locataires, sauf engagement propre à la SCPI.
+          Le sens peut décevoir : le référentiel porte sur la gestion des immeubles. Il ne dit rien
+          de l'activité des locataires, sauf engagement propre à la SCPI.
         </li>
-        <li>
-          <strong>Risque fiscal et réglementaire.</strong> Les règles d'imposition, le référentiel
-          du label et le cadre européen évoluent.
-        </li>
+        <li>Les règles d'imposition, le référentiel du label et le cadre européen évoluent.</li>
       </ul>
       <p>
         Pour situer le marché sans en tirer de prévision :{" "}
@@ -1198,27 +1173,25 @@ export function Corps() {
         regroupe les réponses classées par thème.
       </p>
 
-      <h2>Avant de signer : l'essentiel, et la suite</h2>
+      <h2>Avant de signer, passez trois SCPI au crible des cinq filtres</h2>
       <p>
-        <strong>L'essentiel.</strong> Une SCPI ISR se choisit en cinq filtres : votre besoin,
-        l'immobilier et les comptes, les frais, la preuve extra-financière, l'enveloppe. La
-        meilleure est celle qui passe les cinq pour votre situation, pas celle qui affiche le taux
-        de distribution le plus élevé ni celle qui multiplie les logos. Le label atteste une méthode
-        auditée ; la preuve est dans le rapport annuel.
+        Une SCPI ISR se choisit en cinq filtres : votre besoin, l'immobilier et les comptes, les
+        frais, la preuve extra-financière, l'enveloppe. La meilleure est celle qui passe les cinq
+        pour votre situation, quels que soient son taux de distribution et le nombre de ses logos.
+        Le label atteste une méthode auditée ; la preuve est dans le rapport annuel.
       </p>
       <p>
-        <strong>Ce qu'il en coûte de choisir trop vite.</strong> Une commission d'entrée de l'ordre
-        de 10 % qui ne se récupère qu'avec le temps, des revenus imposés au taux fort faute d'avoir
-        comparé les enveloppes, et des parts que l'on ne revend pas au moment où l'on en a besoin.
-        Ces trois erreurs sont les plus fréquentes, et toutes se préviennent avant la signature,
-        aucune après.
+        Choisir trop vite expose à une commission d'entrée de l'ordre de 10 % qui ne se récupère
+        qu'avec le temps, des revenus imposés au taux fort faute d'avoir comparé les enveloppes, et
+        des parts que l'on ne revend pas au moment où l'on en a besoin. Ces erreurs, les plus
+        fréquentes, se préviennent avant la signature et ne se rattrapent plus ensuite.
       </p>
       <p>
-        <strong>L'étape suivante.</strong> Ouvrez la liste officielle des fonds labellisés, retenez
-        trois SCPI, et demandez pour chacune le dernier rapport extra-financier et le volume de
-        parts en attente de retrait. Si vous hésitez encore sur l'intérêt du label, lisez{" "}
+        Ouvrez la liste officielle des fonds labellisés, retenez trois SCPI, et demandez pour
+        chacune le dernier rapport extra-financier et le volume de parts en attente de retrait. Si
+        vous hésitez encore sur l'intérêt du label, lisez{" "}
         <LienArticle slug="scpi-isr-vs-scpi-classique">
-          SCPI ISR ou SCPI classique : les différences réelles
+          SCPI ISR ou SCPI classique : les différences
         </LienArticle>
         . Si c'est l'enveloppe qui vous arrête, notre{" "}
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> et l'article{" "}
@@ -1228,11 +1201,10 @@ export function Corps() {
         vous feront gagner du temps.
       </p>
       <p>
-        <strong>Si vous préférez en parler.</strong> Notre cabinet, EXP Capital, est mandataire
-        d'intermédiaire d'assurance (ORIAS n° 25005915, vérifiable sur orias.fr). Vous pouvez{" "}
-        <a href="/contact">prendre rendez-vous</a> pour un premier échange, offert et sans
-        engagement, afin de passer votre liste courte au crible des cinq filtres. Notre rémunération
-        est détaillée sur la page <a href="/tarifs">tarifs</a>.
+        Notre cabinet, EXP Capital, est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915,
+        vérifiable sur orias.fr). Vous pouvez <a href="/contact">prendre rendez-vous</a> pour un
+        premier échange, offert et sans engagement, afin de passer votre liste courte au crible des
+        cinq filtres. Notre rémunération est détaillée sur la page <a href="/tarifs">tarifs</a>.
       </p>
       <p>
         <em>

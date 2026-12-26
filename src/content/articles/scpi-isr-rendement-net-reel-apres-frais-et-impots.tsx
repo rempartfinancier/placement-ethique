@@ -50,14 +50,14 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> une SCPI ISR qui affiche 5 % de distribution ne procure pas 5
-          % net. Pour 50 000 € investis par un contribuable imposé à 30 %, avec 10 % de frais
-          d'entrée, un prix de part inchangé après 10 ans et la fiscalité des revenus fonciers, le
-          rendement annuel net ressort à environ 1,7 % ; à 41 %, environ 1,1 % ; et si le prix de la
-          part recule de 10 %, environ 0,8 % à 30 %. Ce chiffre est une illustration arithmétique,
-          pas une prévision. Le caractère « ISR » ne le modifie pas : il se juge à des éléments
-          vérifiables (DPE du parc, plan de travaux, gouvernance), et la liquidité des parts n'est
-          jamais garantie.
+          <strong>Le taux affiché est brut de frais d'entrée et d'impôt :</strong> une SCPI ISR qui
+          affiche 5 % de distribution ne procure pas 5 % net. Pour 50 000 € investis par un
+          contribuable imposé à 30 %, avec 10 % de frais d'entrée, un prix de part inchangé après 10
+          ans et la fiscalité des revenus fonciers, le rendement annuel net ressort à environ 1,7 %
+          ; à 41 %, environ 1,1 % ; et si le prix de la part recule de 10 %, environ 0,8 % à 30 %.
+          Ce chiffre est une illustration arithmétique, pas une prévision. Le caractère « ISR » ne
+          le modifie pas : il se juge à des éléments vérifiables (DPE du parc, plan de travaux,
+          gouvernance), et la liquidité des parts n'est jamais garantie.
         </p>
       </div>
 
@@ -76,8 +76,8 @@ export function Corps() {
         rendement, ni du risque de perte en capital, ni de la facilité de revendre ses parts.
       </p>
       <p>
-        Nous ne classons aucune SCPI. Cet article prend le chemin inverse d'une brochure : il part
-        du taux de distribution, retire les couches une à une, puis examine ce que « responsable »
+        Nous ne classons aucune SCPI. Nous prenons le chemin inverse d'une brochure : partir du taux
+        de distribution, retirer les couches une à une, puis examiner ce que « responsable »
         recouvre en immobilier. L'achat étape par étape est décrit dans{" "}
         <LienArticle slug="guide-achat-scpi-isr">le guide d'achat des SCPI ISR</LienArticle>.
       </p>
@@ -205,10 +205,9 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Ce calcul ne dit pas que la SCPI est un mauvais placement. Il dit que sa valeur se juge sur
-        un horizon long, après impôt et frais, et que la comparaison avec un produit sans frais
-        d'entrée doit se faire sur la même base. L'écart entre SCPI classique et SCPI ISR est
-        analysé dans{" "}
+        Ce calcul ne condamne pas la SCPI. Il montre que sa valeur se juge sur un horizon long,
+        après impôt et frais, et que la comparaison avec un produit sans frais d'entrée doit se
+        faire sur la même base. L'écart entre SCPI classique et SCPI ISR est analysé dans{" "}
         <LienArticle slug="scpi-isr-vs-scpi-classique">SCPI ISR ou SCPI classique</LienArticle>.
       </p>
 
@@ -283,9 +282,7 @@ export function Corps() {
         </LienArticle>
         .
       </p>
-      <p>
-        Cinq vérifications distinguent une SCPI réellement engagée d'une SCPI simplement étiquetée.
-      </p>
+      <p>Cinq vérifications distinguent une SCPI engagée d'une SCPI simplement étiquetée.</p>
       <ol>
         <li>
           <strong>La répartition du parc par DPE.</strong> Les logements classés G sont interdits à
@@ -398,8 +395,8 @@ export function Corps() {
           important annonce parfois une révision du prix.
         </li>
         <li>
-          <strong>Les parts en attente de retrait,</strong> quand elles existent : c'est le meilleur
-          indicateur de liquidité réelle.
+          <strong>Les parts en attente de retrait,</strong> quand elles existent : aucun indicateur
+          de liquidité n'est meilleur.
         </li>
         <li>
           <strong>Les acquisitions et cessions du trimestre,</strong> avec leur classe énergétique
@@ -418,10 +415,10 @@ export function Corps() {
 
       <h2>Un taux de distribution n'est pas un rendement</h2>
       <p>
-        Retenons trois points. Le taux affiché est brut de fiscalité et de frais d'entrée : le
-        rendement que vous obtiendrez sera nettement inférieur. Le mot « ISR » ne dit rien de la
-        performance, ni de la liquidité ; il se vérifie sur des éléments chiffrés. Et la revente est
-        la phase où se révèle le vrai prix de l'investissement.
+        Le taux affiché est brut de fiscalité et de frais d'entrée : le rendement que vous
+        obtiendrez sera nettement inférieur. Le mot « ISR » ne dit rien de la performance, ni de la
+        liquidité ; il se vérifie sur des éléments chiffrés. Et la revente est la phase où se révèle
+        le vrai prix de l'investissement.
       </p>
       <p>
         Ne pas faire le calcul, c'est découvrir à la dixième année que l'on a immobilisé 50 000 €

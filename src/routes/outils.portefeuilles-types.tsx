@@ -39,11 +39,11 @@ export const Route = createFileRoute("/outils/portefeuilles-types")({
 const aVenir = [
   {
     titre: "L'univers de fonds ISR référencé",
-    body: "Chaque support réellement disponible sur Patrimoine Vie Plus et Version Absolue 2 : nom, ISIN, catégorie, classification SFDR relevée sur le document réglementaire — jamais sur une brochure commerciale.",
+    body: "Chaque support réellement disponible sur Patrimoine Vie Plus et Version Absolue 2 : nom, ISIN, catégorie, classification SFDR relevée sur le document réglementaire, jamais sur une brochure commerciale.",
   },
   {
     titre: "L'allocation cible de chaque profil",
-    body: "La pondération exacte des trois profils (prudent, équilibré, dynamique), telle que transmise et confirmée par écrit par le cabinet — pas une allocation générique de marché.",
+    body: "La pondération exacte des trois profils (prudent, équilibré, dynamique), telle que transmise et confirmée par écrit par le cabinet. Nous n'y substituons pas une allocation générique de marché.",
   },
   {
     titre: "Les indicateurs de risque",
@@ -63,7 +63,7 @@ function PortefeuillesTypesPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Portefeuilles types"
+        eyebrow="Outil · Portefeuilles types"
         title={
           <>
             Nos portefeuilles éthiques types :{" "}
@@ -72,7 +72,7 @@ function PortefeuillesTypesPage() {
             </span>
           </>
         }
-        lead="Trois profils structureront nos exemples de portefeuilles éthiques types — prudent, équilibré, dynamique. Nous ne publions une allocation, un ISIN ou un historique de performance qu'après réception et vérification de l'univers de fonds ISR par le cabinet : jamais une simulation inventée pour remplir la page."
+        lead="Trois profils structureront nos exemples de portefeuilles éthiques types : prudent, équilibré et dynamique. Nous ne publions une allocation, un ISIN ou un historique de performance qu'après réception et vérification de l'univers de fonds ISR par le cabinet. Nous n'inventons pas de simulation pour remplir la page."
       >
         <span className="badge-a-valider">
           <Clock size={13} aria-hidden /> Univers ISR en cours de communication par le cabinet
@@ -112,13 +112,13 @@ function PortefeuillesTypesPage() {
           <div className="mt-12">
             <p className="eyebrow mb-4">Ce que nous publierons dès confirmation</p>
             <h2 className="display-3 font-display max-w-xl">
-              Pas de composition fictive en attendant — voici ce qui manque, et pourquoi
+              Ce qui manque encore, et pourquoi nous ne composons rien en attendant
             </h2>
             <p className="mt-4 text-muted-foreground leading-relaxed max-w-2xl">
               Un cabinet qui vérifie ce que les labels garantissent avant de vous en parler doit
               d'abord s'appliquer la même règle à lui-même : tant que l'univers de fonds ISR de nos
-              contrats ne nous a pas été transmis par écrit, cette page reste honnête sur ce qui
-              manque plutôt que de l'inventer.
+              contrats ne nous a pas été transmis par écrit, cette page indique ce qui manque et ne
+              l'invente pas.
             </p>
             <div className="mt-8 grid gap-5 sm:grid-cols-2">
               {aVenir.map((item) => (
@@ -167,7 +167,7 @@ function PortefeuillesTypesPage() {
                               `${e === "av" ? "assurance vie" : "PER"} ${pct(contrat.frais[e]!.gestionUcPct, 2)} %/an`,
                           )
                           .join(" · ")}
-                        {" — "}
+                        {" · "}
                         <Link to="/tarifs" className="underline underline-offset-4">
                           grille complète des frais
                         </Link>
@@ -216,7 +216,7 @@ function PortefeuillesTypesPage() {
       <CTA
         eyebrow="En attendant l'univers ISR complet"
         title="Échangez dès maintenant avec un conseiller"
-        text="Nos exemples de portefeuilles types ne sont pas encore publiés, mais votre situation, elle, peut déjà être posée à plat. Un premier échange offert pour clarifier vos objectifs, votre horizon et vos exigences — la piste chiffrée arrive dès que l'univers de fonds est confirmé."
+        text="Nos exemples de portefeuilles types ne sont pas encore publiés, mais votre situation, elle, peut déjà être posée à plat. Un premier échange offert permet de clarifier vos objectifs, votre horizon et vos exigences. La piste chiffrée arrivera dès que l'univers de fonds est confirmé."
       />
     </SiteLayout>
   );

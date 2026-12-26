@@ -30,7 +30,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Un placement solidaire est-il forcément un placement ISR ?",
-      a: "Non. Solidaire et ISR répondent à deux questions différentes : le premier oriente une part de l'argent vers des activités d'utilité sociale, le second applique des critères ESG à la sélection des titres. Un fonds solidaire peut être labellisé ISR, mais ce n'est pas une obligation légale : la poche cotée, qui représente l'essentiel de l'actif, s'examine à part.",
+      a: "Non. Solidaire et ISR répondent à deux questions différentes : le premier oriente une part de l'argent vers des activités d'utilité sociale, le second applique des critères ESG à la sélection des titres. Un fonds solidaire peut être labellisé ISR, mais ce n'est pas une obligation légale : la poche cotée, qui représente la majeure partie de l'actif, s'examine à part.",
     },
     {
       q: "Peut-on récupérer son argent à tout moment ?",
@@ -48,31 +48,32 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> un placement éthique filtre ce que votre épargne détient ; un
-          placement solidaire fait autre chose, il oriente une part précise de votre argent, ou de
-          ses revenus, vers des activités d'utilité sociale. Dans un fonds « 90/10 » — que l'on dit
-          désormais « 85/15 » —, cette part est comprise entre 5 et 15 % de l'actif, investie dans
-          des structures non cotées agréées ESUS ; les 85 à 95 % restants forment un fonds
-          ordinaire, avec un risque de perte en capital. Un livret solidaire, lui, garde le capital
-          garanti, mais la solidarité tient à un fléchage ou à un don d'une fraction des intérêts.
-          Ni synonyme d'ISR, ni équivalent du Livret A : trois questions suffisent pour savoir ce
-          que vous achetez.
+          <strong>
+            Un placement éthique filtre ce que votre épargne détient ; un placement solidaire en
+            oriente une part.
+          </strong>{" "}
+          Ce dernier dirige une part précise de votre argent, ou de ses revenus, vers des activités
+          d'utilité sociale. Dans un fonds « 90/10 » (que l'on dit désormais « 85/15 »), cette part
+          est comprise entre 5 et 15 % de l'actif, investie dans des structures non cotées agréées
+          ESUS ; les 85 à 95 % restants forment un fonds ordinaire, avec un risque de perte en
+          capital. Un livret solidaire, lui, garde le capital garanti, mais la solidarité tient à un
+          fléchage ou à un don d'une fraction des intérêts. Il n'est ni synonyme d'ISR ni équivalent
+          du Livret A, et trois questions suffisent pour savoir ce que vous achetez.
         </p>
       </div>
 
       <p>
         Le mot « solidaire » apparaît sur la fiche d'un fonds de votre assurance vie, dans la liste
         des supports de votre plan d'épargne entreprise, sur la brochure d'un livret. Vous vous
-        demandez ce qu'il engage : où va concrètement l'argent, est-ce plus risqué qu'un fonds
-        ordinaire, et pourquoi cette mention « 90/10 » que personne n'explique jamais ? Le doute est
-        sain, surtout après des années de vocabulaire vert et responsable appliqué à tout.
+        demandez ce qu'il engage : où va l'argent, est-ce plus risqué qu'un fonds ordinaire, et
+        pourquoi cette mention « 90/10 » que personne n'explique jamais ?
       </p>
       <p>
         L'épargne solidaire regroupe les produits dont une partie de l'argent, ou une partie des
         revenus, bénéficie à des activités d'utilité sociale ou environnementale : logement très
-        social, insertion par l'emploi, énergies renouvelables citoyennes. Ce n'est pas un label de
-        sélection des titres, c'est un mécanisme de financement — et il se vérifie, à condition de
-        savoir où regarder.
+        social, insertion par l'emploi, énergies renouvelables citoyennes. Il s'agit d'un mécanisme
+        de financement, distinct de la sélection des titres, et il se vérifie à condition de savoir
+        où regarder.
       </p>
       <h2>Placement éthique ou placement solidaire : quelle différence ?</h2>
       <p>
@@ -115,7 +116,7 @@ export function Corps() {
             <td>
               <strong>Limite à garder en tête</strong>
             </td>
-            <td>Une méthodologie, pas une garantie d'éthique ni d'impact mesuré</td>
+            <td>Une méthodologie, sans garantie d'éthique ni d'impact mesuré</td>
             <td>
               La part solidaire reste minoritaire, et le reste du fonds n'est pas forcément ISR
             </td>
@@ -139,7 +140,7 @@ export function Corps() {
         <LienArticle slug="label-finansol-finance-solidaire">
           notre analyse du label Finansol
         </LienArticle>
-        ; ici, nous restons sur le fonctionnement concret des produits.
+        .
       </p>
 
       <h2>Comment fonctionne un fonds solidaire « 90/10 », devenu « 85/15 » ?</h2>
@@ -157,7 +158,7 @@ export function Corps() {
         </a>{" "}
         impose aux contrats en unités de compte de référencer au moins un support dont une part
         comprise entre 5 % et 15 % est investie en titres d'entreprises solidaires d'utilité sociale
-        ou de véhicules assimilés — et d'indiquer au souscripteur, avant la signature, la proportion
+        ou de véhicules assimilés, et d'indiquer au souscripteur, avant la signature, la proportion
         de supports respectant ces critères. Pour l'épargne salariale, l'
         <a
           href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039260447"
@@ -205,7 +206,7 @@ export function Corps() {
         .
       </p>
 
-      <h2>Qui finance-t-on concrètement avec la poche solidaire ?</h2>
+      <h2>Qui finance-t-on avec la poche solidaire ?</h2>
       <p>
         Dans les fonds distribués en assurance vie ou en épargne salariale, la poche solidaire est
         investie dans des structures ayant obtenu l'agrément <strong>ESUS</strong> (entreprise
@@ -241,7 +242,7 @@ export function Corps() {
         Pas toujours. Selon la même étude, la poche est gérée en direct, via des fonds spécialisés
         réservés aux investisseurs qualifiés, ou par une combinaison des deux. Ces fonds spécialisés
         gardent une part de liquidités pour honorer les rachats, ce qui limite mécaniquement la part
-        effectivement investie dans des projets : une part solidaire affichée ne dit pas tout. Le
+        effectivement investie dans des projets, parfois bien en deçà de la part affichée. Le
         reporting d'impact du fonds est le document à demander.
       </p>
       <p>
@@ -301,7 +302,7 @@ export function Corps() {
       <p>
         Ces produits ne jouent pas dans la même catégorie : les livrets sont des dépôts, les fonds
         des placements. Le tableau ci-dessous les compare à partir de ce que chacun garantit et de
-        ce qu'il coûte réellement. Pour l'angle « alternative au Livret A », voir{" "}
+        ce qu'il coûte. Pour l'angle « alternative au Livret A », voir{" "}
         <LienArticle slug="livrets-epargne-solidaire-alternative-livret-a">
           notre comparatif détaillé des livrets solidaires
         </LienArticle>
@@ -313,7 +314,7 @@ export function Corps() {
             <th>Produit</th>
             <th>Votre capital</th>
             <th>Où va la solidarité</th>
-            <th>Vrai inconvénient</th>
+            <th>Inconvénient</th>
           </tr>
         </thead>
         <tbody>
@@ -328,7 +329,7 @@ export function Corps() {
               La banque prête tout ou partie de l'encours à des acteurs de l'économie sociale et
               solidaire
             </td>
-            <td>Taux fixé librement par la banque ; part réellement fléchée à vérifier</td>
+            <td>Taux fixé librement par la banque ; part fléchée à vérifier</td>
           </tr>
           <tr>
             <td>
@@ -415,10 +416,7 @@ export function Corps() {
       </p>
 
       <h2>À quoi ressemble un placement solidaire sur 10 000 euros ?</h2>
-      <p>
-        Prenons un exemple pour voir ce que « solidaire » représente en euros, dans deux logiques
-        très différentes.
-      </p>
+      <p>Voici ce que « solidaire » représente en euros, dans deux logiques très différentes.</p>
       <div className="callout">
         <p>
           <strong>
@@ -507,16 +505,16 @@ export function Corps() {
         </li>
         <li>
           <strong>Combien, exactement ?</strong> Cherchez dans le DIC ou le reporting la part
-          solidaire réelle, et pas seulement la part cible. Un fonds à 5 % n'est pas un fonds à 15 %
-          : l'écart est de un à trois. Pour un livret de partage, la part des intérêts donnés doit
+          solidaire effective, en plus de la part cible. Un fonds à 5 % n'est pas un fonds à 15 % :
+          l'écart est de un à trois. Pour un livret de partage, la part des intérêts donnés doit
           figurer dans la convention.
         </li>
         <li>
-          <strong>Quoi d'autre dans le fonds ?</strong> Les 85 à 95 % restants sont l'essentiel de
-          votre argent. Regardez leur politique d'exclusion et l'inventaire, comme pour tout fonds.
-          FAIR indique que son comité du label a introduit à compter du 1er janvier 2025 des
-          exclusions sectorielles (énergies fossiles, charbon, tabac notamment) pour les produits
-          labellisés ; un produit sans ce label n'offre pas cette garantie de méthode.
+          <strong>Quoi d'autre dans le fonds ?</strong> Les 85 à 95 % restants représentent la plus
+          grosse part de votre argent. Regardez leur politique d'exclusion et l'inventaire, comme
+          pour tout fonds. FAIR indique que son comité du label a introduit à compter du 1er janvier
+          2025 des exclusions sectorielles (énergies fossiles, charbon, tabac notamment) pour les
+          produits labellisés ; un produit sans ce label n'offre pas cette garantie de méthode.
         </li>
       </ol>
       <p>
@@ -530,33 +528,29 @@ export function Corps() {
 
       <h2>Par où commencer avec un placement éthique et solidaire ?</h2>
       <p>
-        <strong>La réponse à votre question.</strong> Un placement solidaire n'est ni un placement
-        éthique de plus ni un Livret A avec un supplément d'âme : c'est un mécanisme précis, qui
-        oriente 5 à 15 % d'un fonds, ou 25 % au moins des intérêts d'un livret de partage, vers des
-        structures d'utilité sociale. La bonne question n'est pas « lequel est le meilleur ? » mais
-        « que veux-je financer, et avec quel risque ? ».
+        Un placement solidaire oriente 5 à 15 % d'un fonds, ou 25 % au moins des intérêts d'un
+        livret de partage, vers des structures d'utilité sociale. Choisissez selon ce que vous
+        voulez financer et le risque que vous acceptez.
       </p>
       <p>
-        <strong>Ce que coûte l'inaction.</strong> Laisser un fonds « solidaire » dans votre contrat
-        sans l'avoir ouvert, c'est risquer de découvrir une poche bien plus petite qu'imaginée.
-        Trois questions règlent l'essentiel : qui est financé, combien, et que contiennent les 85 à
-        95 % restants.
+        Laisser un fonds « solidaire » dans votre contrat sans l'avoir ouvert, c'est risquer de
+        découvrir une poche bien plus petite qu'imaginée. Trois questions évitent cette surprise :
+        qui est financé, combien, et que contiennent les 85 à 95 % restants.
       </p>
       <p>
-        <strong>La suite logique.</strong> Si vous avez un plan d'épargne salariale, commencez par
-        la liste de ses supports, comme l'explique{" "}
+        Si vous avez un plan d'épargne salariale, commencez par la liste de ses supports, comme
+        l'explique{" "}
         <LienArticle slug="epargne-salariale-solidaire-isr-pee-per-collectif">
           l'article sur l'épargne salariale solidaire
         </LienArticle>
-        . Pour savoir ce que garantit exactement la mention sur une brochure, la lecture de{" "}
+        . Pour savoir ce que garantit la mention sur une brochure, voyez{" "}
         <LienArticle slug="label-finansol-finance-solidaire">
           l'analyse du label Finansol
-        </LienArticle>{" "}
-        est la suite naturelle.
+        </LienArticle>
+        .
       </p>
       <p>
-        <strong>Si vous préférez être accompagné.</strong> Pour un regard extérieur sur ce que
-        finance votre épargne aujourd'hui, vous pouvez{" "}
+        Pour un regard extérieur sur ce que finance votre épargne aujourd'hui, vous pouvez{" "}
         <a href="/cgp-investissement-responsable">échanger avec un conseiller</a> : le premier
         échange est offert et sans engagement, et vous repartez avec des pistes à vérifier
         vous-même.

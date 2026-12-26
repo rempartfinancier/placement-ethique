@@ -57,7 +57,7 @@ export interface ContratAssurance {
 }
 
 const NOTES_FRAIS_COMMUNES =
-  "Frais d'entrée dégressifs : 1 % jusqu'à 200 000 € versés, 0,50 % de 200 000 à 400 000 €, 0 % au-delà — le simulateur applique uniformément le taux saisi. " +
+  "Frais d'entrée dégressifs : 1 % jusqu'à 200 000 € versés, 0,50 % de 200 000 à 400 000 €, 0 % au-delà. Le simulateur applique uniformément le taux saisi. " +
   "Hors frais d'arbitrage et frais de sortie éventuels (non modélisés).";
 
 export const CONTRATS: Record<ContratId, ContratAssurance> = {
@@ -88,7 +88,7 @@ export const CONTRATS: Record<ContratId, ContratAssurance> = {
     notesFrais: NOTES_FRAIS_COMMUNES,
     fondsEurosDisponible: true,
     modaliteSouscription:
-      "Souscription uniquement en rendez-vous avec le cabinet — ce contrat ne peut pas s'ouvrir en ligne.",
+      "Souscription uniquement en rendez-vous avec le cabinet : ce contrat ne peut pas s'ouvrir en ligne.",
     statut: "VALIDÉ CABINET",
     source:
       "Grille de frais du réseau (entrée 1 %/0,5 %/0 % ; gestion AV 1,08 %/an, PER 1,00 %/an), confirmée côté réseau le 06/07/2026 (brief §2.4). Gestion fonds euros : simulation BIG, à confirmer.",

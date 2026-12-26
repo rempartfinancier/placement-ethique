@@ -103,7 +103,7 @@ function buildLignes(): Ligne[] {
       critere: "Avantage fiscal à l'entrée",
       av: { v: "Aucun" },
       per: {
-        v: "Oui — versements déduits du revenu imposable, à hauteur de votre TMI",
+        v: "Oui : versements déduits du revenu imposable, à hauteur de votre TMI",
         atout: true,
       },
       cto: { v: "Aucun" },
@@ -125,9 +125,9 @@ function buildLignes(): Ligne[] {
     },
     {
       critere: "Disponibilité de l'épargne",
-      av: { v: "Totale — rachat possible à tout moment", atout: true },
+      av: { v: "Totale : rachat possible à tout moment", atout: true },
       per: { v: "Bloquée jusqu'à la retraite*", attention: true },
-      cto: { v: "Totale — vente possible à tout moment", atout: true },
+      cto: { v: "Totale : vente possible à tout moment", atout: true },
     },
     {
       critere: "Transmission au décès",
@@ -146,9 +146,11 @@ function buildLignes(): Ligne[] {
     },
     {
       critere: "Univers de fonds ISR accessible",
-      av: { v: "UC labellisées obligatoires (loi PACTE) — profondeur variable selon l'assureur" },
+      av: {
+        v: "UC labellisées obligatoires (loi PACTE), avec une profondeur variable selon l'assureur",
+      },
       per: {
-        v: "Dépend de l'assureur, y compris dans la gestion pilotée par défaut — à vérifier",
+        v: "Dépend de l'assureur, y compris dans la gestion pilotée par défaut : à vérifier",
         attention: true,
       },
       cto: { v: "Le plus large : tout ETF ou fonds coté, y compris Article 9 SFDR", atout: true },
@@ -173,7 +175,7 @@ const OBJECTIFS: { objectif: string; enveloppe: string; pourquoi: string }[] = [
     objectif: "Piloter soi-même une allocation ISR mondiale précise (ETF, Article 9, green bonds)",
     enveloppe: "Compte-titres",
     pourquoi:
-      "Aucune restriction d'univers ni de plafond de versement — la fiscalité au fil de l'eau est le prix de cette liberté.",
+      "Aucune restriction d'univers ni de plafond de versement. En contrepartie, la fiscalité s'applique au fil de l'eau.",
   },
   {
     objectif: "Protéger sa famille en cas de décès",
@@ -294,9 +296,9 @@ function ComparateurEnveloppesPage() {
         heading: "Détail",
         rows: [
           { label: "Total versé", value: eur(versementsCumules) },
-          { label: "Impôts + PS estimés — AV", value: eur(resAv.fiscal?.totalImpots ?? 0) },
-          { label: "Impôts + PS estimés — PER", value: eur(resPer.fiscal?.totalImpots ?? 0) },
-          { label: "Impôts + PS estimés — CTO", value: eur(impotCto + psCto) },
+          { label: "Impôts + PS estimés (AV)", value: eur(resAv.fiscal?.totalImpots ?? 0) },
+          { label: "Impôts + PS estimés (PER)", value: eur(resPer.fiscal?.totalImpots ?? 0) },
+          { label: "Impôts + PS estimés (CTO)", value: eur(impotCto + psCto) },
           ...(resPer.fiscal && resPer.fiscal.economieImpotEntree > 0
             ? [
                 {
@@ -308,7 +310,7 @@ function ComparateurEnveloppesPage() {
         ],
       },
     ],
-    disclaimer: `Hypothèse illustrative et non contractuelle : ${taux.toString().replace(".", ",")} %/an, TMI ${tmi} %. Les performances passées ne préjugent pas des performances futures et un placement en unités de compte comporte un risque de perte en capital. Ce classement compare le capital net à la sortie uniquement — hors économie d'impôt à l'entrée du PER, indiquée séparément.`,
+    disclaimer: `Hypothèse illustrative et non contractuelle : ${taux.toString().replace(".", ",")} %/an, TMI ${tmi} %. Les performances passées ne préjugent pas des performances futures et un placement en unités de compte comporte un risque de perte en capital. Ce classement compare le capital net à la sortie uniquement, hors économie d'impôt à l'entrée du PER, indiquée séparément.`,
   });
 
   const alertesUniques = useMemo(() => {
@@ -373,7 +375,7 @@ function ComparateurEnveloppesPage() {
           unit="%"
         />
         <p className="text-xs text-muted-foreground mt-2 mb-2">
-          Même rendement brut appliqué aux trois enveloppes — mêmes hypothèses que le{" "}
+          Même rendement brut appliqué aux trois enveloppes, avec les mêmes hypothèses que le{" "}
           <Link
             to="/outils/simulateur"
             className="underline underline-offset-2 hover:text-foreground"
@@ -425,7 +427,7 @@ function ComparateurEnveloppesPage() {
           ))}
         </div>
         <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
-          Utilisée pour l'économie d'impôt à l'entrée et la fiscalité de sortie du PER — hypothèse
+          Utilisée pour l'économie d'impôt à l'entrée et la fiscalité de sortie du PER. Hypothèse
           simplificatrice : TMI de sortie supposée identique à votre TMI actuelle.
         </p>
       </div>
@@ -465,7 +467,7 @@ function ComparateurEnveloppesPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Comparateur"
+        eyebrow="Outil · Comparateur"
         title={
           <>
             Assurance vie, PER ou compte-titres :{" "}
@@ -475,7 +477,7 @@ function ComparateurEnveloppesPage() {
             ?
           </>
         }
-        lead="Même rendement brut, même durée, mêmes versements — seule l'enveloppe change. Comparez le capital net d'impôt des trois enveloppes financières les plus courantes, frais réels du cabinet inclus. Toutes les hypothèses sont librement modifiables."
+        lead="À rendement brut, durée et versements identiques, seule l'enveloppe change. Comparez le capital net d'impôt des trois enveloppes financières les plus courantes, frais réels du cabinet inclus. Toutes les hypothèses sont librement modifiables."
       />
 
       <section className="section">
@@ -540,9 +542,9 @@ function ComparateurEnveloppesPage() {
 
                     <dl className="mt-5 space-y-2 text-sm border-t border-white/10 pt-4">
                       <Row k="Total versé" v={eur(versementsCumules)} />
-                      <Row k="Impôts + PS estimés — AV" v={eur(resAv.fiscal?.totalImpots ?? 0)} />
-                      <Row k="Impôts + PS estimés — PER" v={eur(resPer.fiscal?.totalImpots ?? 0)} />
-                      <Row k="Impôts + PS estimés — CTO" v={eur(impotCto + psCto)} />
+                      <Row k="Impôts + PS estimés (AV)" v={eur(resAv.fiscal?.totalImpots ?? 0)} />
+                      <Row k="Impôts + PS estimés (PER)" v={eur(resPer.fiscal?.totalImpots ?? 0)} />
+                      <Row k="Impôts + PS estimés (CTO)" v={eur(impotCto + psCto)} />
                       {resPer.fiscal && resPer.fiscal.economieImpotEntree > 0 && (
                         <Row
                           k="+ Économie d'impôt PER à l'entrée (non capitalisée)"
@@ -555,8 +557,8 @@ function ComparateurEnveloppesPage() {
                       {taux.toString().replace(".", ",")} %/an, TMI {tmi} %. Les performances
                       passées ne préjugent pas des performances futures et un placement en unités de
                       compte comporte un risque de perte en capital. Ce classement compare le
-                      capital net à la sortie uniquement — hors économie d'impôt à l'entrée du PER,
-                      indiquée séparément ci-dessus.
+                      capital net à la sortie uniquement. L'économie d'impôt à l'entrée du PER n'y
+                      entre pas : elle est indiquée séparément ci-dessus.
                     </p>
                     <div className="mt-6">
                       <Link to="/contact" className="btn-grenat">
@@ -603,12 +605,12 @@ function ComparateurEnveloppesPage() {
           <p className="mt-12 text-sm text-muted-foreground leading-relaxed max-w-3xl">
             Frais retenus par défaut : grille du cabinet (
             <Link to="/tarifs" className="text-foreground underline underline-offset-4">
-              publiée en clair sur /tarifs
+              publiée sur /tarifs
             </Link>
-            ) — entrée {FRAIS_AV.entreePct} %, gestion annuelle {FRAIS_AV.gestionUcPct} % (assurance
-            vie Patrimoine Vie Plus, Suravenir) et {FRAIS_PER.gestionUcPct} % (PER). Pour une
-            projection détaillée année par année d'une seule enveloppe, frais et fiscalité inclus,
-            utilisez{" "}
+            ), soit entrée {FRAIS_AV.entreePct} %, gestion annuelle {FRAIS_AV.gestionUcPct} %
+            (assurance vie Patrimoine Vie Plus, Suravenir) et {FRAIS_PER.gestionUcPct} % (PER). Pour
+            une projection détaillée année par année d'une seule enveloppe, frais et fiscalité
+            inclus, utilisez{" "}
             <Link to="/outils/simulateur" className="text-foreground underline underline-offset-4">
               le simulateur d'épargne responsable
             </Link>{" "}
@@ -669,9 +671,8 @@ function ComparateurEnveloppesPage() {
           <p className="eyebrow">La séquence de décision</p>
           <h2 className="display-2 mt-4 max-w-3xl">Quelle enveloppe selon votre objectif ?</h2>
           <p className="lead mt-5 max-w-2xl">
-            Rappel du principe : l'enveloppe ne rend rien « responsable » en soi — c'est ce que vous
-            y logez qui compte. Elle décide en revanche de ce qu'il vous en restera, et de ce que
-            vous pourrez y loger.
+            L'enveloppe ne rend rien « responsable » en soi : cela dépend de ce que vous y logez.
+            Elle décide en revanche de ce qu'il vous en restera, et de ce que vous pourrez y loger.
           </p>
 
           <div className="mt-10 overflow-x-auto rounded-2xl border border-border">
@@ -698,12 +699,12 @@ function ComparateurEnveloppesPage() {
           </div>
 
           <p className="mt-8 text-sm text-muted-foreground leading-relaxed max-w-3xl">
-            Retrouvez le détail de chaque enveloppe — fonctionnement, fiscalité complète et offre
-            ISR — sur la page{" "}
+            Retrouvez le détail de chaque enveloppe (fonctionnement, fiscalité complète et offre
+            ISR) sur la page{" "}
             <Link to="/enveloppes" className="text-foreground underline underline-offset-4">
               Enveloppes fiscales
             </Link>
-            . Pour ce que vous pouvez concrètement loger dedans, direction{" "}
+            . Pour les supports que vous pouvez y loger, voyez{" "}
             <Link to="/placements" className="text-foreground underline underline-offset-4">
               nos placements responsables
             </Link>
@@ -723,11 +724,11 @@ function ComparateurEnveloppesPage() {
                 Cet outil peut-il remplacer un échange avec un conseiller ?
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground leading-relaxed">
-                Non. Il calcule des pistes à partir des hypothèses que vous choisissez librement —
-                ce n'est ni un engagement ni une recommandation personnalisée, qui suppose de
-                connaître l'ensemble de votre situation (autres revenus, régime matrimonial,
-                objectifs de transmission, contrats déjà détenus). Un échange avec un conseiller
-                permet de confronter ces pistes à vos chiffres réels.
+                Non. Il calcule des pistes à partir des hypothèses que vous choisissez librement. Ce
+                n'est ni un engagement ni une recommandation personnalisée, qui suppose de connaître
+                l'ensemble de votre situation (autres revenus, régime matrimonial, objectifs de
+                transmission, contrats déjà détenus). Un échange avec un conseiller permet de
+                confronter ces pistes à vos chiffres réels.
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="q2">
@@ -736,7 +737,7 @@ function ComparateurEnveloppesPage() {
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground leading-relaxed">
                 Le compte-titres ne supporte ni frais d'entrée ni gestion annuelle dans ce
-                comparateur — son capital brut est donc souvent le plus élevé au terme. Mais sa
+                comparateur : son capital brut est donc souvent le plus élevé au terme. Mais sa
                 fiscalité s'applique sur la totalité des gains, chaque année, sans abattement :
                 au-delà de {ASSURANCE_VIE.dureeAbattementAnnees} ans, l'avantage fiscal de
                 l'assurance vie (voire du PER, selon votre TMI) compense fréquemment l'écart de
@@ -760,7 +761,7 @@ function ComparateurEnveloppesPage() {
                 >
                   la page Enveloppes fiscales
                 </Link>
-                , et les solutions concrètes sur{" "}
+                , et les solutions sur{" "}
                 <Link
                   to="/placements"
                   className="underline underline-offset-2 hover:text-foreground"

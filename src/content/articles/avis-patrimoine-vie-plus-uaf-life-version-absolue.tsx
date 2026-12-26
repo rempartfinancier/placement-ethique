@@ -25,37 +25,26 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> notre cabinet, EXP Capital, distribue deux contrats —{" "}
-          <strong>Patrimoine Vie Plus</strong>, assurance vie et capitalisation assurée par{" "}
-          <strong>Suravenir</strong> (groupe Crédit Mutuel Arkéa), et{" "}
-          <strong>UAF Life Patrimoine « Version Absolue 2 »</strong>, assuré par{" "}
+          Notre cabinet, EXP Capital, distribue deux contrats : <strong>Patrimoine Vie Plus</strong>
+          , assurance vie et capitalisation assurée par <strong>Suravenir</strong> (groupe Crédit
+          Mutuel Arkéa), et <strong>UAF Life Patrimoine « Version Absolue 2 »</strong>, assuré par{" "}
           <strong>Spirica</strong> (groupe Crédit Agricole), utilisable en assurance vie comme en
-          PER. Ce n'est pas un avis de presse neutre : ce sont les contrats que nous utilisons au
-          quotidien avec nos clients, via des accords de distribution, et nous l'assumons — c'est
-          plus honnête que de prétendre à une neutralité que personne n'a vraiment. Les deux
-          affichent des frais de gestion (1,08 % et 1,00 %) légèrement au-dessus des meilleurs
-          contrats en ligne, en échange d'un accompagnement humain et d'un accès à une gamme large
-          d'unités de compte, dont des supports ISR. Aucun des deux n'est « le meilleur contrat du
-          marché » — ce sont ceux que notre réseau distribue, et cet article vous dit pourquoi, avec
-          leurs avantages réels et leurs limites.
+          PER. Notre avis n'est pas neutre : nous utilisons ces contrats au quotidien avec nos
+          clients, via des accords de distribution. Les deux affichent des frais de gestion (1,08 %
+          et 1,00 %) légèrement au-dessus des meilleurs contrats en ligne, en échange d'un
+          accompagnement humain et d'un accès à une gamme large d'unités de compte, dont des
+          supports ISR. Aucun des deux n'est « le meilleur contrat du marché ». Ce sont ceux que
+          notre réseau distribue, avec leurs avantages et leurs limites.
         </p>
       </div>
 
       <p>
         Vous avez rendez-vous avec un conseiller d'EXP Capital, ou vous hésitez à en prendre un, et
         vous êtes tombé sur ces deux noms : Patrimoine Vie Plus, UAF Life Patrimoine. Avant de
-        signer quoi que ce soit, la question est légitime — qui sont ces assureurs, combien ça coûte
-        réellement, et pourquoi seulement deux contrats alors que le marché en compte des centaines
-        ? Vous êtes au bon endroit : cet article répond aux trois questions, avec les chiffres
-        exacts que nous appliquons, ce que les comparateurs indépendants en disent, et ce que nous
-        pensons vous-même devoir vérifier avant de vous engager.
-      </p>
-      <p>
-        Dans cet article : la présentation et les frais de chacun des deux contrats, un comparatif
-        de leur compétitivité tarifaire face aux meilleurs contrats en ligne, ce qu'ils proposent
-        réellement en unités de compte ISR, une section de points de vigilance honnête, et une FAQ
-        qui répond notamment à la question que vous vous posez peut-être déjà : pourquoi seulement
-        ces deux-là ?
+        signer quoi que ce soit, vous voulez savoir qui sont ces assureurs, combien cela coûte et
+        pourquoi seulement deux contrats alors que le marché en compte des centaines. Voici les
+        frais que nous appliquons, ce que les comparateurs indépendants en disent et ce que nous
+        pensons que vous devez vérifier vous-même avant de vous engager.
       </p>
 
       <h2>Patrimoine Vie Plus (Suravenir) : présentation et frais</h2>
@@ -96,15 +85,14 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Un point à connaître, dans un souci de transparence : la grille tarifaire « publique »
-        maximale de Patrimoine Vie Plus affiche des frais d'entrée nettement plus élevés — jusqu'à
-        4,50 % selon plusieurs comparateurs indépendants — avant négociation par le distributeur.
-        C'est une pratique courante des contrats distribués par des CGP : la grille maximale existe
-        contractuellement, mais l'essentiel des réseaux de conseil la réduit fortement, voire
-        totalement, pour les versements significatifs. La grille indiquée ci-dessus est celle que
-        nous appliquons réellement à nos clients — vérifiez systématiquement, chez n'importe quel
-        conseiller, quelle grille vous est concrètement proposée plutôt que la grille théorique du
-        contrat.
+        Un point à connaître : la grille tarifaire « publique » maximale de Patrimoine Vie Plus
+        affiche des frais d'entrée nettement plus élevés (jusqu'à 4,50 % selon plusieurs
+        comparateurs indépendants) avant négociation par le distributeur. C'est une pratique
+        courante des contrats distribués par des CGP : la grille maximale existe contractuellement,
+        mais l'essentiel des réseaux de conseil la réduit fortement, voire totalement, pour les
+        versements significatifs. La grille indiquée ci-dessus est celle que nous appliquons à nos
+        clients. Chez n'importe quel conseiller, vérifiez la grille qui vous est proposée, qui peut
+        différer de la grille théorique du contrat.
       </p>
       <p>
         Côté fonds en euros, Suravenir propose un support unique, l'Actif Général Suravenir, dont le
@@ -147,25 +135,20 @@ export function Corps() {
       <p>
         Là encore, les grilles « tarif public » observées par les comparateurs indépendants
         affichent des frais d'entrée standards plus élevés (jusqu'à 3,50 % selon les sources
-        consultées) avant négociation par le distributeur — le même mécanisme que pour Patrimoine
-        Vie Plus s'applique.
+        consultées) avant négociation par le distributeur. Le même mécanisme que pour Patrimoine Vie
+        Plus s'applique.
       </p>
       <p>
         Le contrat donne accès à un fonds en euros classique, le Fonds Euro Nouvelle Génération, et
         à un fonds euros à gestion plus dynamique investi en obligations vertes et actifs durables
-        classé Article 9 du règlement SFDR, le Fonds Euro Objectif Climat — une particularité
-        relativement rare sur le marché des fonds en euros, à mentionner sans pour autant en déduire
-        une performance garantie : un fonds en euros reste soumis aux mêmes règles prudentielles et
-        aux mêmes aléas de taux que les autres.
+        classé Article 9 du règlement SFDR, le Fonds Euro Objectif Climat. Cette particularité,
+        relativement rare sur le marché des fonds en euros, n'implique aucune performance garantie :
+        un fonds en euros reste soumis aux mêmes règles prudentielles et aux mêmes aléas de taux que
+        les autres.
       </p>
 
       <h2>Ces frais sont-ils compétitifs ?</h2>
-      <p>
-        C'est la question la plus honnête à se poser, et nous préférons y répondre directement
-        plutôt que de la laisser sans réponse. La réponse, chiffres à l'appui : non, ces deux
-        contrats ne sont pas les moins chers du marché — et il faut le dire clairement plutôt que de
-        le noyer dans des arguments qualitatifs.
-      </p>
+      <p>Non, ces deux contrats ne sont pas les moins chers du marché, chiffres à l'appui.</p>
       <p>
         Les contrats d'assurance vie en ligne les plus compétitifs, distribués sans intermédiaire
         conseil, affichent des frais de gestion sur unités de compte nettement inférieurs : Linxea
@@ -178,23 +161,20 @@ export function Corps() {
         >
           (source Linxea)
         </a>
-        . À titre de comparaison, Linxea Spirit 2 est lui-même assuré par Spirica — le même assureur
-        qu'UAF Life Patrimoine — ce qui illustre bien que l'écart de frais ne vient pas de
-        l'assureur mais du canal de distribution et du niveau d'accompagnement associé.
+        . À titre de comparaison, Linxea Spirit 2 est lui-même assuré par Spirica, le même assureur
+        qu'UAF Life Patrimoine : l'écart de frais vient donc du canal de distribution et du niveau
+        d'accompagnement associé.
       </p>
       <p>
         Nos deux contrats se situent donc dans la moyenne haute des contrats distribués avec
-        conseil, au-dessus des meilleurs contrats en gestion 100 % autonome. C'est un compromis
-        assumé, pas un hasard : ces frais rémunèrent un accompagnement humain — bilan patrimonial,
-        arbitrages conseillés, suivi dans la durée — que les contrats en ligne les moins chers, par
-        construction, ne fournissent pas. Si votre priorité absolue est de minimiser les frais et
-        que vous êtes autonome dans vos choix de supports, un contrat en ligne sans conseil sera
-        objectivement moins coûteux. Si vous cherchez un avis humain sur vos arbitrages et un suivi
-        dans la durée, la comparaison change de nature. À vous de trancher selon ce que vous
-        cherchez — nous préférons vous le dire plutôt que de vous laisser croire que nos contrats
-        sont les moins chers du marché, ce qu'ils ne sont pas. Le détail de la façon dont un
-        conseiller est rémunéré, et de ce que cela représente dans les frais, figure dans notre
-        article sur{" "}
+        conseil, au-dessus des meilleurs contrats en gestion 100 % autonome. Nous assumons ce
+        compromis : ces frais rémunèrent un accompagnement humain (bilan patrimonial, arbitrages
+        conseillés, suivi dans la durée) que les contrats en ligne les moins chers, par
+        construction, ne fournissent pas. Si votre priorité est de minimiser les frais et que vous
+        êtes autonome dans vos choix de supports, un contrat en ligne sans conseil sera moins
+        coûteux. Si vous cherchez un avis humain sur vos arbitrages et un suivi dans la durée, la
+        comparaison change de nature. Le détail de la façon dont un conseiller est rémunéré, et de
+        ce que cela représente dans les frais, figure dans notre article sur{" "}
         <LienArticle slug="frais-conseiller-gestion-patrimoine-independant">
           le coût d'un conseiller en gestion de patrimoine
         </LienArticle>
@@ -203,14 +183,14 @@ export function Corps() {
 
       <h2>Quelles unités de compte ISR sont disponibles ?</h2>
       <p>
-        C'est le point le plus important pour vous si votre priorité est l'investissement éthique —
-        et c'est aussi celui où la plus grande prudence s'impose.{" "}
+        C'est le point le plus important pour vous si votre priorité est l'investissement éthique,
+        et aussi celui où la plus grande prudence s'impose.{" "}
         <strong>
           Le contrat n'est qu'une enveloppe fiscale et juridique : ce sont les unités de compte que
           vous sélectionnez à l'intérieur qui portent, ou non, une démarche ISR.
         </strong>{" "}
-        Un contrat qui propose des supports labellisés ne devient pas lui-même « ISR » — et à
-        l'inverse, un contrat peu connu pour son marketing responsable peut très bien donner accès à
+        Un contrat qui propose des supports labellisés ne devient pas lui-même « ISR ». À l'inverse,
+        un contrat peu connu pour son marketing responsable peut très bien donner accès à
         d'excellents fonds labellisés.
       </p>
       <p>
@@ -238,16 +218,15 @@ export function Corps() {
         .
       </p>
       <p>
-        Nous préférons être transparents sur une limite de cet article : le nombre exact de supports
-        labellisés évolue en continu (arrivées, retraits, renouvellements de label), et les chiffres
-        ci-dessus, issus de comparateurs tiers à des dates différentes, ne concordent pas
-        parfaitement entre eux.{" "}
+        Une limite à signaler : le nombre exact de supports labellisés évolue en continu (arrivées,
+        retraits, renouvellements de label), et les chiffres ci-dessus, issus de comparateurs tiers
+        à des dates différentes, ne concordent pas parfaitement entre eux.{" "}
         <strong>
           Le chiffre qui compte n'est donc pas celui d'un article de blog, y compris le nôtre, mais
           celui de la liste de supports à jour que votre conseiller vous présentera
         </strong>
         , avec pour chaque fonds sélectionné son label effectif (Label ISR, Greenfin, Finansol), sa
-        classification SFDR (Article 8 ou 9) et son document d'informations clés — notre{" "}
+        classification SFDR (Article 8 ou 9) et son document d'informations clés. Notre{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> vous aide à les lire. Notre article
         sur{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
@@ -263,7 +242,7 @@ export function Corps() {
           <tr>
             <th></th>
             <th>Patrimoine Vie Plus</th>
-            <th>UAF Life Patrimoine — Version Absolue 2</th>
+            <th>UAF Life Patrimoine, Version Absolue 2</th>
           </tr>
         </thead>
         <tbody>
@@ -309,17 +288,13 @@ export function Corps() {
       </table>
 
       <h2>Points de vigilance : ce que ces contrats ne garantissent pas</h2>
-      <p>
-        Un avis qui ne liste que des avantages ne serait pas un avis, ce serait une brochure. Voici
-        ce que nous jugeons utile de garder en tête avant de signer, sans enjolivement.
-      </p>
+      <p>Voici ce que nous jugeons utile de garder en tête avant de signer.</p>
       <ul>
         <li>
           <strong>Ni l'un ni l'autre n'est le contrat le moins cher du marché.</strong> Nous l'avons
           détaillé plus haut avec des chiffres : des contrats en ligne accessibles sans
           intermédiaire facturent des frais de gestion inférieurs de 0,4 à 0,5 point, sans frais
-          d'entrée. Ce n'est pas un défaut caché, c'est un arbitrage entre coût et accompagnement
-          que vous devez faire consciemment.
+          d'entrée. L'arbitrage entre coût et accompagnement vous revient.
         </li>
         <li>
           <strong>Aucune garantie de performance.</strong> Comme tout support en unités de compte,
@@ -330,8 +305,8 @@ export function Corps() {
         <li>
           <strong>Le label ISR d'un support n'est pas une garantie d'éthique absolue.</strong> Comme
           détaillé dans notre article dédié, un label certifie une méthodologie auditée, pas une
-          conformité totale à vos valeurs personnelles — c'est à vous, ou avec votre conseiller, de
-          vérifier l'inventaire réel de chaque fonds retenu.
+          conformité totale à vos valeurs personnelles. Vérifiez, seul ou avec votre conseiller,
+          l'inventaire de chaque fonds retenu.
         </li>
         <li>
           <strong>La gamme de supports change dans le temps.</strong> Les chiffres d'unités de
@@ -341,11 +316,9 @@ export function Corps() {
         <li>
           <strong>Nous sommes juge et partie.</strong> Nous touchons une rémunération d'apporteur
           d'affaires sur les contrats que nous distribuons, dont ces deux-là (le détail figure sur{" "}
-          <a href="/tarifs">notre page tarifs</a>). Nous l'écrivons noir sur blanc plutôt que de le
-          laisser dans les petites lignes : c'est la raison pour laquelle cet article n'a pas
-          vocation à remplacer un comparatif indépendant de la presse spécialisée, mais à vous
-          donner notre avis de professionnels qui les utilisent tous les jours, avec leurs limites
-          assumées.
+          <a href="/tarifs">notre page tarifs</a>). Cet article ne remplace donc pas un comparatif
+          indépendant de la presse spécialisée : il donne notre avis de professionnels qui utilisent
+          ces contrats tous les jours.
         </li>
       </ul>
 
@@ -354,15 +327,15 @@ export function Corps() {
       <h3>Pourquoi votre cabinet ne propose-t-il que ces deux contrats ?</h3>
       <p>
         Parce qu'EXP Capital travaille avec des accords de distribution établis avec Suravenir et
-        Spirica/UAF Life Patrimoine, pas parce que nous aurions passé en revue l'intégralité des
-        contrats du marché pour ne retenir que « les meilleurs » — nous ne prétendons pas cela, ce
-        serait invérifiable et probablement faux. Ce sont deux assureurs solides, adossés à des
-        groupes bancaires et assurantiels de premier plan (Crédit Mutuel Arkéa, Crédit Agricole
-        Assurances), avec des contrats suffisamment larges en supports pour construire une
-        allocation ISR diversifiée. Mais un cabinet de conseil en gestion de patrimoine travaille en
-        pratique avec un nombre limité de partenaires distributeurs — c'est le modèle du courtage et
-        du conseil intermédié, à distinguer du conseil en investissement financier (CIF) qui n'entre
-        pas dans le champ d'activité d'EXP Capital.
+        Spirica/UAF Life Patrimoine. Nous n'avons pas passé en revue l'intégralité des contrats du
+        marché, et nous ne prétendons pas avoir retenu « les meilleurs » : ce serait invérifiable et
+        probablement faux. Ce sont deux assureurs solides, adossés à des groupes bancaires et
+        assurantiels de premier plan (Crédit Mutuel Arkéa, Crédit Agricole Assurances), avec des
+        contrats suffisamment larges en supports pour construire une allocation ISR diversifiée.
+        Mais un cabinet de conseil en gestion de patrimoine travaille en pratique avec un nombre
+        limité de partenaires distributeurs. C'est le modèle du courtage et du conseil intermédié, à
+        distinguer du conseil en investissement financier (CIF) qui n'entre pas dans le champ
+        d'activité d'EXP Capital.
       </p>
 
       <h3>EXP Capital est-il rémunéré sur ces contrats ?</h3>
@@ -421,29 +394,27 @@ export function Corps() {
       <h3>Dois-je signer avec l'un de ces deux contrats si je prends rendez-vous avec vous ?</h3>
       <p>
         Non. Un premier échange avec un conseiller EXP Capital sert à échanger sur vos objectifs et
-        vos priorités éthiques et à obtenir des pistes — pas à vous orienter automatiquement vers
-        l'un de ces deux contrats. Il arrive qu'aucun des deux ne soit pertinent pour votre cas
-        (montant investi, enveloppe déjà existante, besoin de diversification d'assureur), et nous
-        vous le disons dans ce cas. Le choix final de signer, avec quel contrat et pour quel
-        montant, vous appartient entièrement.
+        vos priorités éthiques et à obtenir des pistes, sans vous orienter automatiquement vers l'un
+        de ces deux contrats. Il arrive qu'aucun des deux ne soit pertinent pour votre cas (montant
+        investi, enveloppe déjà existante, besoin de diversification d'assureur), et nous vous le
+        disons dans ce cas. Le choix final de signer, avec quel contrat et pour quel montant, vous
+        appartient entièrement.
       </p>
 
-      <h2>Deux contrats sérieux, pas les moins chers du marché — à vous de peser le compromis</h2>
+      <h2>Deux contrats sérieux, pas les moins chers du marché : à vous de peser le compromis</h2>
       <p>
-        <strong>Rappel :</strong> Patrimoine Vie Plus (Suravenir) et UAF Life Patrimoine « Version
-        Absolue 2 » (Spirica) sont les deux contrats distribués par EXP Capital, avec des frais de
-        gestion de 1,08 % et 1,00 % par an et une grille de frais d'entrée dégressive de 1 % à 0 %.{" "}
-        <strong>Réponse à la question posée :</strong> ce sont des contrats sérieux, adossés à des
-        assureurs solides, avec des gammes de supports ISR larges — mais ni les moins chers du
-        marché, ni exhaustifs sur l'univers ISR disponible ailleurs. <strong>Raisons :</strong> les
-        frais rémunèrent un accompagnement humain, ce qui a un coût réel et mesurable face aux
-        contrats en ligne autonomes. <strong>Réserves :</strong> le label d'un support ne dispense
-        jamais de vérifier son inventaire, et le nombre de supports ISR disponibles évolue — seule
-        la liste à jour de votre conseiller fait foi.
+        Patrimoine Vie Plus (Suravenir) et UAF Life Patrimoine « Version Absolue 2 » (Spirica) sont
+        les deux contrats distribués par EXP Capital, avec des frais de gestion de 1,08 % et 1,00 %
+        par an et une grille de frais d'entrée dégressive de 1 % à 0 %. Ce sont des contrats
+        sérieux, adossés à des assureurs solides, avec des gammes de supports ISR larges, mais ni
+        les moins chers du marché, ni exhaustifs sur l'univers ISR disponible ailleurs. Les frais
+        rémunèrent un accompagnement humain, ce qui a un coût mesurable face aux contrats en ligne
+        autonomes. Le label d'un support ne dispense jamais de vérifier son inventaire, et le nombre
+        de supports ISR disponibles évolue : seule la liste à jour de votre conseiller fait foi.
       </p>
       <p>
-        Si l'un de ces deux contrats — ou une comparaison plus large des enveloppes disponibles pour
-        investir de façon responsable — vous concerne, notre article{" "}
+        Si l'un de ces deux contrats, ou une comparaison plus large des enveloppes disponibles pour
+        investir de façon responsable, vous concerne, notre article{" "}
         <LienArticle slug="quelle-enveloppe-investissement-ethique">
           quelle enveloppe pour investir éthique
         </LienArticle>{" "}
@@ -458,10 +429,9 @@ export function Corps() {
       <p>
         Enfin, si vous voulez{" "}
         <a href="/cgp-investissement-responsable">échanger avec un conseiller</a> pour savoir si
-        l'un de ces deux contrats peut vous convenir — ou si une autre piste serait plus adaptée —
-        un premier échange avec Sébastien Petrisot ou Alexandre Pollet est gratuit et sans
-        engagement. Vous en ressortirez avec des pistes chiffrées qui vous concernent, pas une
-        grille tarifaire théorique.
+        l'un de ces deux contrats peut vous convenir, ou si une autre piste serait plus adaptée, un
+        premier échange avec Sébastien Petrisot ou Alexandre Pollet est gratuit et sans engagement.
+        Vous en ressortirez avec des pistes chiffrées qui portent sur votre cas.
       </p>
     </>
   );

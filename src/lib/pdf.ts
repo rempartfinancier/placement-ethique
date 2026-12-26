@@ -32,7 +32,7 @@ export function downloadPdf(doc: PdfDoc) {
   pdf.setFont("times", "normal");
   pdf.setFontSize(10);
   pdf.setTextColor(120, 120, 120);
-  pdf.text("Gestion de patrimoine éthique et responsable — sans greenwashing", marginX, y + 16);
+  pdf.text("Gestion de patrimoine éthique et responsable, sans greenwashing", marginX, y + 16);
   y += 56;
 
   pdf.setFont("times", "bold");

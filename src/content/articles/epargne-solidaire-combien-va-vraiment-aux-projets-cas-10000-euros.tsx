@@ -58,23 +58,22 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> placer 10 000 € dans un fonds solidaire « 90/10 » ne finance
-          pas 10 000 € de projets solidaires, mais en général quelques centaines d'euros : à 6 % de
-          part solidaire constatée, environ 600 €. Le reste est investi comme un fonds classique, à
-          des frais souvent plus élevés. Dans notre cas, la poche solidaire coûte environ 80 € par
-          an de frais supplémentaires, soit 13 % par an des 600 € effectivement mobilisés. Un livret
-          de partage fait un autre choix : le capital reste disponible, et seule une fraction des
-          intérêts, de quelques dizaines d'euros, est reversée. Ces chiffres sont des illustrations,
-          pas des promesses. Ce qui se vérifie, c'est la part constatée, le coût et la nature du
-          support.
+          <strong>Quelques centaines d'euros :</strong> placer 10 000 € dans un fonds solidaire «
+          90/10 » ne finance pas 10 000 € de projets solidaires. À 6 % de part solidaire constatée,
+          environ 600 €. Le reste est investi comme un fonds classique, à des frais souvent plus
+          élevés. Dans notre cas, la poche solidaire coûte environ 80 € par an de frais
+          supplémentaires, soit 13 % par an des 600 € effectivement mobilisés. Un livret de partage
+          fait un autre choix : le capital reste disponible, et seule une fraction des intérêts, de
+          quelques dizaines d'euros, est reversée. Ces chiffres sont des illustrations. Ce qui se
+          vérifie, c'est la part constatée, le coût et la nature du support.
         </p>
       </div>
 
       <p>
         Vous voulez que votre épargne serve à quelque chose. Un produit estampillé « solidaire »,
         labellisé Finansol, vous plaît : il promet de financer l'emploi, le logement, l'insertion.
-        La question qu'on ne vous pose pas, et qui décide de tout, est celle-ci : sur chaque euro
-        placé, combien arrive réellement à un projet solidaire, et à quel prix ?
+        La question à poser : sur chaque euro placé, combien arrive à un projet solidaire, et à quel
+        prix ?
       </p>
       <p>
         L'épargne solidaire désigne l'ensemble des placements qui orientent une partie de l'argent,
@@ -86,9 +85,8 @@ export function Corps() {
         du reste du portefeuille.
       </p>
       <p>
-        Nous ne recommandons aucun produit nommé. Cet article décompose un cas de 10 000 € pour
-        chiffrer ce que l'on mobilise et ce que cela coûte, puis liste les pièges de lecture. Pour
-        les étapes d'achat, reportez-vous à{" "}
+        Nous ne recommandons aucun produit nommé. Le cas de 10 000 € ci-dessous chiffre ce que l'on
+        mobilise et ce que cela coûte. Pour les étapes d'achat, reportez-vous à{" "}
         <LienArticle slug="guide-achat-epargne-solidaire-finansol">
           notre guide d'achat de l'épargne solidaire
         </LienArticle>
@@ -97,7 +95,7 @@ export function Corps() {
 
       <h2>Trois façons de « placer solidaire », trois mécanismes différents</h2>
       <p>
-        Sous le même mot, des mécaniques opposées. Les confondre est la première source de
+        Le même mot recouvre des mécaniques opposées, et les confondre est la première source de
         déception.
       </p>
       <table>
@@ -106,7 +104,7 @@ export function Corps() {
             <th>Mécanisme</th>
             <th>Ce qui est mobilisé</th>
             <th>Capital</th>
-            <th>Ce que vous finançez</th>
+            <th>Ce que vous financez</th>
           </tr>
         </thead>
         <tbody>
@@ -145,9 +143,9 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        L'argent d'un fonds 90/10 n'est donc pas donné, il est investi. C'est à la fois sa force
-        (l'argent peut revenir et servir de nouveau) et sa limite (le risque existe et le montant
-        mobilisé est faible). Pour comprendre l'architecture 90/10 et les livrets, lisez{" "}
+        L'argent d'un fonds 90/10 est donc investi. C'est à la fois sa force (l'argent peut revenir
+        et servir de nouveau) et sa limite (le risque existe et le montant mobilisé est faible).
+        Pour comprendre l'architecture 90/10 et les livrets, lisez{" "}
         <LienArticle slug="placement-ethique-solidaire-fonds-90-10-livrets">
           notre article sur les fonds 90/10 et les livrets solidaires
         </LienArticle>{" "}
@@ -212,10 +210,9 @@ export function Corps() {
         1,5 point, elle coûte environ 25 % par an. Faites ce calcul avec les documents du produit.
       </p>
       <p>
-        Une lecture complémentaire, honnête mais inconfortable : si votre objectif est de maximiser
-        le montant affecté à des causes solidaires, un don direct est plus efficace que n'importe
-        quel placement. La réduction d'impôt pour dons, de 66 % des sommes versées dans la limite de
-        20 % du revenu imposable (taux et plafonds à vérifier sur{" "}
+        Si votre objectif est de maximiser le montant affecté à des causes solidaires, un don direct
+        est plus efficace que n'importe quel placement. La réduction d'impôt pour dons, de 66 % des
+        sommes versées dans la limite de 20 % du revenu imposable (taux et plafonds à vérifier sur{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F426"
           target="_blank"
@@ -232,7 +229,7 @@ export function Corps() {
       <h3>La part annoncée n'est pas la part constatée</h3>
       <p>
         La documentation affiche souvent une fourchette cible de part solidaire, alors que la part
-        réelle varie à chaque reporting. Selon les études de l'association FAIR sur les produits
+        constatée varie à chaque reporting. Selon les études de l'association FAIR sur les produits
         labellisés, la moyenne observée se situe à quelques points de pourcentage de l'encours
         (notre guide d'achat cite 6,2 % à une date donnée). Demandez le dernier reporting,
         l'historique sur trois ans, et la politique de gestion des entrées et sorties qui peut
@@ -328,23 +325,17 @@ export function Corps() {
         . Et l'engagement non financier, que nous ne chiffrons pas.
       </p>
 
-      <h2>Les risques, résumés</h2>
+      <h2>Les risques : capital, liquidité, impact limité</h2>
       <ul>
+        <li>Perte en capital sur les fonds solidaires, comme sur tout fonds.</li>
         <li>
-          <strong>Perte en capital</strong> sur les fonds solidaires, comme sur tout fonds.
+          Illiquidité de la poche non cotée, avec des mécanismes de limitation des rachats
+          possibles.
         </li>
+        <li>Impact modeste, puisque la part mobilisée reste limitée par construction.</li>
+        <li>Déception possible si l'on attend d'un placement l'effet d'un don.</li>
         <li>
-          <strong>Illiquidité</strong> de la poche non cotée, avec des mécanismes de limitation des
-          rachats possibles.
-        </li>
-        <li>
-          <strong>Impact modeste</strong> : la part mobilisée reste limitée par construction.
-        </li>
-        <li>
-          <strong>Risque de déception</strong> si l'on attend d'un placement l'effet d'un don.
-        </li>
-        <li>
-          <strong>Risque d'étiquette</strong> : un label ou une classification ne remplace pas la
+          Confiance excessive dans l'étiquette : un label ou une classification ne remplace pas la
           lecture du reporting.
         </li>
       </ul>
@@ -370,9 +361,8 @@ export function Corps() {
       </p>
       <h2>Lire un reporting solidaire : sept lignes à repérer</h2>
       <p>
-        Le reporting annuel d'un fonds solidaire est le seul document qui dit ce qui s'est
-        réellement passé. Sept informations méritent d'être relevées, et comparées d'une année sur
-        l'autre.
+        Le reporting annuel d'un fonds solidaire est le seul document qui dit ce qui s'est passé.
+        Sept informations méritent d'être relevées, et comparées d'une année sur l'autre.
       </p>
       <ol>
         <li>La part solidaire constatée à la clôture, comparée à la cible du produit.</li>
@@ -405,10 +395,10 @@ export function Corps() {
 
       <h2>Poser la bonne question : combien, et à quel prix ?</h2>
       <p>
-        Trois idées à garder. La part solidaire d'un fonds 90/10 est limitée par construction, de
-        l'ordre de quelques pour cent de l'encours. Elle a un coût que l'on peut chiffrer en
-        comparant les frais à ceux d'un fonds équivalent. Et un livret de partage, un fonds et un
-        don répondent à des objectifs différents, qu'il faut choisir en connaissance de cause.
+        La part solidaire d'un fonds 90/10 est limitée par construction, de l'ordre de quelques pour
+        cent de l'encours. Elle a un coût que l'on peut chiffrer en comparant les frais à ceux d'un
+        fonds équivalent. Et un livret de partage, un fonds et un don répondent à des objectifs
+        différents, qu'il faut choisir en connaissance de cause.
       </p>
       <p>
         Ne pas poser la question, c'est risquer d'acheter une étiquette plutôt qu'un effet. La

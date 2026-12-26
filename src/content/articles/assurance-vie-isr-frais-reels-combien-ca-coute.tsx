@@ -45,38 +45,33 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> une assurance vie ISR coûte ce que coûte n'importe quel
-          contrat multisupport : l'étiquette ISR n'ajoute pas de ligne de frais au contrat. Deux
-          postes pèsent lourd : les frais de gestion du contrat (0,88 % par an en moyenne sur les
-          unités de compte en 2025) et les frais courants des fonds (1,60 %), soit près de 2,5 % par
-          an contre un peu plus de 1 % pour un montage sobre. Dans notre calcul illustratif sur 50
-          000 € et 15 ans, cet écart pèse environ 15 000 € de capital final. Ce qui vous protège
-          n'est donc pas le label, mais le chiffre « frais annuels totaux » que vous ferez écrire
-          avant de signer.
+          Une assurance vie ISR coûte ce que coûte n'importe quel contrat multisupport : l'étiquette
+          ISR n'ajoute pas de ligne de frais au contrat. Deux postes pèsent lourd : les frais de
+          gestion du contrat (0,88 % par an en moyenne sur les unités de compte en 2025) et les
+          frais courants des fonds (1,60 %), soit près de 2,5 % par an contre un peu plus de 1 %
+          pour un montage sobre. Dans notre calcul illustratif sur 50 000 € et 15 ans, cet écart
+          pèse environ 15 000 € de capital final. Avant de signer, faites donc écrire le chiffre «
+          frais annuels totaux ».
         </p>
       </div>
-
       <p>
         Le contrat que vous regardez met en avant ses supports « ISR », ses fonds « labellisés »,
         parfois le mot « engagé ». Vous avez lu le rendement du fonds en euros, la liste des
         thématiques, et vous ne trouvez nulle part le prix de l'ensemble. Le doute est légitime : en
-        assurance vie, le coût n'est jamais une ligne unique, il se répartit entre l'assureur, les
-        sociétés de gestion et, souvent, le distributeur.
+        assurance vie, le coût se répartit entre l'assureur, les sociétés de gestion et, souvent, le
+        distributeur.
       </p>
       <p>
-        Précisons ce que recouvre l'expression. L'« assurance vie ISR » n'est pas une catégorie
-        juridique : c'est un contrat multisupport dans lequel vous choisissez des unités de compte
-        (UC) ISR. Le Label ISR est attribué à des{" "}
+        L'« assurance vie ISR » n'est pas une catégorie juridique : il s'agit d'un contrat
+        multisupport dans lequel vous choisissez des unités de compte (UC) ISR. Le Label ISR est
+        attribué à des{" "}
         <a href="https://www.lelabelisr.fr/label-isr/" target="_blank" rel="noreferrer">
           fonds d'investissement, après audit
         </a>
-        , pas à des contrats : le label ne porte pas sur un niveau de frais. Cet article détaille
-        les couches de frais, les moyennes publiques les plus récentes, le surcoût éventuel des
-        fonds ISR, puis chiffre l'effet cumulé sur quinze ans et vous donne la liste à faire écrire
-        avant de signer. Aucun contrat ni fonds n'y est nommé : nous parlons de mécanismes et
-        d'ordres de grandeur officiels.
+        . Les contrats ne sont pas labellisés, et le label ne porte pas sur un niveau de frais.
+        Aucun contrat ni fonds n'est nommé ici : nous parlons de mécanismes et d'ordres de grandeur
+        officiels.
       </p>
-
       <h2>Quels frais paie-t-on dans une assurance vie ISR ?</h2>
       <p>Quatre couches s'additionnent. Chacune a un bénéficiaire et un document où la lire.</p>
       <table>
@@ -148,7 +143,6 @@ export function Corps() {
         , les frais à l'entrée et sur versement ne peuvent pas excéder 5 % des primes versées sur
         l'année. La fiche ne cite aucun plafond pour les frais de gestion.
       </p>
-
       <h2>Combien coûtent en moyenne les frais d'une assurance vie ?</h2>
       <p>
         Les chiffres les plus récents viennent du{" "}
@@ -216,7 +210,6 @@ export function Corps() {
         </a>{" "}
         retient 0,63 % de chargement de gestion moyen, du même ordre.
       </p>
-
       <h2>Un fonds ISR coûte-t-il plus cher qu'un fonds classique ?</h2>
       <p>
         Pas de façon systématique. Trois sources publiques le montrent, à lire avec leurs
@@ -273,19 +266,17 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Premier enseignement : aucune « prime ISR » nette n'apparaît. Second enseignement : le coût
-        se joue dans le mode de gestion. Un ETF actions coûte en moyenne 0,29 % dans les UC, contre
-        1,80 % pour l'ensemble des fonds actions, ISR ou non. Une réserve toutefois : rien
-        n'autorise à dire que l'ISR est toujours moins cher. Les fonds mixtes ESG sont un peu plus
-        chers chez l'ESMA, les fonds Article 9 aussi chez l'Observatoire, et l'ESMA relève des frais
-        ponctuels moyens légèrement supérieurs pour les fonds ESG (2,2 % contre 2,0 %). Le DIC de
-        chaque fonds reste le seul juge.
+        Aucune « prime ISR » nette n'apparaît. Le coût se joue dans le mode de gestion. Un ETF
+        actions coûte en moyenne 0,29 % dans les UC, contre 1,80 % pour l'ensemble des fonds
+        actions, ISR ou non. Une réserve toutefois : rien n'autorise à dire que l'ISR est toujours
+        moins cher. Les fonds mixtes ESG sont un peu plus chers chez l'ESMA, les fonds Article 9
+        aussi chez l'Observatoire, et l'ESMA relève des frais ponctuels moyens légèrement supérieurs
+        pour les fonds ESG (2,2 % contre 2,0 %). Le DIC de chaque fonds reste le seul juge.
       </p>
-
       <h2>Quel est l'effet cumulé des frais d'une assurance vie sur 15 ans ?</h2>
       <p>
-        Un demi-point de frais paraît anodin. Voyons ce qu'il devient une fois composé. Le cas
-        suivant n'a qu'un but : montrer le calcul, que vous pourrez refaire avec vos chiffres.
+        Un demi-point de frais paraît anodin, mais il se compose d'année en année. Le cas suivant
+        montre le calcul, que vous pourrez refaire avec vos chiffres.
       </p>
       <div className="callout">
         <p>
@@ -326,7 +317,6 @@ export function Corps() {
           qu'il n'existe pas de corrélation systématique entre frais et performance.
         </li>
       </ul>
-
       <h3>Tableau 1 : combien pèse chaque niveau de frais annuels ?</h3>
       <table>
         <thead>
@@ -369,7 +359,6 @@ export function Corps() {
         en reste 62 512 €, soit environ 69 %. Chaque demi-point supplémentaire retire entre 4 800 €
         et 5 500 €.
       </p>
-
       <h3>Tableau 2 : trois montages construits sur les moyennes publiques</h3>
       <table>
         <thead>
@@ -424,13 +413,12 @@ export function Corps() {
         annuels supplémentaires sur 15 ans.
       </p>
       <p>
-        Attention à la lecture : A n'est pas « meilleur » pour autant. Un portefeuille d'ETF actions
-        n'a pas le profil de risque d'une allocation mixte ; le calcul isole les frais, il ne
-        compare pas des risques. Et les 0,29 % du profil A sont la moyenne des ETF actions en UC,
-        tous ETF confondus et pas seulement ISR : selon l'Observatoire, les fonds indiciels actions
-        autres que les ETF coûtent 0,77 % en moyenne.
+        A n'est pas « meilleur » pour autant. Un portefeuille d'ETF actions n'a pas le profil de
+        risque d'une allocation mixte ; le calcul isole les frais sans comparer les risques. Et les
+        0,29 % du profil A sont la moyenne des ETF actions en UC, tous ETF confondus, ISR ou non.
+        Selon l'Observatoire, les fonds indiciels actions autres que les ETF coûtent 0,77 % en
+        moyenne.
       </p>
-
       <h3>Tableau 3 : le même demi-point selon la durée</h3>
       <p>Passer de 1,5 % à 2,0 % de frais annuels (rendement brut de 4 %, 50 000 €) coûte :</p>
       <table>
@@ -479,12 +467,11 @@ export function Corps() {
         <a href="/outils/simulateur">simulateur de projection</a> intègre les couches de frais et
         vous donne des pistes chiffrées, sur hypothèses illustratives.
       </p>
-
       <h2>Faut-il toujours choisir le contrat le moins cher ?</h2>
       <p>
-        Non, et un comparatif honnête cite les inconvénients des deux côtés. L'Observatoire rappelle
-        que les frais rémunèrent des services, comme le conseil dans le choix des supports ou leur
-        gestion, et qu'ils se lisent à côté du risque et du potentiel de performance.
+        Non. L'Observatoire rappelle que les frais rémunèrent des services, comme le conseil dans le
+        choix des supports ou leur gestion, et qu'ils se lisent à côté du risque et du potentiel de
+        performance.
       </p>
       <table>
         <thead>
@@ -518,26 +505,24 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Le bon critère n'est pas « le moins cher » mais « le moins cher pour le service dont j'ai
-        besoin ». Si vous ne voulez pas arbitrer, la gestion déléguée a un prix légitime ; si vous
-        savez ce que vous voulez détenir, la payer est difficile à justifier. Pour juger l'univers
-        ISR lui-même, voyez notre guide{" "}
+        Cherchez « le moins cher pour le service dont j'ai besoin ». Si vous ne voulez pas arbitrer,
+        la gestion déléguée a un prix légitime ; si vous savez ce que vous voulez détenir, la payer
+        est difficile à justifier. Pour juger l'univers ISR lui-même, voyez notre guide{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           comment choisir une assurance vie ISR en 2026
         </LienArticle>
         , qui traite des supports, des labels et du fonds en euros.
       </p>
-
       <h2>Comment repérer les frais mal lisibles et que demander avant de signer ?</h2>
       <h3>Où les frais se dispersent-ils ?</h3>
       <p>
-        Rarement cachés, puisque la réglementation impose de les publier : plutôt dispersés. Les
-        frais des fonds ne sont pas une ligne facturée, ils sont prélevés dans la performance du
-        support et se lisent dans le DIC, sous les coûts récurrents. Le contrat doit indiquer, pour
-        chaque unité de compte, le pourcentage des éventuelles rétrocessions que l'assureur perçoit,
-        et le relevé annuel doit détailler les frais prélevés. Enfin, l'Observatoire attire
-        l'attention sur la complexité des produits structurés, présents dans certains contrats :
-        leurs frais demandent une lecture à part.
+        La réglementation impose de les publier : ils sont donc rarement cachés, mais souvent
+        dispersés. Les frais des fonds ne sont pas une ligne facturée, ils sont prélevés dans la
+        performance du support et se lisent dans le DIC, sous les coûts récurrents. Le contrat doit
+        indiquer, pour chaque unité de compte, le pourcentage des éventuelles rétrocessions que
+        l'assureur perçoit, et le relevé annuel doit détailler les frais prélevés. Enfin,
+        l'Observatoire attire l'attention sur la complexité des produits structurés, présents dans
+        certains contrats : leurs frais demandent une lecture à part.
       </p>
       <h3>Les frais d'une assurance vie sont-ils négociables ?</h3>
       <p>
@@ -582,25 +567,24 @@ export function Corps() {
         un compte rendu écrit de vos exigences. Et si le total vous déplaît à la lecture, vous avez
         30 jours calendaires après la signature pour renoncer.
       </p>
-
       <h2>Vos questions sur les frais d'une assurance vie ISR</h2>
       <FaqArticle items={meta.faq!} />
-
-      <h2>Combien coûte votre assurance vie ISR : ce qu'il faut retenir</h2>
+      <h2>Environ 2,5 % de frais par an en moyenne sur les unités de compte</h2>{" "}
       <p>
-        <strong>La réponse.</strong> Une assurance vie ISR coûte le prix d'une assurance vie
-        multisupport : environ 0,9 % par an de frais de contrat et 1,6 % de frais de fonds sur les
-        UC en moyenne, soit près de 2,5 %, avec un montage sobre possible autour de 1 %. L'ISR n'est
-        pas, en soi, un facteur de surcoût.
+        {" "}
+        Une assurance vie ISR coûte le prix d'une assurance vie multisupport : environ 0,9 % par an
+        de frais de contrat et 1,6 % de frais de fonds sur les UC en moyenne, soit près de 2,5 %,
+        avec un montage sobre possible autour de 1 %. L'ISR n'est pas, en soi, un facteur de
+        surcoût.
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> Signer sans avoir fait écrire les cinq lignes, c'est
-        accepter un total inconnu qui, composé sur quinze ans, pèse plusieurs milliers d'euros par
-        demi-point de frais, quel que soit le label.
+        Signer sans avoir fait écrire les cinq lignes, c'est accepter un total inconnu qui, composé
+        sur quinze ans, pèse plusieurs milliers d'euros par demi-point de frais, quel que soit le
+        label.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Si vous partez d'un petit budget, les frais
-        proportionnels pèsent différemment : notre article{" "}
+        Si vous partez d'un petit budget, les frais proportionnels pèsent différemment : notre
+        article{" "}
         <LienArticle slug="investir-ethique-petit-budget">
           investir éthique avec un petit budget
         </LienArticle>{" "}
@@ -608,9 +592,8 @@ export function Corps() {
         <a href="/outils/simulateur">simulateur</a>.
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Vous pouvez échanger avec un conseiller du
-        cabinet pour obtenir des pistes sur la lecture de vos frais : le premier échange est offert
-        et sans engagement. Découvrez{" "}
+        Vous pouvez échanger avec un conseiller du cabinet pour obtenir des pistes sur la lecture de
+        vos frais : le premier échange est offert et sans engagement. Découvrez{" "}
         <a href="/cgp-investissement-responsable">l'accompagnement proposé</a> ; la grille de
         rémunération du cabinet est publiée sur la page <a href="/tarifs">tarifs</a>.
       </p>

@@ -102,7 +102,7 @@ export function ContactForm({
       return (
         <div className="rounded-2xl border border-border bg-background p-6 text-center text-sm text-muted-foreground animate-in fade-in">
           <CheckCircle2 size={20} className="mx-auto mb-2" style={{ color: "var(--verifie)" }} />
-          Message transmis — voir la confirmation ci-dessus.
+          Message transmis. La confirmation s'affiche ci-dessus.
         </div>
       );
     }
@@ -223,7 +223,7 @@ export function ContactForm({
       </button>
 
       <p className="text-xs text-muted-foreground text-center mt-4">
-        Vos données servent uniquement à vous répondre et ne sont jamais revendues — détail dans
+        Vos données servent uniquement à vous répondre et ne sont jamais revendues. Détail dans
         notre politique de confidentialité.
       </p>
     </form>

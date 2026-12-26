@@ -73,14 +73,14 @@ const PISTES = {
   diagnostic: {
     to: "/outils/diagnostic",
     title: "Diagnostic patrimonial et cohérence de valeurs",
-    why: "12 points de contrôle qui croisent votre situation patrimoniale et la cohérence réelle de votre épargne avec vos exigences. Vous repartez avec un double score et vos 3 priorités immédiates.",
+    why: "12 points de contrôle qui croisent votre situation patrimoniale et la cohérence de votre épargne avec vos exigences. Vous repartez avec un double score et vos 3 priorités immédiates.",
     duration: "≈ 4 min",
     then: { to: "/outils/profil-investisseur", label: "Puis déterminez votre profil de risque" },
   },
   profil: {
     to: "/outils/profil-investisseur",
     title: "Profil investisseur",
-    why: "Une série de questions pour mesurer votre capacité et votre tolérance au risque — le préalable indispensable avant toute allocation, responsable ou non.",
+    why: "Une série de questions pour mesurer votre capacité et votre tolérance au risque, indispensable avant toute allocation, responsable ou non.",
     duration: "≈ 3 min",
     then: {
       to: "/outils/type-investissement",
@@ -96,7 +96,7 @@ const PISTES = {
   },
   simulateur: {
     to: "/outils/simulateur",
-    title: "Projection d'épargne — assurance vie & PER",
+    title: "Projection d'épargne : assurance vie & PER",
     why: "Versements, durée, frais réels, fiscalité complète de l'assurance vie et du PER : visualisez votre épargne an par an, en brut et en net.",
     duration: "≈ 2 min",
     then: {
@@ -116,7 +116,7 @@ const PISTES = {
   },
   perIsr: {
     to: "/outils/per-isr",
-    title: "PER ISR — économie d'impôt & capital",
+    title: "PER ISR : économie d'impôt & capital",
     why: "Chaque versement PER réduit votre impôt dès cette année. Simulez l'économie exacte selon votre tranche d'imposition et le capital projeté en supports ISR.",
     duration: "≈ 2 min",
     then: { to: "/outils/retraite", label: "Puis dimensionnez l'effort d'épargne global" },
@@ -124,13 +124,13 @@ const PISTES = {
   decodeurLabel: {
     to: "/outils/decodeur-label",
     title: "Décodeur de labels",
-    why: "Label ISR, Greenfin, Finansol : ce que chaque label garantit vraiment, ce qu'il ne garantit pas, et comment vérifier qu'un fonds l'a réellement obtenu.",
+    why: "Label ISR, Greenfin, Finansol : ce que chaque label garantit, ce qu'il ne garantit pas, et comment vérifier qu'un fonds l'a bien obtenu.",
     duration: "≈ 3 min",
   },
   empreinteCarbone: {
     to: "/outils/empreinte-carbone-epargne",
     title: "Empreinte carbone de votre épargne",
-    why: "Un ordre de grandeur pédagogique de ce que financent réellement vos placements actuels — et l'effet d'une réallocation vers des supports vérifiés.",
+    why: "Un ordre de grandeur pédagogique de ce que financent vos placements actuels, et de l'effet d'une réallocation vers des supports vérifiés.",
     duration: "≈ 3 min",
   },
 } satisfies Record<string, Piste>;
@@ -147,7 +147,7 @@ const intents: Intent[] = [
     q2: {
       question: "Connaissez-vous déjà votre tolérance au risque ?",
       options: [
-        { label: "Pas vraiment", piste: PISTES.profil },
+        { label: "Non, pas encore", piste: PISTES.profil },
         { label: "Oui, je la connais", piste: PISTES.typeInvest },
       ],
     },
@@ -188,7 +188,7 @@ const intents: Intent[] = [
           label: "11 % ou moins",
           piste: {
             ...PISTES.perIsr,
-            why: "À TMI faible, la déduction PER rapporte peu — mais le PER assurantiel reste un outil de transmission utile. Le simulateur vous montre les deux angles avant de trancher.",
+            why: "À TMI faible, la déduction PER rapporte peu, mais le PER assurantiel reste un outil de transmission utile. Le simulateur vous montre les deux angles avant de trancher.",
             then: undefined,
           },
         },
@@ -196,7 +196,7 @@ const intents: Intent[] = [
           label: "30 %",
           piste: {
             ...PISTES.perIsr,
-            why: "À TMI 30 %, 1 000 € versés sur un PER ISR ne vous coûtent réellement que 700 €. Simulez votre économie exacte et le capital projeté.",
+            why: "À TMI 30 %, 1 000 € versés sur un PER ISR ne vous coûtent que 700 €. Simulez votre économie exacte et le capital projeté.",
             then: {
               to: "/outils/comparateur-enveloppes",
               label: "Puis comparez le PER aux autres enveloppes disponibles",
@@ -207,7 +207,7 @@ const intents: Intent[] = [
           label: "41 % ou 45 %",
           piste: {
             ...PISTES.perIsr,
-            why: "À votre TMI, chaque versement PER est déduit à 41-45 % — l'avantage fiscal est maximal. Reste à dimensionner l'effort d'épargne qui va avec.",
+            why: "À votre TMI, chaque versement PER est déduit à 41-45 % : l'avantage fiscal est maximal. Reste à dimensionner l'effort d'épargne qui va avec.",
             then: {
               to: "/outils/retraite",
               label: "Puis calculez le capital retraite dont vous avez besoin",
@@ -219,7 +219,7 @@ const intents: Intent[] = [
   },
   {
     icon: ShieldCheck,
-    label: "Vérifier qu'un placement est vraiment responsable",
+    label: "Vérifier qu'un placement est responsable",
     q2: {
       question: "Que voulez-vous vérifier ?",
       options: [
@@ -386,7 +386,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         icon: Stethoscope,
         tag: "Diagnostic",
         title: "Diagnostic patrimonial et cohérence de valeurs",
-        body: "12 points de contrôle pour évaluer votre situation patrimoniale et la cohérence réelle de votre épargne avec vos exigences.",
+        body: "12 points de contrôle pour évaluer votre situation patrimoniale et la cohérence de votre épargne avec vos exigences.",
         duration: "4 min",
         outcome: "Double score + vos 3 priorités immédiates",
       },
@@ -404,14 +404,14 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
   {
     step: "Étape 2",
     heading: "Choisir et dimensionner",
-    sub: "Quelles enveloppes, quels actifs, combien, sur quelle durée — et avec quel avantage fiscal.",
+    sub: "Quelles enveloppes, quels actifs, combien, sur quelle durée et avec quel avantage fiscal.",
     tools: [
       {
         to: "/outils/type-investissement",
         icon: Sparkles,
         tag: "Quiz",
         title: "Quel type d'investissement responsable ?",
-        body: "Selon vos objectifs, découvrez quelles enveloppes et quels actifs ISR correspondent réellement à votre situation.",
+        body: "Selon vos objectifs, découvrez quelles enveloppes et quels actifs ISR correspondent à votre situation.",
         duration: "2 min",
         outcome: "Vos pistes de placement, avec les raisons",
       },
@@ -419,7 +419,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         to: "/outils/simulateur",
         icon: Calculator,
         tag: "Simulateur",
-        title: "Projection d'épargne — assurance vie & PER",
+        title: "Projection d'épargne : assurance vie & PER",
         body: "Projetez votre épargne an par an, frais d'entrée et de gestion inclus, avec la fiscalité complète de l'assurance vie et du PER.",
         duration: "2 min",
         outcome: "Projection année par année, nette de frais et de fiscalité",
@@ -429,7 +429,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         icon: ChartPie,
         tag: "Portefeuilles",
         title: "Portefeuilles ISR types",
-        body: "Des exemples d'allocations par profil de risque, construits en supports ISR — pour visualiser une répartition cohérente.",
+        body: "Des exemples d'allocations par profil de risque, construits en supports ISR, pour visualiser une répartition cohérente.",
         duration: "2 min",
         outcome: "Une fiche d'allocation par profil type",
       },
@@ -438,7 +438,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         icon: Hourglass,
         tag: "Retraite",
         title: "Combien pour ma retraite ?",
-        body: "De la rente cible au capital nécessaire, et à l'effort d'épargne mensuel — en supports responsables.",
+        body: "De la rente cible au capital nécessaire, et à l'effort d'épargne mensuel, en supports responsables.",
         duration: "2 min",
         outcome: "Votre effort d'épargne mensuel cible",
       },
@@ -446,7 +446,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         to: "/outils/per-isr",
         icon: PiggyBank,
         tag: "Fiscalité",
-        title: "PER ISR — économie d'impôt & capital",
+        title: "PER ISR : économie d'impôt & capital",
         body: "Économie d'impôt immédiate, capital projeté, transmission : simulez les leviers du PER investi en supports ISR.",
         duration: "2 min",
         outcome: "Votre économie d'impôt et l'effort d'épargne réel",
@@ -465,14 +465,14 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
   {
     step: "Étape 3",
     heading: "Vérifier et piloter",
-    sub: "Un label ne se prend pas pour argent comptant : il se vérifie, et s'entretient dans la durée.",
+    sub: "Vérifiez les labels vous-même, puis suivez votre épargne dans la durée.",
     tools: [
       {
         to: "/outils/decodeur-label",
         icon: Tags,
         tag: "Labels",
         title: "Décodeur de labels",
-        body: "Label ISR, Greenfin, Finansol : ce que chaque label garantit vraiment, ce qu'il ne garantit pas, et comment le vérifier vous-même.",
+        body: "Label ISR, Greenfin, Finansol : ce que chaque label garantit, ce qu'il ne garantit pas, et comment le vérifier vous-même.",
         duration: "3 min",
         outcome: "Une grille de lecture label par label",
       },
@@ -481,7 +481,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         icon: Gauge,
         tag: "Impact",
         title: "Empreinte carbone de votre épargne",
-        body: "Un ordre de grandeur pédagogique de ce que financent réellement vos placements actuels, et l'effet d'une réallocation vers des supports vérifiés.",
+        body: "Un ordre de grandeur pédagogique de ce que financent vos placements actuels, et de l'effet d'une réallocation vers des supports vérifiés.",
         duration: "3 min",
         outcome: "Un ordre de grandeur de votre empreinte + les leviers",
       },
@@ -490,7 +490,7 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
         icon: Home,
         tag: "Financement",
         title: "Comparateur éco-PTZ",
-        body: "Éco-prêt à taux zéro pour la rénovation énergétique : conditions, travaux éligibles et cumul avec les autres aides, décodés simplement.",
+        body: "Éco-prêt à taux zéro pour la rénovation énergétique : conditions, travaux éligibles et cumul avec les autres aides.",
         duration: "3 min",
         outcome: "Votre éligibilité et le cumul d'aides possible",
       },
@@ -512,7 +512,7 @@ function OutilsIndex() {
             .
           </>
         }
-        lead="Onze outils en libre accès pour clarifier votre situation, vérifier ce que vos placements financent vraiment, et dimensionner vos choix. Laissez-vous guider en deux questions — ou choisissez directement dans le parcours ci-dessous."
+        lead="Onze outils en libre accès pour clarifier votre situation, vérifier ce que vos placements financent et dimensionner vos choix. Laissez-vous guider en deux questions, ou choisissez directement dans le parcours ci-dessous."
       />
 
       <GuideWizard />
@@ -574,7 +574,7 @@ function OutilsIndex() {
       <CTA
         eyebrow="Et après ces pistes ?"
         title="Passez ces résultats au filtre d'un conseiller"
-        text="Ces outils donnent une première lecture, à vous. Un échange de 30 minutes nous permet ensuite de la confronter à vos chiffres réels et à vos contraintes — sans engagement. Premier rendez-vous offert."
+        text="Ces outils donnent une première lecture, à vous. Un échange de 30 minutes nous permet ensuite de la confronter à vos chiffres réels et à vos contraintes, sans engagement. Premier rendez-vous offert."
       />
     </SiteLayout>
   );

@@ -266,7 +266,7 @@ function RetraitePage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Retraite"
+        eyebrow="Outil · Retraite"
         title={
           <>
             Combien pour ma{" "}
@@ -359,8 +359,8 @@ function RetraitePage() {
                       >
                         Assurance vie responsable
                       </Link>{" "}
-                      — l'enveloppe souple par défaut : fiscalité allégée après 8 ans, capital
-                      disponible à tout moment.
+                      : l'enveloppe souple par défaut, avec une fiscalité allégée après 8 ans et un
+                      capital disponible à tout moment.
                     </li>
                     <li>
                       <Link
@@ -369,8 +369,8 @@ function RetraitePage() {
                       >
                         PER ISR
                       </Link>{" "}
-                      — si vous payez de l'impôt sur le revenu, les versements sont déductibles :
-                      testez la piste avec ce simulateur dédié.
+                      : si vous payez de l'impôt sur le revenu, les versements sont déductibles.
+                      Testez la piste avec ce simulateur dédié.
                     </li>
                     <li>
                       <Link
@@ -379,7 +379,7 @@ function RetraitePage() {
                       >
                         Actions & ETF ISR en compte-titres
                       </Link>{" "}
-                      — pour compléter en toute flexibilité, sans plafond de versement.
+                      : pour compléter en toute flexibilité, sans plafond de versement.
                     </li>
                   </ul>
                 </div>
@@ -388,8 +388,8 @@ function RetraitePage() {
                   Cette piste est une estimation pédagogique, fondée sur des hypothèses
                   illustratives que vous pouvez modifier librement : elle ne constitue ni un
                   engagement ni une recommandation. Elle ne tient pas compte de la fiscalité de
-                  sortie, de votre régime matrimonial ni de vos autres revenus — des paramètres à
-                  poser avec un conseiller avant toute décision.
+                  sortie, de votre régime matrimonial ni de vos autres revenus, autant de paramètres
+                  à poser avec un conseiller avant toute décision.
                 </p>
               </div>
             </div>

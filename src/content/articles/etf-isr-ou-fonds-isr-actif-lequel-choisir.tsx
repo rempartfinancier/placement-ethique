@@ -49,15 +49,15 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> un ETF ISR applique une règle publique (son indice) pour un
-          coût faible ; un fonds ISR actif applique le jugement d'une équipe pour un coût plus
-          élevé. En 2025, les frais annuels moyens étaient de 0,33 % pour les ETF actions et de 1,37
-          % pour les fonds actions gérés activement, commissions de surperformance comprises (AMF,
-          Lettre de l'Observatoire de l'épargne n° 65, avril 2026). Cet écart de frais est connu
-          d'avance ; la performance, elle, ne l'est pas : les moyennes publiées par le régulateur
-          européen varient selon la classe d'actifs et la période, et ne préjugent pas de l'avenir.
-          Le choix dépend donc de ce que vous voulez pouvoir vérifier et de ce que vous acceptez de
-          payer. Sources officielles consultées le 15 novembre 2026.
+          <strong>Une règle ou un jugement :</strong> un ETF ISR applique une règle publique (son
+          indice) pour un coût faible ; un fonds ISR actif applique le jugement d'une équipe pour un
+          coût plus élevé. En 2025, les frais annuels moyens étaient de 0,33 % pour les ETF actions
+          et de 1,37 % pour les fonds actions gérés activement, commissions de surperformance
+          comprises (AMF, Lettre de l'Observatoire de l'épargne n° 65, avril 2026). Cet écart de
+          frais est connu d'avance ; la performance, elle, ne l'est pas : les moyennes publiées par
+          le régulateur européen varient selon la classe d'actifs et la période, et ne préjugent pas
+          de l'avenir. Le choix dépend donc de ce que vous voulez pouvoir vérifier et de ce que vous
+          acceptez de payer. Sources officielles consultées le 15 novembre 2026.
         </p>
       </div>
 
@@ -65,9 +65,8 @@ export function Corps() {
         Deux lignes dans la liste des supports. La première : un ETF dont le nom aligne des sigles,
         « ESG », « SRI », parfois « PAB ». La seconde : un fonds actions « responsable » dont la
         plaquette montre une équipe de gérants, un label et un rapport d'engagement. Le premier
-        coûte quelques dixièmes de pour cent par an, le second environ quatre fois plus. Est-ce
-        qu'on paie, avec le second, une éthique plus sérieuse ? Ou simplement une gestion plus chère
-        ?
+        coûte quelques dixièmes de pour cent par an, le second environ quatre fois plus. Reste à
+        savoir si le second achète une éthique plus sérieuse ou seulement une gestion plus chère.
       </p>
       <div className="callout">
         <p>
@@ -84,13 +83,13 @@ export function Corps() {
         <strong>fonds à gestion active</strong> est un fonds dont l'équipe de gestion sélectionne
         elle-même les titres pour tenter de faire mieux que son indice de référence. Quand l'un ou
         l'autre intègre des critères environnementaux, sociaux et de gouvernance (ESG), on parle
-        couramment d'ETF ISR ou de fonds ISR, que le fonds porte ou non le Label ISR. Cet article
-        compare les deux familles sur sept critères, chiffre l'écart de frais sur dix ans, explique
-        ce que recouvrent les sigles PAB et CTB des indices climatiques, puis propose un arbre de
-        décision. Il ne vous dira pas lequel rapportera le plus : personne ne le sait d'avance.
+        couramment d'ETF ISR ou de fonds ISR, que le fonds porte ou non le Label ISR. Les deux
+        familles sont comparées ci-dessous sur sept critères, avec l'écart de frais sur dix ans, le
+        sens des sigles PAB et CTB des indices climatiques et un arbre de décision. Personne ne sait
+        d'avance lequel rapportera le plus.
       </p>
 
-      <h2>ETF ISR et fonds ISR actif : quelle différence, concrètement ?</h2>
+      <h2>ETF ISR et fonds ISR actif : quelle différence ?</h2>
       <p>
         La différence tient à la personne qui choisit les entreprises : avec un ETF ISR, c'est la
         méthode d'un indice, écrite à l'avance ; avec un fonds ISR actif, c'est une équipe de
@@ -119,8 +118,8 @@ export function Corps() {
       </p>
       <p>
         Une précision : il existe des fonds indiciels non cotés et des ETF gérés activement. La
-        frontière réelle passe entre gestion indicielle et gestion active, pas entre « coté » et «
-        non coté ». Et dans les deux cas, vous êtes exposé au risque de perte en capital.
+        frontière passe entre gestion indicielle et gestion active, quelle que soit la cotation. Et
+        dans les deux cas, vous êtes exposé au risque de perte en capital.
       </p>
 
       <h2>ETF ISR ou fonds ISR actif : le comparatif en 7 critères</h2>
@@ -190,9 +189,9 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Ce tableau compare deux familles, pas deux produits : un ETF ISR dont l'indice n'exclut
-        presque rien peut être moins exigeant qu'un fonds actif rigoureux, et un fonds actif peut
-        ressembler à son indice tout en facturant une gestion de conviction.
+        Ce tableau compare des familles. Un produit donné peut s'en écarter : un ETF ISR dont
+        l'indice n'exclut presque rien peut être moins exigeant qu'un fonds actif rigoureux, et un
+        fonds actif peut ressembler à son indice tout en facturant une gestion de conviction.
       </p>
 
       <h2>Combien coûte un fonds ISR actif de plus qu'un ETF ISR ?</h2>
@@ -260,10 +259,11 @@ export function Corps() {
         Les trois colonnes ne se comparent pas ligne à ligne : les périmètres, les années et les
         méthodes de calcul diffèrent (frais totaux pour les fonds actifs côté AMF, frais récurrents
         côté ESMA). Elles disent pourtant la même chose : l'écart se joue entre gestion active et
-        gestion indicielle, pas entre « éthique » et « classique ». L'ESMA relève d'ailleurs que les
-        fonds actions ESG non cotés coûtaient en moyenne moins cher que leurs équivalents non ESG en
-        2024 (1,2 % contre 1,4 %), et que les ETF actions ESG et non ESG affichaient des frais
-        similaires (0,2 %). Nous revenons sur cette idée reçue d'un « surcoût de l'éthique » dans{" "}
+        gestion indicielle, bien plus qu'entre « éthique » et « classique ». L'ESMA relève
+        d'ailleurs que les fonds actions ESG non cotés coûtaient en moyenne moins cher que leurs
+        équivalents non ESG en 2024 (1,2 % contre 1,4 %), et que les ETF actions ESG et non ESG
+        affichaient des frais similaires (0,2 %). Nous revenons sur cette idée reçue d'un « surcoût
+        de l'éthique » dans{" "}
         <LienArticle slug="pieges-inconvenients-investissement-ethique">
           notre article sur les pièges de l'investissement éthique
         </LienArticle>
@@ -275,30 +275,29 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Les frais de transaction.</strong> Un ETF s'achète en Bourse : en janvier 2026,
-          l'AMF relevait un coût moyen de 0,65 % pour un ordre de 1 000 € passé depuis un
-          compte-titres dans une banque de réseau, de 0,45 % chez les banques et courtiers en ligne
-          et de 0,15 % chez les néo-courtiers, auxquels s'ajoute l'écart entre prix d'achat et prix
-          de vente. Un fonds actif peut supporter des droits d'entrée, et certaines banques
-          facturent une commission de souscription sur les fonds extérieurs à leur groupe (0,58 % en
-          moyenne pour 5 000 € chez celles qui la pratiquent, même source).
+          Les frais de transaction concernent l'ETF, qui s'achète en Bourse : en janvier 2026, l'AMF
+          relevait un coût moyen de 0,65 % pour un ordre de 1 000 € passé depuis un compte-titres
+          dans une banque de réseau, de 0,45 % chez les banques et courtiers en ligne et de 0,15 %
+          chez les néo-courtiers, auxquels s'ajoute l'écart entre prix d'achat et prix de vente. Un
+          fonds actif peut supporter des droits d'entrée, et certaines banques facturent une
+          commission de souscription sur les fonds extérieurs à leur groupe (0,58 % en moyenne pour
+          5 000 € chez celles qui la pratiquent, même source).
         </li>
         <li>
-          <strong>Les frais de l'enveloppe.</strong> Dans une assurance vie ou un PER, les frais de
-          gestion du contrat s'appliquent chaque année, ETF ou fonds actif, et s'additionnent aux
-          frais du fonds ; le détail figure dans{" "}
+          Les frais de l'enveloppe : dans une assurance vie ou un PER, les frais de gestion du
+          contrat s'appliquent chaque année, ETF ou fonds actif, et s'additionnent aux frais du
+          fonds ; le détail figure dans{" "}
           <LienArticle slug="assurance-vie-isr-frais-reels-combien-ca-coute">
             notre décomposition des frais réels d'une assurance vie ISR
           </LienArticle>
           .
         </li>
         <li>
-          <strong>La rémunération du distributeur.</strong> Une partie des frais de gestion d'un
-          fonds peut être reversée à l'intermédiaire qui le distribue (rétrocession). Selon l'AMF,
-          le professionnel doit vous communiquer le total des coûts du produit, du service et des
-          rétrocessions qu'il perçoit, en pourcentage et en euros : demandez ce document. Par
-          transparence, la rémunération du cabinet qui édite ce site est décrite sur la page{" "}
-          <a href="/tarifs">tarifs</a>.
+          La rémunération du distributeur : une partie des frais de gestion d'un fonds peut être
+          reversée à l'intermédiaire qui le distribue (rétrocession). Selon l'AMF, le professionnel
+          doit vous communiquer le total des coûts du produit, du service et des rétrocessions qu'il
+          perçoit, en pourcentage et en euros : demandez ce document. La rémunération du cabinet qui
+          édite ce site est décrite sur la page <a href="/tarifs">tarifs</a>.
         </li>
       </ul>
 
@@ -370,11 +369,11 @@ export function Corps() {
       <p>
         Lu autrement : pour arriver au même capital que l'ETF, le fonds actif de cet exemple doit
         produire environ 1,1 point de performance avant frais de plus, chaque année, pendant dix
-        ans. Ce n'est pas impossible, et certains fonds y parviennent sur certaines périodes. Mais
-        c'est la barre à franchir, et elle est connue d'avance alors que la surperformance ne l'est
-        pas. Pour refaire le calcul avec vos montants et votre durée, notre{" "}
-        <a href="/outils/simulateur">simulateur d'épargne</a> donne des ordres de grandeur à partir
-        d'hypothèses que vous choisissez ; ses résultats sont des pistes, pas des prévisions.
+        ans. Certains fonds y parviennent sur certaines périodes. Cette barre est toutefois connue
+        d'avance, alors que la surperformance ne l'est pas. Pour refaire le calcul avec vos montants
+        et votre durée, notre <a href="/outils/simulateur">simulateur d'épargne</a> donne des ordres
+        de grandeur à partir d'hypothèses que vous choisissez ; ses résultats sont des pistes, pas
+        des prévisions.
       </p>
 
       <h2>Un fonds ISR actif rapporte-t-il plus qu'un ETF ISR ?</h2>
@@ -388,21 +387,21 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Actions, gestion active contre indicielle.</strong> En 2024, les fonds actions
-          actifs de l'Union ont dégagé en moyenne 17,0 % net de frais récurrents, contre 21,3 % pour
-          les fonds indiciels non cotés et 21,4 % pour les ETF. Sur la période de dix ans 2015-2024
-          : 7,6 % par an contre 9,3 %.
+          Actions, gestion active contre indicielle : en 2024, les fonds actions actifs de l'Union
+          ont dégagé en moyenne 17,0 % net de frais récurrents, contre 21,3 % pour les fonds
+          indiciels non cotés et 21,4 % pour les ETF. Sur la période de dix ans 2015-2024 : 7,6 %
+          par an contre 9,3 %.
         </li>
         <li>
-          <strong>Obligations, le résultat s'inverse en 2024.</strong> Les fonds obligataires actifs
-          ont fait mieux (7,2 %) que les fonds indiciels non cotés (6,3 %) et que les ETF (5,7 %).
+          En obligations, le résultat s'inverse en 2024 : les fonds obligataires actifs ont fait
+          mieux (7,2 %) que les fonds indiciels non cotés (6,3 %) et que les ETF (5,7 %).
         </li>
         <li>
-          <strong>Fonds ESG contre non ESG.</strong> En 2024, les fonds ESG ont fait moins bien que
-          leurs équivalents, en actions non cotées (16,4 % contre 17,7 %) comme en ETF actions (19,6
-          % contre 21,9 %). Sur cinq ans (2020-2024), les fonds actions ESG non cotés font
-          légèrement mieux que les non ESG (8,3 % contre 8,0 % par an), mais les ETF actions ESG
-          font moins bien (9,5 % contre 10,6 %).
+          Entre fonds ESG et non ESG, en 2024, les fonds ESG ont fait moins bien que leurs
+          équivalents, en actions non cotées (16,4 % contre 17,7 %) comme en ETF actions (19,6 %
+          contre 21,9 %). Sur cinq ans (2020-2024), les fonds actions ESG non cotés font légèrement
+          mieux que les non ESG (8,3 % contre 8,0 % par an), mais les ETF actions ESG font moins
+          bien (9,5 % contre 10,6 %).
         </li>
       </ul>
       <p>
@@ -444,7 +443,7 @@ export function Corps() {
           règlement délégué (UE) 2020/1818 du 17 juillet 2020
         </a>
         . C'est l'un des rares cas où un sigle dans le nom d'un fonds renvoie à des seuils chiffrés
-        inscrits dans un texte, et non à une méthode maison.
+        inscrits dans un texte.
       </p>
       <table>
         <thead>
@@ -492,26 +491,25 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Ce cadre garantit des seuils, pas une vertu générale. Trois limites méritent d'être connues
-        :
+        Ce cadre garantit des seuils précis et s'arrête là. Trois limites méritent d'être connues :
       </p>
       <ul>
         <li>
-          <strong>Ce sont des indices climatiques, pas des indices « éthiques » complets.</strong>{" "}
-          En dehors des trois exclusions de base, le texte ne dit rien des conditions de travail, de
-          la fiscalité des entreprises ou de l'alcool, par exemple.
+          Ce sont des indices climatiques, loin d'un filtre « éthique » complet : en dehors des
+          trois exclusions de base, le texte ne dit rien des conditions de travail, de la fiscalité
+          des entreprises ou de l'alcool, par exemple.
         </li>
         <li>
-          <strong>Un indice PAB n'est pas un indice sans industrie.</strong> L'article 3 impose de
-          conserver, pour les indices actions, une exposition aux secteurs à fort enjeu climatique
-          (industrie, énergie, transport, construction…) au moins égale à celle de l'univers de
-          départ : la baisse d'intensité s'obtient en choisissant, dans ces secteurs, les
-          entreprises les moins émettrices.
+          Un indice PAB conserve de l'industrie. L'article 3 impose de conserver, pour les indices
+          actions, une exposition aux secteurs à fort enjeu climatique (industrie, énergie,
+          transport, construction…) au moins égale à celle de l'univers de départ : la baisse
+          d'intensité s'obtient en choisissant, dans ces secteurs, les entreprises les moins
+          émettrices.
         </li>
         <li>
-          <strong>La décarbonation est celle de l'indice.</strong> Un indice peut réduire son
-          intensité en changeant la pondération de ses lignes ; cela ne prouve pas, à soi seul, que
-          les entreprises ont réduit leurs propres émissions.
+          La décarbonation est celle de l'indice. Celui-ci peut réduire son intensité en changeant
+          la pondération de ses lignes ; cela ne prouve pas, à soi seul, que les entreprises ont
+          réduit leurs propres émissions.
         </li>
       </ul>
       <p>
@@ -568,11 +566,11 @@ export function Corps() {
         .
       </p>
       <p>
-        Quant au Label ISR, il ne départage pas les deux familles : il est attribué fonds par fonds,
-        à des ETF comme à des fonds actifs, sur la base d'un référentiel public. La présence d'un
-        fonds sur la liste officielle se contrôle en une minute, et{" "}
+        Le Label ISR ne départage pas les deux familles : il est attribué fonds par fonds, à des ETF
+        comme à des fonds actifs, sur la base d'un référentiel public. La présence d'un fonds sur la
+        liste officielle se contrôle en une minute, et{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
-          notre analyse de ce que le Label ISR garantit vraiment
+          notre analyse de ce que le Label ISR garantit{" "}
         </LienArticle>{" "}
         précise ce que ce label exige et ce qu'il laisse de côté. Pour décoder les autres mentions
         d'une fiche produit, le <a href="/outils/decodeur-label">décodeur de labels</a> indique ce
@@ -633,28 +631,28 @@ export function Corps() {
       <h3>Les erreurs les plus fréquentes au moment de choisir</h3>
       <ul>
         <li>
-          <strong>Croire que le prix mesure le sérieux.</strong> Des frais élevés rémunèrent une
-          gestion et une distribution, pas un degré d'exigence éthique.
+          Croire que le prix mesure le sérieux : des frais élevés rémunèrent une gestion et une
+          distribution, sans rien dire du degré d'exigence éthique.
         </li>
         <li>
-          <strong>Prendre un sigle pour un label.</strong> « ESG », « SRI » ou « Climate » dans le
-          nom d'un ETF décrivent d'abord la méthode d'un indice ; seuls « PAB » et « CTB » renvoient
-          à un cahier des charges d'indice fixé par un règlement (les autres termes déclenchent
-          toutefois les exclusions prévues par les orientations de l'ESMA sur les noms de fonds), et
-          aucun n'est le Label ISR.
+          Prendre un sigle pour un label : « ESG », « SRI » ou « Climate » dans le nom d'un ETF
+          décrivent d'abord la méthode d'un indice ; seuls « PAB » et « CTB » renvoient à un cahier
+          des charges d'indice fixé par un règlement (les autres termes déclenchent toutefois les
+          exclusions prévues par les orientations de l'ESMA sur les noms de fonds), et aucun n'est
+          le Label ISR.
         </li>
         <li>
-          <strong>Comparer un ETF monde à un fonds actif européen.</strong> Les écarts de
-          performance viennent alors surtout de la zone géographique, pas du mode de gestion.
+          Comparer un ETF monde à un fonds actif européen : les écarts de performance viennent alors
+          surtout de la zone géographique, pas du mode de gestion.
         </li>
         <li>
-          <strong>Oublier les frais de l'enveloppe et de la transaction.</strong> Un ETF à 0,2 %
-          logé dans un contrat à frais élevés, ou acheté par petits ordres chers, perd une partie de
-          son avantage.
+          Oublier les frais de l'enveloppe et de la transaction : un ETF à 0,2 % logé dans un
+          contrat à frais élevés, ou acheté par petits ordres chers, perd une partie de son
+          avantage.
         </li>
         <li>
-          <strong>Vendre un fonds existant sans regarder la fiscalité.</strong> Remplacer un fonds
-          actif par un ETF sur un compte-titres peut déclencher l'imposition d'une plus-value ;{" "}
+          Vendre un fonds existant sans regarder la fiscalité : remplacer un fonds actif par un ETF
+          sur un compte-titres peut déclencher l'imposition d'une plus-value ;{" "}
           <LienArticle slug="passer-epargne-isr-fiscalite-par-enveloppe">
             notre article sur la fiscalité d'un passage à l'ISR, enveloppe par enveloppe
           </LienArticle>{" "}
@@ -665,32 +663,31 @@ export function Corps() {
       <h2>Vos questions sur les ETF ISR et les fonds ISR actifs</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>ETF ISR ou fonds actif : ce qu'il faut retenir avant de choisir</h2>
+      <h2>ETF ISR ou fonds actif : comparer les frais, puis la règle et le vote</h2>
       <p>
-        <strong>La réponse.</strong> Aucun des deux formats n'est « le plus éthique » par nature.
-        L'ETF ISR offre une règle publique et un coût moyen d'environ un tiers de point par an ; le
-        fonds ISR actif offre un jugement, une capacité à vendre et, parfois, un engagement
-        documenté, pour un coût moyen proche de 1,4 % par an (AMF, données 2025). Sur la performance
-        future, les données officielles ne départagent pas les deux.
+        Aucun des deux formats n'est « le plus éthique » par nature. L'ETF ISR offre une règle
+        publique et un coût moyen d'environ un tiers de point par an ; le fonds ISR actif offre un
+        jugement, une capacité à vendre et, parfois, un engagement documenté, pour un coût moyen
+        proche de 1,4 % par an (AMF, données 2025). Sur la performance future, les données
+        officielles ne départagent pas les deux.
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> Ne pas regarder, c'est payer pendant dix ans un
-        point de frais annuels en plus (environ 3 100 € pour 20 000 € dans notre exemple) sans
-        savoir s'il finance un travail réel, ou à l'inverse détenir un ETF dont l'indice n'exclut
-        pas ce que vous pensiez écarter.
+        Ne pas regarder, c'est payer pendant dix ans un point de frais annuels en plus (environ 3
+        100 € pour 20 000 € dans notre exemple) sans savoir s'il finance un travail effectif, ou à
+        l'inverse détenir un ETF dont l'indice n'exclut pas ce que vous pensiez écarter.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Prenez les deux fonds que vous comparez, relevez leurs
-        frais dans le document d'informations clés, puis lisez la règle de l'indice pour l'un et le
-        rapport de vote pour l'autre. Si vous débutez avec les ETF,{" "}
+        Prenez les deux fonds que vous comparez, relevez leurs frais dans le document d'informations
+        clés, puis lisez la règle de l'indice pour l'un et le rapport de vote pour l'autre. Si vous
+        débutez avec les ETF,{" "}
         <LienArticle slug="etf-isr-debutants">notre guide de l'ETF ISR pour débutants</LienArticle>{" "}
         explique où trouver chacun de ces documents et dans quelle enveloppe loger le fonds.
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Vous pouvez échanger avec un conseiller du
-        cabinet pour obtenir des pistes ; le premier échange est offert et sans engagement.{" "}
-        <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> ; grille de
-        rémunération sur <a href="/tarifs">tarifs</a>.
+        Vous pouvez échanger avec un conseiller du cabinet pour obtenir des pistes ; le premier
+        échange est offert et sans engagement. Voir{" "}
+        <a href="/cgp-investissement-responsable">l'accompagnement proposé</a> et la grille de
+        rémunération sur la page <a href="/tarifs">tarifs</a>.
       </p>
     </>
   );
