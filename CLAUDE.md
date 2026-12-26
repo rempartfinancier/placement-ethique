@@ -40,6 +40,9 @@ commiter s'il référence des routes WIP.
 ## Conventions design & rédaction
 
 - Vouvoiement, « email » (jamais « e-mail »).
+- Tout texte visible suit `docs/GUIDE-STYLE.md` : pas de tiret cadratin en incise,
+  pas de fausse opposition « pas X, mais Y », pas de triade rythmique, pas de
+  prudence en cascade. Lire ce guide avant d'écrire ou de relire une page.
 - Tokens oklch uniquement, via variables : `--grenat` (accent, fonds clairs),
   `--grenat-clair` (accents sur fond sombre), `--verifie` (vert fonctionnel,
   badges seulement — jamais couleur de marque). `color-mix()` pour les alphas,
