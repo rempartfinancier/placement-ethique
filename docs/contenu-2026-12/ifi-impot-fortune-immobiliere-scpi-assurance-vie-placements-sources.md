@@ -47,7 +47,7 @@ session : les articles du CGI sont cités d'après le commentaire qu'en fait le 
    l'assureur.
 5. **Nue-propriété temporaire de SCPI** avec usufruitier personne morale : l'exclusion chez le
    nu-propriétaire est déduite de l'art. 968, « en principe ».
-6. **Cas chiffrés** : l'IFI théorique est calculé avant décote déduite, réduction pour don et
+6. **Cas chiffrés** : l'IFI théorique est calculé après décote, avant réduction pour don et
    plafonnement, puis retiré une seule fois de la base. Vérifier cette méthode (exemple 1 :
    2 411 € ; exemple 2 : 23 000 € et 17 933 €).
 7. **Biens ruraux loués à long terme** : plafonds volontairement non chiffrés.
