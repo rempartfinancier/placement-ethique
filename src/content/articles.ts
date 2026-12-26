@@ -34,6 +34,7 @@ import * as perEthiqueRetraite from "./articles/per-ethique-optimiser-retraite";
 import * as quelleEnveloppe from "./articles/quelle-enveloppe-investissement-ethique";
 import * as assuranceVieEnfants from "./articles/assurance-vie-enfants-transmettre-valeurs";
 import * as scpiIsrPanorama from "./articles/scpi-isr-environnementales-panorama";
+import * as nonCoteImpact from "./articles/non-cote-capital-investissement-impact-assurance-vie-per";
 import * as scpiIsrVsClassique from "./articles/scpi-isr-vs-scpi-classique";
 import * as immobilierResponsable from "./articles/investissement-immobilier-responsable-commencer";
 import * as dispositifsFiscaux from "./articles/dispositifs-fiscaux-demarche-ethique";
@@ -105,6 +106,7 @@ const modules: ArticleModule[] = [
   quelleEnveloppe,
   assuranceVieEnfants,
   scpiIsrPanorama,
+  nonCoteImpact,
   scpiIsrVsClassique,
   immobilierResponsable,
   dispositifsFiscaux,
