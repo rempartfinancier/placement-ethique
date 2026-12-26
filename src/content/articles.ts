@@ -55,6 +55,7 @@ import * as quelPerChoisirEthique from "./articles/quel-per-choisir-investir-eth
 import * as placementEthiqueSolidaire from "./articles/placement-ethique-solidaire-fonds-90-10-livrets";
 import * as choisirConseillerEthique from "./articles/comment-choisir-conseiller-investissement-ethique-questions";
 import * as queFinanceAssuranceVie from "./articles/que-finance-votre-assurance-vie-comment-le-savoir";
+import * as risqueUnitesDeCompte from "./articles/risque-unites-de-compte-indicateur-sri-perte-en-capital";
 import * as avIsrFraisReels from "./articles/assurance-vie-isr-frais-reels-combien-ca-coute";
 import * as epargneSalarialeSolidaire from "./articles/epargne-salariale-solidaire-isr-pee-per-collectif";
 import * as sfdrRefonteEsma from "./articles/sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change";
@@ -126,6 +127,7 @@ const modules: ArticleModule[] = [
   placementEthiqueSolidaire,
   choisirConseillerEthique,
   queFinanceAssuranceVie,
+  risqueUnitesDeCompte,
   avIsrFraisReels,
   epargneSalarialeSolidaire,
   sfdrRefonteEsma,
