@@ -66,6 +66,7 @@ import * as souscrireAvIsr from "./articles/souscrire-assurance-vie-isr-etapes-d
 import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp";
 import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
 import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
+import * as contratCapitalisationOuAssuranceVie from "./articles/contrat-de-capitalisation-ou-assurance-vie-differences";
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
 import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
 import * as guideAchatEpargneSolidaire from "./articles/guide-achat-epargne-solidaire-finansol";
@@ -138,6 +139,7 @@ const modules: ArticleModule[] = [
   guideAchatAvIsr,
   guideAchatPerIsr,
   guideAchatAvLuxembourgeoise,
+  contratCapitalisationOuAssuranceVie,
   guideAchatScpiIsr,
   guideAchatFondsEtfIsr,
   guideAchatEpargneSolidaire,
