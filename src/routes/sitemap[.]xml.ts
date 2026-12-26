@@ -20,6 +20,8 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/cgp-investissement-responsable", changefreq: "monthly", priority: "0.9" },
           { path: "/placements", changefreq: "monthly", priority: "0.9" },
           { path: "/enveloppes", changefreq: "monthly", priority: "0.9" },
+          { path: "/per-ethique", changefreq: "monthly", priority: "0.9" },
+          { path: "/scpi-isr", changefreq: "monthly", priority: "0.9" },
           { path: "/objectifs", changefreq: "monthly", priority: "0.8" },
           { path: "/outils", changefreq: "monthly", priority: "0.9" },
           { path: "/guide", changefreq: "monthly", priority: "0.9" },

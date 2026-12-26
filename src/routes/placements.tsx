@@ -124,7 +124,11 @@ const classes = [
         Le PER permet de déduire vos versements de votre revenu imposable, dans les limites prévues
         par la loi, en contrepartie d'un capital bloqué jusqu'à la retraite — hors cas de déblocage
         anticipé prévus par la loi, dont l'acquisition de la résidence principale. À la sortie :
-        capital, rente, ou une combinaison des deux.
+        capital, rente, ou une combinaison des deux.{" "}
+        <Link to="/per-ethique" className="underline underline-offset-2 hover:text-[var(--grenat)]">
+          Frais, fiscalité et souscription : la page PER éthique
+        </Link>
+        .
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
@@ -159,7 +163,11 @@ const classes = [
         éducation, logistique — dont vous détenez des parts et percevez les revenus, nets de frais.
         Le Label ISR s'applique aussi aux fonds immobiliers : certaines SCPI s'engagent sur une
         trajectoire d'amélioration mesurable de leur parc (consommations d'énergie, plan de travaux,
-        confort des occupants).
+        confort des occupants).{" "}
+        <Link to="/scpi-isr" className="underline underline-offset-2 hover:text-[var(--grenat)]">
+          Label, frais, fiscalité et revente : la page SCPI ISR
+        </Link>
+        .
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
