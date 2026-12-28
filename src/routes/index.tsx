@@ -107,7 +107,7 @@ const outils = [
   },
   {
     to: "/articles",
-    title: "Plus de 60 articles",
+    title: "Plus de 80 articles",
     body: "Labels, frais, fiscalité, transmission. Écrits et signés par nous.",
   },
 ] as const;
