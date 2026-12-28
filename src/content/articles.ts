@@ -80,6 +80,7 @@ import * as suiviAnnuel from "./articles/suivi-annuel-epargne-responsable-que-ve
 import * as etfIsrOuFondsActif from "./articles/etf-isr-ou-fonds-isr-actif-lequel-choisir";
 import * as souscrireAvIsr from "./articles/souscrire-assurance-vie-isr-etapes-documents-delais";
 import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp";
+import * as reserveHereditaire from "./articles/reserve-hereditaire-quotite-disponible-donner-selon-ses-valeurs";
 import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
 import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
 import * as contratCapitalisationOuAssuranceVie from "./articles/contrat-de-capitalisation-ou-assurance-vie-differences";
@@ -168,6 +169,7 @@ const modules: ArticleModule[] = [
   etfIsrOuFondsActif,
   souscrireAvIsr,
   ouSouscrireAvIsr,
+  reserveHereditaire,
   guideAchatAvIsr,
   guideAchatPerIsr,
   guideAchatAvLuxembourgeoise,
