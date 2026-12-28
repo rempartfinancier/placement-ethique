@@ -189,8 +189,8 @@ export function Corps() {
           fiche PER de service-public.gouv.fr
         </a>
         . Les parts minimales de non coté y varient selon le profil et les années qui vous séparent
-        de la retraite : [À COMPLÉTER : grille du PER par profil et par horizon, relevée dans
-        l'arrêté consolidé].
+        de la retraite. La grille applicable à votre contrat figure dans sa notice : demandez-la à
+        votre assureur avant de choisir un profil.
       </p>
       <p>
         Ces planchers ne disent rien de l'impact ni de la durabilité. Un profil peut respecter la
