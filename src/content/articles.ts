@@ -18,6 +18,7 @@ import * as investirPetitBudget from "./articles/investir-ethique-petit-budget";
 import * as livretsEpargneSolidaire from "./articles/livrets-epargne-solidaire-alternative-livret-a";
 import * as labelIsrGaranties from "./articles/label-isr-que-garantit-il-vraiment";
 import * as greenfinVsIsr from "./articles/label-greenfin-vs-label-isr";
+import * as perIndependantsTns from "./articles/per-independants-tns-plafond-deduction-investir-responsable";
 import * as sfdrArticle8ou9 from "./articles/sfdr-article-8-ou-9-ce-que-ca-garantit";
 import * as repererGreenwashing from "./articles/reperer-greenwashing-fonds-vert-methode";
 import * as labelFinansol from "./articles/label-finansol-finance-solidaire";
@@ -90,6 +91,7 @@ const modules: ArticleModule[] = [
   livretsEpargneSolidaire,
   labelIsrGaranties,
   greenfinVsIsr,
+  perIndependantsTns,
   sfdrArticle8ou9,
   repererGreenwashing,
   labelFinansol,
