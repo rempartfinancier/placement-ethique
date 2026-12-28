@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
+import { Photo } from "@/components/Photo";
+import { photoArticle } from "@/content/photos-articles";
 import { CTA } from "@/components/CTA";
 import { articles } from "@/content/articles";
 import type { ArticleCategory } from "@/content/article-types";
@@ -67,12 +69,21 @@ function ArticlesIndex() {
                   key={a.slug}
                   to="/articles/$slug"
                   params={{ slug: a.slug }}
-                  className="group rounded-2xl border p-8 flex flex-col transition-all hover:shadow-lg"
+                  className="group overflow-hidden rounded-2xl border p-8 flex flex-col transition-all hover:shadow-lg"
                   style={{
                     borderColor: "var(--grenat)",
                     background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
                   }}
                 >
+                  <div className="-mx-8 -mt-8 mb-6 bg-muted">
+                    <Photo
+                      nom={photoArticle(a.slug, a.category)}
+                      alt=""
+                      ratio="16/9"
+                      sizes="(min-width: 768px) 50vw, 100vw"
+                      className="rounded-none!"
+                    />
+                  </div>
                   <span className="eyebrow" style={{ color: "var(--grenat)" }}>
                     À la une · {a.category}
                   </span>
@@ -131,18 +142,15 @@ function ArticlesIndex() {
                 params={{ slug: a.slug }}
                 className="card-paper group flex flex-col overflow-hidden"
               >
-                {a.image && (
-                  <div className="-mx-7 -mt-7 mb-5 aspect-[16/9] overflow-hidden bg-muted">
-                    <img
-                      src={a.image}
-                      alt={a.imageAlt ?? ""}
-                      width={a.imageWidth}
-                      height={a.imageHeight}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                  </div>
-                )}
+                <div className="-mx-7 -mt-7 mb-5 overflow-hidden bg-muted">
+                  <Photo
+                    nom={photoArticle(a.slug, a.category)}
+                    alt=""
+                    ratio="16/9"
+                    sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw"
+                    className="rounded-none! transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                </div>
                 <span className="eyebrow text-xs">{a.category}</span>
                 <h3 className="font-sans font-semibold text-xl mt-3 text-foreground leading-snug">
                   {a.title}

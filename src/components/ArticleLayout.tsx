@@ -3,6 +3,9 @@ import { useState, useEffect } from "react";
 import { Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { CTA } from "@/components/CTA";
+import { Photo } from "@/components/Photo";
+import { photoArticle } from "@/content/photos-articles";
+import type { ArticleCategory } from "@/content/article-types";
 import { ArrowRight, ChevronDown, ChevronUp, ChevronRight, Clock } from "lucide-react";
 import { getRelatedArticles } from "@/content/related";
 
@@ -160,6 +163,14 @@ export function ArticleLayout({
               </>
             )}
           </div>
+          {slug && (
+            <Photo
+              nom={photoArticle(slug, category as ArticleCategory)}
+              prioritaire
+              sizes="(min-width: 1024px) 1024px, 100vw"
+              className="mt-10 aspect-[16/10] sm:aspect-[21/9]"
+            />
+          )}
         </div>
       </section>
 

@@ -4,6 +4,8 @@ Fichiers dans `public/images/photos/`, déclarés dans `src/content/photos.ts`, 
 
 Toutes viennent d'Unsplash et sont publiées sous la licence Unsplash (usage commercial libre, sans attribution obligatoire). Téléchargées le 28/12/2026 depuis `images.unsplash.com`, converties en WebP. Ce sont des photographies d'illustration : aucune ne montre le cabinet, ses locaux ou ses clients.
 
+La photo de chaque article (en-tête et vignette de `/articles`) est choisie dans `src/content/photos-articles.ts`. Un article absent de ce fichier reçoit la photo de repli de sa catégorie.
+
 | Fichier | Sujet | Auteur | Lieu indiqué | Page source |
 |---|---|---|---|---|
 | `eoliennes-horizon.webp` | Rangée d'éoliennes à l'horizon d'une plaine, sous un grand ciel | Karsten Würth | non indiqué | https://unsplash.com/photos/ZKWgoRUYuMk |
