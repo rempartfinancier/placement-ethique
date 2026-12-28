@@ -2,6 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { CTA } from "@/components/CTA";
 import { QuestionForm } from "@/components/QuestionForm";
+import { LeadMagnetForm } from "@/components/LeadMagnetForm";
+import { Photo } from "@/components/Photo";
+import type { NomPhoto } from "@/content/photos";
 import { ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -36,6 +39,42 @@ const conseillers = [
     img: "/alexandre.jpg",
     nom: "Alexandre Pollet",
     role: "Communication, contenu et partenariats",
+  },
+];
+
+const constats = [
+  {
+    chiffre: "Des centaines",
+    label: "de fonds déclassés",
+    body: "Fin 2022, plusieurs centaines de fonds européens ont été reclassés du niveau le plus exigeant de la réglementation SFDR (Article 9) vers un niveau inférieur, d'après les recensements de Morningstar.",
+  },
+  {
+    chiffre: "3 labels",
+    label: "aux promesses différentes",
+    body: "Label ISR, Greenfin, Finansol : trois référentiels français qui ne mesurent pas la même chose et n'ont pas le même niveau d'exigence. Notre décodeur de labels détaille ce que chacun contrôle.",
+  },
+  {
+    chiffre: "0 audit",
+    label: "fait par les brochures",
+    body: "Le document commercial d'un fonds n'est pas contrôlé comme son rapport réglementaire. Ce qui se vérifie figure dans le DIC, l'inventaire et le reporting SFDR : nous partons de ces trois documents.",
+  },
+];
+
+const methode: { title: string; body: string; photo: NomPhoto }[] = [
+  {
+    title: "Vérifier",
+    body: "Nous lisons les rapports réglementaires (SFDR, DIC, inventaires de portefeuille) avant les brochures commerciales. Un fonds « vert » n'entre dans nos pistes qu'une fois vérifié ce qu'il détient.",
+    photo: "lecture-jardin",
+  },
+  {
+    title: "Expliquer",
+    body: "Label ISR, Greenfin, Finansol, Article 8 ou 9 : chacun garantit un point précis et laisse le reste de côté. Nous vous disons lequel, pour que vous jugiez par vous-même.",
+    photo: "pile-de-livres",
+  },
+  {
+    title: "Suivre chaque année",
+    body: "Un fonds peut perdre son label, changer de stratégie ou être reclassé. Une fois par an, nous vérifions que vos supports correspondent encore à ce que vous aviez demandé.",
+    photo: "grange-verger",
   },
 ];
 
@@ -112,104 +151,255 @@ const outils = [
   },
 ] as const;
 
-const placements = [
+const placements: { title: string; body: string; photo: NomPhoto }[] = [
   {
     title: "Assurance vie responsable",
     body: "L'enveloppe la plus souple de l'épargne française, investie en supports ISR vérifiés, avec une fiscalité allégée après 8 ans.",
+    photo: "famille-plage",
   },
   {
     title: "PER : retraite responsable",
     body: "Des versements déductibles de votre revenu imposable, un capital pour la retraite et des supports choisis selon vos critères.",
+    photo: "marcheur-horizon",
   },
   {
     title: "SCPI et immobilier durable",
     body: "Pierre-papier labellisée ISR, rénovation énergétique, immobilier de santé ou d'éducation : des immeubles identifiés, dont le rapport annuel donne la liste.",
+    photo: "paris-toits",
   },
   {
     title: "Actions et ETF ISR",
     body: "Fonds indiciels et fonds actifs filtrés selon des critères ESG. Nous regardons la méthode de filtrage avant le nom du produit.",
+    photo: "eoliennes-horizon",
   },
   {
     title: "Épargne solidaire",
     body: "Fonds de partage et finance solidaire labellisée Finansol : une partie du rendement finance des projets à impact social.",
+    photo: "fenaison",
   },
   {
     title: "Obligations vertes",
     body: "Elles financent des projets environnementaux identifiés, à condition de vérifier à quoi l'argent a servi.",
+    photo: "foret-lumiere",
   },
 ];
 
 /* ────────────────────────────────── Page ────────────────────────────────── */
 
+const blancDoux = "color-mix(in oklch, white 82%, transparent)";
+
 function HomePage() {
   return (
     <SiteLayout>
-      {/* Hero : la question d'abord, les deux conseillers en face */}
-      <section className="container-prose flex flex-wrap items-start gap-x-14 gap-y-12 pt-10 pb-16 md:pt-14 md:pb-24">
-        <div className="min-w-0 flex-[7_1_31rem]">
-          <h1 className="display-1">
-            Posez-nous la question que votre banque{" "}
-            <em style={{ color: "var(--grenat)" }}>esquive.</em>
-          </h1>
-          <p className="mt-7 max-w-[35rem] text-xl leading-normal text-muted-foreground">
-            Écrivez-la ci-dessous. Sébastien et Alexandre, les deux conseillers du cabinet, la
-            lisent et vous répondent par email sous 48 heures ouvrées.
-          </p>
-          <QuestionForm />
-        </div>
+      {/* Hero : fond encre, la question qui dérange, deux photos */}
+      <section style={{ background: "var(--ink)" }} className="text-white">
+        <div className="container-prose grid items-center gap-x-16 gap-y-12 pt-12 pb-16 md:pt-16 md:pb-24 lg:grid-cols-[1.08fr_1fr]">
+          <div className="min-w-0">
+            <h1 className="display-1 text-white">
+              Votre épargne finance quelque chose.{" "}
+              <em style={{ color: "var(--grenat-clair)" }}>Savez-vous quoi ?</em>
+            </h1>
+            <p className="mt-7 max-w-[34rem] text-xl leading-normal" style={{ color: blancDoux }}>
+              Nous sommes un cabinet de gestion de patrimoine. Avant de proposer un support dit
+              responsable, nous lisons son rapport réglementaire et la liste de ce qu'il détient.
+              Vous savez ce que vous achetez, ce que cela coûte et ce que nous touchons.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Link to="/contact" className="btn-grenat">
+                Réserver un premier échange offert <ArrowRight size={16} aria-hidden />
+              </Link>
+              <a
+                href="#question"
+                className="btn-ghost"
+                style={{
+                  color: "white",
+                  borderColor: "color-mix(in oklch, white 40%, transparent)",
+                }}
+              >
+                Poser une question par écrit
+              </a>
+            </div>
+            <ul
+              className="mt-10 flex flex-wrap gap-x-7 gap-y-2 text-[0.95rem]"
+              style={{ color: "color-mix(in oklch, white 70%, transparent)" }}
+            >
+              <li>EXP Capital · ORIAS n° 25005915</li>
+              <li>Rémunération publiée, ligne par ligne</li>
+              <li>Aucun fonds « maison » à défendre</li>
+            </ul>
+          </div>
 
-        <div className="flex min-w-0 flex-[4_1_20rem] items-start gap-4 lg:pt-3">
-          {conseillers.map((c, i) => (
-            <figure key={c.nom} className={`min-w-0 flex-1 ${i === 1 ? "mt-14" : ""}`}>
-              <img
-                src={c.img}
-                alt={c.nom}
-                width={420}
-                height={560}
-                className="block aspect-[3/4] w-full rounded-[1.15rem] object-cover"
+          <div className="relative min-w-0 pb-10 pl-6 sm:pl-12">
+            <Photo
+              nom="campagne-vallee"
+              ratio="5/6"
+              prioritaire
+              sizes="(min-width: 1024px) 40vw, 90vw"
+            />
+            <Photo
+              nom="eoliennes-tournesols"
+              ratio="4/3"
+              prioritaire
+              sizes="(min-width: 1024px) 20vw, 45vw"
+              className="absolute bottom-0 left-0 !w-[48%] border-[6px] border-[var(--ink)]"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Le constat */}
+      <section className="container-prose grid items-center gap-x-16 gap-y-10 py-16 md:py-24 lg:grid-cols-[0.85fr_1fr]">
+        <Photo nom="champ-laboure" ratio="4/5" sizes="(min-width: 1024px) 38vw, 100vw" />
+        <div className="min-w-0">
+          <h2 className="display-2">Le greenwashing est un risque documenté</h2>
+          <p className="mt-5 max-w-[36rem] text-lg text-muted-foreground">
+            Beaucoup d'épargnants qui veulent que leur argent serve leurs valeurs finissent par
+            renoncer, faute de savoir à qui se fier. Trois faits donnent raison à leur méfiance.
+          </p>
+          <div className="mt-8 border-t border-foreground">
+            {constats.map((c) => (
+              <div
+                key={c.label}
+                className="grid gap-x-8 gap-y-2 border-b border-input py-6 sm:grid-cols-[11.5rem_1fr]"
+              >
+                <p className="m-0">
+                  <span
+                    className="block font-display text-4xl leading-none"
+                    style={{ color: "var(--grenat)" }}
+                  >
+                    {c.chiffre}
+                  </span>
+                  <span className="mt-1.5 block font-semibold">{c.label}</span>
+                </p>
+                <p className="m-0 text-muted-foreground">{c.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* La question par écrit, les deux conseillers en face */}
+      <section id="question" className="container-prose scroll-mt-24">
+        <div className="panneau flex flex-wrap items-start gap-x-14 gap-y-12">
+          <div className="min-w-0 flex-[7_1_31rem]">
+            <h2 className="display-2">
+              Posez-nous la question que votre banque{" "}
+              <em style={{ color: "var(--grenat)" }}>esquive.</em>
+            </h2>
+            <p className="mt-5 max-w-[35rem] text-lg text-muted-foreground">
+              Écrivez-la ci-dessous. Sébastien et Alexandre, les deux conseillers du cabinet, la
+              lisent et vous répondent par email sous 48 heures ouvrées.
+            </p>
+            <QuestionForm />
+          </div>
+          <div className="flex min-w-0 flex-[4_1_20rem] items-start gap-4 lg:pt-3">
+            {conseillers.map((c, i) => (
+              <figure key={c.nom} className={`min-w-0 flex-1 ${i === 1 ? "mt-14" : ""}`}>
+                <img
+                  src={c.img}
+                  alt={c.nom}
+                  width={420}
+                  height={560}
+                  loading="lazy"
+                  className="block aspect-[3/4] w-full rounded-[1.15rem] object-cover"
+                />
+                <figcaption className="mt-3 text-[0.95rem] leading-snug">
+                  <strong className="font-semibold">{c.nom}</strong>
+                  <br />
+                  {c.role}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* La méthode */}
+      <section className="container-prose py-16 md:py-24">
+        <div className="flex flex-wrap items-end justify-between gap-x-14 gap-y-5">
+          <h2 className="display-2">Comment nous travaillons</h2>
+          <p className="max-w-[30rem] text-muted-foreground">
+            Nous appliquons aux critères extra-financiers d'un placement la rigueur qu'un
+            gestionnaire de patrimoine met dans la fiscalité ou l'allocation d'actifs.
+          </p>
+        </div>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {methode.map((m, i) => (
+            <article key={m.title} className="overflow-hidden rounded-[1.25rem] bg-card">
+              <Photo
+                nom={m.photo}
+                ratio="3/2"
+                sizes="(min-width: 768px) 33vw, 100vw"
+                className="!rounded-none"
               />
-              <figcaption className="mt-3 text-[0.95rem] leading-snug">
-                <strong className="font-semibold">{c.nom}</strong>
-                <br />
-                {c.role}
-              </figcaption>
-            </figure>
+              <div className="p-7">
+                <h3 className="font-display text-3xl">
+                  <span style={{ color: "var(--grenat)" }}>{i + 1}.</span> {m.title}
+                </h3>
+                <p className="mt-3 mb-0 text-muted-foreground">{m.body}</p>
+              </div>
+            </article>
           ))}
         </div>
       </section>
 
-      {/* Les questions d'avant rendez-vous */}
-      <section className="container-prose">
-        <div className="panneau">
-          <h2 className="display-2 max-w-[44rem]">
-            Ce qu'on nous demande avant un premier rendez-vous
-          </h2>
-          <div className="mt-9 flex flex-col gap-7">
-            {questions.map((item) => (
-              <div key={item.q} className="flex flex-wrap gap-x-7 gap-y-3.5">
-                <p className="m-0 flex-[4_1_17.5rem] self-start rounded-[1.15rem_1.15rem_1.15rem_0.25rem] bg-background px-5 py-4 font-medium">
-                  {item.q}
-                </p>
-                <p className="m-0 flex-[6_1_24rem] py-1">
-                  {item.a}
-                  {item.lien && (
-                    <>
-                      {" "}
-                      <a href={item.lien.href} className="font-medium underline underline-offset-4">
-                        {item.lien.label}
-                      </a>
-                    </>
-                  )}
-                </p>
-              </div>
+      {/* Les placements */}
+      <section style={{ background: "var(--ink)" }} className="text-white">
+        <div className="container-prose py-16 md:py-24">
+          <div className="flex flex-wrap items-end justify-between gap-x-14 gap-y-5">
+            <h2 className="display-2 max-w-[40rem] text-white">
+              Les placements que nous proposons, et ce que nous y vérifions
+            </h2>
+            <Link
+              to="/placements"
+              className="btn-ghost"
+              style={{ color: "white", borderColor: "color-mix(in oklch, white 40%, transparent)" }}
+            >
+              Voir tous les placements
+            </Link>
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {placements.map((p) => (
+              <Link
+                key={p.title}
+                to="/placements"
+                className="group flex flex-col overflow-hidden rounded-[1.25rem] bg-card text-foreground"
+              >
+                <Photo
+                  nom={p.photo}
+                  ratio="3/2"
+                  sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
+                  className="!rounded-none"
+                />
+                <span className="flex flex-1 flex-col p-6">
+                  <strong className="text-[1.2rem] font-semibold group-hover:underline group-hover:underline-offset-4">
+                    {p.title}
+                  </strong>
+                  <span className="mt-2 flex-1 text-muted-foreground">{p.body}</span>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[0.95rem] font-semibold">
+                    En savoir plus <ArrowRight size={15} aria-hidden />
+                  </span>
+                </span>
+              </Link>
             ))}
           </div>
-          <Link
-            to="/questions"
-            className="mt-8 inline-flex items-center gap-2 py-2 font-semibold underline underline-offset-4"
-          >
-            Toutes les questions, avec nos réponses
-          </Link>
+          <p className="mt-8 mb-0" style={{ color: blancDoux }}>
+            Nouveau sur le sujet ? Lisez{" "}
+            <Link
+              to="/placement-ethique"
+              className="font-medium text-white underline underline-offset-4"
+            >
+              le guide du placement éthique
+            </Link>{" "}
+            ou voyez{" "}
+            <Link
+              to="/cgp-investissement-responsable"
+              className="font-medium text-white underline underline-offset-4"
+            >
+              comment travaille un CGP en investissement responsable
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -280,6 +470,12 @@ function HomePage() {
           <Link to="/outils" className="btn-ghost mt-7">
             Voir tous les outils
           </Link>
+          <Photo
+            nom="carnet-stylo"
+            ratio="3/2"
+            sizes="(min-width: 1024px) 38vw, 100vw"
+            className="mt-9"
+          />
         </div>
         <div className="min-w-0 flex-[6_1_26rem] border-t border-foreground">
           {outils.map((o, i) => (
@@ -303,40 +499,75 @@ function HomePage() {
         </div>
       </section>
 
-      {/* Les placements */}
-      <section className="container-prose">
-        <div className="panneau">
-          <div className="flex flex-wrap items-end justify-between gap-x-14 gap-y-5">
-            <h2 className="display-2 max-w-[40rem]">
-              Les placements que nous proposons, et ce que nous y vérifions
+      {/* Le guide gratuit */}
+      <section className="container-prose pb-16 md:pb-24">
+        <div
+          className="grid items-center gap-x-12 gap-y-9 rounded-[1.75rem] border p-7 md:p-10 lg:grid-cols-[0.8fr_1.2fr]"
+          style={{
+            borderColor: "var(--grenat)",
+            background: "color-mix(in oklch, var(--grenat) 5%, var(--card))",
+          }}
+        >
+          <Photo nom="livre-the" ratio="4/3" sizes="(min-width: 1024px) 32vw, 100vw" />
+          <div className="min-w-0">
+            <p className="eyebrow">Guide gratuit, en PDF</p>
+            <h2 className="display-3 mt-3 max-w-xl">
+              Le diagnostic documentaire noté sur 40 pour votre contrat « ISR »
             </h2>
-            <Link to="/placements" className="btn-ghost">
-              Voir tous les placements
+            <p className="mt-4 max-w-xl text-muted-foreground">
+              En 30 minutes, vérifiez si votre assurance vie ou votre PER étiqueté « ISR » publie ce
+              qu'il devrait. Le guide contient la liste des 8 documents à réunir, un modèle d'email
+              pour les demander, la grille de notation et la façon de lire votre score.
+            </p>
+            <LeadMagnetForm className="mt-6 max-w-xl" />
+            <Link
+              to="/guide"
+              className="mt-4 inline-flex items-center gap-1.5 py-2 font-semibold underline underline-offset-4"
+            >
+              Voir le sommaire complet du guide
             </Link>
           </div>
-          <div className="mt-9 grid gap-x-14 md:grid-cols-2">
-            {placements.map((p) => (
-              <div key={p.title} className="border-t border-border py-5">
-                <h3 className="text-[1.2rem]">{p.title}</h3>
-                <p className="mt-1.5 mb-0 text-muted-foreground">{p.body}</p>
+        </div>
+      </section>
+
+      {/* Les questions d'avant rendez-vous */}
+      <section className="container-prose">
+        <div className="panneau">
+          <h2 className="display-2 max-w-[44rem]">
+            Ce qu'on nous demande avant un premier rendez-vous
+          </h2>
+          <div className="mt-9 flex flex-col gap-7">
+            {questions.map((item) => (
+              <div key={item.q} className="flex flex-wrap gap-x-7 gap-y-3.5">
+                <p className="m-0 flex-[4_1_17.5rem] self-start rounded-[1.15rem_1.15rem_1.15rem_0.25rem] bg-background px-5 py-4 font-medium">
+                  {item.q}
+                </p>
+                <p className="m-0 flex-[6_1_24rem] py-1">
+                  {item.a}
+                  {item.lien && (
+                    <>
+                      {" "}
+                      <a href={item.lien.href} className="font-medium underline underline-offset-4">
+                        {item.lien.label}
+                      </a>
+                    </>
+                  )}
+                </p>
               </div>
             ))}
           </div>
-          <p className="mt-6 mb-0">
-            Nouveau sur le sujet ? Lisez{" "}
-            <Link to="/placement-ethique" className="font-medium underline underline-offset-4">
-              le guide du placement éthique
-            </Link>{" "}
-            ou voyez{" "}
-            <Link
-              to="/cgp-investissement-responsable"
-              className="font-medium underline underline-offset-4"
-            >
-              comment travaille un CGP en investissement responsable
-            </Link>
-            .
-          </p>
+          <Link
+            to="/questions"
+            className="mt-8 inline-flex items-center gap-2 py-2 font-semibold underline underline-offset-4"
+          >
+            Toutes les questions, avec nos réponses
+          </Link>
         </div>
+      </section>
+
+      {/* Une respiration avant l'appel */}
+      <section className="container-prose pt-16 md:pt-24">
+        <Photo nom="cretes-brume" sizes="100vw" className="aspect-[4/3] md:aspect-[21/8]" />
       </section>
 
       <CTA
