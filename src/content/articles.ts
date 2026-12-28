@@ -71,6 +71,7 @@ import * as risqueUnitesDeCompte from "./articles/risque-unites-de-compte-indica
 import * as avIsrFraisReels from "./articles/assurance-vie-isr-frais-reels-combien-ca-coute";
 import * as epargneSalarialeSolidaire from "./articles/epargne-salariale-solidaire-isr-pee-per-collectif";
 import * as sfdrRefonteEsma from "./articles/sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change";
+import * as allocationActifs from "./articles/allocation-actifs-construire-portefeuille-responsable";
 import * as passerEpargneIsrFiscalite from "./articles/passer-epargne-isr-fiscalite-par-enveloppe";
 import * as questionnaireDurabilite from "./articles/questionnaire-durabilite-assurance-vie-comment-repondre";
 import * as gestionPiloteeOuLibre from "./articles/gestion-pilotee-ou-gestion-libre-assurance-vie-isr";
@@ -156,6 +157,7 @@ const modules: ArticleModule[] = [
   avIsrFraisReels,
   epargneSalarialeSolidaire,
   sfdrRefonteEsma,
+  allocationActifs,
   passerEpargneIsrFiscalite,
   questionnaireDurabilite,
   gestionPiloteeOuLibre,
