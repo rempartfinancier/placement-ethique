@@ -2,7 +2,9 @@ import { photos, type NomPhoto } from "@/content/photos";
 
 type Props = {
   nom: NomPhoto;
-  /** Proportions du cadre, au format CSS (« 3/2 », « 4/5 », « 16/9 »…). Par défaut : celles du fichier. */
+  /** Proportions du cadre, au format CSS (« 3/2 », « 4/5 », « 16/9 »…). Par défaut : celles du fichier.
+   *  Pour des proportions qui changent selon l'écran, ne pas passer `ratio` et mettre des classes
+   *  `aspect-[…]` dans `className`. */
   ratio?: string;
   /** Texte alternatif. Par défaut celui de la banque ; passer "" pour une photo purement décorative. */
   alt?: string;
@@ -42,7 +44,7 @@ export function Photo({
       fetchPriority={prioritaire ? "high" : undefined}
       decoding="async"
       className={`block w-full rounded-[1.25rem] object-cover ${className}`}
-      style={{ aspectRatio: ratio ?? `${p.largeur}/${p.hauteur}`, objectPosition: position }}
+      style={{ aspectRatio: ratio, objectPosition: position }}
     />
   );
 }
