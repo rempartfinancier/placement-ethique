@@ -115,6 +115,29 @@ ci-dessous, conservés pour l'historique.
   et dans le bloc de prise de rendez-vous, en plus du pied de page et de la page
   contact où il figurait déjà.
 
+## Pages produits (2026-12-28)
+
+`/assurance-vie-ethique`, `/per-ethique` et `/scpi-isr`, issues des PR n° 25 et
+n° 26, mises au style de la refonte.
+
+- **Plus aucun « [À COMPLÉTER] » ni « À VALIDER » affiché** sur ces trois pages
+  (décision du cabinet). Quand la donnée manque, la ligne ou la phrase est
+  retirée, ou remplacée par l'endroit où le lecteur la trouve (notice,
+  conditions générales, documentation remise avant signature). Aucun chiffre,
+  nom de contrat ou liste de fonds n'a été ajouté pour combler un trou. Les
+  données encore attendues sont listées dans la PR.
+- **Briques communes dans `src/components/PageProduit.tsx`** : en-tête, résumé
+  avec les frais en grands chiffres (recopiés de `/tarifs` et de `contrats.ts`),
+  sommaire, blocs de texte sur fond bleu ou en panneau blanc, panneau encre
+  « Ce que nous ne faisons pas », FAQ.
+- **Photographies** : six par page, prises dans la banque `src/content/photos.ts`
+  et choisies par le sens (famille et transmission, marche et horizon,
+  immeubles et terres). Trois formats : pleine largeur (`PhotoLarge`), à côté
+  d'un texte (`<Bloc photo="…">`), vignette de carte (`CartePhoto`). Aucune
+  légende : le texte alternatif décrit ce qu'on voit, jamais le cabinet ni un
+  immeuble de SCPI. `/placements` reçoit une photo par classe d'actifs. Quatre
+  photos ajoutées à la banque (immeubles, façades, fenêtre, améthyste).
+
 ## Marque & design
 
 - **Tagline retenue : « L'investissement éthique, sans le vernis. »** — double sens

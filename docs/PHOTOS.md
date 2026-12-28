@@ -37,3 +37,7 @@ Toutes viennent d'Unsplash et sont publiées sous la licence Unsplash (usage com
 | `plante-bureau.webp` | Plante verte posée sur un bureau blanc | Liana Mikah | non indiqué | https://unsplash.com/photos/BS_1XGRkIH4 |
 | `pile-de-livres.webp` | Pile de livres sur une petite table | Karl Joshua Bernal | Philippines, Cebu, Cebu City, Stamp Coffee House | https://unsplash.com/photos/yDcKk1BNovo |
 | `graminees-mer.webp` | Graminées au bord de la mer, sur la côte d'Opale | Valentin | Hardelot-Plage, Neufchâtel-Hardelot, France | https://unsplash.com/photos/QKZ0bak8_KE |
+| `immeubles-ville.webp` | Immeubles d'habitation et toits d'une grande ville, par temps clair | Ferran Fusalba Roselló | non indiqué | https://unsplash.com/photos/mCx_ftBYNLw |
+| `facades-colorees.webp` | Façades d'immeubles à bandeaux jaunes, verts et orange | rotekirsche20 | non indiqué | https://unsplash.com/photos/663m8HsG95I |
+| `fenetre-pierre.webp` | Petite fenêtre fleurie dans un mur de pierre claire | Paweł Wojciechowski | non indiqué | https://unsplash.com/photos/k-Fqo6-TEsY |
+| `amethyste.webp` | Cristaux d'améthyste sur fond blanc | Irina Iacob | non indiqué | https://unsplash.com/photos/NyapZuexFaQ |
