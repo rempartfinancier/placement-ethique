@@ -12,7 +12,6 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AProposRouteImport } from './routes/a-propos'
 import { Route as ArticlesRouteImport } from './routes/articles'
-import { Route as AssuranceVieEthiqueRouteImport } from './routes/assurance-vie-ethique'
 import { Route as CgpInvestissementResponsableRouteImport } from './routes/cgp-investissement-responsable'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -22,11 +21,9 @@ import { Route as GuideRouteImport } from './routes/guide'
 import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
 import { Route as ObjectifsRouteImport } from './routes/objectifs'
 import { Route as OutilsRouteImport } from './routes/outils'
-import { Route as PerEthiqueRouteImport } from './routes/per-ethique'
 import { Route as PlacementEthiqueRouteImport } from './routes/placement-ethique'
 import { Route as PlacementsRouteImport } from './routes/placements'
 import { Route as QuestionsRouteImport } from './routes/questions'
-import { Route as ScpiIsrRouteImport } from './routes/scpi-isr'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TarifsRouteImport } from './routes/tarifs'
 import { Route as ApiLeadRouteImport } from './routes/api.lead'
@@ -63,11 +60,6 @@ const AProposRoute = AProposRouteImport.update({
 const ArticlesRoute = ArticlesRouteImport.update({
   id: '/articles',
   path: '/articles',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AssuranceVieEthiqueRoute = AssuranceVieEthiqueRouteImport.update({
-  id: '/assurance-vie-ethique',
-  path: '/assurance-vie-ethique',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CgpInvestissementResponsableRoute =
@@ -116,11 +108,6 @@ const OutilsRoute = OutilsRouteImport.update({
   path: '/outils',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PerEthiqueRoute = PerEthiqueRouteImport.update({
-  id: '/per-ethique',
-  path: '/per-ethique',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const PlacementEthiqueRoute = PlacementEthiqueRouteImport.update({
   id: '/placement-ethique',
   path: '/placement-ethique',
@@ -134,11 +121,6 @@ const PlacementsRoute = PlacementsRouteImport.update({
 const QuestionsRoute = QuestionsRouteImport.update({
   id: '/questions',
   path: '/questions',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ScpiIsrRoute = ScpiIsrRouteImport.update({
-  id: '/scpi-isr',
-  path: '/scpi-isr',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -261,7 +243,6 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
   '/articles': typeof ArticlesRouteWithChildren
-  '/assurance-vie-ethique': typeof AssuranceVieEthiqueRoute
   '/cgp-investissement-responsable': typeof CgpInvestissementResponsableRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
@@ -271,11 +252,9 @@ export interface FileRoutesByFullPath {
   '/mentions-legales': typeof MentionsLegalesRoute
   '/objectifs': typeof ObjectifsRoute
   '/outils': typeof OutilsRouteWithChildren
-  '/per-ethique': typeof PerEthiqueRoute
   '/placement-ethique': typeof PlacementEthiqueRoute
   '/placements': typeof PlacementsRoute
   '/questions': typeof QuestionsRoute
-  '/scpi-isr': typeof ScpiIsrRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/tarifs': typeof TarifsRoute
   '/api/lead': typeof ApiLeadRoute
@@ -302,7 +281,6 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
-  '/assurance-vie-ethique': typeof AssuranceVieEthiqueRoute
   '/cgp-investissement-responsable': typeof CgpInvestissementResponsableRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
@@ -310,11 +288,9 @@ export interface FileRoutesByTo {
   '/guide': typeof GuideRoute
   '/mentions-legales': typeof MentionsLegalesRoute
   '/objectifs': typeof ObjectifsRoute
-  '/per-ethique': typeof PerEthiqueRoute
   '/placement-ethique': typeof PlacementEthiqueRoute
   '/placements': typeof PlacementsRoute
   '/questions': typeof QuestionsRoute
-  '/scpi-isr': typeof ScpiIsrRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/tarifs': typeof TarifsRoute
   '/api/lead': typeof ApiLeadRoute
@@ -343,7 +319,6 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
   '/articles': typeof ArticlesRouteWithChildren
-  '/assurance-vie-ethique': typeof AssuranceVieEthiqueRoute
   '/cgp-investissement-responsable': typeof CgpInvestissementResponsableRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
@@ -353,11 +328,9 @@ export interface FileRoutesById {
   '/mentions-legales': typeof MentionsLegalesRoute
   '/objectifs': typeof ObjectifsRoute
   '/outils': typeof OutilsRouteWithChildren
-  '/per-ethique': typeof PerEthiqueRoute
   '/placement-ethique': typeof PlacementEthiqueRoute
   '/placements': typeof PlacementsRoute
   '/questions': typeof QuestionsRoute
-  '/scpi-isr': typeof ScpiIsrRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/tarifs': typeof TarifsRoute
   '/api/lead': typeof ApiLeadRoute
@@ -387,7 +360,6 @@ export interface FileRouteTypes {
     | '/'
     | '/a-propos'
     | '/articles'
-    | '/assurance-vie-ethique'
     | '/cgp-investissement-responsable'
     | '/confidentialite'
     | '/contact'
@@ -397,11 +369,9 @@ export interface FileRouteTypes {
     | '/mentions-legales'
     | '/objectifs'
     | '/outils'
-    | '/per-ethique'
     | '/placement-ethique'
     | '/placements'
     | '/questions'
-    | '/scpi-isr'
     | '/sitemap.xml'
     | '/tarifs'
     | '/api/lead'
@@ -428,7 +398,6 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/a-propos'
-    | '/assurance-vie-ethique'
     | '/cgp-investissement-responsable'
     | '/confidentialite'
     | '/contact'
@@ -436,11 +405,9 @@ export interface FileRouteTypes {
     | '/guide'
     | '/mentions-legales'
     | '/objectifs'
-    | '/per-ethique'
     | '/placement-ethique'
     | '/placements'
     | '/questions'
-    | '/scpi-isr'
     | '/sitemap.xml'
     | '/tarifs'
     | '/api/lead'
@@ -468,7 +435,6 @@ export interface FileRouteTypes {
     | '/'
     | '/a-propos'
     | '/articles'
-    | '/assurance-vie-ethique'
     | '/cgp-investissement-responsable'
     | '/confidentialite'
     | '/contact'
@@ -478,11 +444,9 @@ export interface FileRouteTypes {
     | '/mentions-legales'
     | '/objectifs'
     | '/outils'
-    | '/per-ethique'
     | '/placement-ethique'
     | '/placements'
     | '/questions'
-    | '/scpi-isr'
     | '/sitemap.xml'
     | '/tarifs'
     | '/api/lead'
@@ -511,7 +475,6 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AProposRoute: typeof AProposRoute
   ArticlesRoute: typeof ArticlesRouteWithChildren
-  AssuranceVieEthiqueRoute: typeof AssuranceVieEthiqueRoute
   CgpInvestissementResponsableRoute: typeof CgpInvestissementResponsableRoute
   ConfidentialiteRoute: typeof ConfidentialiteRoute
   ContactRoute: typeof ContactRoute
@@ -521,11 +484,9 @@ export interface RootRouteChildren {
   MentionsLegalesRoute: typeof MentionsLegalesRoute
   ObjectifsRoute: typeof ObjectifsRoute
   OutilsRoute: typeof OutilsRouteWithChildren
-  PerEthiqueRoute: typeof PerEthiqueRoute
   PlacementEthiqueRoute: typeof PlacementEthiqueRoute
   PlacementsRoute: typeof PlacementsRoute
   QuestionsRoute: typeof QuestionsRoute
-  ScpiIsrRoute: typeof ScpiIsrRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TarifsRoute: typeof TarifsRoute
   ApiLeadRoute: typeof ApiLeadRoute
@@ -553,13 +514,6 @@ declare module '@tanstack/react-router' {
       path: '/articles'
       fullPath: '/articles'
       preLoaderRoute: typeof ArticlesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/assurance-vie-ethique': {
-      id: '/assurance-vie-ethique'
-      path: '/assurance-vie-ethique'
-      fullPath: '/assurance-vie-ethique'
-      preLoaderRoute: typeof AssuranceVieEthiqueRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cgp-investissement-responsable': {
@@ -625,13 +579,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OutilsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/per-ethique': {
-      id: '/per-ethique'
-      path: '/per-ethique'
-      fullPath: '/per-ethique'
-      preLoaderRoute: typeof PerEthiqueRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/placement-ethique': {
       id: '/placement-ethique'
       path: '/placement-ethique'
@@ -651,13 +598,6 @@ declare module '@tanstack/react-router' {
       path: '/questions'
       fullPath: '/questions'
       preLoaderRoute: typeof QuestionsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/scpi-isr': {
-      id: '/scpi-isr'
-      path: '/scpi-isr'
-      fullPath: '/scpi-isr'
-      preLoaderRoute: typeof ScpiIsrRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -885,7 +825,6 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AProposRoute: AProposRoute,
   ArticlesRoute: ArticlesRouteWithChildren,
-  AssuranceVieEthiqueRoute: AssuranceVieEthiqueRoute,
   CgpInvestissementResponsableRoute: CgpInvestissementResponsableRoute,
   ConfidentialiteRoute: ConfidentialiteRoute,
   ContactRoute: ContactRoute,
@@ -895,11 +834,9 @@ const rootRouteChildren: RootRouteChildren = {
   MentionsLegalesRoute: MentionsLegalesRoute,
   ObjectifsRoute: ObjectifsRoute,
   OutilsRoute: OutilsRouteWithChildren,
-  PerEthiqueRoute: PerEthiqueRoute,
   PlacementEthiqueRoute: PlacementEthiqueRoute,
   PlacementsRoute: PlacementsRoute,
   QuestionsRoute: QuestionsRoute,
-  ScpiIsrRoute: ScpiIsrRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   TarifsRoute: TarifsRoute,
   ApiLeadRoute: ApiLeadRoute,

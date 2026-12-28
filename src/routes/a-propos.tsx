@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import { CartePhoto } from "@/components/PhotoBlocs";
+import { Photo } from "@/components/Photo";
 import { CTA } from "@/components/CTA";
 import {
   ArrowRight,
@@ -228,43 +230,40 @@ function AProposPage() {
 
       {/* 3. Approche éditoriale */}
       <section className="section border-b border-border/40">
-        <div className="container-prose max-w-3xl text-center">
-          <p className="eyebrow justify-center">Notre approche éditoriale</p>
-          <h2 className="display-2 mt-4">Ce que nous publions, et pourquoi</h2>
-          <div className="mt-6 space-y-4 text-[16px] leading-relaxed text-foreground/80">
-            <p>
-              Nous publions les réponses aux questions que les épargnants nous posent : ce que coûte
-              un placement, ce qu'un label garantit et ce qu'il laisse de côté, les limites d'un
-              produit, les comparaisons que le secteur évite. Ce que d'autres réservent à un
-              rendez-vous commercial est ici en ligne.
-            </p>
-            <p>
-              Un épargnant bien informé décide mieux, et nous préférons des clients qui savent ce
-              qu'ils signent. On ne peut pas non plus reprocher au marché son opacité et cultiver la
-              sienne.
-            </p>
-          </div>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link to="/articles" className="btn-ghost">
-              Parcourir nos articles <ArrowRight size={15} />
-            </Link>
-            <Link to="/questions" className="btn-ghost">
-              Lire nos réponses <ArrowRight size={15} />
-            </Link>
+        <div className="container-prose grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          <Photo nom="livre-feuille-morte" ratio="4/3" />
+          <div>
+            <p className="eyebrow">Notre approche éditoriale</p>
+            <h2 className="display-2 mt-4">Ce que nous publions, et pourquoi</h2>
+            <div className="mt-6 space-y-4 text-[16px] leading-relaxed text-foreground/80">
+              <p>
+                Nous publions les réponses aux questions que les épargnants nous posent : ce que
+                coûte un placement, ce qu'un label garantit et ce qu'il laisse de côté, les limites
+                d'un produit, les comparaisons que le secteur évite. Ce que d'autres réservent à un
+                rendez-vous commercial est ici en ligne.
+              </p>
+              <p>
+                Un épargnant bien informé décide mieux, et nous préférons des clients qui savent ce
+                qu'ils signent. On ne peut pas non plus reprocher au marché son opacité et cultiver
+                la sienne.
+              </p>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to="/articles" className="btn-ghost">
+                Parcourir nos articles <ArrowRight size={15} />
+              </Link>
+              <Link to="/questions" className="btn-ghost">
+                Lire nos réponses <ArrowRight size={15} />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 4. Rémunération */}
       <section className="section border-b border-border/40">
-        <div className="container-prose max-w-3xl">
-          <div
-            className="rounded-3xl border p-8 md:p-12"
-            style={{
-              borderColor: "var(--grenat)",
-              background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
-            }}
-          >
+        <div className="container-prose">
+          <CartePhoto nom="collines-toscane">
             <p className="eyebrow" style={{ color: "var(--grenat)" }}>
               Notre rémunération
             </p>
@@ -288,7 +287,7 @@ function AProposPage() {
             <Link to="/tarifs" className="btn-primary mt-8">
               Consulter notre grille complète <ArrowRight size={15} />
             </Link>
-          </div>
+          </CartePhoto>
         </div>
       </section>
 

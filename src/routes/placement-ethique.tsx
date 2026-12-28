@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import type { NomPhoto } from "@/content/photos";
+import { Photo } from "@/components/Photo";
 import { CTA } from "@/components/CTA";
 import { articles } from "@/content/articles";
 import type { ArticleCategory } from "@/content/article-types";
@@ -224,6 +226,16 @@ const CATEGORIES: { nom: ArticleCategory; intro: string }[] = [
 
 /* ─────────────────────────── Page ─────────────────────────── */
 
+const photosThemes: Record<string, NomPhoto> = {
+  Fondamentaux: "livre-feuille-morte",
+  "Labels & Greenwashing": "cadre-ruche",
+  Performance: "vallee-automne",
+  Enveloppes: "volet-bleu",
+  Fiscalité: "toits-tuiles",
+  Transmission: "album-photos-mains",
+  Conseil: "table-soleil",
+};
+
 function PlacementEthiquePage() {
   return (
     <SiteLayout>
@@ -304,6 +316,13 @@ function PlacementEthiquePage() {
             .
           </p>
 
+          <Photo
+            nom="semis-godets"
+            ratio="16/9"
+            className="!my-10"
+            sizes="(min-width: 800px) 720px, 100vw"
+          />
+
           <h2>Quels sont les principaux placements éthiques ?</h2>
           <p>
             Il n'existe pas un placement éthique, mais plusieurs familles de supports, qui se logent
@@ -375,6 +394,13 @@ function PlacementEthiquePage() {
             . L'outil <a href="/outils/decodeur-label">décodeur de labels</a> vous aide à lire une
             mention précise.
           </p>
+
+          <Photo
+            nom="eoliennes-orage"
+            ratio="16/9"
+            className="!my-10"
+            sizes="(min-width: 800px) 720px, 100vw"
+          />
 
           <h2>Un placement éthique rapporte-t-il moins ?</h2>
           <p>
@@ -448,6 +474,13 @@ function PlacementEthiquePage() {
               if (liste.length === 0) return null;
               return (
                 <div key={nom} className="card-paper text-foreground">
+                  <Photo
+                    nom={photosThemes[nom] ?? "vallee-automne"}
+                    ratio="5/2"
+                    alt=""
+                    vignette
+                    className="mb-6 !rounded-xl"
+                  />
                   <h3 className="font-sans font-semibold text-xl">{nom}</h3>
                   <p className="mt-1 text-sm text-muted-foreground">{intro}</p>
                   <ul className="mt-4 space-y-2 text-sm">

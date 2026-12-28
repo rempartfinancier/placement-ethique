@@ -83,3 +83,10 @@ La photo de chaque article (en-tête et vignette de `/articles`) est choisie dan
 | `serre-botanique.webp` | Grande serre remplie de plantes | Kenny Orr | Jardins et Serres d’Auteuil, Paris, France | https://unsplash.com/photos/Up86yr8gM54 |
 | `album-photos-mains.webp` | Mains feuilletant un livre illustré parmi des fleurs séchées | micheile henderson | non indiqué | https://unsplash.com/photos/dfxMoMfFZ74 |
 | `pinede-lumiere.webp` | Soleil rasant entre les troncs d'une pinède | Steven Kamenar | non indiqué | https://unsplash.com/photos/MMJx78V7xS8 |
+| `parcelles-ciel.webp` | Parcelles agricoles vues du ciel | Ryan Spencer | non indiqué | https://unsplash.com/photos/tu5JVdcsUus |
+| `vallee-automne.webp` | Vallée en automne au pied des Dolomites | Cristina Gottardi | non indiqué | https://unsplash.com/photos/ajYKLDAa9tQ |
+| `table-soleil.webp` | Table et bancs en bois près d'une baie vitrée, au soleil | Harry Tang | non indiqué | https://unsplash.com/photos/G1ebTFoqLlM |
+| `facade-volets.webp` | Façade ocre aux volets bleus, à Roussillon | Bertrand Borie | Roussillon, France | https://unsplash.com/photos/OTP0nlljatI |
+| `hameau-alpage.webp` | Hameau de chalets de bergers dans un alpage | Ales Krivec | non indiqué | https://unsplash.com/photos/JnZGbOKqJfU |
+| `alpage-vache.webp` | Vache dans un alpage, des sommets au loin | Ales Krivec | non indiqué | https://unsplash.com/photos/Eb-noaTwHiU |
+| `salle-claire.webp` | Grande table en bois dans une pièce claire | Clay Banks | Roxbury, NY, USA | https://unsplash.com/photos/urH155LONWs |

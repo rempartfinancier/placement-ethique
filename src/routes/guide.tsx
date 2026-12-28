@@ -149,13 +149,13 @@ function GuidePage() {
       <section className="section">
         <div className="container-prose">
           <div
-            className="rounded-3xl border p-8 md:p-12 grid md:grid-cols-12 gap-8 items-center"
+            className="rounded-3xl border p-8 md:p-12 grid lg:grid-cols-12 gap-8 items-center"
             style={{
               borderColor: "var(--grenat)",
               background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
             }}
           >
-            <div className="md:col-span-7">
+            <div className="lg:col-span-6">
               <p className="eyebrow" style={{ color: "var(--grenat)" }}>
                 Recevoir le guide
               </p>
@@ -169,7 +169,7 @@ function GuidePage() {
                 className="mt-8"
               />
             </div>
-            <div className="md:col-span-5">
+            <div className="lg:col-span-6">
               <LeadMagnetForm buttonText="Recevoir le PDF gratuitement" />
               <Link
                 to="/contact"
