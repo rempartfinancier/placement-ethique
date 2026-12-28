@@ -4,6 +4,8 @@ Fichiers dans `public/images/photos/`, déclarés dans `src/content/photos.ts`, 
 
 Toutes viennent d'Unsplash et sont publiées sous la licence Unsplash (usage commercial libre, sans attribution obligatoire). Téléchargées le 28/12/2026 depuis `images.unsplash.com`, converties en WebP. Ce sont des photographies d'illustration : aucune ne montre le cabinet, ses locaux ou ses clients.
 
+La photo de chaque article (en-tête et vignette de `/articles`) est choisie dans `src/content/photos-articles.ts`. Un article absent de ce fichier reçoit la photo de repli de sa catégorie.
+
 | Fichier | Sujet | Auteur | Lieu indiqué | Page source |
 |---|---|---|---|---|
 | `eoliennes-horizon.webp` | Rangée d'éoliennes à l'horizon d'une plaine, sous un grand ciel | Karsten Würth | non indiqué | https://unsplash.com/photos/ZKWgoRUYuMk |
@@ -41,3 +43,43 @@ Toutes viennent d'Unsplash et sont publiées sous la licence Unsplash (usage com
 | `facades-colorees.webp` | Façades d'immeubles à bandeaux jaunes, verts et orange | rotekirsche20 | non indiqué | https://unsplash.com/photos/663m8HsG95I |
 | `fenetre-pierre.webp` | Petite fenêtre fleurie dans un mur de pierre claire | Paweł Wojciechowski | non indiqué | https://unsplash.com/photos/k-Fqo6-TEsY |
 | `amethyste.webp` | Cristaux d'améthyste sur fond blanc | Irina Iacob | non indiqué | https://unsplash.com/photos/NyapZuexFaQ |
+| `sous-bois-chemin.webp` | Chemin de terre entre de hauts troncs, dans une lumière verte | Lukasz Szmigiel | non indiqué | https://unsplash.com/photos/jFCViYFYcus |
+| `sapins-vus-du-ciel.webp` | Forêt de sapins vue du ciel | Jason Leem | Mount Saint Helens, United States | https://unsplash.com/photos/50bzI1F6urA |
+| `torrent-rochers.webp` | Torrent entre des rochers, au pied des arbres | kazuend | non indiqué | https://unsplash.com/photos/cCthPLHmrzI |
+| `riviere-meandres.webp` | Rivière en méandres dans une plaine verte, vue d'en haut | Dan Roizer | The Gambia | https://unsplash.com/photos/GygPFmXGD1o |
+| `riviere-montagne.webp` | Coude d'une rivière au pied d'une montagne | Leon Ephraïm | non indiqué | https://unsplash.com/photos/xV8uGe9gd6k |
+| `lac-foret-ciel.webp` | Lac turquoise bordé par une forêt, vu du ciel | Andreas Gücklhorn | Lake Brienz, Switzerland | https://unsplash.com/photos/mawU2PoJWfU |
+| `lac-brume-reflet.webp` | Île boisée reflétée dans un lac couvert de brume | Juan Davila | non indiqué | https://unsplash.com/photos/P8PlK2nGwqA |
+| `passerelle-foret.webp` | Passerelle qui s'enfonce dans une forêt dense | Tim Swaan | Whangarei Falls, Whangarei, New Zealand | https://unsplash.com/photos/eOpewngf68w |
+| `viaduc-train.webp` | Train à vapeur sur un viaduc de pierre, dans des collines vertes | Jack Anstey | Glenfinnan Viaduct, Glenfinnan, United Kingdom | https://unsplash.com/photos/XVoyX7l9ocY |
+| `phare-falaise.webp` | Phare rouge et blanc au pied d'une falaise | Nick Diamantidis | Heachy Head, Brighton, UK | https://unsplash.com/photos/jkPKQWK1sKU |
+| `livre-feuille-morte.webp` | Feuille d'érable posée sur un livre ouvert | Ksenia Makagonova | Downtown Eastside, Vancouver, BC | https://unsplash.com/photos/LuK-MuZ-yf0 |
+| `plantes-en-pot.webp` | Deux plantes en pot sur une table en bois | Alex Perri | Toronto, Canada | https://unsplash.com/photos/m2D-AFuWV9s |
+| `carnets-empiles.webp` | Pile de carnets usés aux couvertures de couleur | Zachary Cohen | Mountain View, United States | https://unsplash.com/photos/TZNo2zmrpaA |
+| `globe-terrestre.webp` | Globe terrestre ancien | Nathaniel Yeo | Airport Boulevard, Tokyu Hands, Singapore | https://unsplash.com/photos/fVMtx2tmL0Q |
+| `boussole-main.webp` | Main tenant une boussole devant un paysage de collines | Heidi Fin | Melbourne, Australia | https://unsplash.com/photos/M2Kxb80gqcc |
+| `velo-mur-ocre.webp` | Vélo à panier fleuri contre un mur ocre | ORNELLA BINNI | non indiqué | https://unsplash.com/photos/vSl1odYyd8w |
+| `semis-godets.webp` | Main qui sème des graines dans des godets de terre | Markus Spiske | Bräuningshof, Langensendelbach, Deutschland | https://unsplash.com/photos/1fxcQYy5OXc |
+| `collines-toscane.webp` | Vignes et fermes dans les collines du Chianti | Rowan Heuvel | Castellina In Chianti | https://unsplash.com/photos/xYYBo69fvQE |
+| `grappe-raisin-vert.webp` | Grappe de raisin vert sur la vigne | David Todd McCarty | Cape May County, NJ, USA | https://unsplash.com/photos/MoU9RTtaxWw |
+| `moutons-pre.webp` | Moutons dans un pré, face à l'objectif | Tanner Yould | San Marcos Foothills Preserve, Santa Barbara, United States | https://unsplash.com/photos/nbklTnbXZ68 |
+| `troupeau-colline.webp` | Troupeau de moutons dispersé sur une colline | George Hiles | Highclere Castle, Highclere, United Kingdom | https://unsplash.com/photos/c8ET5XvBwnU |
+| `cadre-ruche.webp` | Main gantée tenant un cadre de ruche couvert d'abeilles | Bianca Ackermann | Stuttgart, Deutschland | https://unsplash.com/photos/ys-sZZkdT1s |
+| `hameau-givre.webp` | Hameau sur une colline givrée, sous un ciel rose | Alexander Slash | Sirnea, Brasov | https://unsplash.com/photos/c5Fm2UZwzBU |
+| `banc-bord-de-lac.webp` | Bancs au bord d'un lac, sur un tapis de feuilles | Baard Hansen | Sandvika, Norway | https://unsplash.com/photos/jJuYXZdLg84 |
+| `banc-mur-lierre.webp` | Banc en bois contre un mur couvert de lierre | Ashley Baxter | Switzerland | https://unsplash.com/photos/1jEcoFpvfEI |
+| `chalets-lac.webp` | Chalets au bord d'un lac de montagne, devant des mélèzes | Vincentiu Solomon | Rifugio Lago Nambino, Madonna di Campiglio, Italy | https://unsplash.com/photos/7MH4ped6_Mo |
+| `toits-tuiles.webp` | Toits de tuiles rouges d'une vieille ville, vus d'en haut | Jay Wennington | non indiqué | https://unsplash.com/photos/7R9JQJB9R2A |
+| `volet-bleu.webp` | Volet bleu et plante grimpante sur un mur clair | Pete Walls | Hoi An, Hoi An, Vietnam | https://unsplash.com/photos/F8cqx-8Gj-Q |
+| `tasse-fumante.webp` | Main tenant une tasse fumante | Mink Mingle | non indiqué | https://unsplash.com/photos/AbcqHhW5hpk |
+| `passage-dune.webp` | Chemin de planches à travers la dune jusqu'à la mer | Aleksandra Boguslawska | non indiqué | https://unsplash.com/photos/MS7KD9Ti7FQ |
+| `chaises-plage.webp` | Deux chaises bleues sur une plage, face à l'eau | Aaron Burden | non indiqué | https://unsplash.com/photos/cEukkv42O40 |
+| `rondins-empiles.webp` | Rondins de bois empilés, vus de face | Angie Muldowney | non indiqué | https://unsplash.com/photos/mhggGZl58nw |
+| `champ-lavande.webp` | Champ de lavande en fleurs devant une rangée d'arbres | Andrew Ridley | Banstead, United Kingdom | https://unsplash.com/photos/-fdLwPMi7iQ |
+| `branches-olivier.webp` | Personne tenant des branches d'olivier | the Bialons | non indiqué | https://unsplash.com/photos/ztB6AOiu0zM |
+| `pommes-dans-les-mains.webp` | Trois pommes dans le creux des mains | Natalie Grainger | Hendersonville, United States | https://unsplash.com/photos/DapP9j2DJMQ |
+| `barque-lac-calme.webp` | Proue d'un canoë sur un lac immobile | Aaron Burden | Denton Township | https://unsplash.com/photos/ufFIweqSPd4 |
+| `colonnade.webp` | Colonnade de pierre sous un ciel bleu | Ashim D’Silva | Palace of Fine Arts Theatre, San Francisco, United States | https://unsplash.com/photos/_4HhZOUEwmw |
+| `serre-botanique.webp` | Grande serre remplie de plantes | Kenny Orr | Jardins et Serres d’Auteuil, Paris, France | https://unsplash.com/photos/Up86yr8gM54 |
+| `album-photos-mains.webp` | Mains feuilletant un livre illustré parmi des fleurs séchées | micheile henderson | non indiqué | https://unsplash.com/photos/dfxMoMfFZ74 |
+| `pinede-lumiere.webp` | Soleil rasant entre les troncs d'une pinède | Steven Kamenar | non indiqué | https://unsplash.com/photos/MMJx78V7xS8 |
