@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
+import { Photo } from "@/components/Photo";
 import {
   ShieldCheck,
   PiggyBank,
@@ -84,6 +85,7 @@ const ancres = [
 const classes = [
   {
     id: "assurance-vie",
+    photo: "lecture-jardin",
     icon: ShieldCheck,
     tag: "Enveloppe · supports ISR",
     title: "Assurance vie responsable",
@@ -93,7 +95,12 @@ const classes = [
         (capital garanti par l'assureur, dans les conditions du contrat) et des unités de compte,
         parmi lesquelles des fonds responsables labellisés ISR ou Greenfin, ou classés Article 8 ou
         9 selon la réglementation européenne SFDR. Sa fiscalité s'allège après huit ans de
-        détention, et la clause bénéficiaire en fait aussi un outil de transmission.
+        détention, et la clause bénéficiaire en fait aussi un outil de transmission. Les contrats
+        que nous distribuons, leurs frais et notre méthode de vérification sont sur la page{" "}
+        <Link to="/assurance-vie-ethique" className="underline underline-offset-2">
+          assurance vie éthique
+        </Link>
+        .
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
@@ -117,6 +124,7 @@ const classes = [
   },
   {
     id: "per",
+    photo: "sentier-foret",
     icon: PiggyBank,
     tag: "Enveloppe · retraite & fiscalité",
     title: "PER : plan d'épargne retraite",
@@ -125,7 +133,11 @@ const classes = [
         Le PER permet de déduire vos versements de votre revenu imposable, dans les limites prévues
         par la loi, en contrepartie d'un capital bloqué jusqu'à la retraite, hors cas de déblocage
         anticipé prévus par la loi, dont l'acquisition de la résidence principale. À la sortie :
-        capital, rente, ou une combinaison des deux.
+        capital, rente, ou une combinaison des deux.{" "}
+        <Link to="/per-ethique" className="underline underline-offset-2 hover:text-[var(--grenat)]">
+          Frais, fiscalité et souscription : la page PER éthique
+        </Link>
+        .
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
@@ -151,6 +163,7 @@ const classes = [
   },
   {
     id: "scpi",
+    photo: "paris-toits",
     icon: Building2,
     tag: "Pierre-papier",
     title: "SCPI & immobilier durable",
@@ -160,7 +173,11 @@ const classes = [
         éducation, logistique) dont vous détenez des parts et percevez les revenus, nets de frais.
         Le Label ISR s'applique aussi aux fonds immobiliers : certaines SCPI s'engagent sur une
         trajectoire d'amélioration mesurable de leur parc (consommations d'énergie, plan de travaux,
-        confort des occupants).
+        confort des occupants).{" "}
+        <Link to="/scpi-isr" className="underline underline-offset-2 hover:text-[var(--grenat)]">
+          Label, frais, fiscalité et revente : la page SCPI ISR
+        </Link>
+        .
       </>
     ),
     pourquoiTitre: "Pourquoi c'est pertinent dans une démarche responsable",
@@ -184,6 +201,7 @@ const classes = [
   },
   {
     id: "actions-etf",
+    photo: "eoliennes-horizon",
     icon: LineChart,
     tag: "Marchés cotés",
     title: "Actions & ETF ISR",
@@ -216,6 +234,7 @@ const classes = [
   },
   {
     id: "obligations-vertes",
+    photo: "eoliennes-tournesols",
     icon: Landmark,
     tag: "Obligataire",
     title: "Obligations vertes",
@@ -252,6 +271,7 @@ const classes = [
   },
   {
     id: "epargne-solidaire",
+    photo: "potager",
     icon: HandCoins,
     tag: "Impact social",
     title: "Épargne solidaire",
@@ -297,6 +317,7 @@ const classes = [
   },
   {
     id: "immobilier-direct",
+    photo: "grange-verger",
     icon: Home,
     tag: "Immobilier en direct",
     title: "Immobilier direct responsable",
@@ -331,6 +352,7 @@ const classes = [
   },
   {
     id: "metaux-precieux",
+    photo: "amethyste",
     icon: Gem,
     tag: "Diversification · le débat",
     title: "Métaux précieux",
@@ -534,6 +556,12 @@ function PlacementsPage() {
               <article key={c.id} id={c.id} className="card-paper scroll-mt-24">
                 <div className="grid gap-8 lg:grid-cols-2">
                   <div>
+                    <Photo
+                      nom={c.photo}
+                      ratio="16/9"
+                      sizes="(min-width: 1024px) 520px, 100vw"
+                      className="mb-6"
+                    />
                     <div className="flex items-center gap-3">
                       <span
                         className="inline-flex h-11 w-11 items-center justify-center rounded-full"
