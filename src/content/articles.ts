@@ -26,6 +26,7 @@ import * as labelFinansol from "./articles/label-finansol-finance-solidaire";
 import * as taxonomieVerte from "./articles/taxonomie-verte-europeenne-epargne";
 import * as performanceEthique from "./articles/investir-ethique-performance-chiffres";
 import * as obligationsVertes from "./articles/obligations-vertes-vs-obligations-classiques";
+import * as scpiIsrNuePropriete from "./articles/scpi-isr-nue-propriete-demembrement-pour-qui";
 import * as engagementVsExclusion from "./articles/engagement-actionnarial-vs-exclusion";
 import * as assuranceVieIsrGuide from "./articles/assurance-vie-isr-guide-2026";
 import * as assuranceVieLuxembourgeoise from "./articles/assurance-vie-luxembourgeoise-investissement-responsable";
@@ -100,6 +101,7 @@ const modules: ArticleModule[] = [
   taxonomieVerte,
   performanceEthique,
   obligationsVertes,
+  scpiIsrNuePropriete,
   engagementVsExclusion,
   assuranceVieIsrGuide,
   assuranceVieLuxembourgeoise,
