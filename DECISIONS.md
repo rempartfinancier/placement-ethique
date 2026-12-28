@@ -99,6 +99,25 @@ ci-dessous, conservés pour l'historique.
   et dans le bloc de prise de rendez-vous, en plus du pied de page et de la page
   contact où il figurait déjà.
 
+## Pages produits (2026-12-28)
+
+`/assurance-vie-ethique`, `/per-ethique` et `/scpi-isr`, issues des PR n° 25 et
+n° 26, mises au style de la refonte.
+
+- **Plus aucun « [À COMPLÉTER] » ni « À VALIDER » affiché** sur ces trois pages
+  (décision du cabinet). Quand la donnée manque, la ligne ou la phrase est
+  retirée, ou remplacée par l'endroit où le lecteur la trouve (notice,
+  conditions générales, documentation remise avant signature). Aucun chiffre,
+  nom de contrat ou liste de fonds n'a été ajouté pour combler un trou. Les
+  données encore attendues sont listées dans la PR.
+- **Briques communes dans `src/components/PageProduit.tsx`** : en-tête, résumé
+  avec les frais en grands chiffres (recopiés de `/tarifs` et de `contrats.ts`),
+  sommaire, blocs de texte sur fond bleu ou en panneau blanc, panneau encre
+  « Ce que nous ne faisons pas », FAQ.
+- **Photographies** : chaque page déclare ses emplacements dans une constante
+  `photos`. Un emplacement à `null` n'affiche rien ; renseigner `src`, `alt`,
+  `largeur`, `hauteur` suffit à faire apparaître l'image.
+
 ## Marque & design
 
 - **Tagline retenue : « L'investissement éthique, sans le vernis. »** — double sens
