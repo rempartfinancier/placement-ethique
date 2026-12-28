@@ -70,6 +70,22 @@ décorative) ont été corrigés avec vérification web des sources ajoutées.
   clichés bannis par le brief (pousse verte ×2, globe terrestre), Bitcoin à
   l'écran, dollars US sur pelouse. Cohérence marque > volume d'illustrations.
 
+## Photographies et accueil hybride (2026-12-28)
+
+Retour du propriétaire sur la refonte du 26/12 : l'accueil faisait encore plus
+« intelligence artificielle » qu'avant, faute d'images. Décision : un accueil
+hybride. De l'ancienne version reviennent l'en-tête sur fond encre avec la
+question « Votre épargne finance quelque chose. Savez-vous quoi ? », le constat
+en trois faits, la méthode en trois étapes, les six placements en cartes et le
+guide PDF. De la refonte restent le formulaire de question, les deux portraits,
+la grille de frais en grands chiffres, la typographie et les aplats. Chaque
+section porte une photographie.
+
+Source des photos : Unsplash (licence Unsplash), choisies dans l'index public
+« Lite » d'Unsplash parce que unsplash.com refuse les robots. Détail dans
+`docs/PHOTOS.md`. Aucune photo d'illustration n'est présentée comme le cabinet,
+ses locaux ou ses clients ; les seules photos de l'équipe sont les deux portraits.
+
 ## Refonte visuelle (2026-12-26)
 
 Piste « Face à face » retenue par le cabinet parmi quatre maquettes, avec la
