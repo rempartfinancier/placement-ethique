@@ -262,6 +262,7 @@ function TypeInvestissementPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="potager"
         eyebrow="Outil · Quiz"
         title={
           <>

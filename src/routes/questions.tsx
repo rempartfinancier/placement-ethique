@@ -460,6 +460,7 @@ function QuestionsPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="pile-de-livres"
         eyebrow="Questions fréquentes"
         title={
           <>

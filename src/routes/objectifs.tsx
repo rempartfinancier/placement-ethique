@@ -383,6 +383,7 @@ function ObjectifsPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="marcheur-horizon"
         eyebrow="Par où commencer"
         title={
           <>

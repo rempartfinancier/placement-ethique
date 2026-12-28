@@ -60,6 +60,8 @@ function GuidePage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="carnet-stylo"
+        enfantsSurPanneau
         eyebrow="Guide gratuit · 16 pages, format PDF"
         title={<>Assurance vie et PER « ISR »&nbsp;: le diagnostic documentaire noté sur 40</>}
         lead="Ce guide vous permet de savoir en 30 minutes si votre contrat étiqueté « ISR » est transparent ou seulement bien marketé. Que vous ayez déjà vos documents en main ou aucun d'entre eux, vous y trouvez la méthode complète pour vérifier, noter et repérer où creuser."

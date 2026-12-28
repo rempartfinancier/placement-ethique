@@ -185,6 +185,8 @@ function ContactPage() {
       )}
 
       <PageHero
+        photo="cote-rocheuse"
+        enfantsSurPanneau
         eyebrow="Prendre rendez-vous"
         title={
           <>

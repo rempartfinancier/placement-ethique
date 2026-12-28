@@ -227,6 +227,7 @@ function PlacementEthiquePage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="eoliennes-tournesols"
         eyebrow="Le guide"
         title={
           <>

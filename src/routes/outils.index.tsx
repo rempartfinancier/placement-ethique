@@ -502,6 +502,7 @@ function OutilsIndex() {
   return (
     <SiteLayout>
       <PageHero
+        photo="route-foret-automne"
         eyebrow="Outils gratuits"
         title={
           <>

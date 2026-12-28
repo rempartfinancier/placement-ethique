@@ -628,6 +628,7 @@ function TarifsPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="page-ombres"
         eyebrow="Rémunération & transparence"
         title={
           <>

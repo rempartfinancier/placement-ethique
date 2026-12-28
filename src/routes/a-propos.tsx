@@ -89,6 +89,7 @@ function AProposPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="mains-argile"
         eyebrow="Notre cabinet"
         title={
           <>

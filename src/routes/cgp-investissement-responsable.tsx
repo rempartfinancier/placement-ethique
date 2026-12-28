@@ -162,6 +162,7 @@ function CgpPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="grange-verger"
         eyebrow="Le cabinet"
         title={
           <>

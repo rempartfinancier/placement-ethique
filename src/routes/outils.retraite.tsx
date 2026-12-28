@@ -266,6 +266,7 @@ function RetraitePage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="randonneuse"
         eyebrow="Outil · Retraite"
         title={
           <>

@@ -241,6 +241,7 @@ function EnveloppesPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="fenetre-pierre"
         eyebrow="Enveloppes fiscales"
         title={
           <>
