@@ -285,6 +285,7 @@ function EmpreinteCarboneePage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="eoliennes-horizon"
         eyebrow="Outil · Empreinte carbone"
         title={
           <>

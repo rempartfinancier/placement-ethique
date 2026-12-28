@@ -273,6 +273,7 @@ function ComparateurEcoPtzPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="facades-colorees"
         eyebrow="Outil · Financer une rénovation"
         title={
           <>

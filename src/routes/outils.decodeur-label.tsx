@@ -395,6 +395,7 @@ function DecodeurLabelPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="foret-lumiere"
         eyebrow="Outil · Décodage des labels"
         title={
           <>

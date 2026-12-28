@@ -55,6 +55,7 @@ function SimulateurPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="epis-ble"
         eyebrow="Outil · Simulateur"
         title={
           <>

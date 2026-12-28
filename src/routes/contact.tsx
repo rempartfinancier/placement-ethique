@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CalWidget } from "@/components/CalWidget";
 import { ContactForm } from "@/components/ContactForm";
@@ -185,6 +186,8 @@ function ContactPage() {
       )}
 
       <PageHero
+        photo="cote-rocheuse"
+        enfantsSurPanneau
         eyebrow="Prendre rendez-vous"
         title={
           <>
@@ -322,15 +325,19 @@ function ContactPage() {
         </div>
       </section>
 
+      <PhotoLarge nom="arbre-prairie" />
+
       {/* À quoi vous attendre */}
-      <section className="section border-t border-border/40">
+      <section className="section text-white" style={{ background: "var(--ink)" }}>
         <div className="container-prose">
-          <p className="eyebrow">À quoi vous attendre</p>
+          <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
+            À quoi vous attendre
+          </p>
           <h2 className="display-2 mt-4 max-w-3xl">Comment se passe le premier échange</h2>
 
           <ol className="mt-12 grid md:grid-cols-3 gap-6">
             {deroules.map((s) => (
-              <li key={s.n} className="card-paper">
+              <li key={s.n} className="card-paper text-foreground">
                 <span className="font-display text-2xl" style={{ color: "var(--grenat)" }}>
                   {s.n}
                 </span>
@@ -343,20 +350,25 @@ function ContactPage() {
           {/* Qui vous répond */}
           <div className="mt-16 grid md:grid-cols-12 gap-10 items-start">
             <div className="md:col-span-4">
-              <p className="eyebrow">Qui vous répond</p>
+              <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
+                Qui vous répond
+              </p>
               <h3 className="display-3 mt-4">Deux conseillers vous répondent</h3>
-              <p className="mt-5 text-muted-foreground leading-relaxed">
+              <p className="mt-5 leading-relaxed text-white/80">
                 Vous échangerez avec l'un de nous deux. Nous écrivons aussi les articles et
                 construisons les outils de ce site. Toute demande écrite reçoit une réponse sous 48
                 heures ouvrées.
               </p>
-              <Link to="/a-propos" className="btn-ghost mt-7">
+              <Link to="/a-propos" className="btn-ghost mt-7 !border-white/40 !text-white">
                 Découvrir le cabinet <ArrowRight size={15} />
               </Link>
             </div>
             <div className="md:col-span-8 grid sm:grid-cols-3 gap-5">
               {conseillers.map((p) => (
-                <div key={p.nom} className="card-paper flex flex-col items-center text-center">
+                <div
+                  key={p.nom}
+                  className="card-paper text-foreground flex flex-col items-center text-center"
+                >
                   <div className="w-20 h-20 rounded-full bg-muted overflow-hidden border-4 border-background shadow-md">
                     <img
                       src={p.img}
@@ -373,7 +385,7 @@ function ContactPage() {
                   </p>
                 </div>
               ))}
-              <div className="card-paper flex flex-col items-center text-center justify-center">
+              <div className="card-paper text-foreground flex flex-col items-center text-center justify-center">
                 <span
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full"
                   style={{ background: "var(--accent)", color: "var(--grenat)" }}
@@ -425,6 +437,8 @@ function ContactPage() {
           </p>
         </div>
       </section>
+
+      <PhotoLarge nom="campagne-vallee" />
 
       {/* Pas encore prêt ? */}
       <section className="pb-24">
