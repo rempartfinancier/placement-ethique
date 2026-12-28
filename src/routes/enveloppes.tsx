@@ -15,6 +15,7 @@ import {
   TriangleAlert,
 } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 
@@ -368,17 +369,21 @@ function EnveloppesPage() {
         </div>
       </section>
 
+      <PhotoLarge nom="immeubles-ville" />
+
       {/* Les 4 enveloppes en détail */}
-      <section className="section border-b border-border/40">
+      <section className="section text-white" style={{ background: "var(--ink)" }}>
         <div className="container-prose">
-          <p className="eyebrow">Le détail</p>
+          <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
+            Le détail
+          </p>
           <h2 className="display-2 mt-4 max-w-3xl">
             Les quatre enveloppes d'investissement, sous l'angle responsable
           </h2>
 
           <div className="mt-12 space-y-8">
             {/* ─── Assurance vie ─── */}
-            <article className="card-paper p-8 md:p-10">
+            <article className="card-paper text-foreground p-8 md:p-10">
               <div className="flex items-center gap-3">
                 <span
                   className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
@@ -509,7 +514,7 @@ function EnveloppesPage() {
             </article>
 
             {/* ─── PER ─── */}
-            <article className="card-paper p-8 md:p-10">
+            <article className="card-paper text-foreground p-8 md:p-10">
               <div className="flex items-center gap-3">
                 <span
                   className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
@@ -622,7 +627,7 @@ function EnveloppesPage() {
             </article>
 
             {/* ─── PEA ─── */}
-            <article className="card-paper p-8 md:p-10">
+            <article className="card-paper text-foreground p-8 md:p-10">
               <div className="flex items-center gap-3">
                 <span
                   className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
@@ -727,7 +732,7 @@ function EnveloppesPage() {
             </article>
 
             {/* ─── CTO ─── */}
-            <article className="card-paper p-8 md:p-10">
+            <article className="card-paper text-foreground p-8 md:p-10">
               <div className="flex items-center gap-3">
                 <span
                   className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
@@ -973,8 +978,12 @@ function EnveloppesPage() {
         </div>
       </section>
 
+      <PhotoLarge nom="champ-ble" />
+
       {/* Tableau comparatif final interactif */}
       <ComparatifFinal />
+
+      <PhotoLarge nom="campagne-vallee" />
 
       {/* Outils et suite du parcours */}
       <section className="section border-b border-border/40">

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 import { ArrowRight, ChevronDown } from "lucide-react";
@@ -176,6 +177,8 @@ function CgpPage() {
         lead="Ce qu'un cabinet de gestion de patrimoine fait concrètement pour votre épargne responsable, ce qu'il ne fait pas, et comment il est rémunéré — sans zone d'ombre."
       />
 
+      <PhotoLarge nom="campagne-vallee" />
+
       <section className="pb-10 pt-6">
         <div className="container-prose max-w-3xl prose-article">
           <div className="callout callout-grenat">
@@ -302,6 +305,8 @@ function CgpPage() {
         </div>
       </section>
 
+      <PhotoLarge nom="epis-ble" />
+
       {/* FAQ */}
       <section className="section pt-4">
         <div className="container-prose max-w-3xl">
@@ -330,6 +335,8 @@ function CgpPage() {
           </p>
         </div>
       </section>
+
+      <PhotoLarge nom="sentier-foret" />
 
       <CTA
         eyebrow="Prochaine étape"

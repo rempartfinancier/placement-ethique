@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 import { articles } from "@/content/articles";
@@ -240,6 +241,8 @@ function PlacementEthiquePage() {
         lead="Ce qu'est un placement éthique, ce qu'il finance, comment vérifier ses promesses et par où commencer — sans jargon et sans logo vert."
       />
 
+      <PhotoLarge nom="potager" />
+
       <section className="pb-10 pt-6">
         <div className="container-prose max-w-3xl prose-article">
           <div className="callout callout-grenat">
@@ -430,17 +433,21 @@ function PlacementEthiquePage() {
         </div>
       </section>
 
+      <PhotoLarge nom="foret-lumiere" />
+
       {/* Tous les articles, par thème */}
-      <section className="section pt-4">
+      <section className="section text-white" style={{ background: "var(--ink)" }}>
         <div className="container-prose">
-          <p className="eyebrow">Tous les articles</p>
+          <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
+            Tous les articles
+          </p>
           <h2 className="display-2 mt-4 max-w-3xl">Aller plus loin, thème par thème</h2>
           <div className="mt-10 grid gap-8 md:grid-cols-2">
             {CATEGORIES.map(({ nom, intro }) => {
               const liste = articles.filter((a) => a.category === nom);
               if (liste.length === 0) return null;
               return (
-                <div key={nom} className="card-paper">
+                <div key={nom} className="card-paper text-foreground">
                   <h3 className="font-sans font-semibold text-xl">{nom}</h3>
                   <p className="mt-1 text-sm text-muted-foreground">{intro}</p>
                   <ul className="mt-4 space-y-2 text-sm">
@@ -464,7 +471,7 @@ function PlacementEthiquePage() {
       </section>
 
       {/* FAQ */}
-      <section className="section pt-4">
+      <section className="section">
         <div className="container-prose max-w-3xl">
           <p className="eyebrow">Questions fréquentes</p>
           <h2 className="display-2 mt-4">Vos questions sur le placement éthique</h2>
@@ -487,6 +494,8 @@ function PlacementEthiquePage() {
           </p>
         </div>
       </section>
+
+      <PhotoLarge nom="fenaison" />
 
       {/* Conclusion 4R */}
       <section className="pb-6">

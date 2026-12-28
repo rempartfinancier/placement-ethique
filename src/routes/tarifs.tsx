@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 import {
@@ -702,16 +703,18 @@ function TarifsPage() {
       </section>
 
       {/* 4 principes */}
-      <section className="section pt-12">
+      <section className="section mt-12 text-white" style={{ background: "var(--ink)" }}>
         <div className="container-prose">
-          <p className="eyebrow">Nos 4 règles</p>
+          <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
+            Nos 4 règles
+          </p>
           <h2 className="display-2 mt-4 max-w-3xl">
             Ce que vous réglez, ce que vous ne réglez pas.
           </h2>
 
           <div className="mt-10 grid md:grid-cols-2 gap-5">
             {principles.map(({ icon: Icon, title, body }) => (
-              <article key={title} className="card-paper">
+              <article key={title} className="card-paper text-foreground">
                 <div className="flex items-start gap-4">
                   <span
                     className="h-11 w-11 shrink-0 rounded-full flex items-center justify-center"
@@ -731,7 +734,7 @@ function TarifsPage() {
       </section>
 
       {/* Détail solution par solution */}
-      <section className="pb-20">
+      <section className="pt-20 pb-20">
         <div className="container-prose">
           <p className="eyebrow">Solution par solution</p>
           <h2 className="display-2 mt-4 max-w-3xl">Chaque commission, chiffrée.</h2>
@@ -786,6 +789,8 @@ function TarifsPage() {
         </div>
       </section>
 
+      <PhotoLarge nom="champ-ble" />
+
       {/* Teaser outils */}
       <section className="pb-20">
         <div className="container-prose">
@@ -811,6 +816,8 @@ function TarifsPage() {
           </div>
         </div>
       </section>
+
+      <PhotoLarge nom="botte-de-foin" />
 
       {/* ═══════════════ GUIDE LONG-FORME ═══════════════ */}
       <section className="pb-8">
@@ -1623,6 +1630,8 @@ function TarifsPage() {
           </div>
         </div>
       </section>
+
+      <PhotoLarge nom="cote-rocheuse" />
 
       {/* Philosophie */}
       <section id="notre-philosophie" className="pb-20 scroll-mt-28">
