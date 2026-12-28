@@ -84,6 +84,7 @@ import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-ban
 import * as reserveHereditaire from "./articles/reserve-hereditaire-quotite-disponible-donner-selon-ses-valeurs";
 import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
 import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
+import * as changerAvBancaire from "./articles/changer-assurance-vie-bancaire-transfert-rachat-anteriorite-fiscale";
 import * as contratCapitalisationOuAssuranceVie from "./articles/contrat-de-capitalisation-ou-assurance-vie-differences";
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
 import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
@@ -176,6 +177,7 @@ const modules: ArticleModule[] = [
   guideAchatAvIsr,
   guideAchatPerIsr,
   guideAchatAvLuxembourgeoise,
+  changerAvBancaire,
   contratCapitalisationOuAssuranceVie,
   guideAchatScpiIsr,
   guideAchatFondsEtfIsr,
