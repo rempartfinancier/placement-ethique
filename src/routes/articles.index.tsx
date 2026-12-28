@@ -2,8 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
-import { Photo } from "@/components/Photo";
-import { photoArticle } from "@/content/photos-articles";
+import { PhotoArticle } from "@/components/PhotoArticle";
 import { CTA } from "@/components/CTA";
 import { articles } from "@/content/articles";
 import type { ArticleCategory } from "@/content/article-types";
@@ -76,12 +75,10 @@ function ArticlesIndex() {
                   }}
                 >
                   <div className="-mx-8 -mt-8 mb-6 bg-muted">
-                    <Photo
-                      nom={photoArticle(a.slug, a.category)}
-                      alt=""
-                      ratio="16/9"
+                    <PhotoArticle
+                      article={a}
                       sizes="(min-width: 768px) 50vw, 100vw"
-                      className="rounded-none!"
+                      className="aspect-[16/9] rounded-none!"
                     />
                   </div>
                   <span className="eyebrow" style={{ color: "var(--grenat)" }}>
@@ -143,12 +140,10 @@ function ArticlesIndex() {
                 className="card-paper group flex flex-col overflow-hidden"
               >
                 <div className="-mx-7 -mt-7 mb-5 overflow-hidden bg-muted">
-                  <Photo
-                    nom={photoArticle(a.slug, a.category)}
-                    alt=""
-                    ratio="16/9"
+                  <PhotoArticle
+                    article={a}
                     vignette
-                    className="rounded-none! transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="aspect-[16/9] rounded-none! transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
                 <span className="eyebrow text-xs">{a.category}</span>

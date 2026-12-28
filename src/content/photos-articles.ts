@@ -4,7 +4,7 @@
  * Quand une photo sert deux fois, éloigner les deux articles dans la liste
  * (triée par date) et dans le filtre de leur catégorie.
  */
-import type { ArticleCategory } from "./article-types";
+import type { ArticleCategory, ArticleMeta } from "./article-types";
 import type { NomPhoto } from "./photos";
 
 const repli: Record<ArticleCategory, NomPhoto> = {
@@ -112,4 +112,11 @@ const parSlug: Record<string, NomPhoto> = {
 
 export function photoArticle(slug: string, categorie: ArticleCategory): NomPhoto {
   return parSlug[slug] ?? repli[categorie];
+}
+
+/** URL absolue de l'image de partage (`og:image`). */
+export function imagePartageArticle(article: ArticleMeta): string {
+  const chemin =
+    article.image ?? `/images/photos/${photoArticle(article.slug, article.category)}.webp`;
+  return `https://placement-ethique.fr${chemin}`;
 }
