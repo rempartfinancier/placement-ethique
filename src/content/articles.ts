@@ -57,6 +57,7 @@ import * as clauseBeneficiaire from "./articles/clause-beneficiaire-assurance-vi
 import * as cgpVsConseillerBancaire from "./articles/cgp-independant-vs-conseiller-bancaire-ethique";
 import * as avisContratsCabinet from "./articles/avis-patrimoine-vie-plus-uaf-life-version-absolue";
 import * as heritageDonationInvestir from "./articles/heritage-donation-investir-valeurs";
+import * as perCompartimentsTransfert from "./articles/per-compartiments-transfert-anciens-contrats-deblocage-anticipe";
 import * as piegesInvestissementEthique from "./articles/pieges-inconvenients-investissement-ethique";
 import * as avEthiqueOuClassique from "./articles/assurance-vie-ethique-ou-classique-differences";
 import * as quelPerChoisirEthique from "./articles/quel-per-choisir-investir-ethique-criteres";
@@ -138,6 +139,7 @@ const modules: ArticleModule[] = [
   cgpVsConseillerBancaire,
   avisContratsCabinet,
   heritageDonationInvestir,
+  perCompartimentsTransfert,
   piegesInvestissementEthique,
   avEthiqueOuClassique,
   quelPerChoisirEthique,
