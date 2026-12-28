@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AProposRouteImport } from './routes/a-propos'
 import { Route as ArticlesRouteImport } from './routes/articles'
+import { Route as AssuranceVieEthiqueRouteImport } from './routes/assurance-vie-ethique'
 import { Route as CgpInvestissementResponsableRouteImport } from './routes/cgp-investissement-responsable'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -60,6 +61,11 @@ const AProposRoute = AProposRouteImport.update({
 const ArticlesRoute = ArticlesRouteImport.update({
   id: '/articles',
   path: '/articles',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AssuranceVieEthiqueRoute = AssuranceVieEthiqueRouteImport.update({
+  id: '/assurance-vie-ethique',
+  path: '/assurance-vie-ethique',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CgpInvestissementResponsableRoute =
@@ -243,6 +249,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
   '/articles': typeof ArticlesRouteWithChildren
+  '/assurance-vie-ethique': typeof AssuranceVieEthiqueRoute
   '/cgp-investissement-responsable': typeof CgpInvestissementResponsableRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
@@ -281,6 +288,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
+  '/assurance-vie-ethique': typeof AssuranceVieEthiqueRoute
   '/cgp-investissement-responsable': typeof CgpInvestissementResponsableRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
@@ -319,6 +327,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
   '/articles': typeof ArticlesRouteWithChildren
+  '/assurance-vie-ethique': typeof AssuranceVieEthiqueRoute
   '/cgp-investissement-responsable': typeof CgpInvestissementResponsableRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
@@ -360,6 +369,7 @@ export interface FileRouteTypes {
     | '/'
     | '/a-propos'
     | '/articles'
+    | '/assurance-vie-ethique'
     | '/cgp-investissement-responsable'
     | '/confidentialite'
     | '/contact'
@@ -398,6 +408,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/a-propos'
+    | '/assurance-vie-ethique'
     | '/cgp-investissement-responsable'
     | '/confidentialite'
     | '/contact'
@@ -435,6 +446,7 @@ export interface FileRouteTypes {
     | '/'
     | '/a-propos'
     | '/articles'
+    | '/assurance-vie-ethique'
     | '/cgp-investissement-responsable'
     | '/confidentialite'
     | '/contact'
@@ -475,6 +487,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AProposRoute: typeof AProposRoute
   ArticlesRoute: typeof ArticlesRouteWithChildren
+  AssuranceVieEthiqueRoute: typeof AssuranceVieEthiqueRoute
   CgpInvestissementResponsableRoute: typeof CgpInvestissementResponsableRoute
   ConfidentialiteRoute: typeof ConfidentialiteRoute
   ContactRoute: typeof ContactRoute
@@ -514,6 +527,13 @@ declare module '@tanstack/react-router' {
       path: '/articles'
       fullPath: '/articles'
       preLoaderRoute: typeof ArticlesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/assurance-vie-ethique': {
+      id: '/assurance-vie-ethique'
+      path: '/assurance-vie-ethique'
+      fullPath: '/assurance-vie-ethique'
+      preLoaderRoute: typeof AssuranceVieEthiqueRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cgp-investissement-responsable': {
@@ -825,6 +845,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AProposRoute: AProposRoute,
   ArticlesRoute: ArticlesRouteWithChildren,
+  AssuranceVieEthiqueRoute: AssuranceVieEthiqueRoute,
   CgpInvestissementResponsableRoute: CgpInvestissementResponsableRoute,
   ConfidentialiteRoute: ConfidentialiteRoute,
   ContactRoute: ContactRoute,
