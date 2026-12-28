@@ -107,12 +107,11 @@ export function ResultsActions({ source, buildDoc }: Props) {
   return (
     <div className="rounded-2xl border border-border bg-card p-6">
       <p className="eyebrow">Vos résultats</p>
-      <h3 className="font-display text-xl mt-2 text-foreground">
+      <h3 className="font-sans font-semibold text-xl mt-2 text-foreground">
         Télécharger ou recevoir par email
       </h3>
       <p className="text-sm text-muted-foreground mt-2">
-        Recevez un récapitulatif PDF propre — pour vos archives, ou pour le présenter à votre
-        conseiller.
+        Recevez un récapitulatif PDF, à garder dans vos archives ou à présenter à votre conseiller.
       </p>
 
       <div className="mt-5 grid sm:grid-cols-2 gap-3">
@@ -174,7 +173,7 @@ export function ResultsActions({ source, buildDoc }: Props) {
           type="button"
           onClick={handleEmail}
           disabled={busy !== null || !email}
-          className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--grenat)] text-foreground px-4 py-2.5 text-sm font-medium hover:bg-[oklch(0.97_0.025_85)] disabled:opacity-60"
+          className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--grenat)] text-foreground px-4 py-2.5 text-sm font-medium hover:bg-accent disabled:opacity-60"
         >
           {busy === "email" ? (
             <Loader2 className="animate-spin" size={16} />

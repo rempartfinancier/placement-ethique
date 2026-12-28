@@ -822,9 +822,9 @@ function AssuranceVieEthiquePage() {
             successorale : sans assuré ni clause bénéficiaire, le contrat ne se dénoue pas au décès
             et entre dans la succession. Il intéresse surtout ceux qui ont déjà utilisé leurs
             abattements d'assurance vie, ou qui envisagent de donner le contrat de leur vivant. Ce
-            choix se fait avec un notaire ; le cadre général des donations est dans{" "}
-            <Article slug="donation-transmission-coherence-valeurs">
-              donation et transmission
+            choix se fait avec un notaire ; la comparaison détaillée est dans{" "}
+            <Article slug="contrat-de-capitalisation-ou-assurance-vie-differences">
+              contrat de capitalisation ou assurance vie
             </Article>
             .
           </p>

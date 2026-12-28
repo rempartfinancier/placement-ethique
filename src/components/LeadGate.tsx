@@ -157,8 +157,8 @@ export function LeadGate({ source, payload, onSuccess }: LeadGateProps) {
         <AlertTriangle className="mx-auto text-amber-500 mb-4" size={40} />
         <h2 className="font-display text-2xl text-foreground">L'envoi n'a pas pu être confirmé</h2>
         <p className="mt-3 text-[15px] text-muted-foreground leading-relaxed">
-          Pas d'inquiétude : vos résultats restent accessibles. Vous pourrez réessayer l'envoi par
-          email depuis le bloc « Télécharger ou recevoir par email » sous vos résultats.
+          Vos résultats restent accessibles. Vous pourrez réessayer l'envoi par email depuis le bloc
+          « Télécharger ou recevoir par email » sous vos résultats.
         </p>
         <button type="button" onClick={fireSuccess} className="btn-primary mt-6">
           Voir mes résultats
@@ -180,7 +180,7 @@ export function LeadGate({ source, payload, onSuccess }: LeadGateProps) {
 
       <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
         Recevez ce récapitulatif dans votre boîte mail, suivi de notre mini-série de 3 emails pour
-        passer à l'action — ou consultez vos résultats directement. Vous ne verrez ce formulaire
+        passer à l'action, ou consultez vos résultats directement. Vous ne verrez ce formulaire
         qu'une seule fois.
       </p>
 
@@ -222,8 +222,7 @@ export function LeadGate({ source, payload, onSuccess }: LeadGateProps) {
         <div className="flex items-start gap-3">
           <ShieldCheck className="text-[var(--grenat)] shrink-0 mt-0.5" size={18} />
           <p className="text-xs text-muted-foreground leading-relaxed">
-            <strong className="text-foreground/80 font-medium">En toute transparence :</strong>{" "}
-            votre email et le résumé de cette simulation sont transmis à notre outil d'emailing
+            Votre email et le résumé de cette simulation sont transmis à notre outil d'emailing
             (Brevo) pour vous envoyer le récapitulatif et le mini-cours de 3 emails. Aucun spam,
             aucune revente, désinscription en un clic.
           </p>

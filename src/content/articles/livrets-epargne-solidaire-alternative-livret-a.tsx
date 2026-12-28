@@ -19,14 +19,13 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> l'épargne solidaire est moins une alternative au Livret A
-          qu'un complément qui lui ressemble beaucoup — les livrets solidaires et les livrets de
-          partage conservent un capital garanti et une disponibilité immédiate, en ajoutant un
-          fléchage solidaire vérifiable, au prix d'une fiscalité moins favorable. Les fonds
-          solidaires, eux, vont plus loin dans l'impact mais introduisent un risque de perte en
-          capital : ils ne remplacent pas une épargne de précaution. La bonne question n'est donc
-          pas « lequel choisir ? » mais « quelle part de mon épargne relève du matelas de sécurité,
-          et quelle part peut porter du sens ? ».
+          <strong>L'épargne solidaire complète le Livret A plus qu'elle ne le remplace.</strong> Les
+          livrets solidaires et les livrets de partage conservent un capital garanti et une
+          disponibilité immédiate, en ajoutant un fléchage solidaire vérifiable, au prix d'une
+          fiscalité moins favorable. Les fonds solidaires, eux, vont plus loin dans l'impact mais
+          introduisent un risque de perte en capital : ils ne remplacent pas une épargne de
+          précaution. Reste à décider quelle part de votre épargne sert de matelas de sécurité et
+          quelle part peut porter du sens.
         </p>
       </div>
 
@@ -42,39 +41,32 @@ export function Corps() {
         , il est disponible à tout moment, et vous n'avez jamais eu à vous demander s'il pouvait
         perdre de la valeur. Mais une question commence à vous travailler : à quoi sert cet argent
         pendant qu'il dort ? Vous avez croisé les mots « livret solidaire », « livret de partage »,
-        « fonds 90/10 », et la promesse est séduisante — épargner en finançant l'insertion, le
-        logement très social, la transition écologique. Reste le doute, légitime : est-ce aussi sûr
-        ? Est-ce que ça rapporte moins ? Et comment savoir si le mot « solidaire » sur la brochure
-        correspond à quelque chose de réel ?
+        « fonds 90/10 », et la promesse est séduisante : épargner en finançant l'insertion, le
+        logement très social, la transition écologique. Est-ce aussi sûr ? Est-ce que ça rapporte
+        moins ? Et comment savoir si le mot « solidaire » sur la brochure correspond à quelque chose
+        de vérifiable ?
       </p>
       <p>
-        Posons d'abord la définition. L'épargne solidaire regroupe les produits d'épargne dont une
-        partie de l'argent — ou une partie des gains — bénéficie à des activités à forte utilité
-        sociale ou environnementale : entreprises d'insertion, logement d'urgence, agriculture
-        durable, associations d'intérêt général. Ce fléchage n'est pas déclaratif : il se vérifie,
-        notamment grâce au label Finansol, porté par l'association FAIR, dont la liste des produits
-        labellisés est publique. Fin 2024, la finance solidaire représentait 29,4 milliards d'euros
-        d'encours en France selon le{" "}
+        L'épargne solidaire regroupe les produits d'épargne dont une partie de l'argent, ou une
+        partie des gains, bénéficie à des activités à forte utilité sociale ou environnementale :
+        entreprises d'insertion, logement d'urgence, agriculture durable, associations d'intérêt
+        général. Ce fléchage se vérifie, notamment grâce au label Finansol, porté par l'association
+        FAIR, dont la liste des produits labellisés est publique. Fin 2024, la finance solidaire
+        représentait 29,4 milliards d'euros d'encours en France selon le{" "}
         <a
           href="https://www.finance-fair.org/fr/actualites/23e-edition-du-barometre-de-la-finance-solidaire-2025-2-milliards-deuros-pour-la-finance"
           target="_blank"
           rel="noreferrer"
         >
           baromètre FAIR – La Croix
-        </a>{" "}
-        — un marché réel, pas une niche militante.
-      </p>
-      <p>
-        Dans cet article, nous comparons point par point ce que le Livret A et l'épargne solidaire
-        garantissent vraiment : sécurité du capital, rendement net de fiscalité, mécanique solidaire
-        réelle. Avec un tableau pour trancher, une méthode de vérification, et une réponse honnête à
-        la question du titre — qui n'est pas celle que les brochures préfèrent.
+        </a>
+        .
       </p>
 
       <h2>Qu'est-ce que l'épargne solidaire, exactement ?</h2>
       <p>
-        Derrière l'étiquette « solidaire » coexistent trois mécaniques très différentes — et c'est
-        la première chose à comprendre, parce qu'elles n'engagent pas votre argent de la même façon.
+        Derrière l'étiquette « solidaire » coexistent trois mécaniques très différentes, qui
+        n'engagent pas votre argent de la même façon.
       </p>
       <ul>
         <li>
@@ -110,7 +102,7 @@ export function Corps() {
           >
             L. 214-164 du code monétaire et financier, pour l'épargne salariale
           </a>
-          ) dans des entreprises agréées « entreprise solidaire d'utilité sociale » (ESUS) — un
+          ) dans des entreprises agréées « entreprise solidaire d'utilité sociale » (ESUS), un
           agrément public délivré selon des critères définis par l'État (
           <a
             href="https://www.tresor.economie.gouv.fr/banque-assurance-finance/finance-sociale-et-solidaire/agrement-esus"
@@ -119,24 +111,22 @@ export function Corps() {
           >
             Direction générale du Trésor
           </a>
-          ) — le reste étant géré comme un fonds classique, souvent avec une approche ISR. Ici, le
+          ). Le reste est géré comme un fonds classique, souvent avec une approche ISR. Ici, le
           capital n'est plus garanti : c'est un placement, avec un risque de perte en capital.
         </li>
       </ul>
       <p>
-        Un même mot, trois niveaux d'engagement : donner une part de ses intérêts, orienter l'usage
-        de son dépôt, ou investir dans l'économie solidaire elle-même. La suite de l'article garde
-        cette distinction, parce que la réponse à « est-ce une alternative au Livret A ? » diffère
-        pour chacune.
+        Selon le produit, on donne une part de ses intérêts, on oriente l'usage de son dépôt ou on
+        investit dans l'économie solidaire elle-même. La réponse à « est-ce une alternative au
+        Livret A ? » diffère pour chacun.
       </p>
 
       <h2>Que finance déjà votre Livret A ?</h2>
       <p>
-        Avant de comparer, un point d'honnêteté que les promoteurs de produits « éthiques » omettent
-        parfois : le Livret A n'est pas un placement sans usage social. Près de 60 % des encours du
-        Livret A, du LDDS et du LEP sont centralisés au fonds d'épargne de la Caisse des dépôts, qui
-        les prête sur très longue durée aux organismes de logement social et aux projets de
-        politique de la ville (
+        Les promoteurs de produits « éthiques » omettent parfois que le Livret A a lui aussi un
+        usage social. Près de 60 % des encours du Livret A, du LDDS et du LEP sont centralisés au
+        fonds d'épargne de la Caisse des dépôts, qui les prête sur très longue durée aux organismes
+        de logement social et aux projets de politique de la ville (
         <a
           href="https://www.economie.gouv.fr/facileco/livret-a-fonds-destination"
           target="_blank"
@@ -148,21 +138,21 @@ export function Corps() {
         transition énergétique et l'économie sociale et solidaire.
       </p>
       <p>
-        Alors pourquoi chercher plus loin ? Pour deux raisons. D'abord la traçabilité : le fléchage
-        du Livret A est macroéconomique et mutualisé — vous ne choisissez ni les causes, ni les
+        Deux raisons justifient pourtant de chercher plus loin. D'abord la traçabilité : le fléchage
+        du Livret A est macroéconomique et mutualisé. Vous ne choisissez ni les causes, ni les
         bénéficiaires, et la part conservée par votre banque est celle dont l'emploi est le moins
         lisible pour un particulier. Ensuite l'intention : l'épargne solidaire vous laisse choisir
         un domaine (insertion, logement d'urgence, écologie) et vous rend compte de ce qui a été
         financé ou donné. Le Livret A fait du social par construction réglementaire ; l'épargne
-        solidaire en fait par décision de l'épargnant — et c'est cette décision documentée que le
+        solidaire en fait par décision de l'épargnant, et c'est cette décision documentée que le
         label Finansol vérifie.
       </p>
       <div className="callout">
         <p>
-          <strong>À noter :</strong> le LDDS — plafonné à 12 000 € — comporte déjà une brique
-          solidaire : chaque année, votre banque doit vous proposer de reverser une partie de votre
-          épargne sous forme de don à des acteurs de l'économie sociale et solidaire, à partir d'une
-          liste d'au moins dix organismes (
+          Le LDDS, plafonné à 12 000 €, comporte déjà une brique solidaire : chaque année, votre
+          banque doit vous proposer de reverser une partie de votre épargne sous forme de don à des
+          acteurs de l'économie sociale et solidaire, à partir d'une liste d'au moins dix organismes
+          (
           <a
             href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2368"
             target="_blank"
@@ -170,8 +160,8 @@ export function Corps() {
           >
             service-public.gouv.fr
           </a>
-          ). Si vous détenez un LDDS, vous avez donc déjà un outil de don fiscalement reconnu —
-          encore faut-il que la proposition annuelle ne finisse pas dans le dossier des messages non
+          ). Si vous détenez un LDDS, vous avez donc déjà un outil de don fiscalement reconnu.
+          Encore faut-il que la proposition annuelle ne finisse pas dans le dossier des messages non
           lus.
         </p>
       </div>
@@ -181,9 +171,9 @@ export function Corps() {
         ?
       </h2>
       <p>
-        Le tableau ci-dessous compare les quatre options sous l'angle qui compte pour votre décision
-        : que risquez-vous, que gagnez-vous, qu'est-ce qui est solidaire, et que devez-vous vérifier
-        avant de signer.
+        Le tableau ci-dessous compare les quatre options sous l'angle de votre décision : que
+        risquez-vous, que gagnez-vous, qu'est-ce qui est solidaire, et que devez-vous vérifier avant
+        de signer.
       </p>
       <table>
         <thead>
@@ -201,7 +191,7 @@ export function Corps() {
             <td>
               <strong>Livret A / LDDS</strong> (référence)
             </td>
-            <td>Oui — garantie de l'État</td>
+            <td>Oui, garantie de l'État</td>
             <td>
               Taux réglementé :{" "}
               <a
@@ -217,13 +207,13 @@ export function Corps() {
               annuelle sur le LDDS
             </td>
             <td>Exonérés d'impôt sur le revenu et de prélèvements sociaux</td>
-            <td>Rien — produits standardisés par l'État</td>
+            <td>Rien : produits standardisés par l'État</td>
           </tr>
           <tr>
             <td>
-              <strong>Livret de partage</strong>
-            </td>
-            <td>Oui — dépôt bancaire</td>
+              <strong>Livret de partage</strong>{" "}
+            </td>{" "}
+            <td>Oui, dépôt bancaire</td>
             <td>Taux fixé librement par la banque, dont vous donnez une part</td>
             <td>Don d'au moins 25 % des intérêts si labellisé Finansol</td>
             <td>
@@ -234,9 +224,9 @@ export function Corps() {
           </tr>
           <tr>
             <td>
-              <strong>Livret solidaire</strong> (encours fléché)
-            </td>
-            <td>Oui — dépôt bancaire</td>
+              <strong>Livret solidaire</strong> (encours fléché){" "}
+            </td>{" "}
+            <td>Oui, dépôt bancaire</td>
             <td>Taux fixé librement par la banque</td>
             <td>L'encours collecté finance des prêts à l'économie sociale et solidaire</td>
             <td>PFU de 31,4 % (ou barème sur option)</td>
@@ -247,7 +237,7 @@ export function Corps() {
               <strong>Fonds solidaire « 90/10 »</strong> (épargne salariale, assurance vie,
               compte-titres)
             </td>
-            <td>Non — risque de perte en capital</td>
+            <td>Non, risque de perte en capital</td>
             <td>Performance de marché, non garantie</td>
             <td>5 à 15 % de l'actif investis en entreprises agréées ESUS</td>
             <td>Selon l'enveloppe (épargne salariale, assurance vie…)</td>
@@ -256,10 +246,9 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Ce tableau dit l'essentiel : les livrets solidaires et de partage jouent dans la même
-        catégorie de sécurité que le Livret A — capital garanti, argent disponible — et peuvent
-        donc, eux, prétendre au titre d'« alternative » pour l'épargne de précaution. Les fonds
-        solidaires jouent dans une autre catégorie : ce sont des placements, à comparer avec une
+        Les livrets solidaires et de partage offrent la même sécurité que le Livret A (capital
+        garanti, argent disponible) et peuvent donc, eux, prétendre au titre d'« alternative » pour
+        l'épargne de précaution. Les fonds solidaires sont des placements, à comparer avec une
         assurance vie ou un plan d'épargne salariale, pas avec un livret. Pour situer chaque
         enveloppe dans une stratégie d'ensemble, notre{" "}
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> vous donne des pistes
@@ -268,14 +257,13 @@ export function Corps() {
 
       <h2>L'épargne solidaire rapporte-t-elle moins que le Livret A ?</h2>
       <p>
-        Souvent oui, pour les livrets — et il faut le dire clairement plutôt que de l'enrober. Trois
-        effets se cumulent. D'abord le taux facial : celui d'un livret bancaire solidaire est fixé
-        librement par l'établissement, et il est fréquemment inférieur ou comparable au taux du
-        Livret A. Ensuite la fiscalité : contrairement au Livret A, exonéré, les intérêts d'un
-        livret bancaire supportent le prélèvement forfaitaire unique (PFU) de 31,4 % depuis le 1er
-        janvier 2026 (12,8 % d'impôt et 18,6 % de prélèvements sociaux). Enfin le partage lui-même :
-        si vous donnez 25 % ou plus de vos intérêts, votre rendement conservé diminue d'autant —
-        c'est le principe, pas un défaut caché.
+        Souvent oui, pour les livrets. Trois effets se cumulent. D'abord le taux facial : celui d'un
+        livret bancaire solidaire est fixé librement par l'établissement, et il est fréquemment
+        inférieur ou comparable au taux du Livret A. Ensuite la fiscalité : contrairement au Livret
+        A, exonéré, les intérêts d'un livret bancaire supportent le prélèvement forfaitaire unique
+        (PFU) de 31,4 % depuis le 1er janvier 2026 (12,8 % d'impôt et 18,6 % de prélèvements
+        sociaux). Enfin le partage lui-même : si vous donnez 25 % ou plus de vos intérêts, votre
+        rendement conservé diminue d'autant, comme le prévoit le produit.
       </p>
       <p>
         La fiscalité du don atténue cependant l'écart. Les intérêts que vous donnez via un livret de
@@ -298,35 +286,33 @@ export function Corps() {
         >
           service-public.gouv.fr
         </a>
-        ). Autrement dit, un don de 60 € d'intérêts peut ne vous « coûter » qu'une vingtaine d'euros
-        après réduction d'impôt — hypothèse illustrative, à adapter à votre situation fiscale
-        réelle.
+        ). Un don de 60 € d'intérêts peut ainsi ne vous « coûter » qu'une vingtaine d'euros après
+        réduction d'impôt, hypothèse illustrative à adapter à votre situation fiscale réelle.
       </p>
       <p>
         Donnons un ordre de grandeur, purement illustratif et calculé au taux en vigueur à la
         rédaction de cet article. Un Livret A au plafond de 22 950 € rapporte environ 344 €
         d'intérêts par an à 1,5 %. Sur un livret de partage servant un taux comparable, en donner 25
-        %, c'est environ 86 € de dons annuels — ramenés à une trentaine d'euros de coût réel après
-        une réduction d'impôt de 66 %. La question n'est donc pas « vais-je m'appauvrir ? » mais «
-        ces quelques dizaines d'euros annuels, préférez-vous les consommer ou les flécher ? ». Les
-        taux réglementés étant révisés périodiquement, refaites le calcul avec le taux du moment ;
-        les performances passées ne préjugent pas des performances futures, et cette illustration ne
-        vaut pas projection. Pour tester d'autres hypothèses, notre{" "}
-        <a href="/outils/simulateur">simulateur de projection</a> permet de faire varier le taux et
-        la durée, à titre illustratif.
+        %, c'est environ 86 € de dons annuels, ramenés à une trentaine d'euros de coût réel après
+        une réduction d'impôt de 66 %. L'arbitrage porte sur quelques dizaines d'euros par an : les
+        consommer ou les flécher. Les taux réglementés étant révisés périodiquement, refaites le
+        calcul avec le taux du moment ; les performances passées ne préjugent pas des performances
+        futures, et cette illustration ne vaut pas projection. Pour tester d'autres hypothèses,
+        notre <a href="/outils/simulateur">simulateur de projection</a> permet de faire varier le
+        taux et la durée, à titre illustratif.
       </p>
       <p>
         Pour les fonds solidaires, la comparaison de rendement avec le Livret A n'a pas de sens :
         leur performance dépend des marchés, à la hausse comme à la baisse, avec un risque de perte
-        en capital. On les évalue comme des placements de moyen-long terme — frais, méthodologie,
-        part solidaire réelle — pas comme des livrets.
+        en capital. On les évalue comme des placements de moyen-long terme (frais, méthodologie,
+        part solidaire réelle), et non comme des livrets.
       </p>
 
       <h2>Comment vérifier qu'un produit est vraiment solidaire ?</h2>
       <p>
-        « Solidaire » n'est pas un mot protégé sur une brochure. Ce qui se vérifie, ce sont des
-        faits : un label, un pourcentage, un agrément, un reporting. Notre réflexe de vérification
-        tient en quatre étapes — <strong>Label → Mécanique → Trace → Suivi</strong>.
+        « Solidaire » n'est pas un mot protégé sur une brochure. Vérifiez des faits : un label, un
+        pourcentage, un agrément, un reporting. Notre réflexe de vérification tient en quatre étapes
+        : <strong>Label → Mécanique → Trace → Suivi</strong>.
       </p>
       <ol>
         <li>
@@ -335,12 +321,12 @@ export function Corps() {
           <a href="https://www.finance-fair.org/fr" target="_blank" rel="noreferrer">
             finance-fair.org
           </a>
-          ) — plus de 190 produits y figurent. Un produit absent de la liste n'est pas forcément
+          ), où figurent plus de 190 produits. Un produit absent de la liste n'est pas forcément
           insincère, mais la charge de la preuve change de camp. Nous avons détaillé{" "}
           <LienArticle slug="label-finansol-finance-solidaire">
             ce que le label Finansol garantit exactement
-          </LienArticle>{" "}
-          — et ce qu'il ne garantit pas, notamment en matière de rendement.
+          </LienArticle>
+          , et ce qu'il ne garantit pas, notamment en matière de rendement.
         </li>
         <li>
           <strong>Mécanique.</strong> Identifiez laquelle des trois mécaniques s'applique : don
@@ -356,25 +342,21 @@ export function Corps() {
         </li>
         <li>
           <strong>Suivi.</strong> Une fois souscrit, lisez le rapport annuel : montants donnés ou
-          financés, bénéficiaires effectifs. Un fléchage solidaire se démontre chaque année — pas
-          seulement le jour de la souscription.
+          financés, bénéficiaires effectifs. Un fléchage solidaire se démontre chaque année.
         </li>
       </ol>
       <p>
         Ce réflexe vaut pour toute la famille des produits « à impact » : notre{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> résume gratuitement ce que Finansol,
-        le Label ISR et Greenfin garantissent chacun — trois labels, trois promesses différentes.
+        le Label ISR et Greenfin garantissent chacun.
       </p>
 
       <h2>Alors, faut-il remplacer votre Livret A par de l'épargne solidaire ?</h2>
-      <p>
-        Non — il faut le compléter, et la nuance change tout. Voici comment nous raisonnons, dans
-        l'ordre.
-      </p>
+      <p>Non, il faut le compléter. Voici notre raisonnement, dans l'ordre.</p>
       <p>
         <strong>Votre matelas de sécurité reste sur des supports garantis.</strong> L'équivalent de
         quelques mois de dépenses doit rester disponible et sans risque. Le Livret A et le LDDS le
-        font très bien — et un livret solidaire ou de partage le fait aussi, puisque les dépôts
+        font très bien. Un livret solidaire ou de partage le fait aussi, puisque les dépôts
         bancaires sont couverts jusqu'à 100 000 € par déposant et par établissement par la garantie
         des dépôts (
         <a
@@ -388,16 +370,16 @@ export function Corps() {
         fait, fiscalité moins favorable, sens ajouté.
       </p>
       <p>
-        <strong>Au-delà du matelas, la question n'est plus « livret contre livret ».</strong>{" "}
-        L'argent qui dort au-delà de votre épargne de précaution a un coût d'opportunité, sur un
-        livret classique comme sur un livret solidaire. C'est là que les fonds solidaires,
-        l'assurance vie en unités de compte solidaires (voir{" "}
+        <strong>Au-delà du matelas, comparez avec des placements de long terme.</strong> L'argent
+        qui dort au-delà de votre épargne de précaution a un coût d'opportunité, sur un livret
+        classique comme sur un livret solidaire. C'est là que les fonds solidaires, l'assurance vie
+        en unités de compte solidaires (voir{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           comment choisir une assurance vie ISR
         </LienArticle>
-        ) ou l'épargne salariale — qui doit proposer au moins un fonds solidaire depuis la loi de
-        modernisation de l'économie de 2008 — prennent le relais, avec un horizon plus long et un
-        risque de perte en capital assumé — le PER en est une déclinaison tournée vers la retraite,
+        ) ou l'épargne salariale (qui doit proposer au moins un fonds solidaire depuis la loi de
+        modernisation de l'économie de 2008) prennent le relais, avec un horizon plus long et un
+        risque de perte en capital assumé. Le PER en est une déclinaison tournée vers la retraite,
         traitée dans{" "}
         <LienArticle slug="per-ethique-optimiser-retraite">
           Comment optimiser sa retraite avec un PER éthique ?
@@ -414,10 +396,10 @@ export function Corps() {
         .
       </p>
       <p>
-        <strong>Et le don reste un outil à part entière.</strong> Un livret de partage — ou l'option
-        de don annuelle de votre LDDS — transforme un rendement modeste en soutien régulier et
-        fiscalement optimisé à des causes que vous choisissez. C'est peu spectaculaire, c'est
-        traçable, et c'est exactement le genre de mécanique simple qui survit aux modes.
+        <strong>Le don reste un outil à part entière.</strong> Un livret de partage, ou l'option de
+        don annuelle de votre LDDS, transforme un rendement modeste en soutien régulier et
+        fiscalement optimisé à des causes que vous choisissez. La mécanique est peu spectaculaire,
+        simple et traçable.
       </p>
 
       <h2>Vos questions sur les livrets d'épargne solidaire</h2>
@@ -435,8 +417,8 @@ export function Corps() {
       <p>
         Pas forcément, mais souvent, une fois la fiscalité comptée : le taux d'un livret bancaire
         est librement fixé et ses intérêts supportent le PFU de 31,4 %, alors que le Livret A est
-        net d'impôt. Comparez toujours les taux nets — et, pour un livret de partage, tenez compte
-        de la réduction d'impôt sur les dons, qui compense une partie de l'écart.
+        net d'impôt. Comparez toujours les taux nets et, pour un livret de partage, tenez compte de
+        la réduction d'impôt sur les dons, qui compense une partie de l'écart.
       </p>
 
       <h3>Le don effectué via un livret de partage ouvre-t-il droit à une réduction d'impôt ?</h3>
@@ -464,50 +446,48 @@ export function Corps() {
       <h3>Le Livret A est-il un placement « non éthique » ?</h3>
       <p>
         Non. Une part importante de ses encours finance le logement social et la politique de la
-        ville via la Caisse des dépôts — un usage social réel, encadré par la loi. Sa limite est
+        ville via la Caisse des dépôts, un usage social réel, encadré par la loi. Sa limite est
         ailleurs : vous ne choisissez ni les causes ni les bénéficiaires, et la part conservée par
         votre banque est moins traçable. L'épargne solidaire ajoute du choix et de la redevabilité,
-        elle ne répare pas un scandale.
+        sans qu'il y ait de scandale à réparer.
       </p>
 
       <h3>Combien faut-il pour ouvrir un livret solidaire ou de partage ?</h3>
       <p>
         Généralement très peu : les livrets bancaires s'ouvrent le plus souvent avec quelques
         dizaines d'euros, sans engagement de versements. Le montant minimal exact et le plafond
-        varient d'une banque à l'autre — c'est une ligne des conditions générales à vérifier avant
+        varient d'une banque à l'autre : c'est une ligne des conditions générales à vérifier avant
         l'ouverture, comme le taux servi.
       </p>
 
       <h3>Où trouver la liste des produits d'épargne solidaire fiables ?</h3>
       <p>
         Sur le site de l'association FAIR, qui publie la liste complète des produits labellisés
-        Finansol — livrets, fonds, contrats — avec leur mécanique solidaire. C'est le point de
-        départ le plus sûr : un référentiel public, tenu par un tiers indépendant des distributeurs,
-        avec des critères écrits.
+        Finansol (livrets, fonds, contrats) avec leur mécanique solidaire. C'est le point de départ
+        le plus sûr : un référentiel public, tenu par un tiers indépendant des distributeurs, avec
+        des critères écrits.
       </p>
 
       <h2>Garder la sécurité, ajouter du sens : par où commencer</h2>
       <p>
-        La réponse honnête à la question du titre : pour votre épargne de précaution, l'épargne
-        solidaire bancaire est une alternative réelle au Livret A — même garantie de dépôt, même
-        disponibilité, un fléchage que vous choisissez, contre un rendement net souvent un peu
-        inférieur. Pour le reste de votre épargne, elle n'est pas une alternative au Livret A mais
-        une porte d'entrée vers l'investissement solidaire et responsable, avec ses horizons et ses
-        risques propres.
+        Pour votre épargne de précaution, l'épargne solidaire bancaire est une alternative réelle au
+        Livret A : même garantie de dépôt, même disponibilité, un fléchage que vous choisissez,
+        contre un rendement net souvent un peu inférieur. Pour le reste de votre épargne, elle ouvre
+        sur l'investissement solidaire et responsable, avec ses horizons et ses risques propres.
       </p>
       <p>
         Ne rien faire a aussi un coût : chaque année, l'épargne qui dort au-delà de votre matelas de
-        sécurité ne travaille ni pour vous, ni pour les causes que vous auriez choisies — et les
-        quelques minutes de vérification d'un label que vous remettez à plus tard laissent votre
-        argent suivre des circuits que vous n'avez pas décidés.
+        sécurité ne travaille ni pour vous, ni pour les causes que vous auriez choisies. Tant que la
+        vérification d'un label, quelques minutes, reste remise à plus tard, votre argent suit des
+        circuits que vous n'avez pas décidés.
       </p>
       <p>
-        Pour la suite logique, deux lectures : notre{" "}
+        Notre{" "}
         <LienArticle slug="investissement-ethique-guide-complet-2026">
           guide complet de l'investissement éthique
         </LienArticle>{" "}
-        replace l'épargne solidaire dans une démarche patrimoniale d'ensemble — enveloppes, labels,
-        supports — si vous voulez passer du livret au portefeuille cohérent. Et si votre prochaine
+        replace l'épargne solidaire dans une démarche patrimoniale d'ensemble (enveloppes, labels,
+        supports) si vous voulez passer du livret au portefeuille cohérent. Et si votre prochaine
         étape est le choix d'une enveloppe d'investissement, notre comparatif{" "}
         <LienArticle slug="quelle-enveloppe-investissement-ethique">
           assurance vie, PER, PEA ou compte-titres pour investir éthique
@@ -515,7 +495,7 @@ export function Corps() {
         vous évitera le faux départ classique : un bon support dans la mauvaise enveloppe.
       </p>
       <p>
-        Et si vous préférez en parler de vive voix, c'est notre métier : vous pouvez{" "}
+        Si vous préférez en parler de vive voix, vous pouvez{" "}
         <a href="/cgp-investissement-responsable">
           échanger avec un conseiller en investissement responsable
         </a>{" "}

@@ -7,7 +7,7 @@ export const meta: ArticleMeta = {
   title:
     "Assurance vie luxembourgeoise responsable : ce qu'elle coûte vraiment, cas chiffré à 300 000 €",
   excerpt:
-    "Les cinq couches de coûts d'un contrat luxembourgeois à gestion responsable, un cas chiffré sur 15 ans face à un contrat français, la fiscalité réelle pour un résident français et les pièges de l'étiquette « responsable ».",
+    "Les cinq couches de coûts d'un contrat luxembourgeois à gestion responsable, un cas chiffré sur 15 ans face à un contrat français, la fiscalité applicable à un résident français et les pièges de l'étiquette « responsable ».",
   readingTime: "17 min",
   category: "Enveloppes",
   date: "2026-12-22",
@@ -57,24 +57,23 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> une assurance vie luxembourgeoise « responsable » ne coûte
-          pas moins cher qu'un contrat français, et pour un résident fiscal français elle ne coûte
-          pas moins d'impôt. Dans un cas chiffré de 300 000 € sur 15 ans, un empilement de frais de
-          2,2 % par an (contrat, gestionnaire du fonds dédié, supports, conservation) contre 1,5 %
-          pour un contrat français produit environ 42 000 € de moins avant impôt, à rendement brut
-          identique. Ce qui justifie le Luxembourg, c'est autre chose : l'étendue des supports, la
-          protection des actifs, la souplesse internationale. Et le caractère « responsable » se
-          vérifie dans le mandat écrit, pas dans la brochure. Les unités de compte présentent un
-          risque de perte en capital.
+          Une assurance vie luxembourgeoise « responsable » ne coûte pas moins cher qu'un contrat
+          français, et pour un résident fiscal français elle ne coûte pas moins d'impôt. Dans un cas
+          chiffré de 300 000 € sur 15 ans, un empilement de frais de 2,2 % par an (contrat,
+          gestionnaire du fonds dédié, supports, conservation) contre 1,5 % pour un contrat français
+          produit environ 42 000 € de moins avant impôt, à rendement brut identique. Le Luxembourg
+          se justifie par l'étendue des supports, la protection des actifs et la souplesse
+          internationale. Et le caractère « responsable » se vérifie dans le mandat écrit, pas dans
+          la brochure. Les unités de compte présentent un risque de perte en capital.
         </p>
       </div>
 
       <p>
-        On vous a parlé d'un contrat luxembourgeois comme d'un contrat « premium » : plus sûr, mieux
-        géré, et naturellement compatible avec une approche responsable. Cela peut être vrai sur
+        On vous a présenté le contrat luxembourgeois comme un contrat « premium », plus sûr, mieux
+        géré et naturellement compatible avec une approche responsable. Cela peut être vrai sur
         chacun de ces points, à condition de regarder de près ce que cela coûte et ce que cela
-        change réellement pour un résident fiscal français. La brochure, elle, ne chiffre rien et ne
-        compare pas.
+        change pour un résident fiscal français. La brochure, elle, ne chiffre rien et ne compare
+        pas.
       </p>
       <p>
         Une assurance vie luxembourgeoise est un contrat souscrit auprès d'un assureur établi au
@@ -89,9 +88,8 @@ export function Corps() {
         <LienArticle slug="guide-achat-assurance-vie-luxembourgeoise-responsable">
           guide d'achat de l'assurance vie luxembourgeoise responsable
         </LienArticle>{" "}
-        décrit le mécanisme et les étapes de souscription. Cet article va plus loin sur un point
-        précis, celui qui décide le plus souvent de l'issue : le coût réel, et ce que l'on obtient
-        en échange.
+        décrit le mécanisme et les étapes de souscription. La décision se joue le plus souvent sur
+        le coût et sur ce que l'on obtient en échange.
       </p>
 
       <h2>Combien coûte une assurance vie luxembourgeoise responsable ?</h2>
@@ -281,11 +279,8 @@ export function Corps() {
         .
       </p>
 
-      <h2>Ce que le Luxembourg apporte réellement</h2>
-      <p>
-        Quatre apports peuvent justifier un surcoût. Ils doivent correspondre à un besoin, non à un
-        argument de vente.
-      </p>
+      <h2>Quatre apports peuvent justifier le surcoût luxembourgeois</h2>
+      <p>Chacun doit répondre à un besoin que vous avez.</p>
       <ul>
         <li>
           <strong>La protection des actifs.</strong> Le triangle de sécurité exige que les actifs du
@@ -399,7 +394,7 @@ export function Corps() {
       <h2>Huit questions à poser au gestionnaire d'un fonds dédié</h2>
       <p>
         Dans un contrat luxembourgeois, le gestionnaire du fonds dédié est un interlocuteur à part
-        entière. Voici les questions qui séparent un mandat documenté d'une promesse commerciale.
+        entière. Ces questions séparent un mandat documenté d'une promesse commerciale.
       </p>
       <ol>
         <li>
@@ -446,18 +441,18 @@ export function Corps() {
       <h2>Vos questions sur le coût d'une assurance vie luxembourgeoise</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Payer le Luxembourg pour ce qu'il apporte, pas pour son nom</h2>
+      <h2>Payer le Luxembourg seulement si ses apports vous servent</h2>
       <p>
-        Trois idées à retenir. Pour un résident français, le contrat luxembourgeois ne réduit pas
-        l'impôt ; il se justifie par la protection, l'étendue des supports ou la souplesse
-        internationale. Le coût cumulé de ses couches de frais peut dépasser nettement celui d'un
-        contrat français, et l'écart se compte en dizaines de milliers d'euros sur 15 ans. Enfin, «
-        responsable » doit être écrit, mesurable et contrôlable.
+        Pour un résident français, le contrat luxembourgeois ne réduit pas l'impôt ; il se justifie
+        par la protection, l'étendue des supports ou la souplesse internationale. Le coût cumulé de
+        ses couches de frais peut dépasser nettement celui d'un contrat français, et l'écart se
+        compte en dizaines de milliers d'euros sur 15 ans. Enfin, « responsable » doit être écrit,
+        mesurable et contrôlable.
       </p>
       <p>
         Ne pas faire la comparaison chiffrée, c'est accepter un surcoût dont personne ne vous dira
-        s'il est justifié. La prochaine étape : demandez deux tableaux de frais complets et refaites
-        le cas ci-dessus avec vos montants, puis relisez{" "}
+        s'il est justifié. Demandez deux tableaux de frais complets et refaites le cas ci-dessus
+        avec vos montants, puis relisez{" "}
         <LienArticle slug="guide-achat-assurance-vie-luxembourgeoise-responsable">
           le guide d'achat
         </LienArticle>

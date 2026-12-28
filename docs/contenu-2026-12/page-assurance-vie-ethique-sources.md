@@ -112,6 +112,4 @@ revérifier aussi après promulgation de la LFSS pour 2027.
    articles R. 423-7 et L. 631-2-1 relus sur Légifrance.
 10. **Liste des supports** : `fonds.ts` est vide (statut « À VALIDER »). La
     page l'écrit ; à mettre à jour quand la liste sera communiquée.
-11. **Typecheck** : `tsc --noEmit` remonte 3 erreurs dans des fichiers que
-    cette PR ne touche pas (`src/lib/antispam.test.ts`, `src/routes/__root.tsx`,
-    `src/routes/articles.$slug.tsx`), présentes aussi sans ce changement.
+11. **Typecheck** : propre depuis la fusion de `main` du 28/12/2026 (les 3 erreurs relevées le 26/12 venaient de fichiers hors périmètre, corrigés sur `main`).

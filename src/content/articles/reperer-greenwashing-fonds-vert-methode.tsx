@@ -5,7 +5,7 @@ export const meta: ArticleMeta = {
   slug: "reperer-greenwashing-fonds-vert-methode",
   title: "Comment savoir si un fonds « vert » est du greenwashing ?",
   excerpt:
-    "Le greenwashing se repère dans les documents réglementaires, pas dans la brochure : la méthode 4P — Promesse, Preuve, Portefeuille, Persistance.",
+    "Le greenwashing se repère dans les documents réglementaires : la méthode 4P (Promesse, Preuve, Portefeuille, Persistance).",
   readingTime: "11 min",
   category: "Labels & Greenwashing",
   date: "2026-05-17",
@@ -19,52 +19,50 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> le greenwashing d'un fonds n'est pas une impression, c'est un
-          écart mesurable entre ce que la communication promet et ce que la gestion fait réellement.
-          Il se repère donc toujours au même endroit : dans les documents réglementaires (DIC,
-          annexe SFDR, inventaire de portefeuille, reporting périodique), jamais dans la brochure.
-          Notre méthode tient en quatre étapes — la méthode 4P : relever la{" "}
-          <strong>Promesse</strong> exacte, exiger la <strong>Preuve</strong> opposable, ouvrir le{" "}
-          <strong>Portefeuille</strong>, et contrôler la <strong>Persistance</strong> dans le temps.
-          Aucun label, aucun nom de fonds, aucune classification européenne ne dispense de cette
-          vérification — ils en sont seulement le point de départ.
+          <strong>Le greenwashing d'un fonds est un écart mesurable</strong> entre ce que la
+          communication promet et ce que la gestion fait. Il se repère donc toujours au même endroit
+          : dans les documents réglementaires (DIC, annexe SFDR, inventaire de portefeuille,
+          reporting périodique), jamais dans la brochure. Notre méthode 4P tient en quatre étapes :
+          relever la <strong>Promesse</strong> exacte, exiger la <strong>Preuve</strong> opposable,
+          ouvrir le <strong>Portefeuille</strong>, et contrôler la <strong>Persistance</strong> dans
+          le temps. Aucun label, aucun nom de fonds, aucune classification européenne ne dispense de
+          cette vérification. Ils en sont le point de départ.
         </p>
       </div>
 
       <p>
-        Vous avez repéré un fonds au nom engageant — « Transition », « Climat », « Planète durable »
-        — dans votre assurance vie ou la sélection de votre banque. La documentation est verte, le
-        discours convaincant, et pourtant un doute vous retient : ce fonds finance-t-il vraiment ce
-        que son nom suggère, ou achetez-vous un emballage ? Ce doute n'a rien de paranoïaque : c'est
-        le premier réflexe d'un épargnant sérieux.
+        Vous avez repéré un fonds au nom engageant (« Transition », « Climat », « Planète durable »)
+        dans votre assurance vie ou la sélection de votre banque. La documentation est verte, le
+        discours convaincant, et pourtant un doute vous retient : ce fonds finance-t-il ce que son
+        nom suggère, ou achetez-vous un emballage ? Ce doute est le premier réflexe d'un épargnant
+        sérieux.
       </p>
       <p>
-        Le greenwashing — l'écoblanchiment, en français réglementaire — désigne précisément cela :
-        une communication environnementale ou sociale qui excède la réalité de la gestion. Le
-        phénomène est suffisamment documenté pour que les régulateurs européens et français aient
-        durci les règles ces dernières années, jusqu'au nom même que les fonds ont le droit de
-        porter.
+        Le greenwashing, l'écoblanchiment en français réglementaire, désigne précisément cela : une
+        communication environnementale ou sociale qui excède la réalité de la gestion. Le phénomène
+        est suffisamment documenté pour que les régulateurs européens et français aient durci les
+        règles ces dernières années, jusqu'au nom même que les fonds ont le droit de porter.
       </p>
       <p>
-        Dans cet article : ce que recouvre exactement le greenwashing d'un fonds, ce que la
-        réglementation impose désormais (et ce qu'elle laisse passer), les signaux d'alerte à
-        connaître, puis une méthode en quatre étapes pour vérifier n'importe quel fonds « vert »
-        vous-même, documents publics à l'appui.
+        Nous verrons ce que recouvre exactement le greenwashing d'un fonds, ce que la réglementation
+        impose désormais (et ce qu'elle laisse passer), les signaux d'alerte à connaître, puis une
+        méthode en quatre étapes pour vérifier n'importe quel fonds « vert » vous-même, documents
+        publics à l'appui.
       </p>
 
       <h2>Qu'appelle-t-on exactement le greenwashing d'un fonds ?</h2>
       <p>
         Le greenwashing d'un produit financier, c'est un décalage entre deux choses : la place que
         les arguments environnementaux ou sociaux occupent dans la <em>communication</em> du fonds,
-        et la place qu'ils occupent réellement dans sa <em>gestion</em>. Un fonds qui affiche la
-        planète en couverture mais dont la méthodologie de sélection n'écarte presque rien, un fonds
-        qui revendique un « impact » sans jamais publier de rapport d'impact, un fonds dont le
+        et la place qu'ils occupent dans sa <em>gestion</em>. Un fonds qui affiche la planète en
+        couverture mais dont la méthodologie de sélection n'écarte presque rien, un fonds qui
+        revendique un « impact » sans jamais publier de rapport d'impact, un fonds dont le
         portefeuille ressemble trait pour trait à celui d'un indice classique : trois variantes du
         même mécanisme.
       </p>
       <p>
-        Ce n'est pas une notion militante, c'est une notion de régulation. En France, l'AMF encadre
-        le sujet depuis 2020 : sa position-recommandation{" "}
+        La notion relève de la régulation. En France, l'AMF encadre le sujet depuis 2020 : sa
+        position-recommandation{" "}
         <a
           href="https://www.amf-france.org/fr/reglementation/doctrine/doc-2020-03"
           target="_blank"
@@ -75,15 +73,14 @@ export function Corps() {
         impose que l'information délivrée aux épargnants sur les critères extra-financiers soit{" "}
         <strong>proportionnée</strong> à leur prise en compte effective dans la gestion : seuls les
         fonds dont l'engagement extra-financier est significatif et mesurable peuvent en faire un
-        argument central de leur communication. Autrement dit, le principe même du greenwashing —
-        promettre plus vert qu'on ne gère — est explicitement visé par la doctrine du régulateur.
+        argument central de leur communication. Le principe même du greenwashing, promettre plus
+        vert qu'on ne gère, est donc explicitement visé par la doctrine du régulateur.
       </p>
       <p>
-        Une nuance d'honnêteté s'impose : le greenwashing caractérisé, sanctionnable, est une chose
-        ; la zone grise du marketing en est une autre, bien plus vaste. La plupart des fonds
-        décevants ne mentent pas — ils laissent entendre. C'est exactement pour cela qu'une méthode
-        de lecture vaut mieux qu'un procès d'intention : elle fonctionne dans les deux cas. Le
-        greenwashing n'est d'ailleurs qu'un des{" "}
+        Une nuance : le greenwashing caractérisé, sanctionnable, est une chose ; la zone grise du
+        marketing en est une autre, bien plus vaste. La plupart des fonds décevants ne mentent pas,
+        ils laissent entendre. Une méthode de lecture vaut alors mieux qu'un procès d'intention :
+        elle fonctionne dans les deux cas. Le greenwashing n'est d'ailleurs qu'un des{" "}
         <LienArticle slug="pieges-inconvenients-investissement-ethique">
           pièges et inconvénients de l'investissement éthique
         </LienArticle>{" "}
@@ -92,7 +89,7 @@ export function Corps() {
 
       <h2>Un fonds peut-il encore s'appeler « vert » sans l'être vraiment ?</h2>
       <p>
-        Beaucoup moins facilement qu'avant — et c'est un progrès récent. Le nom du fonds a longtemps
+        Beaucoup moins facilement qu'avant, et ce progrès est récent. Le nom du fonds a longtemps
         été le vecteur de greenwashing le plus efficace : la première chose que vous lisez,
         longtemps la moins encadrée. Le nom est désormais encadré. Les orientations de l'ESMA, le
         régulateur européen des marchés, sur{" "}
@@ -125,7 +122,7 @@ export function Corps() {
       <p>
         Faut-il en conclure qu'un nom vert est désormais une garantie ? Non, pour trois raisons.
         D'abord, le seuil de 80 % laisse une marge, et les « caractéristiques promues » sont
-        définies par le fonds lui-même — leur exigence varie fortement d'un produit à l'autre.
+        définies par le fonds lui-même : leur exigence varie fortement d'un produit à l'autre.
         Ensuite, le cadre a ses limites : dans son{" "}
         <a
           href="https://www.esma.europa.eu/press-news/esma-news/esma-reviews-impact-guidelines-esg-or-sustainability-related-terms-fund-names"
@@ -139,14 +136,13 @@ export function Corps() {
         surveiller cette évolution. Enfin, l'histoire récente incite à la prudence : fin 2022,
         plusieurs centaines de fonds européens se sont reclassés d'eux-mêmes de la catégorie la plus
         ambitieuse de la réglementation SFDR (Article 9) vers la catégorie inférieure (Article 8),
-        d'après les recensements du cabinet Morningstar — des promesses déclaratives avaient dépassé
+        d'après les recensements du cabinet Morningstar : des promesses déclaratives avaient dépassé
         les portefeuilles. Nous détaillons ce mécanisme dans{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
-          notre analyse de ce que les Articles 8 et 9 garantissent vraiment
+          notre analyse de ce que les Articles 8 et 9 garantissent
         </LienArticle>
-        . Retenez l'essentiel : nom et classification sont des indices qui engagent de plus en plus,
-        pas des preuves qui dispensent de vérifier. Le régime SFDR lui-même est en cours de révision
-        : voir{" "}
+        . Nom et classification sont des indices qui engagent de plus en plus, sans pour autant
+        dispenser de vérifier. Le régime SFDR lui-même est en cours de révision : voir{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           SFDR 2.0 et noms de fonds ESMA : ce qui change
         </LienArticle>
@@ -156,8 +152,8 @@ export function Corps() {
       <h2>Quels sont les signaux d'alerte d'un fonds « vert » douteux ?</h2>
       <p>
         Certains signaux doivent vous mettre en alerte avant même d'ouvrir les documents
-        réglementaires. Aucun ne prouve un greenwashing à lui seul — ce sont des mécanismes
-        génériques, pas des accusations — mais leur accumulation justifie de pousser la vérification
+        réglementaires. Il s'agit de mécanismes génériques, qui n'accusent personne et dont aucun ne
+        prouve un greenwashing à lui seul. Leur accumulation justifie de pousser la vérification
         jusqu'au bout :
       </p>
       <table>
@@ -181,7 +177,7 @@ export function Corps() {
           </tr>
           <tr>
             <td>Beaucoup d'imagerie nature, méthodologie introuvable</td>
-            <td>L'effort est mis sur l'émotion, pas sur la démonstration</td>
+            <td>L'effort porte sur l'émotion au détriment de la démonstration</td>
             <td>
               La méthodologie de sélection doit être publiée (prospectus, code de transparence) ; si
               elle est absente, c'est un fait en soi
@@ -233,7 +229,7 @@ export function Corps() {
             <td>Label mis en avant mais invérifiable</td>
             <td>Un logo sur une brochure n'est pas une labellisation en cours de validité</td>
             <td>
-              Contrôler la liste officielle du label — pour le Label ISR :{" "}
+              Contrôler la liste officielle du label. Pour le Label ISR :{" "}
               <a href="https://www.lelabelisr.fr/" target="_blank" rel="noreferrer">
                 lelabelisr.fr
               </a>
@@ -243,9 +239,9 @@ export function Corps() {
       </table>
       <div className="callout">
         <p>
-          <strong>À retenir :</strong> le signal le plus fiable n'est jamais ce que le fonds dit,
-          mais ce qu'il rend difficile à trouver. Méthodologie absente, inventaire caché, rapport
-          d'impact promis mais introuvable : l'opacité est le vrai marqueur.
+          <strong>L'opacité est le signal le plus fiable :</strong> méthodologie absente, inventaire
+          caché, rapport d'impact promis mais introuvable. Regardez ce que le fonds rend difficile à
+          trouver.
         </p>
       </div>
 
@@ -257,12 +253,12 @@ export function Corps() {
           notre décodage des termes ISR, ESG et impact investing
         </LienArticle>{" "}
         en y ajoutant la dimension que le greenwashing exploite le plus : le temps. Comptez environ
-        trente minutes par fonds — c'est peu au regard des années pendant lesquelles vous allez le
-        détenir.
+        trente minutes par fonds, ce qui est peu au regard des années pendant lesquelles vous allez
+        le détenir.
       </p>
       <ol>
         <li>
-          <strong>Promesse — relever les termes exacts.</strong> Ouvrez le document d'informations
+          <strong>Promesse : relever les termes exacts.</strong> Ouvrez le document d'informations
           clés (DIC) et la page produit, et notez le vocabulaire précis employé : « intégration de
           critères ESG », « fonds labellisé », « objectif d'investissement durable », « impact ».
           Chacun de ces mots engage à un niveau différent, et le greenwashing commence presque
@@ -270,7 +266,7 @@ export function Corps() {
           commerciale (ambitieuse). Cet écart est votre premier indice.
         </li>
         <li>
-          <strong>Preuve — exiger l'élément opposable.</strong> Pour chaque promesse, cherchez le
+          <strong>Preuve : exiger l'élément opposable.</strong> Pour chaque promesse, cherchez le
           document qui l'engage : la classification au titre du règlement{" "}
           <a
             href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R2088"
@@ -287,47 +283,47 @@ export function Corps() {
           label français garantit et où le vérifier.
         </li>
         <li>
-          <strong>Portefeuille — ouvrir l'inventaire.</strong> C'est le test que le marketing ne
-          peut pas maquiller. L'inventaire complet figure dans les rapports annuels et semestriels
-          publiés par la société de gestion. Regardez au minimum les dix premières lignes et les
-          principaux secteurs : correspondent-ils à ce que la promesse vous a laissé imaginer ?
-          Croisez avec la politique d'exclusion annoncée — si une activité censément exclue apparaît
-          dans les lignes, vous avez votre réponse. Exclusion et engagement actionnarial sont deux
-          stratégies différentes, que{" "}
+          <strong>Portefeuille : ouvrir l'inventaire.</strong> Le marketing ne peut pas maquiller ce
+          test. L'inventaire complet figure dans les rapports annuels et semestriels publiés par la
+          société de gestion. Regardez au minimum les dix premières lignes et les principaux
+          secteurs : correspondent-ils à ce que la promesse vous a laissé imaginer ? Croisez avec la
+          politique d'exclusion annoncée : si une activité censément exclue apparaît dans les
+          lignes, vous avez votre réponse. Exclusion et engagement actionnarial sont deux stratégies
+          différentes, que{" "}
           <LienArticle slug="engagement-actionnarial-vs-exclusion">
             notre comparatif exclusion ou engagement
           </LienArticle>{" "}
           décrit en détail.
         </li>
         <li>
-          <strong>Persistance — contrôler la tenue dans le temps.</strong> Un fonds peut être
+          <strong>Persistance : contrôler la tenue dans le temps.</strong> Un fonds peut être
           sincère à la souscription et dériver ensuite : perte de label, reclassement SFDR à la
           baisse, changement de stratégie ou de gérant, exclusions assouplies. Une fois par an,
           revérifiez trois choses : le label est-il toujours sur la liste officielle, la
           classification SFDR a-t-elle changé, le reporting périodique confirme-t-il les indicateurs
-          annoncés ? Le greenwashing le plus courant n'est pas le mensonge initial — c'est la
-          promesse initiale qu'on a cessé de tenir sans vous le dire.
+          annoncés ? Le greenwashing le plus courant tient à une promesse sincère au départ, qu'on a
+          cessé de tenir sans vous le dire.
         </li>
       </ol>
 
       <h2>Les labels et la classification SFDR suffisent-ils à écarter le greenwashing ?</h2>
       <p>
-        Non — et il faut être précis sur le pourquoi, parce que la réponse honnête se tient à
-        distance des deux slogans : « les labels ne valent rien » comme « le label suffit ».
+        Non. La réponse se tient à distance de deux slogans, « les labels ne valent rien » et « le
+        label suffit ».
       </p>
       <p>
-        Ce que les labels apportent réellement : une méthodologie formalisée, auditée par un
-        organisme tiers, et une liste officielle publique qui permet de vérifier la labellisation en
-        deux minutes. C'est un vrai garde-fou contre les promesses gratuites — le Label ISR a
-        d'ailleurs été profondément réformé, avec un référentiel applicable à tous les fonds
-        labellisés depuis le 1er janvier 2025 qui introduit des exclusions sur les énergies
-        fossiles. Ce qu'ils ne peuvent pas apporter : la certification que le portefeuille
-        correspond à <em>vos</em> valeurs. Un label certifie une méthode, pas une morale — deux
-        fonds labellisés peuvent détenir des portefeuilles très différents, et certaines ONG jugent
-        les référentiels encore trop permissifs quand les sociétés de gestion les trouvent déjà
-        exigeants. Nous exposons ce débat dans{" "}
+        Les labels apportent une méthodologie formalisée, auditée par un organisme tiers, et une
+        liste officielle publique qui permet de vérifier la labellisation en deux minutes. Ils
+        protègent contre les promesses gratuites. Le Label ISR a d'ailleurs été profondément
+        réformé, avec un référentiel applicable à tous les fonds labellisés depuis le 1er janvier
+        2025 qui introduit des exclusions sur les énergies fossiles. Ils ne peuvent pas apporter la
+        certification que le portefeuille correspond à <em>vos</em> valeurs. Un label certifie une
+        méthode et ne porte pas de jugement moral : deux fonds labellisés peuvent détenir des
+        portefeuilles très différents, et certaines ONG jugent les référentiels encore trop
+        permissifs quand les sociétés de gestion les trouvent déjà exigeants. Nous exposons ce débat
+        dans{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
-          notre analyse de ce que le Label ISR garantit vraiment
+          notre analyse de ce que le Label ISR garantit
         </LienArticle>
         .
       </p>
@@ -335,9 +331,8 @@ export function Corps() {
         Quant à la classification SFDR, rappelons sa nature : un régime de transparence déclaratif,
         gradué selon l'ambition affichée (Article 6, 8 ou 9), pas un label de qualité décerné par un
         régulateur. Notre grille de lecture, en pratique : label et classification servent de{" "}
-        <strong>filtre d'entrée</strong> — ils éliminent rapidement les produits qui ne prouvent
-        rien — puis la méthode 4P fait le reste. Ni confiance aveugle, ni soupçon systématique : de
-        la vérification.
+        <strong>filtre d'entrée</strong> : ils éliminent rapidement les produits qui ne prouvent
+        rien. La méthode 4P fait le reste, sans confiance aveugle ni soupçon systématique.
       </p>
 
       <h2>Vos questions sur le greenwashing des fonds verts</h2>
@@ -347,7 +342,7 @@ export function Corps() {
         Oui, c'est possible : l'Article 9 est une déclaration de transparence de la société de
         gestion, pas une certification indépendante. Les reclassements massifs d'Article 9 vers
         Article 8 fin 2022 ont montré que ces déclarations pouvaient être révisées à la baisse. Un
-        fonds Article 9 part avec un niveau d'exigence documentaire élevé — c'est un bon signe —
+        fonds Article 9 part avec un niveau d'exigence documentaire élevé, ce qui est bon signe,
         mais la vérification du portefeuille et du reporting reste nécessaire.
       </p>
 
@@ -356,7 +351,7 @@ export function Corps() {
         Oui, si vos attentes portent sur autre chose que ce que le label mesure. Le Label ISR
         certifie une méthodologie de sélection auditée, pas l'absence de tout secteur que vous
         désapprouvez. Avant de souscrire, lisez la politique d'exclusion du fonds et son inventaire
-        : c'est là que se joue l'adéquation avec vos valeurs, pas dans le logo.
+        : ils disent, mieux que le logo, s'il correspond à vos valeurs.
       </p>
 
       <h3>Où trouver l'inventaire complet d'un fonds ?</h3>
@@ -371,8 +366,8 @@ export function Corps() {
       <h3>Le greenwashing est-il puni par la loi ?</h3>
       <p>
         Il peut l'être. Une communication qui présente comme durable un produit qui ne l'est pas
-        peut relever de la pratique commerciale trompeuse, et les régulateurs financiers — AMF en
-        France, ESMA au niveau européen — ont fait de la lutte contre l'écoblanchiment une priorité
+        peut relever de la pratique commerciale trompeuse, et les régulateurs financiers (AMF en
+        France, ESMA au niveau européen) ont fait de la lutte contre l'écoblanchiment une priorité
         de supervision, avec des règles renforcées sur la communication et jusque sur les noms de
         fonds. La qualification s'apprécie toutefois au cas par cas : c'est précisément parce que la
         sanction n'est ni automatique ni immédiate que votre vérification personnelle garde toute sa
@@ -381,7 +376,7 @@ export function Corps() {
 
       <h3>Un ETF « vert » est-il plus fiable qu'un fonds actif « vert » ?</h3>
       <p>
-        Ni plus ni moins par nature — la question se déplace. Pour un ETF, la promesse est dans
+        Ni plus ni moins par nature. La question se déplace. Pour un ETF, la promesse est dans
         l'indice répliqué : c'est donc la méthodologie de l'indice qu'il faut lire (critères
         d'inclusion, seuils d'exclusion, fréquence de révision), et elle est publiée par le
         fournisseur d'indice. La méthode 4P s'applique de la même façon, simplement à un document
@@ -396,29 +391,27 @@ export function Corps() {
       <p>
         D'abord, pas de décision précipitée : documentez l'écart (promesse d'un côté, inventaire de
         l'autre). Ensuite, sachez qu'au sein d'une assurance vie ou d'un PER, un arbitrage vers un
-        autre support ne déclenche pas d'imposition — vérifiez simplement les éventuels frais
+        autre support ne déclenche pas d'imposition ; vérifiez simplement les éventuels frais
         d'arbitrage de votre contrat. Enfin, si l'écart vous semble caractérisé, vous pouvez le
         signaler à l'AMF via son dispositif dédié aux épargnants.
       </p>
 
-      <h2>Le greenwashing se repère — à condition d'ouvrir les bons documents</h2>
+      <h2>Le greenwashing se repère à condition d'ouvrir les bons documents</h2>
       <p>
-        Vous n'êtes pas démuni face au marketing vert, et vous n'avez pas besoin d'être analyste
-        pour vous défendre. La réglementation a considérablement renforcé vos appuis — communication
-        proportionnée exigée par l'AMF, seuils sur les noms de fonds imposés par l'ESMA,
-        référentiels de labels durcis — et le reste tient en quatre réflexes : Promesse, Preuve,
-        Portefeuille, Persistance. Tout ce qu'il faut vérifier est public. Pour un contrat
-        d'assurance vie, voir aussi{" "}
+        Vous n'avez pas besoin d'être analyste pour vous défendre face au marketing vert. La
+        réglementation a considérablement renforcé vos appuis (communication proportionnée exigée
+        par l'AMF, seuils sur les noms de fonds imposés par l'ESMA, référentiels de labels durcis),
+        et le reste tient en quatre réflexes : Promesse, Preuve, Portefeuille, Persistance. Tout ce
+        qu'il faut vérifier est public. Pour un contrat d'assurance vie, voir aussi{" "}
         <LienArticle slug="que-finance-votre-assurance-vie-comment-le-savoir">
           que finance votre assurance vie et comment le savoir
         </LienArticle>
         .
       </p>
       <p>
-        Ne rien vérifier a un coût, lui aussi. Un fonds choisi sur son nom peut financer pendant des
-        années des activités que vous pensiez précisément avoir écartées — et l'écart se découvre
-        souvent au pire moment, quand on veut prouver la cohérence de son épargne. Le greenwashing
-        prospère sur une seule chose : les documents qu'on n'ouvre pas.
+        Ne rien vérifier a un coût. Un fonds choisi sur son nom peut financer pendant des années des
+        activités que vous pensiez précisément avoir écartées, et l'écart se découvre souvent au
+        pire moment, quand on veut prouver la cohérence de son épargne.
       </p>
       <p>
         Pour la suite, deux ressources naturelles : notre{" "}
@@ -426,7 +419,7 @@ export function Corps() {
           guide complet de l'investissement éthique
         </LienArticle>{" "}
         replace cette vérification dans la démarche d'ensemble, du choix de l'enveloppe à la
-        sélection des supports — c'est le bon point d'entrée si vous construisez votre stratégie. Et
+        sélection des supports. C'est le bon point d'entrée si vous construisez votre stratégie. Et
         notre <a href="/outils/decodeur-label">décodeur de labels</a> vous donne, gratuitement, la
         fiche de lecture de chaque label français pour accélérer l'étape « Preuve ». Le cadre
         d'ensemble de la démarche est posé sur notre page{" "}
@@ -439,7 +432,7 @@ export function Corps() {
           responsable
         </a>{" "}
         lors d'un premier échange offert : pour comprendre comment lire un DIC, une annexe SFDR ou
-        un inventaire, et obtenir des pistes, sans jargon et sans engagement.
+        un inventaire, et obtenir des pistes, sans engagement.
       </p>
     </>
   );

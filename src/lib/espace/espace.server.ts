@@ -72,7 +72,7 @@ export async function notifierTransmissionDossier(input: TransmissionNotificatio
       <li><strong>Créneau de rappel souhaité :</strong> ${escapeHtml(input.creneauRappel || "Non précisé")}</li>
     </ul>
     ${allocationHtml}
-    <p>Statut : <strong>transmis</strong> — en attente de prise en charge (planifier l'échange, puis formaliser la recommandation avant toute souscription).</p>
+    <p>Statut : <strong>transmis</strong>, en attente de prise en charge (planifier l'échange, puis formaliser la recommandation avant toute souscription).</p>
   </body></html>`;
 
   const adminOk = await envoyerEmail({
@@ -99,7 +99,7 @@ export async function notifierTransmissionDossier(input: TransmissionNotificatio
       <p style="margin:0;"><strong>Où vous en êtes :</strong> votre demande est une demande d'échange, pas une souscription.
       Rien n'est engagé : votre conseiller vous recontacte pour un échange de vive voix, puis vous remettra une
       recommandation individualisée écrite. La signature éventuelle n'intervient qu'après, sur les documents
-      officiels du partenaire — jamais depuis votre espace en ligne.</p>
+      officiels du partenaire, jamais depuis votre espace en ligne.</p>
     </div>
     <p style="margin-top:24px;">Vous pouvez suivre votre dossier, déposer des pièces ou retirer votre demande à tout moment
     depuis <a href="https://placement-ethique.fr/espace">votre espace client</a>.</p>
@@ -110,7 +110,7 @@ export async function notifierTransmissionDossier(input: TransmissionNotificatio
   await envoyerEmail({
     sender: { name: "Placement-éthique.fr", email: senderEmail },
     to: [{ email: input.email, name: nomComplet !== "Non renseigné" ? nomComplet : undefined }],
-    subject: "Votre demande est transmise — rien n'est engagé à ce stade",
+    subject: "Votre demande est transmise : rien n'est engagé à ce stade",
     htmlContent: clientHtml,
   });
 }

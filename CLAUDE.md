@@ -40,14 +40,23 @@ commiter s'il référence des routes WIP.
 ## Conventions design & rédaction
 
 - Vouvoiement, « email » (jamais « e-mail »).
+- Tout texte visible suit `docs/GUIDE-STYLE.md` : pas de tiret cadratin en incise,
+  pas de fausse opposition « pas X, mais Y », pas de triade rythmique, pas de
+  prudence en cascade. Lire ce guide avant d'écrire ou de relire une page.
 - Tokens oklch uniquement, via variables : `--grenat` (accent, fonds clairs),
   `--grenat-clair` (accents sur fond sombre), `--verifie` (vert fonctionnel,
   badges seulement — jamais couleur de marque). `color-mix()` pour les alphas,
   jamais d'oklch en dur dans un composant.
 - Classes maison : `.btn-primary` / `.btn-grenat` / `.btn-ghost` / `.card-paper` /
-  `.eyebrow` / `.display-1/2/3` / `.section` / `.prose-article`.
-- Typo : Fraunces (display) + Inter (body), chargées via Google Fonts dans
-  `__root.tsx`.
+  `.eyebrow` / `.display-1/2/3` / `.section` / `.prose-article` / `.panneau` /
+  `.panneau-encre` / `.champ`.
+- Typo : Instrument Serif (grands titres) + DM Sans (texte et intertitres),
+  chargées via Google Fonts dans `__root.tsx`. Instrument Serif n'existe qu'en
+  graisse normale : jamais de `font-semibold`/`font-bold` avec `font-display`, et
+  pas de serif sous `text-2xl` (un petit titre s'écrit `font-sans font-semibold`).
+- Fond bleu pâle, panneaux blancs, aplats uniquement : pas de dégradé, pas de
+  halo flou (`blur-3xl`), pas d'animation d'entrée, pas de surtitre en capitales
+  espacées. Voir DECISIONS.md, « Refonte visuelle (2026-12-26) ».
 - Articles : un fichier par article dans `src/content/articles/<slug>.tsx`,
   métadonnées agrégées dans `src/content/articles.ts`.
 

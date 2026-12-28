@@ -51,33 +51,33 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> votre assurance vie finance deux choses différentes selon la
-          poche concernée. Le <em>fonds en euros</em> est placé par l'assureur dans son actif
-          général, en grande partie en obligations d'États et d'entreprises ; les{" "}
-          <em>unités de compte</em> achètent des parts de fonds (actions, obligations, immobilier…)
-          dont l'inventaire est publié. Vous pouvez donc savoir dans quoi votre contrat est investi
-          — à condition d'ouvrir quatre documents : le relevé annuel, la liste des supports avec
-          leur document d'informations clés, l'inventaire de chaque fonds et le rapport
-          extra-financier de l'assureur. La poche en euros est la moins lisible, et c'est
-          précisément celle où se trouve, en France, la majorité de l'encours.
+          <strong>Le fonds en euros est la poche la moins lisible :</strong> votre assurance vie
+          finance deux choses différentes selon la poche concernée. Le <em>fonds en euros</em> est
+          placé par l'assureur dans son actif général, en grande partie en obligations d'États et
+          d'entreprises ; les <em>unités de compte</em> achètent des parts de fonds (actions,
+          obligations, immobilier…) dont l'inventaire est publié. Vous pouvez donc savoir dans quoi
+          votre contrat est investi, à condition d'ouvrir quatre documents : le relevé annuel, la
+          liste des supports avec leur document d'informations clés, l'inventaire de chaque fonds et
+          le rapport extra-financier de l'assureur. C'est dans la poche en euros que se trouve, en
+          France, la majorité de l'encours.
         </p>
       </div>
 
       <p>
         Vous ouvrez votre relevé d'assurance vie : une valeur de rachat, un pourcentage de
         revalorisation, quelques lignes de supports avec des noms techniques. Rien, dans ce
-        document, ne vous dit ce que cet argent finance. Des obligations d'État ? Des actions d'une
-        entreprise dont vous ne partagez pas les activités ? Vous avez peut-être choisi un contrat «
-        responsable » — sans pouvoir dire ce qu'il contient réellement.
+        document, ne vous dit ce que cet argent finance, qu'il s'agisse d'obligations d'État ou
+        d'actions d'une entreprise dont vous ne partagez pas les activités. Vous avez peut-être
+        choisi un contrat « responsable » sans pouvoir dire ce qu'il contient.
       </p>
       <p>
-        Le principe est pourtant simple. Une assurance vie n'est pas un coffre : c'est un contrat
-        par lequel un assureur place votre épargne, directement (fonds en euros) ou via des fonds
-        d'investissement (unités de compte). Ce qu'elle finance dépend donc de ces placements — et
-        de la façon dont vous pouvez les consulter. Dans cet article : où va l'argent de chaque
-        poche du contrat, ce qu'il en est du Livret A, du LDDS et du PEA, une méthode en quatre
-        documents pour vérifier vous-même, un calcul chiffré, et les options si le résultat ne vous
-        convient pas. Sans nommer aucune entreprise : on cherche ici une méthode, pas des coupables.
+        Une assurance vie est un contrat par lequel un assureur place votre épargne, directement
+        (fonds en euros) ou via des fonds d'investissement (unités de compte). Ce qu'elle finance
+        dépend donc de ces placements, et de la façon dont vous pouvez les consulter. Vous trouverez
+        plus bas où va l'argent de chaque poche du contrat, ce qu'il en est du Livret A, du LDDS et
+        du PEA, une méthode en quatre documents pour vérifier vous-même, un calcul chiffré, et les
+        options si le résultat ne vous convient pas. Nous ne nommons aucune entreprise : la méthode
+        vaut pour n'importe quel portefeuille.
       </p>
 
       <h2>Que devient l'argent de mon assurance vie ?</h2>
@@ -103,18 +103,17 @@ export function Corps() {
         >
           Revalorisation 2025 des contrats d'assurance-vie et de capitalisation
         </a>
-        . Autrement dit : dans l'ensemble du marché, la poche en euros — la moins lisible — pèse
-        nettement plus lourd que la poche en unités de compte.
+        . Dans l'ensemble du marché, la poche en euros, la moins lisible, pèse donc nettement plus
+        lourd que la poche en unités de compte.
       </p>
 
       <h3>Que finance un fonds en euros ?</h3>
       <p>
         Il finance ce que l'assureur achète avec l'argent de tous ses assurés : son{" "}
         <strong>actif général</strong>, un portefeuille unique et mutualisé. D'après l'ACPR, les
-        obligations en représentent environ 60 % des placements des assureurs-vie — c'est-à-dire des
+        obligations en représentent environ 60 % des placements des assureurs-vie, c'est-à-dire des
         prêts consentis à des États, à des entreprises, à des établissements financiers. Le reste
-        est réparti entre d'autres classes d'actifs. Pour vous, cela signifie trois choses concrètes
-        :
+        est réparti entre d'autres classes d'actifs. Pour vous, cela signifie trois choses :
       </p>
       <ul>
         <li>
@@ -131,7 +130,7 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        C'est aussi un angle mort possible du contrat « responsable » : nous en parlons dans{" "}
+        Un contrat « responsable » peut avoir là un angle mort : nous en parlons dans{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           notre guide pour choisir une assurance vie ISR
         </LienArticle>
@@ -148,7 +147,7 @@ export function Corps() {
         actifs détenus directement par les assureurs, comme des produits structurés.
       </p>
       <p>
-        C'est la poche la plus documentée : chaque fonds a son document d'informations clés, son
+        Cette poche est la plus documentée : chaque fonds a son document d'informations clés, son
         prospectus, ses rapports, son inventaire. Contrepartie connue : le capital n'est pas
         garanti.
       </p>
@@ -166,9 +165,9 @@ export function Corps() {
           l'Institut pour l'éducation financière du public
         </a>
         , l'émetteur n'intervient plus : acheter une action déjà cotée, c'est la racheter à un autre
-        porteur, pas alimenter directement l'entreprise. Cela ne rend pas votre choix anodin, mais
-        son effet est plus indirect et son ampleur débattue : mieux vaut le savoir avant de lire que
-        « votre épargne finance » telle ou telle activité.
+        porteur, sans alimenter directement l'entreprise. Votre choix garde une portée, mais son
+        effet est plus indirect et son ampleur débattue : mieux vaut le savoir avant de lire que «
+        votre épargne finance » telle ou telle activité.
       </p>
 
       <h2>Et mon Livret A, mon LDDS, mon PEA : que financent-ils ?</h2>
@@ -232,7 +231,10 @@ export function Corps() {
               en de tels titres
             </td>
             <td>Les lignes détenues en direct, ou l'inventaire des fonds et ETF choisis</td>
-            <td>Sur des titres déjà cotés, l'argent va à l'ancien porteur, pas à l'entreprise</td>
+            <td>
+              Sur des titres déjà cotés, l'argent va à l'ancien porteur et l'entreprise ne le reçoit
+              pas
+            </td>
           </tr>
         </tbody>
       </table>
@@ -277,8 +279,8 @@ export function Corps() {
 
       <h2>Comment savoir dans quoi mon contrat est investi ? La méthode des quatre pièces</h2>
       <p>
-        Quatre documents, du plus général au plus fin : le Relevé, les Supports, l'Inventaire, le
-        Rapport — la méthode des <strong>quatre pièces</strong>.
+        Quatre documents composent la méthode des <strong>quatre pièces</strong>, du plus général au
+        plus fin : le Relevé, les Supports, l'Inventaire, le Rapport.
       </p>
       <ol>
         <li>
@@ -314,7 +316,7 @@ export function Corps() {
           notamment les fonds détenus via un contrat d'assurance vie en unités de compte.
         </li>
         <li>
-          <strong>L'inventaire de chaque fonds.</strong> C'est l'étape la plus révélatrice. Le
+          <strong>L'inventaire de chaque fonds.</strong> Cette étape est la plus révélatrice. Le
           prospectus et les rapports de gestion publiés par la société de gestion détaillent ce que
           le fonds détient : lisez les dix premières positions, les secteurs et les pays. Notre{" "}
           <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
@@ -417,8 +419,8 @@ export function Corps() {
       <p>
         Deux enseignements, valables avec vos propres chiffres. La poche en euros, qui représente la
         moitié du contrat de Camille, pèse ici davantage que les trois fonds réunis : ignorer le
-        rapport de l'assureur reviendrait à laisser de côté l'essentiel du calcul. Et c'est le poids
-        dans le contrat qui compte, pas le pourcentage lu isolément. Le résultat n'est qu'un
+        rapport de l'assureur reviendrait à laisser de côté la plus grosse part du calcul. Ensuite,
+        chaque pourcentage se pondère par le poids du support dans le contrat. Le résultat reste un
         instantané : un inventaire d'aujourd'hui n'est pas celui de l'an prochain.
       </p>
 
@@ -444,7 +446,7 @@ export function Corps() {
             <td>
               <strong>L'inventaire du fonds</strong>
             </td>
-            <td>Les positions réellement détenues, par secteur et par pays</td>
+            <td>Les positions détenues, par secteur et par pays</td>
             <td>
               Un instantané ; les groupes diversifiés se classent selon leur activité principale
             </td>
@@ -454,9 +456,7 @@ export function Corps() {
               <strong>La politique d'exclusion du fonds</strong>
             </td>
             <td>Ce que le gérant s'interdit, au-delà de tout label</td>
-            <td>
-              Les seuils d'exclusion varient : lisez les pourcentages, pas seulement l'intitulé
-            </td>
+            <td>Les seuils d'exclusion varient : lisez les pourcentages en plus de l'intitulé</td>
           </tr>
           <tr>
             <td>
@@ -478,8 +478,7 @@ export function Corps() {
               Le degré de prise en compte des critères de durabilité, tel que déclaré par le gérant
             </td>
             <td>
-              Ce n'est pas un certificat d'absence d'exposition fossile (voir l'étude de l'AMF
-              ci-dessous)
+              Elle ne certifie pas l'absence d'exposition fossile (voir l'étude de l'AMF ci-dessous)
             </td>
           </tr>
           <tr>
@@ -566,7 +565,7 @@ export function Corps() {
             <td>Table rase possible, sur l'enveloppe de votre choix</td>
             <td>
               Les gains rachetés sont fiscalisés, et le contrat perd son ancienneté ; à réserver aux
-              cas où l'écart est réellement insupportable
+              cas où l'écart est insupportable
             </td>
           </tr>
           <tr>
@@ -587,19 +586,18 @@ export function Corps() {
       <h2>Vos questions sur ce que finance votre épargne</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Savoir ce que finance son épargne : une lecture de documents, pas un acte de foi</h2>
+      <h2>Savoir ce que finance son épargne passe par des documents publics ou à demander</h2>
       <p>
-        Vous avez maintenant la réponse à la question de départ : oui, on peut savoir ce que finance
-        son assurance vie, avec des degrés de précision différents. Les unités de compte se lisent
-        ligne à ligne dans l'inventaire des fonds. Le fonds en euros s'approche par le rapport
-        extra-financier de l'assureur. Le Livret A et le LDDS se lisent dans les publications de la
-        Caisse des dépôts, pour leur part centralisée. Rien de tout cela n'est réservé aux initiés :
-        ce sont des documents publics, ou à demander par écrit.
+        Oui, on peut savoir ce que finance son assurance vie, avec des degrés de précision
+        différents. Les unités de compte se lisent ligne à ligne dans l'inventaire des fonds. Le
+        fonds en euros s'approche par le rapport extra-financier de l'assureur. Le Livret A et le
+        LDDS se lisent dans les publications de la Caisse des dépôts, pour leur part centralisée.
+        Ces documents sont publics, ou s'obtiennent sur demande écrite.
       </p>
       <p>
-        Ne pas les ouvrir a un coût : la composition de votre épargne reste décidée par défaut, et
-        vous découvrez peut-être trop tard des lignes que vous n'auriez pas choisies. Le premier pas
-        est modeste : le relevé annuel, un support, un inventaire.
+        Tant que vous ne les ouvrez pas, la composition de votre épargne reste décidée par défaut,
+        et vous risquez de découvrir tard des lignes que vous n'auriez pas choisies. Pour commencer,
+        prenez le relevé annuel, un support et son inventaire.
       </p>
       <p>
         Pour la suite logique de cette lecture, notre{" "}

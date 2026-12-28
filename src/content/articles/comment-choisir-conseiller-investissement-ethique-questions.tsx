@@ -52,24 +52,23 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> avant de regarder un produit, vérifiez trois choses chez
-          votre conseiller. Qui il est : une inscription à l'ORIAS qui couvre l'activité proposée,
-          et la liste de ses partenaires. Comment il est payé : la nature de sa rémunération, puis
-          un chiffre en euros, avant toute signature. Ce qu'il fait de vos valeurs : le recueil de
-          vos préférences de durabilité et la vérification des fonds sur documents. Dix questions
-          suffisent, et les réponses attendues sont pour l'essentiel des obligations réglementaires.
-          Si elles restent floues, demandez l'écrit, comparez, et prenez le temps : en assurance
-          vie, vous avez trente jours après la conclusion pour renoncer.
+          Avant de regarder un produit, vérifiez trois choses chez votre conseiller. Qui il est :
+          une inscription à l'ORIAS qui couvre l'activité proposée, et la liste de ses partenaires.
+          Comment il est payé : la nature de sa rémunération, puis un chiffre en euros, avant toute
+          signature. Ce qu'il fait de vos valeurs : le recueil de vos préférences de durabilité et
+          la vérification des fonds sur documents. Dix questions suffisent, et les réponses
+          attendues sont pour l'essentiel des obligations réglementaires. Si elles restent floues,
+          demandez l'écrit, comparez, et prenez le temps : en assurance vie, vous avez trente jours
+          après la conclusion pour renoncer.
         </p>
       </div>
-
       <p>
         Vous avez décidé que votre épargne devait financer autre chose que ce qu'elle finance
         aujourd'hui. Mais entre la brochure d'une banque, le site d'un cabinet et la promesse d'une
         plateforme, une question passe avant celle du produit : à qui allez-vous demander ? La
         personne en face de vous filtre l'offre. Elle décide de ce qu'elle vous montre, de ce
-        qu'elle laisse de côté, et de la manière dont elle traduit votre mot « éthique » en critères
-        concrets. Or « éthique » est un mot du langage courant, pas un critère du{" "}
+        qu'elle laisse de côté, et de la manière dont elle traduit votre mot « éthique » en
+        critères. Or « éthique » est un mot du langage courant, absent des critères du{" "}
         <a href="https://www.orias.fr" target="_blank" rel="noreferrer">
           registre de l'ORIAS
         </a>
@@ -78,32 +77,29 @@ export function Corps() {
       </p>
       <p>
         Un « conseiller en investissement éthique » n'est pas une catégorie du registre : c'est une
-        spécialisation que le professionnel revendique. Ce qui est encadré, c'est son statut, la
-        transparence sur sa rémunération et sa manière de recueillir vos préférences. Cet article
-        vous donne dix questions à poser, avec la bonne réponse et le signal d'alerte pour chacune,
-        et les sources qui les fondent. Nous ne comparons pas ici les canaux (banque, cabinet,
-        plateforme) : c'est l'objet de notre article sur{" "}
+        spécialisation que le professionnel revendique. La loi encadre son statut, la transparence
+        sur sa rémunération et sa manière de recueillir vos préférences. La comparaison des canaux
+        (banque, cabinet, plateforme) fait l'objet de notre article sur{" "}
         <LienArticle slug="cgp-independant-vs-conseiller-bancaire-ethique">
           CGP ou conseiller bancaire
         </LienArticle>
-        . Ici, quel que soit le canal, on vérifie la personne.
+        . Quel que soit le canal, vérifiez la personne.
       </p>
-
       <h2>Pourquoi vérifier son conseiller avant de choisir un placement éthique ?</h2>
       <ul>
         <li>
-          <strong>Il détermine l'univers que vous voyez.</strong> Un professionnel qui travaille
-          avec un seul assureur ne peut vous montrer que sa gamme ; un autre en compare plusieurs.
-          Aucun n'est fautif par nature, mais vous devez savoir dans quel cas vous êtes.
+          Il détermine l'univers que vous voyez. Un professionnel qui travaille avec un seul
+          assureur ne peut vous montrer que sa gamme ; un autre en compare plusieurs. Aucun n'est
+          fautif par nature, mais vous devez savoir dans quel cas vous êtes.
         </li>
         <li>
-          <strong>Le mot « éthique » ne vous protège pas.</strong> Un fonds peut porter un label ou
-          un nom évocateur sans correspondre à ce que vous refusez de financer ; c'est le conseiller
-          qui, en pratique, le vérifie ou non.
+          Le mot « éthique » ne vous protège pas : un fonds peut porter un label ou un nom évocateur
+          sans correspondre à ce que vous refusez de financer ; c'est le conseiller qui, en
+          pratique, le vérifie ou non.
         </li>
         <li>
-          <strong>Le cadre existe, mais son application est inégale.</strong> Les préférences de
-          durabilité doivent être recueillies dans le conseil depuis août 2022. Dans{" "}
+          Le cadre existe, mais son application est inégale. Les préférences de durabilité doivent
+          être recueillies dans le conseil depuis août 2022. Dans{" "}
           <a
             href="https://www.amf-france.org/sites/institutionnel/files/private/2025-11/approche_acpr-amf_preferences_durabilite_public_0.pdf"
             target="_blank"
@@ -117,7 +113,6 @@ export function Corps() {
           95 % en moyenne dans les réseaux observés). Le constat ne désigne aucun acteur.
         </li>
       </ul>
-
       <h2>Comment vérifier le statut d'un conseiller avant le premier rendez-vous ?</h2>
       <p>
         Le{" "}
@@ -162,7 +157,6 @@ export function Corps() {
         intermédiaires en assurance à titre principal doivent suivre au moins quinze heures de
         formation continue par an, mais que l'ORIAS ne contrôle pas cette formation.
       </p>
-
       <h2>Quelles sont les 10 questions à poser à un conseiller en investissement éthique ?</h2>
       <p>Un professionnel sérieux a déjà une réponse prête à chacune, à l'oral ou par email.</p>
       <table>
@@ -216,7 +210,8 @@ export function Corps() {
               </strong>
             </td>
             <td>
-              Trois axes expliqués sans jargon ; trace écrite ; propositions reliées à mes réponses
+              Trois axes expliqués en termes simples ; trace écrite ; propositions reliées à mes
+              réponses
             </td>
             <td>Questionnaire expédié en quelques secondes, sans effet sur les propositions</td>
           </tr>
@@ -280,7 +275,7 @@ export function Corps() {
         détaille ce que la réponse devrait couvrir, et vous saurez si elle est à la hauteur. Trois
         autres questions méritent un éclairage.
       </p>
-      <h3>Question 2 : que doit vraiment vous dire un conseiller « indépendant » ?</h3>
+      <h3>Question 2 : que doit vous dire un conseiller « indépendant » ?</h3>
       <p>
         Le mot ne recouvre pas la même chose selon le régime. Pour un conseiller en investissements
         financiers,{" "}
@@ -307,7 +302,6 @@ export function Corps() {
         faut alors nommer), ou sur la base d'une analyse d'un nombre suffisant de contrats du
         marché. Aucun de ces cadres ne mesure la compétence en finance durable, d'où la question 6.
       </p>
-
       <h2>Comment un conseiller doit-il traiter vos préférences de durabilité ?</h2>
       <p>
         Depuis le 2 août 2022, les textes européens (MIF 2 pour les instruments financiers, DDA pour
@@ -332,31 +326,29 @@ export function Corps() {
         part d'« investissements durables » au sens du règlement SFDR, prise en compte des
         principales incidences négatives). Il recueille une proportion minimale pour les deux
         premiers axes, et les incidences retenues pour le troisième. Il doit expliquer ces notions
-        sans jargon et rester neutre pour ne pas influencer vos réponses.
+        en termes simples et rester neutre pour ne pas influencer vos réponses.
       </p>
       <p>Ce que cela change pour vous, d'après le document ACPR-AMF cité plus haut :</p>
       <ul>
         <li>
-          <strong>Répondre « non », ou ne pas répondre, vous rend « neutre ».</strong> Le
-          professionnel peut alors vous conseiller des produits avec ou sans caractéristiques de
-          durabilité. Si le sujet compte pour vous, dites-le et précisez ce que vous refusez de
-          financer.
+          Répondre « non », ou ne pas répondre, vous rend « neutre ». Le professionnel peut alors
+          vous conseiller des produits avec ou sans caractéristiques de durabilité. Si le sujet
+          compte pour vous, dites-le et précisez ce que vous refusez de financer.
         </li>
         <li>
-          <strong>Vos préférences passent après le reste de votre profil.</strong> Elles ne sont
-          traitées qu'une fois évaluées vos connaissances, votre situation financière et vos autres
-          objectifs : un critère éthique ne remplace pas votre tolérance au risque.
+          Vos préférences passent après le reste de votre profil. Elles ne sont traitées qu'une fois
+          évaluées vos connaissances, votre situation financière et vos autres objectifs : un
+          critère éthique ne remplace pas votre tolérance au risque.
         </li>
         <li>
-          <strong>Un produit qui n'y correspond pas ne peut pas vous être conseillé.</strong> Si
-          aucun ne convient, le professionnel peut vous proposer d'adapter vos préférences, vous
-          êtes libre de refuser, et l'adaptation doit être documentée dans le conseil formalisé.
+          Un produit qui n'y correspond pas ne peut pas vous être conseillé. Si aucun ne convient,
+          le professionnel peut vous proposer d'adapter vos préférences, vous êtes libre de refuser,
+          et l'adaptation doit être documentée dans le conseil formalisé.
         </li>
         <li>
-          <strong>Un label ne clôt pas le sujet.</strong> Les produits relevant du Label ISR ou de
-          Greenfin semblent pouvoir être considérés comme prenant en compte certaines incidences
-          négatives, mais cela ne dispense pas de vérifier qu'elles correspondent à ce que vous avez
-          exprimé.
+          Un label ne clôt pas le sujet. Les produits relevant du Label ISR ou de Greenfin semblent
+          pouvoir être considérés comme prenant en compte certaines incidences négatives, mais cela
+          ne dispense pas de vérifier qu'elles correspondent à ce que vous avez exprimé.
         </li>
       </ul>
       <p>
@@ -373,7 +365,6 @@ export function Corps() {
         </LienArticle>{" "}
         détaille ce que chaque réponse change dans l'offre qui vous est proposée.
       </p>
-
       <h2>Comment lire la rémunération d'un conseiller, en euros et sur votre durée ?</h2>
       <p>
         Pour un intermédiaire en assurance, l'article L.521-2 impose d'indiquer, avant la conclusion
@@ -442,11 +433,10 @@ export function Corps() {
         La proposition « sans frais d'entrée » coûte moins cher pendant une douzaine d'années ;
         au-delà, la A devient moins coûteuse, et les capitaux se rejoignent vers quinze ans. Aucune
         n'est « la bonne » en soi : tout dépend de la durée pendant laquelle vous gardez le contrat.
-        D'où les questions 3 et 7 : des euros sur votre durée, pas un pourcentage isolé. Hypothèse
-        illustrative : les performances passées ne préjugent pas des performances futures, et un
-        placement en unités de compte comporte un risque de perte en capital.
+        D'où les questions 3 et 7, qui demandent des euros sur votre durée. Hypothèse illustrative :
+        les performances passées ne préjugent pas des performances futures, et un placement en
+        unités de compte comporte un risque de perte en capital.
       </p>
-
       <h2>Que doit-on recevoir par écrit avant de signer ?</h2>
       <ul>
         <li>
@@ -494,9 +484,8 @@ export function Corps() {
         >
           article A.522-2
         </a>
-        ). C'est la réponse concrète à la question 10.
+        ). Cela répond à la question 10.
       </p>
-
       <h2>Que faire si les réponses restent floues ?</h2>
       <p>
         Le flou n'est pas une preuve de malhonnêteté, mais il vous autorise à ralentir. Retenez la
@@ -551,24 +540,22 @@ export function Corps() {
         </a>{" "}
         qui est compétent ; il ne traite ni l'assurance vie, ni la banque, ni la fiscalité.
       </p>
-
       <h2>Vos questions sur le choix d'un conseiller en investissement éthique</h2>
       <FaqArticle items={meta.faq!} />
-
-      <h2>Choisir son conseiller : ce que vous retenez, et la suite logique</h2>
+      <h2>Vérifiez le statut et la rémunération avant de parler produits</h2>{" "}
       <p>
-        <strong>La réponse :</strong> on choisit un conseiller en investissement éthique en
-        vérifiant d'abord ce qui est vérifiable (l'inscription à l'ORIAS, les partenaires, la
-        rémunération), puis ce qui l'est moins (la manière dont il traite vos valeurs), le tout sur
-        documents. Aucun label ne le fait à votre place.
+        {" "}
+        On choisit un conseiller en investissement éthique en vérifiant d'abord ce qui est
+        vérifiable (l'inscription à l'ORIAS, les partenaires, la rémunération), puis ce qui l'est
+        moins (la manière dont il traite vos valeurs), le tout sur documents. Aucun label ne le fait
+        à votre place.
       </p>
       <p>
-        <strong>Le coût de l'inaction :</strong> signer sans ces questions, c'est accepter un
-        produit dont vous ne connaissez ni le coût total, ni la base du conseil, ni la façon dont
-        vos préférences ont été prises en compte.
+        Signer sans ces questions, c'est accepter un produit dont vous ne connaissez ni le coût
+        total, ni la base du conseil, ni la façon dont vos préférences ont été prises en compte.
       </p>
       <p>
-        <strong>La suite logique :</strong> pour préparer vos documents, lisez{" "}
+        Pour préparer vos documents, lisez{" "}
         <LienArticle slug="bilan-patrimonial-investissement-ethique-rendez-vous">
           le déroulé d'un bilan patrimonial éthique
         </LienArticle>

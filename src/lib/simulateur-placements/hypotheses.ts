@@ -82,7 +82,7 @@ export const ASSURANCE_VIE_PFL_AVANT_2017 = {
 // docs/simulateur-projection-moteur.md. En PER assurantiel, pas de PS
 // annuels sur le fonds euros : PS dus à la sortie.
 export const PER_SOURCE =
-  "impots.gouv.fr — Plan d'épargne retraite ; CGI art. 163 quatervicies. Modèle simplifié, sortie en capital uniquement.";
+  "impots.gouv.fr, Plan d'épargne retraite ; CGI art. 163 quatervicies. Modèle simplifié, sortie en capital uniquement.";
 
 // TMI proposées dans l'UI (barème 2026 — tranches marginales usuelles).
 export const TMI_DISPONIBLES_PCT = [0, 11, 30, 41, 45];
@@ -110,7 +110,7 @@ export const RENDEMENTS: Record<"uc" | "fondsEuros", HypotheseRendement> = {
     minPct: 0,
     maxPct: 12,
     source:
-      "Hypothèse de la simulation de référence du cabinet (BIG, 2026) : 7,00 %/an net UC. Hypothèse méthodologique éditable — les performances passées ne préjugent pas des performances futures.",
+      "Hypothèse de la simulation de référence du cabinet (BIG, 2026) : 7,00 %/an net UC. Hypothèse méthodologique éditable. Les performances passées ne préjugent pas des performances futures.",
     statut: "À VALIDER",
   },
   fondsEuros: {
@@ -118,7 +118,7 @@ export const RENDEMENTS: Record<"uc" | "fondsEuros", HypotheseRendement> = {
     minPct: 0,
     maxPct: 5,
     source:
-      "Hypothèse de la simulation de référence du cabinet (BIG, 2026) : 3,50 %/an net fonds euros. ⚠ Le rendement réellement servi par Suravenir (Patrimoine Vie Plus) est à confirmer chaque année — À VALIDER.",
+      "Hypothèse de la simulation de référence du cabinet (BIG, 2026) : 3,50 %/an net fonds euros. ⚠ Le rendement réellement servi par Suravenir (Patrimoine Vie Plus) est à confirmer chaque année (À VALIDER).",
     statut: "À VALIDER",
   },
 };

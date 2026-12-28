@@ -15,7 +15,7 @@ export const meta: ArticleMeta = {
   faq: [
     {
       q: "Existe-t-il un PER 100 % éthique ?",
-      a: "Non, pas au sens d'une catégorie officielle : les labels publics (ISR, Greenfin) s'attribuent à des fonds, pas à des contrats. Le caractère responsable d'un PER dépend des supports qu'il contient, de sa gestion pilotée par défaut et, en assurance, de son fonds en euros, investi dans l'actif général de l'assureur, dont vous ne choisissez pas la composition. Le bon réflexe : mesurer, contrat par contrat, la part réellement labellisée.",
+      a: "Non, pas au sens d'une catégorie officielle : les labels publics (ISR, Greenfin) s'attribuent à des fonds, pas à des contrats. Le caractère responsable d'un PER dépend des supports qu'il contient, de sa gestion pilotée par défaut et, en assurance, de son fonds en euros, investi dans l'actif général de l'assureur, dont vous ne choisissez pas la composition. Le bon réflexe : mesurer, contrat par contrat, la part labellisée.",
     },
     {
       q: "Quelle part d'ISR faut-il exiger dans la gestion pilotée d'un PER ?",
@@ -45,19 +45,19 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> aucun PER n'est « éthique » par nature : la loi ne connaît
-          que des enveloppes, des fonds labellisés et des profils de gestion. Pour choisir, sept
-          critères se vérifient sur pièces : la profondeur réelle de la gamme responsable, le
-          contenu de la gestion pilotée, les frais d'entrée, les frais de gestion, la
-          désensibilisation à l'approche de la retraite, la transférabilité et la qualité de
-          l'information. Ce qui pèse le plus dans la comparaison : la gestion pilotée par défaut, le
-          cumul des frais et la facilité de partir. Un gabarit à remplir vous attend plus bas.
+          <strong>Aucun PER n'est « éthique » par nature :</strong> la loi ne connaît que des
+          enveloppes, des fonds labellisés et des profils de gestion. Pour choisir, sept critères se
+          vérifient sur pièces : la profondeur de la gamme responsable, le contenu de la gestion
+          pilotée, les frais d'entrée, les frais de gestion, la désensibilisation à l'approche de la
+          retraite, la transférabilité et la qualité de l'information. Ce qui pèse le plus dans la
+          comparaison : la gestion pilotée par défaut, le cumul des frais et la facilité de partir.
+          Un gabarit à remplir vous attend plus bas.
         </p>
       </div>
 
       <p>
         Vous avez sous les yeux trois brochures de « PER responsable ». Chacune affiche un logo, un
-        mot (« ISR », « durable », « impact »), un avantage fiscal en gros caractères — et aucune ne
+        mot (« ISR », « durable », « impact »), un avantage fiscal en gros caractères, et aucune ne
         vous dit ce qu'il faut regarder pour les départager. Le doute est légitime : un PER, c'est
         de l'argent bloqué jusqu'à la retraite, donc des entreprises financées pendant vingt ou
         trente ans. Se tromper de contrat coûte cher, en frais comme en cohérence.
@@ -74,13 +74,13 @@ export function Corps() {
           l'AMF
         </a>
         . Le PER individuel peut prendre la forme d'un contrat d'assurance vie ou d'un
-        compte-titres. Quant au qualificatif « éthique », il ne désigne aucune catégorie juridique :
-        cet article s'occupe donc de ce qui se mesure.
+        compte-titres. Quant au qualificatif « éthique », il ne désigne aucune catégorie juridique.
+        Nous nous en tenons donc à ce qui se mesure.
       </p>
       <p>
-        Ici : sept critères de comparaison, l'arbitrage entre gestion pilotée et gestion libre, les
-        pièges, un cas chiffré sur les frais et la marche à suivre pour transférer un ancien
-        contrat. La fiscalité et les plafonds sont traités dans{" "}
+        Au programme, sept critères de comparaison, l'arbitrage entre gestion pilotée et gestion
+        libre, les pièges, un cas chiffré sur les frais et la marche à suivre pour transférer un
+        ancien contrat. La fiscalité et les plafonds sont traités dans{" "}
         <LienArticle slug="per-ethique-optimiser-retraite">
           comment optimiser sa retraite avec un PER éthique
         </LienArticle>
@@ -93,8 +93,8 @@ export function Corps() {
 
       <h2>Existe-t-il des PER « éthiques » au sens de la loi ?</h2>
       <p>
-        Non, et la nuance est décisive. Il n'existe pas de label public « PER éthique » : les labels
-        de l'État, comme le Label ISR, se décernent à des <em>fonds</em>, dont la{" "}
+        Non. Il n'existe pas de label public « PER éthique » : les labels de l'État, comme le Label
+        ISR, se décernent à des <em>fonds</em>, dont la{" "}
         <a
           href="https://www.lelabelisr.fr/comment-investir/fonds-labellises/"
           target="_blank"
@@ -103,14 +103,14 @@ export function Corps() {
           liste officielle est publique
         </a>
         . Un PER est une enveloppe : elle fixe la mécanique fiscale, le blocage et les modalités de
-        sortie. Le contenu — fonds en euros, unités de compte, gestion pilotée — fait l'éthique, ou
-        non.
+        sortie. L'éthique, quand il y en a, vient du contenu : fonds en euros, unités de compte,
+        gestion pilotée.
       </p>
       <p>
         La loi pose des repères, moins uniformes qu'on le croit. Pour l'assurance vie multisupport,
         l'article L131-1-2 du Code des assurances impose de référencer une unité de compte solidaire
         et, pour chaque label public de transition écologique ou d'ISR, au moins une unité de compte
-        labellisée — mais le même article précise qu'il ne s'applique pas aux contrats dont
+        labellisée. Le même article précise toutefois qu'il ne s'applique pas aux contrats dont
         l'exécution est liée à la cessation d'activité professionnelle (
         <a
           href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038507523"
@@ -157,11 +157,11 @@ export function Corps() {
         portefeuille diversifié.
       </p>
 
-      <h3>2. La gestion pilotée : quelle part responsable réellement ?</h3>
+      <h3>2. La gestion pilotée : quelle part responsable ?</h3>
       <p>
-        C'est le critère qui compte le plus, parce que c'est le mode par défaut. Demandez, pour
-        chaque profil et chaque horizon, la composition exacte de la grille et le poids de chaque
-        fonds ; calculez la part de fonds labellisés. Nous y revenons dans la section suivante.
+        Ce critère compte le plus, parce qu'il s'agit du mode par défaut. Demandez, pour chaque
+        profil et chaque horizon, la composition exacte de la grille et le poids de chaque fonds ;
+        calculez la part de fonds labellisés. Nous y revenons dans la section suivante.
       </p>
 
       <h3>3. Les frais d'entrée : combien prélevés sur chaque versement ?</h3>
@@ -203,7 +203,7 @@ export function Corps() {
           article L224-3
         </a>
         ). Ce mécanisme est utile, mais il déplace aussi votre épargne : ce qui remplace les actions
-        dans la grille — fonds en euros, monétaire, obligations — n'est pas forcément labellisé.
+        dans la grille (fonds en euros, monétaire, obligations) n'est pas forcément labellisé.
         Demandez le calendrier de bascule et la nature des supports de sécurisation.
       </p>
 
@@ -224,10 +224,10 @@ export function Corps() {
         >
           article L224-29
         </a>
-        ) : lisez-la avant de signer, pas après. Pour vos fonds finalistes, ouvrez le document
-        d'informations clés et l'inventaire du portefeuille, et lisez{" "}
+        ) : lisez-la avant de signer. Pour vos fonds finalistes, ouvrez le document d'informations
+        clés et l'inventaire du portefeuille, et lisez{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
-          ce que le Label ISR garantit vraiment
+          ce que le Label ISR garantit
         </LienArticle>{" "}
         pour savoir quoi attendre d'un fonds labellisé. Si vous passez par un intermédiaire, sachez
         que depuis août 2022 le cadre européen l'oblige à tenir compte de vos préférences de
@@ -245,7 +245,7 @@ export function Corps() {
       <h3>Le gabarit : une grille de comparaison à remplir vous-même</h3>
       <p>
         Recopiez ce tableau pour chaque contrat comparé, avec le document de référence en regard de
-        chaque ligne. Une case que le gestionnaire ne sait pas remplir est un signal, pas un détail.
+        chaque ligne. Une case que le gestionnaire ne sait pas remplir doit vous alerter.
       </p>
       <table>
         <thead>
@@ -330,8 +330,8 @@ export function Corps() {
       </table>
       <p>
         Pour chiffrer vos propres hypothèses de versement, de durée et de rendement, le{" "}
-        <a href="/outils/per-isr">simulateur PER responsable</a> donne des pistes illustratives, pas
-        des promesses.
+        <a href="/outils/per-isr">simulateur PER responsable</a> donne des pistes illustratives,
+        sans rien promettre.
       </p>
 
       <h2>Gestion pilotée ou gestion libre pour un PER responsable ?</h2>
@@ -362,8 +362,8 @@ export function Corps() {
         >
           son explication de la gestion pilotée
         </a>{" "}
-        que celle-ci ne garantit ni ne protège le capital investi, et le profil par défaut est un
-        réglage de risque, pas un filtre éthique.
+        que celle-ci ne garantit ni ne protège le capital investi, et le profil par défaut règle le
+        risque sans rien filtrer sur le plan éthique.
       </p>
       <p>
         S'y ajoute une règle récente : l'arrêté du 1er juillet 2024, en vigueur depuis le 24 octobre
@@ -516,9 +516,9 @@ export function Corps() {
         </strong>{" "}
         Camille, 40 ans, verse 10 000 € à l'ouverture d'un PER puis 200 € par mois jusqu'à ses 62
         ans, soit 22 ans et 62 800 € de versements. Hypothèse de rendement : 4 % par an avant tous
-        frais, un niveau volontairement modéré qui n'a pas vocation à prédire les marchés — c'est
-        l'écart entre deux contrats qui compte ici, pas le niveau absolu. Elle compare deux contrats
-        aux supports comparables :
+        frais, un niveau volontairement modéré qui n'a pas vocation à prédire les marchés : on
+        regarde ici l'écart entre deux contrats. Elle compare deux contrats aux supports comparables
+        :
       </p>
       <table>
         <thead>
@@ -574,14 +574,13 @@ export function Corps() {
         >
           page de l'AMF
         </a>
-        . Un mauvais choix se corrige par un transfert, pas par un rachat.
+        . Un mauvais choix se corrige par un transfert.
       </p>
 
       <h2>Comment transférer un ancien PER ou PERP vers un PER plus responsable ?</h2>
       <p>
-        Bonne nouvelle : le PER est transférable, et l'un de ses avantages structurels est de
-        permettre de changer de contrat. Quatre temps suffisent :{" "}
-        <strong>Relever, Comparer, Demander, Contrôler</strong>.
+        Le PER est transférable, et l'un de ses avantages structurels est de permettre de changer de
+        contrat. Quatre temps suffisent : <strong>Relever, Comparer, Demander, Contrôler</strong>.
       </p>
       <ol>
         <li>
@@ -657,21 +656,21 @@ export function Corps() {
       <h2>Vos questions sur le choix d'un PER responsable</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Un PER responsable se choisit sur pièces, pas sur la couverture</h2>
+      <h2>Gestion pilotée, frais et sortie départagent deux PER</h2>
       <p>
-        Il n'y a pas de « meilleur PER éthique » en soi, mais sept critères qui permettent de
-        comparer honnêtement deux contrats. Le plus révélateur n'est pas la gamme mise en avant :
-        c'est la gestion pilotée par défaut, le cumul des frais et la facilité de partir.
+        Il n'y a pas de « meilleur PER éthique » en soi. Sept critères permettent de comparer
+        honnêtement deux contrats, et la gestion pilotée par défaut, le cumul des frais et la
+        facilité de partir en disent plus que la gamme mise en avant.
       </p>
       <p>
-        Attendre a un coût : chaque année dans un contrat mal choisi, ce sont des frais qui
-        s'accumulent et des entreprises non choisies qui sont financées. La première étape :
-        remplissez le gabarit pour le contrat que vous détenez ou que l'on vous propose, puis, pour
-        la fiscalité et le dimensionnement de vos versements,{" "}
+        Chaque année passée dans un contrat mal choisi, les frais s'accumulent et votre épargne
+        finance des entreprises que vous n'avez pas choisies. Commencez par remplir le gabarit pour
+        le contrat que vous détenez ou que l'on vous propose. Pour la fiscalité et le
+        dimensionnement de vos versements, voyez{" "}
         <LienArticle slug="per-ethique-optimiser-retraite">
           l'article sur l'optimisation d'un PER éthique
-        </LienArticle>{" "}
-        prolonge exactement là où celui-ci s'arrête.
+        </LienArticle>
+        .
       </p>
       <p>
         Et si vous préférez faire ces vérifications accompagné, vous pouvez échanger avec un

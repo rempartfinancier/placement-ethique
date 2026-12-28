@@ -49,14 +49,13 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> il n'existe pas de « meilleur canal » pour souscrire une
-          assurance vie ISR, il existe un canal adapté à votre besoin de conseil. Le courtier en
-          ligne est souvent le plus économe en frais mais vous laisse seul pour le choix des fonds
-          ISR ; la banque ou l'agence est simple et familière, avec une gamme parfois réduite et des
-          frais négociables ; le conseiller en gestion de patrimoine apporte du temps et de la
-          méthode contre une rémunération qu'il faut chiffrer. Ce qui compte n'est pas le canal mais
-          trois chiffres que vous devez obtenir par écrit : les frais annuels totaux, le nombre de
-          fonds labellisés réellement accessibles, et la rémunération du distributeur.
+          <strong>Le bon canal dépend de votre besoin de conseil.</strong> Aucun n'est le meilleur
+          dans tous les cas. Le courtier en ligne est souvent le plus économe en frais mais vous
+          laisse seul pour le choix des fonds ISR ; la banque ou l'agence est simple et familière,
+          avec une gamme parfois réduite et des frais négociables ; le conseiller en gestion de
+          patrimoine apporte du temps et de la méthode contre une rémunération qu'il faut chiffrer.
+          Dans tous les cas, obtenez par écrit trois chiffres : les frais annuels totaux, le nombre
+          de fonds labellisés accessibles, et la rémunération du distributeur.
         </p>
       </div>
 
@@ -64,26 +63,24 @@ export function Corps() {
         Vous avez décidé d'ouvrir une assurance vie avec des supports responsables. Reste à choisir
         la porte d'entrée : la banque où vous avez déjà vos comptes, une plateforme en ligne qui
         affiche des frais bas, ou un conseiller indépendant. Chacun vous dira que son offre est la
-        plus adaptée, et chacun a un intérêt dans la réponse. Cet article met les trois canaux côte
-        à côte, sur des critères que vous pouvez vérifier vous-même.
+        plus adaptée, et chacun a un intérêt dans la réponse.
       </p>
       <p>
-        Une précision de méthode. Nous sommes un cabinet qui distribue des contrats d'assurance vie :
-        nous avons donc un intérêt dans la comparaison, et nous le disons. Nous ne nommons ni contrat
-        ni distributeur ; nous décrivons des mécanismes, des questions à poser et des documents à
-        demander. Les chiffres cités viennent de sources publiques datées, et lorsque nous n'avons
-        pas de chiffre vérifiable, nous le disons. Rien ne vaut la lecture des documents du contrat
-        que vous envisagez.
+        Nous sommes un cabinet qui distribue des contrats d'assurance vie : nous avons donc un
+        intérêt dans la comparaison, et nous le disons. Nous ne nommons ni contrat ni distributeur ;
+        nous décrivons des mécanismes, des questions à poser et des documents à demander. Les
+        chiffres cités viennent de sources publiques datées, et lorsque nous n'avons pas de chiffre
+        vérifiable, nous le disons. Lisez les documents du contrat que vous envisagez.
       </p>
 
       <h2>Ce que le canal change, et ce qu'il ne change pas</h2>
       <p>
-        Avant de comparer, séparons ce qui dépend du contrat de ce qui dépend du canal. Le canal
-        détermine qui vous conseille, quelle gamme vous est présentée, et à quel prix se rajoute
-        éventuellement ce conseil. Il ne change pas les règles de base de l'assurance vie : la
-        fiscalité, le délai de renonciation de 30 jours calendaires, le Label ISR attribué aux fonds
-        et non aux contrats. Deux personnes qui ouvrent le même contrat par deux canaux différents
-        ont les mêmes droits ; elles n'ont pas forcément les mêmes frais, ni la même information.
+        Une partie des différences vient du contrat, une autre du canal. Le canal détermine qui vous
+        conseille, quelle gamme vous est présentée, et à quel prix se rajoute éventuellement ce
+        conseil. Il ne change pas les règles de base de l'assurance vie : la fiscalité, le délai de
+        renonciation de 30 jours calendaires, le Label ISR attribué aux fonds et non aux contrats.
+        Deux personnes qui ouvrent le même contrat par deux canaux différents ont les mêmes droits ;
+        elles n'ont pas forcément les mêmes frais, ni la même information.
       </p>
       <table>
         <thead>
@@ -134,21 +131,22 @@ export function Corps() {
           traditionnels.
         </li>
         <li>
-          <strong>L'étendue de l'univers.</strong> Une architecture ouverte permet souvent d'accéder à
-          des fonds de nombreuses sociétés de gestion, donc à un choix plus large de fonds
+          <strong>L'étendue de l'univers.</strong> Une architecture ouverte permet souvent d'accéder
+          à des fonds de nombreuses sociétés de gestion, donc à un choix plus large de fonds
           labellisés.
         </li>
         <li>
-          <strong>L'autonomie.</strong> Vous gérez vos arbitrages quand vous voulez, sans rendez-vous.
+          <strong>L'autonomie.</strong> Vous gérez vos arbitrages quand vous voulez, sans
+          rendez-vous.
         </li>
       </ul>
       <h3>Ce qu'il ne fait pas pour vous</h3>
       <ul>
         <li>
           <strong>Le tri des fonds ISR.</strong> Un catalogue de plusieurs centaines de supports ne
-          dit pas lesquels sont réellement exigeants. Il vous appartient de lire les DIC, de
-          vérifier le Label ISR sur la liste officielle et de comparer les frais courants. Notre
-          méthode pour cela est détaillée dans{" "}
+          dit pas lesquels sont exigeants. Il vous appartient de lire les DIC, de vérifier le Label
+          ISR sur la liste officielle et de comparer les frais courants. Notre méthode pour cela est
+          détaillée dans{" "}
           <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
             comment repérer le greenwashing d'un fonds
           </LienArticle>
@@ -157,7 +155,7 @@ export function Corps() {
         <li>
           <strong>Le questionnaire de durabilité.</strong> Vous y répondez seul. Les distributeurs
           sans conseil ont des obligations différentes de celles d'un distributeur qui conseille :
-          vérifiez ce que le site vous propose réellement, et comment vos réponses sont utilisées.
+          vérifiez ce que le site vous propose, et comment vos réponses sont utilisées.
         </li>
         <li>
           <strong>La cohérence d'ensemble.</strong> Personne ne vous dira que votre épargne
@@ -171,7 +169,7 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Verdict général : si vous savez ce que vous cherchez, que vous êtes prêt à lire les DIC et à
+        En pratique, si vous savez ce que vous cherchez, que vous êtes prêt à lire les DIC et à
         suivre vos supports chaque année, le canal en ligne est le plus économe. Si vous n'avez pas
         le temps ou la confiance pour le faire, l'économie de frais peut être annulée par une
         mauvaise allocation.
@@ -194,10 +192,9 @@ export function Corps() {
           et les versements sont simples.
         </li>
         <li>
-          <strong>La négociabilité.</strong> Les frais d'entrée affichés sont un plafond, pas un
-          tarif : ABE Infoservice (Banque de France) indique que certains frais, comme
-          les frais d'entrée, se négocient. Demander une réduction est légitime, surtout pour un
-          versement conséquent.
+          <strong>La négociabilité.</strong> Les frais d'entrée affichés sont un plafond : ABE
+          Infoservice (Banque de France) indique que certains frais, comme les frais d'entrée, se
+          négocient. Demander une réduction est légitime, surtout pour un versement conséquent.
         </li>
       </ul>
       <h3>Les limites à surveiller</h3>
@@ -209,28 +206,28 @@ export function Corps() {
           concentrer votre épargne sur les sociétés de gestion du groupe.
         </li>
         <li>
-          <strong>Des frais plus élevés en moyenne.</strong> Frais sur versement et de gestion
-          sont souvent supérieurs à ceux du canal en ligne. L'écart, répété sur quinze ans, pèse :
-          notre calcul illustratif dans{" "}
+          <strong>Des frais plus élevés en moyenne.</strong> Frais sur versement et de gestion sont
+          souvent supérieurs à ceux du canal en ligne. L'écart, répété sur quinze ans, pèse : notre
+          calcul illustratif dans{" "}
           <LienArticle slug="assurance-vie-isr-frais-reels-combien-ca-coute">
             l'article sur le coût réel d'une assurance vie ISR
           </LienArticle>{" "}
-          chiffre à environ 15 000 € l'écart entre un montage à près de 2,5 % par an et un
-          montage à un peu plus de 1 % sur 50 000 €.
+          chiffre à environ 15 000 € l'écart entre un montage à près de 2,5 % par an et un montage à
+          un peu plus de 1 % sur 50 000 €.
         </li>
         <li>
-          <strong>Des objectifs commerciaux.</strong> Le conseiller d'agence peut avoir des objectifs
-          de vente de produits maison. Demandez qui le rémunère et comment : l'obligation de
-          transparence existe, utilisez-la.
+          <strong>Des objectifs commerciaux.</strong> Le conseiller d'agence peut avoir des
+          objectifs de vente de produits maison. Demandez qui le rémunère et comment : l'obligation
+          de transparence existe, utilisez-la.
         </li>
         <li>
           <strong>Le conseil sur l'ISR variable.</strong> La connaissance fine des labels et de la
-          classification SFDR n'est pas homogène d'un conseiller à l'autre ; posez les questions
-          de notre liste plus bas.
+          classification SFDR n'est pas homogène d'un conseiller à l'autre ; posez les questions de
+          notre liste plus bas.
         </li>
       </ul>
       <p>
-        Verdict général : un bon choix si vous voulez de la simplicité et que la gamme ISR proposée
+        La banque est un bon choix si vous voulez de la simplicité et que la gamme ISR proposée
         résiste à la vérification. Négociez les frais, demandez la liste complète des supports
         labellisés, et n'acceptez pas une réponse du type « notre fonds est responsable » sans
         document.
@@ -260,27 +257,26 @@ export function Corps() {
         </li>
         <li>
           <strong>Un accompagnement dans le temps.</strong> Arbitrages, suivi des labels, revue de
-          la clause bénéficiaire : le suivi est un vrai service si le conseiller le fait
-          effectivement.
+          la clause bénéficiaire : le suivi est un vrai service si le conseiller l'assure.
         </li>
       </ul>
       <h3>Les points de vigilance</h3>
       <ul>
         <li>
           <strong>La rémunération.</strong> Elle peut prendre la forme de frais d'entrée, de
-          rétrocessions sur les frais de gestion ou d'honoraires. Le conseiller doit vous
-          l'indiquer avant la souscription. Notre article{" "}
+          rétrocessions sur les frais de gestion ou d'honoraires. Le conseiller doit vous l'indiquer
+          avant la souscription. Notre article{" "}
           <LienArticle slug="frais-conseiller-gestion-patrimoine-independant">
             sur les frais d'un conseiller en gestion de patrimoine indépendant
           </LienArticle>{" "}
           détaille les modèles.
         </li>
         <li>
-          <strong>L'indépendance réelle.</strong> Le mot « indépendant » dans un nom commercial ne
-          garantit pas, à lui seul, un conseil indépendant au sens réglementaire (qui interdit de
-          conserver des rétrocessions sur les placements financiers) : demandez
-          combien d'assureurs partenaires et combien de contrats le conseiller peut effectivement
-          vous proposer, et selon quelle logique ils ont été choisis.
+          <strong>L'indépendance.</strong> Le mot « indépendant » dans un nom commercial ne garantit
+          pas, à lui seul, un conseil indépendant au sens réglementaire (qui interdit de conserver
+          des rétrocessions sur les placements financiers) : demandez combien d'assureurs
+          partenaires et combien de contrats le conseiller peut effectivement vous proposer, et
+          selon quelle logique ils ont été choisis.
         </li>
         <li>
           <strong>Le statut.</strong> Un intermédiaire d'assurance doit être immatriculé à l'ORIAS
@@ -292,10 +288,11 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Verdict général : un canal pertinent si votre situation est complexe, si vous voulez
-        déléguer le tri des fonds ISR ou si vous cherchez une vision d'ensemble. Comparez toujours le
-        coût total avec celui d'une souscription en ligne : l'écart est le prix du conseil, et
-        c'est à vous de juger s'il en vaut la peine. Nous comparons en détail les deux approches dans{" "}
+        Le conseiller est un canal pertinent si votre situation est complexe, si vous voulez
+        déléguer le tri des fonds ISR ou si vous cherchez une vision d'ensemble. Comparez toujours
+        le coût total avec celui d'une souscription en ligne : l'écart est le prix du conseil, et
+        c'est à vous de juger s'il en vaut la peine. Nous comparons en détail les deux approches
+        dans{" "}
         <LienArticle slug="cgp-independant-vs-conseiller-bancaire-ethique">
           CGP indépendant ou conseiller bancaire : le comparatif
         </LienArticle>
@@ -304,9 +301,8 @@ export function Corps() {
 
       <h2>Les trois canaux côte à côte</h2>
       <p>
-        Ce tableau synthétise des tendances générales. Il ne décrit aucun acteur en particulier :
-        chaque contrat et chaque distributeur diffère, et les moyennes ne valent pas pour votre
-        dossier.
+        Le tableau donne des tendances générales. Il ne décrit aucun acteur en particulier : chaque
+        contrat et chaque distributeur diffère, et les moyennes ne valent pas pour votre dossier.
       </p>
       <table>
         <thead>
@@ -340,13 +336,13 @@ export function Corps() {
             <td>Tri des fonds ISR</td>
             <td>À votre charge</td>
             <td>Variable selon le conseiller</td>
-            <td>Au cœur de la prestation, à vérifier</td>
+            <td>Partie centrale de la prestation, à vérifier</td>
           </tr>
           <tr>
             <td>Conseil sur la situation d'ensemble</td>
             <td>Peu ou pas</td>
             <td>Limité à l'offre de l'établissement</td>
-            <td>Oui, c'est le cœur du service</td>
+            <td>Oui, c'est l'objet même du service</td>
           </tr>
           <tr>
             <td>Suivi dans le temps</td>
@@ -395,8 +391,8 @@ export function Corps() {
           frais associés ?
         </li>
         <li>
-          Comment mes <strong>préférences de durabilité</strong> ont-elles été prises en compte
-          dans la proposition ?
+          Comment mes <strong>préférences de durabilité</strong> ont-elles été prises en compte dans
+          la proposition ?
         </li>
         <li>
           Qui <strong>vous rémunère</strong>, et comment (frais, rétrocessions, honoraires) ?
@@ -405,7 +401,7 @@ export function Corps() {
           Quel est votre <strong>numéro ORIAS</strong> et votre catégorie d'intermédiaire ?
         </li>
         <li>
-          Quelle est la <strong>fréquence du suivi</strong> et que contient-il concrètement ?
+          Quelle est la <strong>fréquence du suivi</strong> et que contient-il ?
         </li>
         <li>
           Que se passe-t-il si un fonds <strong>perd son label</strong> ou change de stratégie ?
@@ -422,9 +418,9 @@ export function Corps() {
       <h2>Un exemple chiffré : ce que représente l'écart de canal sur 15 ans</h2>
       <p>
         L'exemple suivant est purement illustratif : il ne décrit aucun contrat réel et ne constitue
-        pas une prévision de rendement. Il montre seulement l'effet cumulé d'écarts de frais
-        annuels. Hypothèse : un versement unique de 50 000 €, un rendement brut annuel identique de
-        4 % dans les trois cas, sans autre versement, sur 15 ans, avant fiscalité.
+        pas une prévision de rendement. Il montre l'effet cumulé d'écarts de frais annuels.
+        Hypothèse : un versement unique de 50 000 €, un rendement brut annuel identique de 4 % dans
+        les trois cas, sans autre versement, sur 15 ans, avant fiscalité.
       </p>
       <table>
         <thead>
@@ -461,9 +457,9 @@ export function Corps() {
         de grandeur explique pourquoi nous insistons sur le chiffre « frais annuels totaux » : il
         pèse plus lourd que la plupart des choix de fonds. Il explique aussi pourquoi le conseil
         peut valoir son prix, ou ne pas le valoir : la différence se joue sur la qualité de
-        l'allocation et du suivi, qu'aucun tableau ne remplace. Pour mesurer cet effet avec vos propres
-        hypothèses, utilisez notre{" "}
-        <a href="/outils/simulateur">simulateur de projection</a>.
+        l'allocation et du suivi, qu'aucun tableau ne remplace. Pour mesurer cet effet avec vos
+        propres hypothèses, utilisez notre <a href="/outils/simulateur">simulateur de projection</a>
+        .
       </p>
 
       <h2>Les pièges propres à chaque canal, et comment les contourner</h2>
@@ -471,44 +467,43 @@ export function Corps() {
         Chaque canal a son angle mort. Les connaître avant de choisir évite de les découvrir à la
         première relecture annuelle.
       </p>
-      <h3>En ligne : le piège de l'abondance</h3>
+      <h3>En ligne : trop de supports</h3>
       <p>
         Face à plusieurs centaines de supports, la tentation est de choisir sur un critère simple :
         la performance des douze derniers mois, ou un nom qui sonne responsable. Or une performance
-        passée ne préjuge pas de la suivante, et un nom n'est pas une garantie. Une méthode
-        sobre consiste à partir de vos critères (exclusions, thème, niveau de risque), à filtrer sur
-        le Label ISR puis sur la classification SFDR, à lire le DIC des deux ou trois fonds restants,
+        passée ne préjuge pas de la suivante, et un nom n'est pas une garantie. Une méthode sobre
+        consiste à partir de vos critères (exclusions, thème, niveau de risque), à filtrer sur le
+        Label ISR puis sur la classification SFDR, à lire le DIC des deux ou trois fonds restants,
         et à comparer leurs frais courants. Comptez une heure par fonds la première fois ; c'est le
-        prix de l'autonomie. Notre{" "}
-        <a href="/outils/decodeur-label">décodeur de labels</a> vous aide à situer chaque mention.
+        prix de l'autonomie. Notre <a href="/outils/decodeur-label">décodeur de labels</a> vous aide
+        à situer chaque mention.
       </p>
-      <h3>En agence : le piège de la gamme maison</h3>
+      <h3>En agence : la gamme maison</h3>
       <p>
-        Le risque n'est pas qu'on vous propose un mauvais fonds, mais qu'on ne vous propose que
-        ceux-là. Pour le tester, demandez deux choses : la liste complète des supports ouverts à votre
-        contrat, et le nombre de sociétés de gestion extérieures au groupe qu'elle contient. Si la
-        réponse est « aucune » ou « peu », vous savez que la comparaison devra se faire ailleurs. Une
-        gamme restreinte n'est pas rédhibitoire si elle contient les supports labellisés qui
-        correspondent à vos critères ; elle l'est si elle vous oblige à renoncer à une exigence.
+        Le risque principal est qu'on ne vous propose que les fonds du groupe. Pour le tester,
+        demandez deux choses : la liste complète des supports ouverts à votre contrat, et le nombre
+        de sociétés de gestion extérieures au groupe qu'elle contient. Si la réponse est « aucune »
+        ou « peu », vous savez que la comparaison devra se faire ailleurs. Une gamme restreinte
+        n'est pas rédhibitoire si elle contient les supports labellisés qui correspondent à vos
+        critères ; elle l'est si elle vous oblige à renoncer à une exigence.
       </p>
-      <h3>Chez un conseiller : le piège de l'opacité</h3>
+      <h3>Chez un conseiller : l'opacité</h3>
       <p>
-        Le risque principal est de ne pas savoir ce que coûte réellement le conseil, ni comment le
-        conseiller choisit ses contrats. Exigez la rémunération par écrit (montant en euros ou en
-        pourcentage, et sa source), la liste des assureurs partenaires et la logique de sélection.
-        Un conseiller qui présente un seul contrat sans le comparer n'exerce pas la même
-        prestation qu'un conseiller qui compare plusieurs solutions et motive son choix. Dans les
-        deux cas, vous avez le droit de refuser et de renoncer dans les 30 jours calendaires qui
-        suivent la conclusion.
+        Le risque principal est de ne pas savoir ce que coûte le conseil, ni comment le conseiller
+        choisit ses contrats. Exigez la rémunération par écrit (montant en euros ou en pourcentage,
+        et sa source), la liste des assureurs partenaires et la logique de sélection. Un conseiller
+        qui présente un seul contrat sans le comparer n'exerce pas la même prestation qu'un
+        conseiller qui compare plusieurs solutions et motive son choix. Dans les deux cas, vous avez
+        le droit de refuser et de renoncer dans les 30 jours calendaires qui suivent la conclusion.
       </p>
-      <h3>Dans tous les canaux : le piège de la signature rapide</h3>
+      <h3>Dans tous les canaux : la signature rapide</h3>
       <p>
-        Le point commun des mauvaises souscriptions n'est pas le canal mais la précipitation :
-        un rendez-vous qui se conclut le jour même, une promotion limitée dans le temps, un parcours
-        en ligne qui ne vous laisse pas relire. Aucune offre sérieuse n'interdit de prendre une
-        semaine pour comparer. Demandez les documents par écrit, relisez-les à tête reposée, et
-        n'oubliez pas que le délai de renonciation existe précisément pour corriger une décision
-        prise trop vite, sans vous en dispenser.
+        Les mauvaises souscriptions ont en commun la précipitation : un rendez-vous qui se conclut
+        le jour même, une promotion limitée dans le temps, un parcours en ligne qui ne vous laisse
+        pas relire. Aucune offre sérieuse n'interdit de prendre une semaine pour comparer. Demandez
+        les documents par écrit, relisez-les à tête reposée, et n'oubliez pas que le délai de
+        renonciation existe précisément pour corriger une décision prise trop vite, sans vous en
+        dispenser.
       </p>
 
       <h2>Quel canal selon votre profil ? Des repères, pas un verdict</h2>
@@ -548,7 +543,9 @@ export function Corps() {
           <tr>
             <td>Versement important, clientèle patrimoniale</td>
             <td>Conseiller, éventuellement contrat luxembourgeois</td>
-            <td>Cadre spécifique ; voir nos atouts et limites sur l'assurance vie luxembourgeoise</td>
+            <td>
+              Cadre spécifique ; voir nos atouts et limites sur l'assurance vie luxembourgeoise
+            </td>
           </tr>
         </tbody>
       </table>
@@ -560,7 +557,7 @@ export function Corps() {
         décrit le cadre, ses atouts et ses limites sans le présenter comme une solution universelle.
       </p>
 
-      <h2>Après le choix du canal : le contrat, pas le canal, fait la performance</h2>
+      <h2>Après le choix du canal : le contrat fait la performance</h2>
       <p>
         Quel que soit le canal, l'ouverture suit les mêmes étapes (questionnaires, pièces, premier
         versement, clause bénéficiaire, délai de renonciation), que nous avons détaillées dans{" "}
@@ -587,31 +584,30 @@ export function Corps() {
       <h2>Vos questions sur le choix d'un canal de souscription</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Banque, courtier en ligne ou conseiller : ce qu'il faut retenir</h2>
+      <h2>Comparez frais totaux, fonds labellisés et rémunération</h2>
       <p>
-        <strong>La réponse.</strong> Aucun canal n'est meilleur dans l'absolu. Le courtier en ligne
-        est en général le plus économe, au prix de l'autonomie ; la banque est la plus simple, avec
-        une gamme à vérifier et des frais à négocier ; le conseiller apporte la vue d'ensemble et le
-        suivi, avec un coût qu'il faut chiffrer et comparer. Les trois chiffres qui décident : frais
-        annuels totaux, nombre de fonds labellisés accessibles, rémunération du distributeur.
+        Aucun canal n'est meilleur dans l'absolu. Le courtier en ligne est en général le plus
+        économe, au prix de l'autonomie ; la banque est la plus simple, avec une gamme à vérifier et
+        des frais à négocier ; le conseiller apporte la vue d'ensemble et le suivi, avec un coût
+        qu'il faut chiffrer et comparer. Les trois chiffres qui décident : frais annuels totaux,
+        nombre de fonds labellisés accessibles, rémunération du distributeur.
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> Souscrire par réflexe, sans comparer, c'est accepter
-        un écart de frais qui peut atteindre plusieurs milliers d'euros sur quinze ans pour un même
-        versement, ou ne pas bénéficier d'un conseil dont on aurait eu besoin. Dans les deux cas, ce
-        n'est pas le canal qui coûte, c'est de ne pas avoir posé les questions.
+        Souscrire par réflexe, sans comparer, c'est accepter un écart de frais qui peut atteindre
+        plusieurs milliers d'euros sur quinze ans pour un même versement, ou ne pas bénéficier d'un
+        conseil dont on aurait eu besoin. Dans les deux cas, le coût vient des questions qu'on n'a
+        pas posées.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Choisissez deux canaux, demandez à chacun les dix
-        réponses de la liste ci-dessus par écrit, et comparez les frais annuels totaux et la liste
-        des fonds labellisés. Notre <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a>{" "}
-        aide à vérifier que l'assurance vie est bien l'enveloppe adaptée avant d'aller plus loin.
+        Choisissez deux canaux, demandez à chacun les dix réponses de la liste ci-dessus par écrit,
+        et comparez les frais annuels totaux et la liste des fonds labellisés. Notre{" "}
+        <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> aide à vérifier que
+        l'assurance vie est bien l'enveloppe adaptée avant d'aller plus loin.
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Notre cabinet, EXP Capital, est mandataire
-        d'intermédiaire d'assurance (ORIAS n° 25005915, vérifiable sur orias.fr). Nous pouvons faire
-        le point avec vous sur votre projet et la lecture des contrats ; le premier échange est
-        offert et sans engagement.{" "}
+        Notre cabinet, EXP Capital, est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915,
+        vérifiable sur orias.fr). Nous pouvons faire le point avec vous sur votre projet et la
+        lecture des contrats ; le premier échange est offert et sans engagement.{" "}
         <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> ; rémunération
         détaillée sur <a href="/tarifs">tarifs</a>.
       </p>

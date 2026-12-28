@@ -55,7 +55,7 @@ function SimulateurPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Outil — Simulateur"
+        eyebrow="Outil · Simulateur"
         title={
           <>
             Combien vaudra votre{" "}
@@ -65,7 +65,7 @@ function SimulateurPage() {
             demain ?
           </>
         }
-        lead="Projection année par année, frais d'entrée et de gestion inclus, avec la fiscalité complète de l'assurance vie et du PER — ou une projection libre sans enveloppe. Toutes les hypothèses sont librement modifiables, indicatives et non contractuelles."
+        lead="Projection année par année, frais d'entrée et de gestion inclus, avec la fiscalité complète de l'assurance vie et du PER, ou une projection libre sans enveloppe. Toutes les hypothèses sont librement modifiables, indicatives et non contractuelles."
       />
 
       <section className="section">
@@ -74,8 +74,8 @@ function SimulateurPage() {
 
       <CTA
         eyebrow="Aller plus loin"
-        title="Un chiffre vaut mieux qu'une intuition"
-        text="Cette projection repose sur des hypothèses génériques, librement modifiables. Pour vérifier ce que financent réellement vos contrats actuels et explorer des pistes alignées avec vos exigences, réservez un échange avec un conseiller."
+        title="Confrontez cette projection à vos contrats"
+        text="Cette projection repose sur des hypothèses génériques, librement modifiables. Pour vérifier ce que financent vos contrats actuels et explorer des pistes alignées avec vos exigences, réservez un échange avec un conseiller."
       />
     </SiteLayout>
   );

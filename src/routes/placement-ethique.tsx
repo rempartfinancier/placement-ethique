@@ -440,7 +440,7 @@ function PlacementEthiquePage() {
               if (liste.length === 0) return null;
               return (
                 <div key={nom} className="card-paper">
-                  <h3 className="font-display text-xl">{nom}</h3>
+                  <h3 className="font-sans font-semibold text-xl">{nom}</h3>
                   <p className="mt-1 text-sm text-muted-foreground">{intro}</p>
                   <ul className="mt-4 space-y-2 text-sm">
                     {liste.map((a) => (

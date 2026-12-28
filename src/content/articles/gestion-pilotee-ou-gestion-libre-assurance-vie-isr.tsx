@@ -49,24 +49,22 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> en gestion libre, vous choisissez chaque support de votre
+          <strong>La différence :</strong> en gestion libre, vous choisissez chaque support de votre
           assurance vie, donc vous pouvez viser 100 % de fonds labellisés si la gamme le permet ; en
-          gestion pilotée, un professionnel arbitre pour vous selon un profil, et la part réellement
-          investie en ISR dépend d'une grille que vous n'avez pas écrite. Côté prix, les frais de
-          gestion du contrat sur les unités de compte étaient en moyenne de 0,79 % par an en gestion
-          libre et de 1,08 % dans les autres modes de gestion en 2025 (Observatoire des produits
-          d'épargne financière, rapport 2026). Avant de signer une gestion pilotée « responsable »,
-          demandez sa grille ligne par ligne et comptez. Sources officielles consultées le 14
-          novembre 2026.
+          gestion pilotée, un professionnel arbitre pour vous selon un profil, et la part investie
+          en ISR dépend d'une grille que vous n'avez pas écrite. Côté prix, les frais de gestion du
+          contrat sur les unités de compte étaient en moyenne de 0,79 % par an en gestion libre et
+          de 1,08 % dans les autres modes de gestion en 2025 (Observatoire des produits d'épargne
+          financière, rapport 2026). Avant de signer une gestion pilotée « responsable », demandez
+          sa grille ligne par ligne et comptez. Sources officielles consultées le 14 novembre 2026.
         </p>
       </div>
 
       <p>
         Le bulletin de souscription est presque rempli. Il reste une case : « gestion libre » ou «
         gestion pilotée ». À côté de la seconde, une mention rassurante, « profil équilibré
-        responsable ». Vous hésitez. Choisir vous-même des fonds parmi deux cents lignes, sans être
-        sûr de votre coup ? Ou déléguer, sans savoir ce que « responsable » recouvre vraiment ni ce
-        que cela coûte ?
+        responsable ». Vous hésitez. Choisir vous-même des fonds parmi deux cents lignes sans être
+        sûr de vous, ou déléguer sans savoir ce que « responsable » recouvre ni ce que cela coûte ?
       </p>
       <div className="callout">
         <p>
@@ -75,7 +73,7 @@ export function Corps() {
           finance des entreprises sélectionnées sur des critères environnementaux et sociaux, et
           elle n'a ni l'envie ni le temps de suivre les marchés. On lui propose une gestion pilotée
           dont la plaquette parle d'« approche durable ». Elle ne sait pas quelle part de son argent
-          ira réellement vers des fonds labellisés.
+          ira vers des fonds labellisés.
         </p>
       </div>
       <p>
@@ -83,10 +81,10 @@ export function Corps() {
         répartition de votre épargne entre les supports du contrat : vous (gestion libre) ou un
         professionnel à qui vous donnez pouvoir (gestion pilotée, profilée ou sous mandat). Ce choix
         ne change ni la fiscalité du contrat ni le risque de perte en capital des unités de compte.
-        Il change qui décide, combien vous payez et ce que vous pouvez vérifier. Cet article compare
-        les deux modes sur ces trois points, pour l'assurance vie uniquement, avec un calcul d'écart
-        de frais sur quinze ans et cinq questions à poser avant de signer. Il ne vous dira pas
-        lequel rapporte le plus : personne ne le sait d'avance.
+        Il change qui décide, combien vous payez et ce que vous pouvez vérifier. La comparaison qui
+        suit porte sur ces trois points, pour l'assurance vie uniquement, avec un calcul d'écart de
+        frais sur quinze ans et cinq questions à poser avant de signer. Personne ne sait d'avance
+        lequel des deux modes rapporte le plus.
       </p>
 
       <h2>Gestion pilotée ou gestion libre : quelle différence dans une assurance vie ?</h2>
@@ -175,7 +173,7 @@ export function Corps() {
       </ul>
       <p>
         Les trois profils légaux obéissent à des planchers chiffrés, repris par service-public et
-        par l'Observatoire. Ils portent sur le risque, pas sur la durabilité.
+        par l'Observatoire. Ils portent sur le risque et laissent la durabilité de côté.
       </p>
       <table>
         <thead>
@@ -215,7 +213,7 @@ export function Corps() {
       <p>
         Les deux modes se séparent sur quatre critères : qui décide, ce que cela coûte en plus, ce
         que vous pouvez vérifier sur le contenu ISR, et le type d'épargnant auquel chacun
-        correspond. Chacun a de vrais inconvénients.
+        correspond. Chacun a des inconvénients.
       </p>
       <table>
         <thead>
@@ -293,7 +291,7 @@ export function Corps() {
         <LienArticle slug="quel-per-choisir-investir-ethique-criteres">
           quel PER choisir pour investir de façon éthique
         </LienArticle>
-        , à lire si votre projet porte sur un PER et non sur une assurance vie.
+        , à lire si votre projet porte sur un PER.
       </p>
 
       <h2>Une gestion pilotée « ISR » est-elle vraiment investie en ISR ?</h2>
@@ -301,8 +299,8 @@ export function Corps() {
         Pas forcément : les profils légaux de gestion pilotée (article L. 132-5-4 du code des
         assurances et arrêté du 1er juillet 2024) fixent des planchers de risque, pas de part
         minimale de fonds labellisés, et le Label ISR s'attribue à des fonds, pas à un contrat
-        d'assurance vie ni à un profil de gestion. La part réellement labellisée d'une gestion
-        pilotée « responsable » se calcule, elle ne se lit pas sur la plaquette.
+        d'assurance vie ni à un profil de gestion. La part labellisée d'une gestion pilotée «
+        responsable » doit se calculer, car la plaquette ne la donne pas.
       </p>
       <p>
         Le{" "}
@@ -311,12 +309,12 @@ export function Corps() {
         </a>{" "}
         indique que le label est attribué à des fonds investis en actions ou en obligations, à des
         fonds immobiliers depuis 2020 et à des mandats de type institutionnel. Un épargnant y accède
-        par les fonds logés dans son contrat. Autrement dit, quand une gestion pilotée se présente
-        comme « ISR », « durable » ou « responsable », ce qualificatif est une dénomination
-        commerciale : il ne renvoie à aucun seuil de fonds labellisés fixé par ces textes.
-        L'obligation de référencer des supports labellisés (article L. 131-1-2 du code des
-        assurances) vise la gamme du contrat, pas la composition d'un profil. Ce que garantit le
-        label lui-même, et ce qu'il ne garantit pas, est détaillé dans{" "}
+        par les fonds logés dans son contrat. Quand une gestion pilotée se présente comme « ISR », «
+        durable » ou « responsable », ce qualificatif est une dénomination commerciale : il ne
+        renvoie à aucun seuil de fonds labellisés fixé par ces textes. L'obligation de référencer
+        des supports labellisés (article L. 131-1-2 du code des assurances) vise la gamme du
+        contrat, pas la composition d'un profil. Ce que garantit le label lui-même, et ce qu'il ne
+        garantit pas, est détaillé dans{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
           notre analyse du Label ISR
         </LienArticle>
@@ -325,32 +323,31 @@ export function Corps() {
       <p>Trois raisons structurelles font baisser la part d'ISR d'une grille pilotée.</p>
       <ul>
         <li>
-          <strong>Le fonds en euros.</strong> Un profil prudent contient au moins 30 à 50 % de
-          supports à faible risque, souvent logés en grande partie sur le fonds en euros. Or le
-          fonds en euros est investi dans l'actif général de l'assureur, qui ne porte pas de label
-          de fonds. Sa composition se lit ailleurs, comme nous l'expliquons dans{" "}
+          Le fonds en euros : un profil prudent contient au moins 30 à 50 % de supports à faible
+          risque, souvent logés en grande partie sur le fonds en euros. Or le fonds en euros est
+          investi dans l'actif général de l'assureur, qui ne porte pas de label de fonds. Sa
+          composition se lit ailleurs, comme nous l'expliquons dans{" "}
           <LienArticle slug="que-finance-votre-assurance-vie-comment-le-savoir">
             que finance votre assurance vie
           </LienArticle>
           .
         </li>
         <li>
-          <strong>La poche non cotée.</strong> Elle est obligatoire dans les profils équilibré et
-          dynamique. Son caractère responsable se vérifie fonds par fonds, avec une information
-          souvent moins standardisée que celle d'un fonds coté.
+          La poche non cotée : elle est obligatoire dans les profils équilibré et dynamique. Son
+          caractère responsable se vérifie fonds par fonds, avec une information souvent moins
+          standardisée que celle d'un fonds coté.
         </li>
         <li>
-          <strong>Les fonds « Article 8 » non labellisés.</strong> Une grille peut afficher une
-          forte proportion de fonds classés Article 8 au sens du règlement SFDR sans qu'aucun ne
-          porte de label. Cette classification est une catégorie de transparence, pas un niveau
-          d'exigence : voir{" "}
+          Les fonds « Article 8 » non labellisés : une grille peut afficher une forte proportion de
+          fonds classés Article 8 au sens du règlement SFDR sans qu'aucun ne porte de label. Cette
+          classification est une catégorie de transparence, pas un niveau d'exigence : voir{" "}
           <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
-            ce que garantit vraiment un fonds Article 8 ou 9
+            ce que garantit un fonds Article 8 ou 9
           </LienArticle>
           .
         </li>
       </ul>
-      <h3>Le calcul de la part réelle, sur une grille fictive</h3>
+      <h3>Le calcul de la part labellisée, sur une grille fictive</h3>
       <div className="callout">
         <p>
           <strong>
@@ -424,13 +421,13 @@ export function Corps() {
         </li>
       </ul>
       <p>
-        Aucun de ces trois chiffres n'est faux. Mais une plaquette qui annonce « plus de la moitié
-        de la gestion investie en supports durables » et un épargnant qui comprend « plus de la
-        moitié de mon argent dans des fonds labellisés » ne parlent pas de la même chose : ici,
-        l'écart est de vingt points. La question utile n'est donc pas « cette gestion est-elle ISR ?
-        » mais « quelle part, comptée comment, sur quelle base ? ». Pour vérifier un label ligne par
-        ligne, le <a href="/outils/decodeur-label">décodeur de labels</a> indique ce que chaque
-        label exige et où contrôler qu'un fonds le détient.
+        Les trois chiffres sont exacts. Mais une plaquette qui annonce « plus de la moitié de la
+        gestion investie en supports durables » et un épargnant qui comprend « plus de la moitié de
+        mon argent dans des fonds labellisés » ne parlent pas de la même chose : ici, l'écart est de
+        vingt points. Demandez donc quelle part est labellisée, comptée comment et sur quelle base.
+        Pour vérifier un label ligne par ligne, le{" "}
+        <a href="/outils/decodeur-label">décodeur de labels</a> indique ce que chaque label exige et
+        où contrôler qu'un fonds le détient.
       </p>
       <p>
         Une grille n'est pas figée : le mandataire arbitre, des fonds entrent et sortent. Le relevé
@@ -453,7 +450,7 @@ export function Corps() {
         En contrepartie, les arbitrages ne sont en principe pas facturés.
       </p>
       <p>
-        Ces chiffres sont des moyennes pondérées de frais réellement perçus par les assureurs,
+        Ces chiffres sont des moyennes pondérées de frais effectivement perçus par les assureurs,
         collectées par l'ACPR, pour tous les contrats d'assurance vie et non pour les seuls contrats
         ISR. La catégorie « autres modes de gestion » regroupe la gestion pilotée, la gestion
         pilotée profilée, la gestion déléguée et la gestion sous mandat.
@@ -491,17 +488,16 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        La dernière ligne compte autant que les autres. Le mode de gestion ne détermine pas
-        seulement le prix du contrat : il détermine qui choisit les fonds, donc leur coût. Selon le
-        même rapport, les frais courants vont de 0,29 % en moyenne pour les ETF actions à 1,80 %
-        pour l'ensemble des fonds actions. Une gestion pilotée construite en fonds à gestion active
-        et une gestion libre construite en fonds indiciels s'écartent alors de bien plus que 0,29
-        point ; l'inverse est tout aussi possible. Le détail des couches de frais, et les trois
-        montages types, sont dans{" "}
+        La dernière ligne compte autant que les autres. Le mode de gestion détermine le prix du
+        contrat et aussi qui choisit les fonds, donc leur coût. Selon le même rapport, les frais
+        courants vont de 0,29 % en moyenne pour les ETF actions à 1,80 % pour l'ensemble des fonds
+        actions. Une gestion pilotée construite en fonds à gestion active et une gestion libre
+        construite en fonds indiciels s'écartent alors de bien plus que 0,29 point ; l'inverse est
+        tout aussi possible. Le détail des couches de frais, et les trois montages types, sont dans{" "}
         <LienArticle slug="assurance-vie-isr-frais-reels-combien-ca-coute">
-          combien coûte vraiment une assurance vie ISR
+          combien coûte une assurance vie ISR
         </LienArticle>
-        , à lire pour chiffrer l'ensemble et pas seulement le supplément de pilotage.
+        , à lire pour chiffrer l'ensemble, au-delà du supplément de pilotage.
       </p>
 
       <h3>Exemple chiffré : l'écart de frais sur 15 ans</h3>
@@ -520,26 +516,23 @@ export function Corps() {
       <p>Les hypothèses, et pourquoi elles ont été retenues :</p>
       <ul>
         <li>
-          <strong>Mêmes fonds dans les deux cas</strong>, à 1,60 % de frais courants (moyenne 2025
-          des unités de compte) : c'est ce qui isole le seul effet du mode de gestion.
+          Mêmes fonds dans les deux cas, à 1,60 % de frais courants (moyenne 2025 des unités de
+          compte) : c'est ce qui isole le seul effet du mode de gestion.
         </li>
         <li>
-          <strong>Rendement brut de 4 % par an, constant et identique</strong> : un chiffre rond,
-          déjà utilisé dans notre article sur les frais pour que les deux calculs se comparent. Un
-          rendement constant n'existe pas ; il sert à isoler les frais, pas à prévoir.
+          Rendement brut de 4 % par an, constant et identique : un chiffre rond, déjà utilisé dans
+          notre article sur les frais pour que les deux calculs se comparent. Un rendement constant
+          n'existe pas ; il sert à isoler les frais, pas à prévoir.
         </li>
         <li>
-          <strong>Frais du contrat</strong> : moyennes 2025 de l'Observatoire, soit 0,54 % à
-          l'entrée et 0,79 % par an en gestion libre, 0,65 % à l'entrée et 1,08 % par an en gestion
-          pilotée.
+          Frais du contrat : moyennes 2025 de l'Observatoire, soit 0,54 % à l'entrée et 0,79 % par
+          an en gestion libre, 0,65 % à l'entrée et 1,08 % par an en gestion pilotée.
         </li>
         <li>
-          <strong>Frais retirés du rendement</strong> : rendement net = 4 % moins les frais annuels
-          du contrat et des fonds, avant impôts et prélèvements sociaux.
+          Frais retirés du rendement : rendement net = 4 % moins les frais annuels du contrat et des
+          fonds, avant impôts et prélèvements sociaux.
         </li>
-        <li>
-          <strong>15 ans</strong> : un horizon de long terme cohérent avec les unités de compte.
-        </li>
+        <li>Durée de 15 ans : un horizon de long terme cohérent avec les unités de compte.</li>
       </ul>
       <table>
         <thead>
@@ -577,11 +570,11 @@ export function Corps() {
       </table>
       <p>
         Sur 15 ans, l'écart moyen de 0,29 point représente environ 2 720 € pour 50 000 € versés,
-        soit 4,3 % du capital final. La troisième ligne n'est pas une moyenne : c'est une hypothèse
-        de travail, pour montrer ce que devient l'écart quand le supplément de pilotage est plus
-        élevé que la moyenne, ce que seule la lecture de votre contrat peut confirmer ou infirmer.
-        La durée joue dans le même sens : avec les mêmes hypothèses moyennes, l'écart est d'environ
-        1 340 € après 8 ans et d'environ 5 190 € après 25 ans.
+        soit 4,3 % du capital final. La troisième ligne est une hypothèse de travail et non une
+        moyenne, pour montrer ce que devient l'écart quand le supplément de pilotage est plus élevé
+        que la moyenne, ce que seule la lecture de votre contrat peut confirmer ou infirmer. La
+        durée joue dans le même sens : avec les mêmes hypothèses moyennes, l'écart est d'environ 1
+        340 € après 8 ans et d'environ 5 190 € après 25 ans.
       </p>
       <p>
         Deux précautions de lecture. La gestion libre a ses propres frais d'arbitrage : si Élodie
@@ -594,10 +587,9 @@ export function Corps() {
 
       <h2>La gestion pilotée rapporte-t-elle plus que la gestion libre ?</h2>
       <p>
-        Il n'existe pas de réponse générale, et cet article n'en donnera pas. La performance dépend
-        du profil, des fonds retenus, de la période et, en gestion libre, de vos propres décisions ;
-        les chiffres publics cités ici comparent des frais, pas des performances par mode de
-        gestion.
+        Il n'existe pas de réponse générale. La performance dépend du profil, des fonds retenus, de
+        la période et, en gestion libre, de vos propres décisions ; les chiffres publics cités ici
+        comparent des frais et ne disent rien des performances par mode de gestion.
       </p>
       <p>
         Deux lectures s'opposent. En faveur de la délégation : un mandataire rééquilibre sans
@@ -613,8 +605,8 @@ export function Corps() {
 
       <h2>Quelles questions poser avant de souscrire une gestion pilotée « responsable » ?</h2>
       <p>
-        Cinq questions suffisent, et chacune appelle un document, pas une réponse orale. Si l'un de
-        ces documents ne peut pas vous être remis avant la signature, c'est déjà une information.
+        Cinq questions suffisent, et chacune appelle un document écrit. Si l'un de ces documents ne
+        peut pas vous être remis avant la signature, c'est déjà une information.
       </p>
       <ol>
         <li>
@@ -642,7 +634,7 @@ export function Corps() {
         </li>
         <li>
           <strong>
-            « Qui décide réellement des arbitrages, et avec quels liens financiers ? »
+            « Qui décide effectivement des arbitrages, et avec quels liens financiers ? »
           </strong>{" "}
           Identité du mandataire, du délégataire éventuel, et liens financiers entre eux : ces
           mentions sont obligatoires dans la convention. Demandez aussi si la grille privilégie les
@@ -677,8 +669,8 @@ export function Corps() {
 
       <h2>Gestion pilotée ou gestion libre : pour quel épargnant ?</h2>
       <p>
-        Le bon critère n'est ni votre fortune ni votre âge : c'est le rapport entre votre niveau
-        d'exigence éthique et le temps que vous êtes réellement prêt à y consacrer.
+        Comparez votre niveau d'exigence éthique avec le temps que vous êtes prêt à y consacrer : ce
+        rapport compte plus que votre fortune ou votre âge.
       </p>
       <table>
         <thead>
@@ -739,56 +731,54 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Prendre le nom du profil pour un engagement.</strong> « Responsable », « durable
-          », « climat » ne sont pas des labels. Seule la convention de mandat et la grille engagent.
+          Prendre le nom du profil pour un engagement : « responsable », « durable », « climat » ne
+          sont pas des labels. Seule la convention de mandat et la grille engagent.
         </li>
         <li>
-          <strong>Comparer les frais du contrat et oublier ceux des fonds.</strong> 0,29 point
-          d'écart sur le contrat peut être effacé, ou triplé, par le coût des fonds retenus dans la
-          grille.
+          Comparer les frais du contrat et oublier ceux des fonds : 0,29 point d'écart sur le
+          contrat peut être effacé, ou triplé, par le coût des fonds retenus dans la grille.
         </li>
         <li>
-          <strong>Confondre « prudent » et « garanti ».</strong> Un profil prudent contient encore
-          des unités de compte, exposées au risque de perte en capital.
+          Confondre « prudent » et « garanti » : un profil prudent contient encore des unités de
+          compte, exposées au risque de perte en capital.
         </li>
         <li>
-          <strong>Choisir la gestion libre et ne plus y revenir.</strong> Un fonds peut perdre son
-          label, changer de stratégie ou de classification. La gestion libre suppose une
-          vérification annuelle ; sans elle, vous cumulez les inconvénients des deux modes.
+          Choisir la gestion libre et ne plus y revenir : un fonds peut perdre son label, changer de
+          stratégie ou de classification. La gestion libre suppose une vérification annuelle ; sans
+          elle, vous cumulez les inconvénients des deux modes.
         </li>
       </ul>
 
       <h2>Vos questions sur la gestion pilotée et la gestion libre en assurance vie ISR</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Gestion pilotée ou libre : ce qu'il faut retenir avant de cocher la case</h2>
+      <h2>Gestion pilotée ou libre : lire la grille avant de cocher la case</h2>
       <p>
-        <strong>La réponse.</strong> Aucun des deux modes n'est « le plus éthique » par nature. La
-        gestion libre vous donne le contrôle du contenu et un coût de contrat plus bas en moyenne
-        (0,79 % contre 1,08 % par an en 2025), au prix d'un suivi qui vous incombe. La gestion
-        pilotée vous décharge des décisions, au prix d'un supplément de frais et d'une part d'ISR
-        qui dépend d'une grille à vérifier. Dans les deux cas, vous pouvez changer d'avis en cours
-        de contrat.
+        Aucun des deux modes n'est « le plus éthique » par nature. La gestion libre vous donne le
+        contrôle du contenu et un coût de contrat plus bas en moyenne (0,79 % contre 1,08 % par an
+        en 2025), au prix d'un suivi qui vous incombe. La gestion pilotée vous décharge des
+        décisions, au prix d'un supplément de frais et d'une part d'ISR qui dépend d'une grille à
+        vérifier. Dans les deux cas, vous pouvez changer d'avis en cours de contrat.
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> Cocher une case sans avoir lu la grille, c'est
-        risquer de payer pendant quinze ans un supplément pour une gestion dont un tiers seulement,
-        ou moins, correspond à ce que vous pensiez financer. À l'inverse, choisir la gestion libre
-        sans jamais la suivre, c'est laisser dériver un portefeuille que personne ne surveille.
+        Cocher une case sans avoir lu la grille, c'est risquer de payer pendant quinze ans un
+        supplément pour une gestion dont un tiers seulement, ou moins, correspond à ce que vous
+        pensiez financer. À l'inverse, choisir la gestion libre sans jamais la suivre, c'est laisser
+        dériver un portefeuille que personne ne surveille.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Demandez la grille et la convention de mandat, faites
-        le calcul de la part labellisée, puis replacez ce choix dans l'ensemble du contrat avec{" "}
+        Demandez la grille et la convention de mandat, faites le calcul de la part labellisée, puis
+        replacez ce choix dans l'ensemble du contrat avec{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           notre guide de l'assurance vie ISR
         </LienArticle>
         , qui passe en revue les autres critères de sélection (gamme, fonds en euros, frais).
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Vous pouvez échanger avec un conseiller du
-        cabinet pour obtenir des pistes ; le premier échange est offert et sans engagement.{" "}
-        <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> ; grille de
-        rémunération sur <a href="/tarifs">tarifs</a>.
+        Vous pouvez échanger avec un conseiller du cabinet pour obtenir des pistes ; le premier
+        échange est offert et sans engagement. Voir{" "}
+        <a href="/cgp-investissement-responsable">l'accompagnement proposé</a> et la grille de
+        rémunération sur la page <a href="/tarifs">tarifs</a>.
       </p>
     </>
   );

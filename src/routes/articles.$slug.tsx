@@ -108,7 +108,7 @@ export const Route = createFileRoute("/articles/$slug")({
       readingTime="—"
       date={new Date().toISOString()}
     >
-      <p>{error.message}</p>
+      <p>{error instanceof Error ? error.message : "Erreur inattendue."}</p>
     </ArticleLayout>
   ),
   component: ArticlePage,

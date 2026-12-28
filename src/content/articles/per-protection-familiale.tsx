@@ -18,46 +18,41 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> oui, le PER protège votre famille au-delà de la déduction
-          fiscale — mais pas comme les brochures le laissent entendre. Un PER assurantiel transmet
-          le capital à des bénéficiaires que vous désignez librement, votre conjoint ou partenaire
-          de PACS le reçoit sans aucune fiscalité, la déduction obtenue sur vos versements n'est
-          jamais reprise en cas de décès, et la loi prévoit un déblocage anticipé si un accident de
-          la vie — y compris le décès de votre conjoint — frappe le foyer avant la retraite. En
-          face, une règle méconnue rebat les cartes : si vous décédez à partir de 70 ans, la{" "}
-          <em>totalité</em> du plan, gains compris, entre dans les droits de succession après un
-          abattement global de 30 500 €. Le PER est donc un vrai filet de sécurité familial — à
-          condition de choisir la bonne forme de plan, de soigner la clause bénéficiaire et de
-          calibrer les options de sortie.
+          <strong>
+            Oui, le PER protège votre famille au-delà de la déduction fiscale, avec des limites que
+            les brochures mentionnent peu.
+          </strong>{" "}
+          Un PER assurantiel transmet le capital à des bénéficiaires que vous désignez librement,
+          votre conjoint ou partenaire de PACS le reçoit sans aucune fiscalité, la déduction obtenue
+          sur vos versements n'est jamais reprise en cas de décès, et la loi prévoit un déblocage
+          anticipé si un accident de la vie (y compris le décès de votre conjoint) frappe le foyer
+          avant la retraite. En revanche, si vous décédez à partir de 70 ans, la <em>totalité</em>{" "}
+          du plan, gains compris, entre dans les droits de succession après un abattement global de
+          30 500 €. Le PER est donc un filet de sécurité familial, à condition de choisir la bonne
+          forme de plan, de soigner la clause bénéficiaire et de calibrer les options de sortie.
         </p>
       </div>
 
       <p>
-        Vous versez chaque année sur un PER, séduit — à juste titre — par la déduction fiscale. Et
-        puis une question s'invite, souvent un soir de déclaration de revenus : si je disparais
-        avant d'en profiter, cet argent bloqué jusqu'à la retraite est-il perdu pour ma famille ? La
-        question est plus saine qu'il n'y paraît. Le PER se vend presque exclusivement sur son
-        argument fiscal ; ce qu'il prévoit pour vos proches se découvre trop souvent au pire moment,
-        dans les conditions générales que personne n'avait ouvertes.
+        Vous versez chaque année sur un PER, séduit à juste titre par la déduction fiscale. Et puis
+        une question s'invite, souvent un soir de déclaration de revenus : si je disparais avant
+        d'en profiter, cet argent bloqué jusqu'à la retraite est-il perdu pour ma famille ? Le PER
+        se vend presque exclusivement sur son argument fiscal ; ce qu'il prévoit pour vos proches se
+        découvre trop souvent au pire moment, dans les conditions générales que personne n'avait
+        ouvertes.
       </p>
       <p>
-        Rappel rapide pour poser le décor : le plan d'épargne retraite, issu de la loi PACTE de
-        2019, est une enveloppe dont l'épargne reste bloquée jusqu'à la retraite, sauf exceptions
-        prévues par la loi. Il existe sous deux formes — le PER « assurantiel », adossé à un contrat
-        d'assurance de groupe, et le PER « bancaire », qui est un compte-titres — et cette
-        distinction, presque invisible à la souscription, change tout pour votre famille.
-      </p>
-      <p>
-        Dans cet article : ce que devient votre capital à votre décès, la fiscalité exacte pour vos
-        bénéficiaires — dont la règle des 70 ans que peu de distributeurs mettent en avant —, les
-        déblocages anticipés qui protègent le foyer de votre vivant, les options de sortie, et
-        quatre réglages concrets.
+        Le plan d'épargne retraite, issu de la loi PACTE de 2019, est une enveloppe dont l'épargne
+        reste bloquée jusqu'à la retraite, sauf exceptions prévues par la loi. Il existe sous deux
+        formes, le PER « assurantiel », adossé à un contrat d'assurance de groupe, et le PER «
+        bancaire », qui est un compte-titres. Cette distinction, presque invisible à la
+        souscription, change tout pour votre famille.
       </p>
 
       <h2>Que devient votre PER si vous décédez avant la retraite ?</h2>
       <p>
-        Première réponse, la plus importante : l'épargne n'est pas confisquée. Ce qui lui arrive
-        dépend en revanche de la forme de votre plan, comme le détaille la{" "}
+        L'épargne n'est pas confisquée. Ce qui lui arrive dépend en revanche de la forme de votre
+        plan, comme le détaille la{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
           target="_blank"
@@ -70,26 +65,25 @@ export function Corps() {
       <p>
         Sur un <strong>PER assurantiel</strong>, le décès dénoue le contrat : le capital est versé
         directement par l'assureur aux bénéficiaires librement désignés dans la clause bénéficiaire
-        — conjoint, enfants ou toute autre personne — sans passer par le partage civil de la
+        (conjoint, enfants ou toute autre personne) sans passer par le partage civil de la
         succession. Sur un <strong>PER bancaire</strong>, pas de clause bénéficiaire : les titres
         intègrent l'actif successoral et suivent les règles ordinaires de la succession, pour le
         partage comme pour la fiscalité.
       </p>
       <div className="callout">
         <p>
-          <strong>Le point que presque personne ne calcule :</strong> les versements que vous avez
-          déduits de votre revenu imposable ne repasseront jamais par l'impôt sur le revenu si vous
-          décédez avant d'avoir liquidé le plan. L'imposition qui aurait frappé une sortie en
-          capital de votre vivant disparaît avec le décès — seules s'appliquent les règles
-          successorales décrites plus bas. L'économie d'impôt réalisée à l'entrée devient
-          définitivement acquise à votre famille.
+          Les versements que vous avez déduits de votre revenu imposable ne repasseront jamais par
+          l'impôt sur le revenu si vous décédez avant d'avoir liquidé le plan. L'imposition qui
+          aurait frappé une sortie en capital de votre vivant disparaît avec le décès. Seules
+          s'appliquent les règles successorales décrites plus bas. L'économie d'impôt réalisée à
+          l'entrée devient définitivement acquise à votre famille.
         </p>
       </div>
 
       <h2>PER assurantiel ou PER bancaire : lequel protège mieux vos proches ?</h2>
       <p>
-        L'essentiel de l'offre commercialisée en France est assurantielle, mais les deux formes
-        coexistent et le contraste mérite d'être posé noir sur blanc :
+        La majorité de l'offre commercialisée en France est assurantielle, mais les deux formes
+        coexistent :
       </p>
       <table>
         <thead>
@@ -141,17 +135,16 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        La forme assurantielle offre structurellement plus de leviers de protection — liberté de
-        désignation, abattements spécifiques, options de prévoyance. Encore faut-il les régler, à
+        La forme assurantielle offre structurellement plus de leviers de protection (liberté de
+        désignation, abattements spécifiques, options de prévoyance). Encore faut-il les régler, à
         commencer par comprendre la mécanique fiscale qui suit.
       </p>
 
-      <h2>Quelle fiscalité pour vos bénéficiaires ? Tout se joue à vos 70 ans</h2>
+      <h2>Quelle fiscalité pour vos bénéficiaires ? La limite des 70 ans</h2>
       <p>
-        C'est ici que le PER assurantiel diverge de l'assurance vie, et la nuance est lourde de
-        conséquences. En assurance vie, le régime fiscal au décès dépend de l'âge auquel vous avez{" "}
-        <em>versé</em> les primes. Sur un PER, il dépend d'une seule chose : votre âge{" "}
-        <em>au jour du décès</em>.
+        Le PER assurantiel diverge ici de l'assurance vie, avec de lourdes conséquences. En
+        assurance vie, le régime fiscal au décès dépend de l'âge auquel vous avez <em>versé</em> les
+        primes. Sur un PER, il dépend d'une seule chose : votre âge <em>au jour du décès</em>.
       </p>
       <p>
         <strong>Si vous décédez avant 70 ans</strong>, les sommes versées aux bénéficiaires relèvent
@@ -170,8 +163,8 @@ export function Corps() {
       </p>
       <p>
         <strong>Si vous décédez à partir de votre 70e anniversaire</strong>, le régime bascule sur
-        l'article 757 B du même code — et il est nettement moins favorable que son équivalent en
-        assurance vie. La{" "}
+        l'article 757 B du même code, nettement moins favorable que son équivalent en assurance vie.
+        La{" "}
         <a
           href="https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330"
           target="_blank"
@@ -179,8 +172,8 @@ export function Corps() {
         >
           doctrine fiscale
         </a>{" "}
-        est explicite : la <strong>totalité</strong> des sommes dues par l'assureur — versements et
-        gains confondus, quel que soit l'âge auquel vous avez alimenté le plan — rejoint l'assiette
+        est explicite : la <strong>totalité</strong> des sommes dues par l'assureur (versements et
+        gains confondus, quel que soit l'âge auquel vous avez alimenté le plan) rejoint l'assiette
         des droits de succession, après un abattement global de 30 500 € partagé entre l'ensemble
         des bénéficiaires (et commun, le cas échéant, avec les primes d'assurance vie versées après
         70 ans qui relèvent du même article). En assurance vie, seules les primes versées après 70
@@ -220,8 +213,8 @@ export function Corps() {
               <strong>Décès à partir de 70 ans</strong>
             </td>
             <td>
-              Droits de succession sur les seules primes versées après 70 ans au-delà de 30 500 € —
-              les gains restent exonérés
+              Droits de succession sur les seules primes versées après 70 ans au-delà de 30 500 €
+              (les gains restent exonérés)
             </td>
             <td>
               Droits de succession sur la totalité du plan (versements + gains) au-delà de 30 500 €
@@ -255,24 +248,24 @@ export function Corps() {
         <p>
           <strong>Hypothèse illustrative</strong> (hors autres contrats du défunt et hors situations
           particulières) : un PER de 160 000 € transmis à deux enfants à parts égales. Décès à 67
-          ans : chaque enfant reçoit 80 000 €, sous l'abattement de 152 500 € — aucun prélèvement,
+          ans : chaque enfant reçoit 80 000 €, sous l'abattement de 152 500 € : aucun prélèvement,
           et l'abattement de 100 000 € par enfant sur la succession reste intact. Décès à 74 ans
           avec la même épargne : après l'abattement global de 30 500 €, ce sont 129 500 € qui
           rejoignent l'assiette des droits de succession, soit 64 750 € par enfant. Dans ce cas
-          précis, cette somme reste sous l'abattement de 100 000 € par enfant en ligne directe — pas
+          précis, cette somme reste sous l'abattement de 100 000 € par enfant en ligne directe : pas
           de droits, tant que cet abattement n'a pas déjà été utilisé par ailleurs (autres biens
           transmis, donations récentes). Mais elle en consomme une part, alors que l'abattement de
-          152 500 € en aurait laissé le bénéfice intact. Même contrat, même montant : seule la date
-          du décès a changé — et l'effet est bien plus lourd pour un bénéficiaire moins bien abattu
-          (neveu, nièce, tiers).
+          152 500 € en aurait laissé le bénéfice intact. À contrat et montant identiques, seule la
+          date du décès a changé, et l'effet est bien plus lourd pour un bénéficiaire moins bien
+          abattu (neveu, nièce, tiers).
         </p>
       </div>
       <p>
-        La lecture honnête de ce tableau : pour transmettre à vos enfants, l'assurance vie alimentée
-        avant 70 ans reste structurellement mieux placée que le PER — et un distributeur qui
-        présente le PER comme un outil de transmission universel passe cette règle sous silence.
-        Pour protéger votre <em>conjoint</em>, en revanche, la différence s'efface : il est exonéré
-        dans les deux enveloppes. Pour la logique propre à l'assurance vie, voir{" "}
+        Pour transmettre à vos enfants, l'assurance vie alimentée avant 70 ans reste
+        structurellement mieux placée que le PER, et un distributeur qui présente le PER comme un
+        outil de transmission universel passe cette règle sous silence. Pour protéger votre{" "}
+        <em>conjoint</em>, en revanche, la différence s'efface : il est exonéré dans les deux
+        enveloppes. Pour la logique propre à l'assurance vie, voir{" "}
         <LienArticle slug="assurance-vie-enfants-transmettre-valeurs">
           ouvrir une assurance vie à ses enfants
         </LienArticle>
@@ -285,9 +278,8 @@ export function Corps() {
 
       <h2>Accident de la vie avant la retraite : dans quels cas votre PER se débloque-t-il ?</h2>
       <p>
-        La protection familiale du PER ne se limite pas à la transmission : la loi a prévu que
-        l'épargne redevienne disponible quand le foyer en a le plus besoin. Les cas de déblocage
-        anticipé dits « accidents de la vie », listés sur{" "}
+        La loi a aussi prévu que l'épargne redevienne disponible quand le foyer en a le plus besoin.
+        Les cas de déblocage anticipé dits « accidents de la vie », listés sur{" "}
         <a
           href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
           target="_blank"
@@ -299,8 +291,8 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          le <strong>décès de votre conjoint ou partenaire de PACS</strong> — le PER du survivant se
-          débloque, précisément au moment où les revenus du foyer chutent ;
+          le <strong>décès de votre conjoint ou partenaire de PACS</strong> : le PER du survivant se
+          débloque, au moment où les revenus du foyer chutent ;
         </li>
         <li>
           l'<strong>invalidité</strong> (2e ou 3e catégorie) qui vous touche, ou qui touche votre
@@ -310,7 +302,7 @@ export function Corps() {
           le <strong>surendettement</strong>, sur demande de la commission compétente ;
         </li>
         <li>
-          l'<strong>expiration de vos droits au chômage</strong> — ou, pour les mandataires sociaux,
+          l'<strong>expiration de vos droits au chômage</strong> ou, pour les mandataires sociaux,
           l'absence de mandat ou de contrat de travail depuis au moins deux ans ;
         </li>
         <li>
@@ -321,14 +313,14 @@ export function Corps() {
       <p>
         Dans tous ces cas, la fiscalité accompagne la logique de protection : la part correspondant
         à vos versements est exonérée d'impôt sur le revenu et de prélèvements sociaux ; seuls les
-        gains supportent les prélèvements sociaux. Autrement dit, la déduction obtenue à l'entrée
-        n'est pas reprise quand le déblocage est subi.
+        gains supportent les prélèvements sociaux. La déduction obtenue à l'entrée n'est donc pas
+        reprise quand le déblocage est subi.
       </p>
       <p>
-        Un sixième cas — l'achat de la résidence principale — relève d'une autre logique : sa
-        fiscalité est nettement moins douce, les versements déduits étant réintégrés à votre revenu
-        imposable et les gains taxés comme revenus du capital. Le filet de sécurité, c'est la
-        première liste.
+        Un sixième cas, l'achat de la résidence principale, obéit à d'autres règles : sa fiscalité
+        est nettement moins douce, les versements déduits étant réintégrés à votre revenu imposable
+        et les gains taxés comme revenus du capital. La protection du foyer vient de la première
+        liste.
       </p>
 
       <h2>
@@ -336,7 +328,7 @@ export function Corps() {
         ?
       </h2>
       <p>
-        Le moment de la liquidation — capital, rente ou un mélange des deux — redistribue les
+        Le moment de la liquidation (capital, rente ou un mélange des deux) redistribue les
         protections, et on le découvre souvent trop tard : une{" "}
         <strong>rente viagère simple s'éteint avec vous</strong>, et l'épargne restante n'est pas
         redistribuée à votre famille. Trois mécanismes, présents selon les contrats, corrigent ce
@@ -359,9 +351,9 @@ export function Corps() {
       </ul>
       <p>
         Ces options ont un coût, et leur disponibilité comme leur tarification varient d'un contrat
-        à l'autre : c'est dans la notice que se vérifie ce que votre PER prévoit réellement. Une
-        sortie en capital, à l'inverse, fait entrer les sommes dans votre patrimoine ordinaire — la
-        protection de vos proches se joue alors sur le terrain successoral classique. Nous pesons ce
+        à l'autre : c'est dans la notice que se vérifie ce que votre PER prévoit. Une sortie en
+        capital, à l'inverse, fait entrer les sommes dans votre patrimoine ordinaire et la
+        protection de vos proches relève alors des règles successorales classiques. Nous pesons ce
         choix dans{" "}
         <LienArticle slug="retraite-capital-ou-rente-per-ethique">
           capital ou rente à la sortie d'un PER : que choisir ?
@@ -373,9 +365,8 @@ export function Corps() {
 
       <h2>Un PER investi en supports ISR protège-t-il aussi bien votre famille ?</h2>
       <p>
-        Oui, et c'est une bonne nouvelle pour qui veut aligner son épargne retraite avec ses valeurs
-        : tous les mécanismes décrits ici — clause bénéficiaire, régimes fiscaux au décès,
-        déblocages anticipés, options de réversion — tiennent à l'<em>enveloppe</em>, pas aux
+        Oui. Tous les mécanismes décrits ici (clause bénéficiaire, régimes fiscaux au décès,
+        déblocages anticipés, options de réversion) tiennent à l'<em>enveloppe</em> et non aux
         supports qu'elle contient. Un PER investi en unités de compte ISR, labellisées ou classées
         SFDR Article 8 ou 9, offre exactement les mêmes protections familiales qu'un PER
         conventionnel.
@@ -383,14 +374,14 @@ export function Corps() {
       <p>
         Deux points de vigilance subsistent. D'abord, la <strong>gestion pilotée à horizon</strong>,
         option par défaut du PER, sécurise progressivement l'épargne vers des supports moins risqués
-        à l'approche de la retraite : une protection réelle dans le temps, mais pas une garantie —
-        les unités de compte, ISR ou non, présentent un risque de perte en capital. Ensuite, la
+        à l'approche de la retraite : une protection réelle dans le temps, mais pas une garantie,
+        car les unités de compte, ISR ou non, présentent un risque de perte en capital. Ensuite, la
         double exigence : un bon PER « éthique » doit réussir deux examens, celui des supports (que
         garantissent réellement leurs labels et leur classification SFDR ? à vérifier sur les
         documents officiels des fonds) et celui des protections (clause, options, garanties). Notre{" "}
         <a href="/outils/per-isr">outil PER ISR</a> vous donne des pistes pour le premier ; le
-        second se lit dans la notice. Pour la stratégie d'ensemble — versements, plafonds,
-        allocation —, notre article{" "}
+        second se lit dans la notice. Pour la stratégie d'ensemble (versements, plafonds,
+        allocation), notre article{" "}
         <LienArticle slug="per-ethique-optimiser-retraite">
           comment optimiser sa retraite avec un PER éthique
         </LienArticle>{" "}
@@ -403,15 +394,14 @@ export function Corps() {
 
       <h2>Les quatre réglages qui font d'un PER un outil de protection familiale</h2>
       <p>
-        Résumons la méthode — quatre réglages, dans l'ordre :{" "}
-        <strong>Forme, Clause, Options, Révision</strong>.
+        Réglez-les dans l'ordre : <strong>Forme, Clause, Options, Révision</strong>.
       </p>
       <ol>
         <li>
           <strong>La forme.</strong> Si la protection de vos proches compte dans votre décision,
           privilégiez l'examen d'un PER assurantiel : clause bénéficiaire, abattements spécifiques
           et options de prévoyance n'existent que là. Vérifiez la nature exacte du plan avant de
-          signer — elle figure en première page des conditions.
+          signer : elle figure en première page des conditions.
         </li>
         <li>
           <strong>La clause bénéficiaire.</strong> Ne vous contentez pas de la clause standard « mon
@@ -422,14 +412,14 @@ export function Corps() {
         <li>
           <strong>Les options.</strong> Réversion, annuités garanties, garantie plancher : chacune a
           un coût et répond à un risque précis. Un couple avec un écart de revenus important ne
-          calibre pas ces options comme un célibataire sans enfant — comparez le coût de l'option au
+          calibre pas ces options comme un célibataire sans enfant. Comparez le coût de l'option au
           risque réellement couvert.
         </li>
         <li>
           <strong>La révision.</strong> Mariage, divorce, naissance, décès : chaque événement de vie
           mérite une relecture de la clause et des options. Et à l'approche de vos 70 ans, la
-          bascule fiscale décrite plus haut justifie de réexaminer où vont vos nouveaux versements —
-          PER, assurance vie, ou les deux.
+          bascule fiscale décrite plus haut justifie de réexaminer où vont vos nouveaux versements
+          (PER, assurance vie, ou les deux).
         </li>
       </ol>
 
@@ -462,46 +452,44 @@ export function Corps() {
 
       <h3>Que se passe-t-il si je décède après 70 ans, même sans avoir versé après 70 ans ?</h3>
       <p>
-        C'est le piège du PER : contrairement à l'assurance vie, l'âge de vos versements ne compte
-        pas — seul compte votre âge au décès. À partir de 70 ans révolus, la totalité du plan
-        (versements et gains) entre dans l'assiette des droits de succession après l'abattement
-        global de 30 500 €, même si chaque euro a été versé bien avant vos 70 ans.
+        Contrairement à l'assurance vie, l'âge de vos versements ne compte pas sur un PER : seul
+        compte votre âge au décès. À partir de 70 ans révolus, la totalité du plan (versements et
+        gains) entre dans l'assiette des droits de succession après l'abattement global de 30 500 €,
+        même si chaque euro a été versé bien avant vos 70 ans.
       </p>
 
       <h3>Puis-je modifier la clause bénéficiaire de mon PER ?</h3>
       <p>
-        Oui, à tout moment et gratuitement, par simple demande au gestionnaire — sauf si un
-        bénéficiaire a formellement accepté sa désignation, ce qui la verrouille. C'est précisément
-        pour cela qu'une relecture après chaque événement de vie fait partie des réflexes à
-        installer.
+        Oui, à tout moment et gratuitement, par simple demande au gestionnaire, sauf si un
+        bénéficiaire a formellement accepté sa désignation, ce qui la verrouille. Pour cette raison,
+        une relecture après chaque événement de vie fait partie des réflexes à installer.
       </p>
 
       <h3>Que devient ma rente si je décède peu après l'avoir liquidée ?</h3>
       <p>
         Sans option particulière, une rente viagère simple s'éteint à votre décès et l'épargne
         restante n'est pas reversée à vos proches. La réversion et les annuités garanties existent
-        pour couvrir ce risque — elles se choisissent au moment de la liquidation et réduisent le
+        pour couvrir ce risque. Elles se choisissent au moment de la liquidation et réduisent le
         montant de la rente servie, en contrepartie de la protection.
       </p>
 
       <h3>Un PER en gestion pilotée protège-t-il mon capital ?</h3>
       <p>
-        Il le protège progressivement, pas absolument : la gestion à horizon réduit la part des
-        supports risqués à mesure que la retraite approche, ce qui limite l'exposition aux chocs de
-        marché tardifs. Mais tant que l'épargne est investie en unités de compte, le risque de perte
-        en capital demeure — c'est la garantie plancher, quand le contrat la propose, qui protège
-        spécifiquement vos bénéficiaires contre ce risque.
+        Progressivement, et jamais totalement : la gestion à horizon réduit la part des supports
+        risqués à mesure que la retraite approche, ce qui limite l'exposition aux chocs de marché
+        tardifs. Mais tant que l'épargne est investie en unités de compte, le risque de perte en
+        capital demeure. La garantie plancher, quand le contrat la propose, protège vos
+        bénéficiaires contre ce risque.
       </p>
 
-      <h2>Un vrai filet de sécurité — si vous prenez le temps de le régler</h2>
+      <h2>Forme du plan et clause bénéficiaire : à régler avant 70 ans</h2>
       <p>
-        Vous avez maintenant la réponse complète : le PER protège votre famille bien au-delà de
-        l'avantage fiscal — capital transmis hors partage successoral à des bénéficiaires librement
-        choisis, conjoint exonéré en toutes circonstances, déduction jamais reprise, déblocage quand
-        un accident de la vie frappe le foyer. Mais cette protection n'est pas automatique : elle
-        dépend de la forme du plan, du libellé d'une clause et d'options que personne ne cochera à
-        votre place — et la règle des 70 ans au décès impose de ne pas confondre le PER avec un
-        outil de transmission universel.
+        Le PER protège votre famille bien au-delà de l'avantage fiscal : capital transmis hors
+        partage successoral à des bénéficiaires librement choisis, conjoint exonéré en toutes
+        circonstances, déduction jamais reprise, déblocage quand un accident de la vie frappe le
+        foyer. Mais cette protection n'est pas automatique : elle dépend de la forme du plan, du
+        libellé d'une clause et d'options que personne ne cochera à votre place. La règle des 70 ans
+        au décès impose de ne pas confondre le PER avec un outil de transmission universel.
       </p>
       <p>
         Ne rien régler a un coût réel : une clause standard jamais relue qui ignore votre situation
@@ -510,21 +498,20 @@ export function Corps() {
         peut les corriger.
       </p>
       <p>
-        Pour la suite logique de cette lecture, notre comparatif{" "}
+        Notre comparatif{" "}
         <LienArticle slug="quelle-enveloppe-investissement-ethique">
           quelle enveloppe choisir pour investir éthique
         </LienArticle>{" "}
-        replace le PER face à l'assurance vie, au PEA et au compte-titres — utile avant de décider
-        où iront vos prochains versements. Et notre{" "}
+        replace le PER face à l'assurance vie, au PEA et au compte-titres, utile avant de décider où
+        iront vos prochains versements. Et notre{" "}
         <a href="/outils/simulateur">simulateur de projection</a> vous permet de chiffrer vous-même
-        vos scénarios d'épargne retraite, frais et fiscalité inclus — il vous donne des pistes, sur
+        vos scénarios d'épargne retraite, frais et fiscalité inclus. Il vous donne des pistes, sur
         des hypothèses illustratives.
       </p>
       <p>
-        Enfin, si vous préférez vérifier tout cela à deux, c'est notre métier : lors d'un premier
-        échange offert, vous pouvez échanger avec un conseiller du cabinet sur la forme de votre
-        PER, votre clause bénéficiaire et vos options de sortie — documents à l'appui, sans jargon
-        et sans engagement. Découvrez{" "}
+        Si vous préférez vérifier tout cela à deux, lors d'un premier échange offert, vous pouvez
+        échanger avec un conseiller du cabinet sur la forme de votre PER, votre clause bénéficiaire
+        et vos options de sortie, documents à l'appui et sans engagement. Découvrez{" "}
         <a href="/cgp-investissement-responsable">l'accompagnement du cabinet</a>.
       </p>
     </>

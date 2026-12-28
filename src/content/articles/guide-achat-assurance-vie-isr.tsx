@@ -62,75 +62,66 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> une assurance vie ISR est un contrat d'assurance vie français
-          ordinaire dans lequel vous choisissez des unités de compte labellisées ISR, Greenfin ou
-          Finansol. Le contrat lui-même ne porte aucun label. Pour bien acheter, classez les
-          contrats sur quatre points, dans cet ordre : la profondeur de la gamme labellisée, les
-          frais annuels totaux (contrat et fonds additionnés), la qualité du fonds en euros, la
-          transparence des documents. Il n'y a pas de meilleur contrat pour tout le monde : un
-          épargnant qui verse 100 € par mois, un cadre qui place 50 000 € et un retraité qui prépare
-          sa succession n'ont pas à retenir le même. Si votre priorité est la déduction fiscale
-          immédiate, le PER est plus adapté ; si vous voulez des ETF à frais très bas sans objectif
-          de transmission, le PEA mérite d'être étudié. Les unités de compte comportent un risque de
-          perte en capital, label ou non.
+          <strong>Le contrat est ordinaire, ses supports sont labellisés.</strong> Une assurance vie
+          ISR est un contrat d'assurance vie français ordinaire dans lequel vous choisissez des
+          unités de compte labellisées ISR, Greenfin ou Finansol. Le contrat lui-même ne porte aucun
+          label. Pour bien acheter, classez les contrats sur quatre points, dans cet ordre : la
+          profondeur de la gamme labellisée, les frais annuels totaux (contrat et fonds
+          additionnés), la qualité du fonds en euros, la transparence des documents. Il n'y a pas de
+          meilleur contrat pour tout le monde : un épargnant qui verse 100 € par mois, un cadre qui
+          place 50 000 € et un retraité qui prépare sa succession n'ont pas à retenir le même. Si
+          votre priorité est la déduction fiscale immédiate, le PER est plus adapté ; si vous voulez
+          des ETF à frais très bas sans objectif de transmission, le PEA mérite d'être étudié. Les
+          unités de compte comportent un risque de perte en capital, label ou non.
         </p>
       </div>
 
       <p>
         Vous voulez que votre épargne cesse de financer ce que vous désapprouvez, et vous avez
-        compris que l'assurance vie est l'enveloppe la plus souple pour le faire. Puis vous avez
-        ouvert trois comparateurs, et tout s'est brouillé : chaque contrat se dit « responsable »,
-        chaque assureur affiche un logo vert, et personne ne vous dit lequel acheter ni sur quels
-        critères trancher. La crainte est double : payer trop cher un contrat banal repeint en vert,
-        ou signer pour quinze ans un produit qui ne correspond pas à vos convictions.
+        compris que l'assurance vie est l'enveloppe la plus souple pour le faire. Trois comparateurs
+        plus tard, chaque contrat se dit « responsable », chaque assureur affiche un logo vert, et
+        personne ne vous dit lequel acheter ni sur quels critères trancher. Vous risquez de payer
+        trop cher un contrat banal repeint en vert, ou signer pour quinze ans un produit qui ne
+        correspond pas à vos convictions.
       </p>
       <p>
         Une assurance vie ISR est un contrat multisupport dont une partie des supports applique une
         démarche d'investissement socialement responsable (ISR), c'est-à-dire une sélection des
         entreprises sur des critères environnementaux, sociaux et de gouvernance (ESG) en plus des
-        critères financiers. Ce guide est un guide d'achat : il sert à décider. Il répond à cinq
-        questions dans l'ordre où elles se posent avant une signature : comment choisir, quel
-        contrat est le meilleur pour votre cas, ce qui le distingue des produits voisins, quelles
-        sont les autres solutions, et comment passer à l'acte. Nous ne citons aucun contrat
-        commercial et ne promettons aucun rendement. Rien de ce qui suit n'est un conseil
-        personnalisé.
+        critères financiers. Nous ne citons aucun contrat commercial et ne promettons aucun
+        rendement.
       </p>
       <p>
-        Deux articles du site complètent celui-ci sans le répéter. Le premier,{" "}
+        Si la notion même vous est nouvelle, commencez par{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
           notre guide de l'assurance vie ISR
         </LienArticle>
-        , explique le cadre légal et la méthode de vérification d'un contrat ; lisez-le si la notion
-        même vous est nouvelle. Le second,{" "}
+        , qui explique le cadre légal et la méthode de vérification d'un contrat. Une fois votre
+        choix arrêté, la démarche administrative est décrite dans{" "}
         <LienArticle slug="souscrire-assurance-vie-isr-etapes-documents-delais">
           souscrire une assurance vie ISR : étapes, documents, délais
         </LienArticle>
-        , déroule la démarche administrative une fois votre choix arrêté. Le présent guide se place
-        entre les deux : au moment de la décision.
+        .
       </p>
 
       <h2>Qu'achète-t-on exactement quand on souscrit une assurance vie ISR ?</h2>
-      <p>
-        Vous achetez trois choses empilées, et chacune se juge séparément. C'est la première clé de
-        lecture d'une offre.
-      </p>
+      <p>Vous achetez trois choses empilées, et chacune se juge séparément.</p>
       <ul>
         <li>
-          <strong>Un contrat.</strong> C'est l'enveloppe juridique et fiscale : frais de gestion,
-          règles de versement et de rachat, options de gestion, clause bénéficiaire. Elle est
-          identique à celle de n'importe quelle assurance vie française.
+          Un contrat, c'est-à-dire l'enveloppe juridique et fiscale : frais de gestion, règles de
+          versement et de rachat, options de gestion, clause bénéficiaire. Elle est identique à
+          celle de n'importe quelle assurance vie française.
         </li>
         <li>
-          <strong>Un fonds en euros.</strong> C'est le support à capital garanti par l'assureur. Il
-          est géré par l'assureur lui-même, sur son actif général, et il ne porte presque jamais de
-          label. Sa politique d'investissement responsable se lit dans les rapports de l'assureur,
-          pas sur une étiquette.
+          Un fonds en euros, dont le capital est garanti par l'assureur. Il est géré par l'assureur
+          lui-même, sur son actif général, et il ne porte presque jamais de label. Sa politique
+          d'investissement responsable se lit dans les rapports de l'assureur, pas sur une
+          étiquette.
         </li>
         <li>
-          <strong>Des unités de compte (UC).</strong> Ce sont les fonds dans lesquels vous
-          investissez : fonds d'actions, d'obligations, diversifiés, ETF (fonds indiciels cotés),
-          supports immobiliers. Les labels et les classifications européennes s'appliquent à ce
-          niveau, fonds par fonds.
+          Des unités de compte (UC), qui sont les fonds dans lesquels vous investissez : fonds
+          d'actions, d'obligations, diversifiés, ETF (fonds indiciels cotés), supports immobiliers.
+          Les labels et les classifications européennes s'appliquent à ce niveau, fonds par fonds.
         </li>
       </ul>
       <p>
@@ -145,9 +136,9 @@ export function Corps() {
         >
           site officiel du Label ISR
         </a>
-        . Autrement dit, tout contrat récent est « un peu ISR ». Ce qui distingue une bonne
-        assurance vie ISR d'un contrat qui respecte seulement le minimum légal, c'est le nombre et
-        la qualité des supports au-delà de ces trois-là.
+        . Tout contrat récent est donc « un peu ISR ». Ce qui distingue une bonne assurance vie ISR
+        d'un contrat qui respecte seulement le minimum légal, c'est le nombre et la qualité des
+        supports au-delà de ces trois-là.
       </p>
 
       <h3>Quatre repères à ne pas confondre : ISR, Greenfin, Finansol et SFDR</h3>
@@ -368,12 +359,12 @@ export function Corps() {
       <h3>Les pièges les plus courants au moment du choix</h3>
       <ul>
         <li>
-          <strong>Le nom du contrat.</strong> Un contrat baptisé « Vert », « Durable » ou «
+          Le nom du contrat ne prouve rien : un contrat baptisé « Vert », « Durable » ou «
           Responsable » n'est soumis à aucune règle particulière. Les règles de l'Autorité
           européenne des marchés financiers (ESMA) sur les noms visent les fonds, pas les contrats.
         </li>
         <li>
-          <strong>L'article 8 présenté comme un label.</strong> Un fonds classé article 8 n'a été
+          L'article 8 est parfois présenté comme un label. Or un fonds classé article 8 n'a été
           audité par personne sur ce point : il s'agit d'une déclaration de la société de gestion.
           Voir{" "}
           <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
@@ -382,21 +373,21 @@ export function Corps() {
           .
         </li>
         <li>
-          <strong>Les frais d'entrée comme seul critère.</strong> Un contrat sans frais d'entrée
-          mais à 1 % de gestion et des fonds à 2 % coûte plus cher en quelques années qu'un contrat
-          à 2 % d'entrée et 1,2 % de frais annuels totaux.
+          Les frais d'entrée ne suffisent pas à comparer : un contrat sans frais d'entrée mais à 1 %
+          de gestion et des fonds à 2 % coûte plus cher en quelques années qu'un contrat à 2 %
+          d'entrée et 1,2 % de frais annuels totaux.
         </li>
         <li>
-          <strong>La gestion pilotée « ISR » non détaillée.</strong> Si le distributeur ne peut pas
-          vous montrer la composition d'un profil, ne signez pas le mandat.
+          Si le distributeur ne peut pas vous montrer la composition d'un profil de gestion pilotée
+          « ISR », ne signez pas le mandat.
         </li>
         <li>
-          <strong>La prime de bienvenue.</strong> Une offre de quelques dizaines ou centaines
-          d'euros ne compense pas un demi-point de frais annuels sur quinze ans.
+          Une prime de bienvenue de quelques dizaines ou centaines d'euros ne compense pas un
+          demi-point de frais annuels sur quinze ans.
         </li>
         <li>
-          <strong>Le label périmé.</strong> Un fonds peut perdre son label. Vérifiez la date de
-          labellisation sur le site officiel, et refaites le contrôle une fois par an.
+          Un fonds peut perdre son label. Vérifiez la date de labellisation sur le site officiel, et
+          refaites le contrôle une fois par an.
         </li>
       </ul>
       <p>
@@ -411,12 +402,12 @@ export function Corps() {
 
       <h2>Quelle est la meilleure assurance vie ISR ?</h2>
       <p>
-        Cela dépend de vous, et nous préférons le dire nettement plutôt que de publier un palmarès.
-        Un classement unique supposerait que tous les épargnants ont le même montant, le même
-        horizon et la même idée de ce qui est « responsable ». Ce n'est pas le cas. De plus, un
-        distributeur qui classe des contrats dont certains le rémunèrent est juge et partie : nous
-        distribuons nous-mêmes des contrats d'assurance vie, et c'est pourquoi ce guide vous donne
-        une grille à appliquer vous-même plutôt qu'un podium.
+        Celle qui convient à votre montant, à votre horizon et à votre idée de ce qui est «
+        responsable » ; nous ne publions donc pas de palmarès. Un classement unique supposerait que
+        tous les épargnants ont le même montant, le même horizon et la même idée de ce qui est «
+        responsable ». De plus, un distributeur qui classe des contrats dont certains le rémunèrent
+        est juge et partie : nous distribuons nous-mêmes des contrats d'assurance vie, et c'est
+        pourquoi ce guide vous donne une grille à appliquer vous-même plutôt qu'un podium.
       </p>
 
       <h3>La grille pour classer vous-même deux ou trois contrats</h3>
@@ -533,7 +524,7 @@ export function Corps() {
         transmission qui changent.
       </p>
 
-      <h3>Entre assurances vie : ce qui change vraiment</h3>
+      <h3>Entre assurances vie : la différence tient aux supports</h3>
       <table>
         <thead>
           <tr>
@@ -805,13 +796,13 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Sans aucun frais, le même calcul donnerait environ 36 000 €. La lecture à retenir n'est pas
-        que le montage A est « le meilleur » : il suppose que vous gérez seul, sans conseil, avec
-        des fonds indiciels dont le filtre ESG est plus mécanique. Les montages B et C achètent
-        autre chose : une sélection active, un dialogue avec les entreprises, une délégation, un
-        accompagnement. La question à se poser est simple : le service rendu vaut-il, pour vous,
-        l'écart mesuré ? Le <a href="/outils/simulateur">simulateur de projection</a> refait ce
-        calcul avec vos montants et vos durées.
+        Sans aucun frais, le même calcul donnerait environ 36 000 €. Cela ne fait pas du montage A «
+        le meilleur » : il suppose que vous gérez seul, sans conseil, avec des fonds indiciels dont
+        le filtre ESG est plus mécanique. Les montages B et C achètent autre chose : une sélection
+        active, un dialogue avec les entreprises, une délégation, un accompagnement. À vous de juger
+        si ce service vaut, pour vous, l'écart mesuré. Le{" "}
+        <a href="/outils/simulateur">simulateur de projection</a> refait ce calcul avec vos montants
+        et vos durées.
       </p>
 
       <h2>Quels sont les risques d'une assurance vie ISR ?</h2>
@@ -822,40 +813,37 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Le risque de perte en capital.</strong> Les unités de compte ne sont pas
-          garanties. Un fonds d'actions labellisé peut perdre une part importante de sa valeur lors
-          d'une crise de marché, comme n'importe quel fonds d'actions.
+          Le capital peut être perdu en partie : les unités de compte ne sont pas garanties. Un
+          fonds d'actions labellisé peut perdre une part importante de sa valeur lors d'une crise de
+          marché, comme n'importe quel fonds d'actions.
         </li>
         <li>
-          <strong>Le risque de concentration.</strong> Les fonds thématiques (énergies
-          renouvelables, eau, climat) sont investis sur peu de secteurs. Ils varient davantage qu'un
-          fonds diversifié.
+          Les fonds thématiques (énergies renouvelables, eau, climat) sont investis sur peu de
+          secteurs. Cette concentration les fait varier davantage qu'un fonds diversifié.
         </li>
         <li>
-          <strong>Le risque de déception sur le contenu.</strong> Un fonds labellisé peut détenir
-          des entreprises que vous n'auriez pas choisies. Les approches dites « best-in-class »
-          retiennent les mieux notées de chaque secteur, sans écarter le secteur lui-même. Lisez
-          l'inventaire du fonds avant d'acheter.
+          Le contenu peut vous décevoir : un fonds labellisé peut détenir des entreprises que vous
+          n'auriez pas choisies. Les approches dites « best-in-class » retiennent les mieux notées
+          de chaque secteur, sans écarter le secteur lui-même. Lisez l'inventaire du fonds avant
+          d'acheter.
         </li>
         <li>
-          <strong>Le risque réglementaire.</strong> Les labels et les classifications évoluent. Un
-          fonds peut perdre son label ou changer de catégorie, et la refonte du SFDR modifiera les
-          repères actuels.
+          Les labels et les classifications évoluent. Un fonds peut perdre son label ou changer de
+          catégorie, et la refonte du SFDR modifiera les repères actuels.
         </li>
         <li>
-          <strong>Le risque lié à l'assureur.</strong> En cas de défaillance, le Fonds de garantie
-          des assurances de personnes intervient dans la limite de 70 000 € par assuré et par
-          assureur. En cas de menace grave pour le système financier, le Haut Conseil de stabilité
-          financière peut limiter temporairement les rachats (article L. 631-2-1 du Code monétaire
-          et financier).
+          Si l'assureur fait défaut, le Fonds de garantie des assurances de personnes intervient
+          dans la limite de 70 000 € par assuré et par assureur. En cas de menace grave pour le
+          système financier, le Haut Conseil de stabilité financière peut limiter temporairement les
+          rachats (article L. 631-2-1 du Code monétaire et financier).
         </li>
         <li>
-          <strong>Le risque fiscal.</strong> Les règles d'imposition peuvent changer pendant la vie
-          du contrat ; les débats budgétaires de 2025 sur les prélèvements sociaux l'ont rappelé.
+          Les règles d'imposition peuvent changer pendant la vie du contrat ; les débats budgétaires
+          de 2025 sur les prélèvements sociaux l'ont rappelé.
         </li>
       </ul>
       <p>
-        Les limites propres à l'investissement responsable sont détaillées, sans complaisance, dans{" "}
+        Les limites propres à l'investissement responsable sont détaillées dans{" "}
         <LienArticle slug="pieges-inconvenients-investissement-ethique">
           les pièges et inconvénients de l'investissement éthique
         </LienArticle>
@@ -949,26 +937,26 @@ export function Corps() {
       <h3>Dans quels cas vaut-il mieux ne pas souscrire ?</h3>
       <ul>
         <li>
-          <strong>Vous n'avez pas d'épargne de précaution.</strong> Constituez d'abord quelques mois
-          de dépenses sur des livrets, solidaires si vous le souhaitez.
+          Vous n'avez pas d'épargne de précaution : constituez d'abord quelques mois de dépenses sur
+          des livrets, solidaires si vous le souhaitez.
         </li>
         <li>
-          <strong>Vous aurez besoin de la somme dans moins de trois ans.</strong> Les unités de
-          compte ne sont pas faites pour cet horizon, et le fonds en euros seul ne justifie pas
-          toujours les frais d'un contrat.
+          Vous aurez besoin de la somme dans moins de trois ans. Les unités de compte ne sont pas
+          faites pour cet horizon, et le fonds en euros seul ne justifie pas toujours les frais d'un
+          contrat.
         </li>
         <li>
-          <strong>Votre seul objectif est de payer moins d'impôt cette année.</strong> L'assurance
-          vie n'offre aucune déduction à l'entrée.
+          Votre seul objectif est de payer moins d'impôt cette année, alors que l'assurance vie
+          n'offre aucune déduction à l'entrée.
         </li>
         <li>
-          <strong>Vous avez des dettes coûteuses.</strong> Rembourser un crédit à la consommation
-          rapporte, sans risque, le taux de ce crédit.
+          Vous avez des dettes coûteuses : rembourser un crédit à la consommation rapporte, sans
+          risque, le taux de ce crédit.
         </li>
         <li>
-          <strong>Aucun contrat accessible ne correspond à vos critères d'exclusion.</strong> Si vos
-          exigences sont très strictes, des titres choisis un par un sur un compte-titres ou un PEA
-          peuvent mieux y répondre, au prix d'un travail personnel.
+          Aucun contrat accessible ne correspond à vos critères d'exclusion. Si vos exigences sont
+          très strictes, des titres choisis un par un sur un compte-titres ou un PEA peuvent mieux y
+          répondre, au prix d'un travail personnel.
         </li>
       </ul>
       <p>
@@ -1160,20 +1148,20 @@ export function Corps() {
       </p>
       <ol>
         <li>
-          <strong>Regardez d'abord ce que votre contrat permet déjà.</strong> Demandez la liste des
-          supports labellisés et leurs frais. Un arbitrage à l'intérieur du contrat n'est pas un
-          rachat : il ne déclenche aucune imposition.
+          Regardez d'abord ce que votre contrat permet déjà. Demandez la liste des supports
+          labellisés et leurs frais. Un arbitrage à l'intérieur du contrat n'est pas un rachat : il
+          ne déclenche aucune imposition.
         </li>
         <li>
-          <strong>Demandez si une transformation est possible.</strong> La loi Pacte permet de
-          transformer un contrat en un contrat plus récent du même assureur sans perdre la date
-          d'ouverture fiscale. Le transfert vers un autre assureur, lui, n'existe pas.
+          Demandez ensuite si une transformation est possible. La loi Pacte permet de transformer un
+          contrat en un contrat plus récent du même assureur sans perdre la date d'ouverture
+          fiscale. Le transfert vers un autre assureur, lui, n'existe pas.
         </li>
         <li>
-          <strong>Sinon, ouvrez un second contrat et alimentez-le.</strong> Vous conservez l'ancien
-          pour son antériorité et dirigez vos nouveaux versements vers le contrat mieux pourvu. Un
-          rachat total de l'ancien ne se justifie que si le gain attendu dépasse nettement l'impôt
-          dû sur les gains accumulés : faites le calcul avant.
+          Sinon, ouvrez un second contrat et alimentez-le. Vous conservez l'ancien pour son
+          antériorité et dirigez vos nouveaux versements vers le contrat mieux pourvu. Un rachat
+          total de l'ancien ne se justifie que si le gain attendu dépasse nettement l'impôt dû sur
+          les gains accumulés : faites le calcul avant.
         </li>
       </ol>
       <p>
@@ -1214,27 +1202,24 @@ export function Corps() {
       <h2>Vos questions sur l'achat d'une assurance vie ISR</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Assurance vie ISR : ce qu'il faut retenir avant d'acheter</h2>
+      <h2>Avant d'acheter, comparez la gamme, les frais, le fonds en euros et les documents</h2>
       <p>
-        <strong>L'essentiel.</strong> Vous n'achetez pas un contrat « ISR » : vous achetez une
-        enveloppe, un fonds en euros et des supports, et seuls ces derniers portent des labels. Le
-        bon contrat est celui qui obtient la meilleure note, pour votre profil, sur quatre points
-        vérifiables : gamme labellisée, frais annuels totaux, fonds en euros, transparence. Il
-        n'existe pas de meilleur contrat pour tous, et un PER, un PEA ou un simple livret solidaire
-        conviennent mieux dans certains cas.
+        En souscrivant, vous achetez une enveloppe, un fonds en euros et des supports, et seuls ces
+        derniers portent des labels. Le bon contrat est celui qui obtient la meilleure note, pour
+        votre profil, sur quatre points vérifiables : gamme labellisée, frais annuels totaux, fonds
+        en euros, transparence. Il n'existe pas de meilleur contrat pour tous, et un PER, un PEA ou
+        un simple livret solidaire conviennent mieux dans certains cas.
       </p>
       <p>
-        <strong>Le prix de l'attente, et celui de la précipitation.</strong> Laisser son épargne sur
-        un contrat dont on ne connaît ni les frais ni le contenu, c'est financer sans le savoir des
-        activités qu'on réprouve peut-être, et payer chaque année des frais qu'on n'a jamais
-        additionnés. Signer le premier contrat à logo vert, c'est prendre le même risque avec une
-        étiquette en plus. Dans notre illustration, l'écart entre deux montages atteint plusieurs
-        milliers d'euros sur quinze ans pour 20 000 € versés.
+        Laisser son épargne sur un contrat dont on ne connaît ni les frais ni le contenu, c'est
+        financer sans le savoir des activités qu'on réprouve peut-être, et payer chaque année des
+        frais qu'on n'a jamais additionnés. Signer le premier contrat à logo vert, c'est prendre le
+        même risque avec une étiquette en plus. Dans notre illustration, l'écart entre deux montages
+        atteint plusieurs milliers d'euros sur quinze ans pour 20 000 € versés.
       </p>
       <p>
-        <strong>L'étape suivante.</strong> Retenez deux ou trois contrats, demandez par écrit la
-        liste des supports labellisés et les frais annuels totaux, puis appliquez la grille. Une
-        fois le contrat choisi, suivez{" "}
+        Retenez deux ou trois contrats, demandez par écrit la liste des supports labellisés et les
+        frais annuels totaux, puis appliquez la grille. Une fois le contrat choisi, suivez{" "}
         <LienArticle slug="souscrire-assurance-vie-isr-etapes-documents-delais">
           les étapes de la souscription
         </LienArticle>{" "}
@@ -1242,13 +1227,12 @@ export function Corps() {
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a>.
       </p>
       <p>
-        <strong>Notre rôle.</strong> Notre cabinet, EXP Capital, est mandataire d'intermédiaire
-        d'assurance (ORIAS n° 25005915, vérifiable sur orias.fr). Nous distribuons des contrats
-        d'assurance vie : nous sommes donc juge et partie, et c'est la raison pour laquelle ce guide
-        s'appuie sur des documents que vous pouvez contrôler sans nous. Si vous souhaitez un regard
-        extérieur sur un contrat ou sur votre situation, vous pouvez{" "}
-        <a href="/contact">prendre rendez-vous</a> ; notre mode de rémunération est publié sur la
-        page <a href="/tarifs">tarifs</a>, et{" "}
+        Notre cabinet, EXP Capital, est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915,
+        vérifiable sur orias.fr). Nous distribuons des contrats d'assurance vie : nous sommes donc
+        juge et partie, et c'est la raison pour laquelle ce guide s'appuie sur des documents que
+        vous pouvez contrôler sans nous. Si vous souhaitez un regard extérieur sur un contrat ou sur
+        votre situation, vous pouvez <a href="/contact">prendre rendez-vous</a> ; notre mode de
+        rémunération est publié sur la page <a href="/tarifs">tarifs</a>, et{" "}
         <a href="/cgp-investissement-responsable">l'accompagnement proposé</a> est décrit sur sa
         page.
       </p>
