@@ -59,7 +59,8 @@ commiter s'il référence des routes WIP.
   espacées. Voir DECISIONS.md, « Refonte visuelle (2026-12-26) ».
 - Photographies : beaucoup, sur toutes les pages (demande du propriétaire, 28/12/2026).
   Banque dans `public/images/photos/`, déclarée dans `src/content/photos.ts`, affichée
-  par `<Photo nom="…" />`, sources dans `docs/PHOTOS.md`. Vraies photos uniquement,
+  par `<Photo nom="…" />`, sources dans `docs/PHOTOS.md`. Trois tailles par photo (grande <= 1400 px, `-900`, `-600`).
+  Vraies photos uniquement,
   jamais présentées comme le cabinet, ses locaux ou ses clients. Les sections peuvent
   alterner fond clair et fond `var(--ink)` avec texte blanc.
 - Articles : un fichier par article dans `src/content/articles/<slug>.tsx`, lu

@@ -147,7 +147,7 @@ function ArticlesIndex() {
                     nom={photoArticle(a.slug, a.category)}
                     alt=""
                     ratio="16/9"
-                    sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw"
+                    vignette
                     className="rounded-none! transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
