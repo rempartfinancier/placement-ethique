@@ -62,8 +62,10 @@ commiter s'il référence des routes WIP.
   par `<Photo nom="…" />`, sources dans `docs/PHOTOS.md`. Vraies photos uniquement,
   jamais présentées comme le cabinet, ses locaux ou ses clients. Les sections peuvent
   alterner fond clair et fond `var(--ink)` avec texte blanc.
-- Articles : un fichier par article dans `src/content/articles/<slug>.tsx`,
-  métadonnées agrégées dans `src/content/articles.ts`.
+- Articles : un fichier par article dans `src/content/articles/<slug>.tsx`, lu
+  automatiquement par `src/content/articles.ts` (rien à y ajouter). Le texte est
+  chargé à la demande : ne jamais importer un fichier d'article ailleurs.
+
 
 ## Pièges connus (hérités du réseau)
 
