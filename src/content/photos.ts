@@ -124,20 +124,20 @@ export const photos = {
   },
   "immeubles-ville": {
     alt: "Immeubles d'habitation et toits d'une grande ville, par temps clair",
-    largeur: 1800,
-    hauteur: 1200,
+    largeur: 1400,
+    hauteur: 933,
   },
   "facades-colorees": {
     alt: "Façades d'immeubles à bandeaux jaunes, verts et orange",
-    largeur: 1800,
-    hauteur: 1200,
+    largeur: 1400,
+    hauteur: 933,
   },
   "fenetre-pierre": {
     alt: "Petite fenêtre fleurie dans un mur de pierre claire",
-    largeur: 1800,
-    hauteur: 1200,
+    largeur: 1400,
+    hauteur: 933,
   },
-  amethyste: { alt: "Cristaux d'améthyste sur fond blanc", largeur: 1800, hauteur: 1200 },
+  amethyste: { alt: "Cristaux d'améthyste sur fond blanc", largeur: 1400, hauteur: 933 },
 } as const;
 
 export type NomPhoto = keyof typeof photos;

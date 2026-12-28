@@ -146,26 +146,35 @@ const outils = [
   },
   {
     to: "/articles",
-    title: "Près de 90 articles",
+    title: "90 articles",
     body: "Labels, frais, fiscalité, transmission. Écrits et signés par nous.",
   },
 ] as const;
 
-const placements: { title: string; body: string; photo: NomPhoto }[] = [
+const placements: {
+  title: string;
+  body: string;
+  photo: NomPhoto;
+  /** Page dédiée ; à défaut, la carte mène à la liste des placements. */
+  vers?: "/assurance-vie-ethique" | "/per-ethique" | "/scpi-isr";
+}[] = [
   {
     title: "Assurance vie responsable",
     body: "L'enveloppe la plus souple de l'épargne française, investie en supports ISR vérifiés, avec une fiscalité allégée après 8 ans.",
     photo: "famille-plage",
+    vers: "/assurance-vie-ethique",
   },
   {
     title: "PER : retraite responsable",
     body: "Des versements déductibles de votre revenu imposable, un capital pour la retraite et des supports choisis selon vos critères.",
     photo: "marcheur-horizon",
+    vers: "/per-ethique",
   },
   {
     title: "SCPI et immobilier durable",
     body: "Pierre-papier labellisée ISR, rénovation énergétique, immobilier de santé ou d'éducation : des immeubles identifiés, dont le rapport annuel donne la liste.",
     photo: "paris-toits",
+    vers: "/scpi-isr",
   },
   {
     title: "Actions et ETF ISR",
@@ -362,7 +371,7 @@ function HomePage() {
             {placements.map((p) => (
               <Link
                 key={p.title}
-                to="/placements"
+                to={p.vers ?? "/placements"}
                 className="group flex flex-col overflow-hidden rounded-[1.25rem] bg-card text-foreground"
               >
                 <Photo
