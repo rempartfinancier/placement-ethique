@@ -16,6 +16,7 @@ import * as venteEntrepriseProduitCession from "./articles/vente-entreprise-plac
 import * as etfIsrDebutants from "./articles/etf-isr-debutants";
 import * as foncieresImmobilierDurable from "./articles/foncieres-cotees-scpi-immobilier-durable-bourse";
 import * as investirPetitBudget from "./articles/investir-ethique-petit-budget";
+import * as tresorerieEntreprise from "./articles/placer-tresorerie-entreprise-facon-responsable";
 import * as livretsEpargneSolidaire from "./articles/livrets-epargne-solidaire-alternative-livret-a";
 import * as labelIsrGaranties from "./articles/label-isr-que-garantit-il-vraiment";
 import * as greenfinVsIsr from "./articles/label-greenfin-vs-label-isr";
@@ -94,6 +95,7 @@ const modules: ArticleModule[] = [
   etfIsrDebutants,
   foncieresImmobilierDurable,
   investirPetitBudget,
+  tresorerieEntreprise,
   livretsEpargneSolidaire,
   labelIsrGaranties,
   greenfinVsIsr,
