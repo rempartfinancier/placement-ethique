@@ -18,45 +18,45 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> aucune enveloppe n'est « éthique » en elle-même — l'éthique
-          se joue dans les supports que vous y logez. Mais l'enveloppe détermine trois choses très
-          concrètes : l'univers de supports responsables auquel vous avez accès, les frais qui
-          s'empilent, et la fiscalité de vos gains. En pratique, l'assurance vie est le choix
-          polyvalent par défaut, le PER se justifie pour la retraite si vous êtes imposé, le PEA
-          offre des frais légers mais un univers restreint aux actions européennes, et le
-          compte-titres donne une liberté totale sans avantage fiscal. La plupart des stratégies
-          responsables combinent deux enveloppes plutôt que d'en élire une seule.
+          <strong>L'éthique se joue dans les supports :</strong> aucune enveloppe n'est « éthique »
+          en elle-même. Elle détermine pourtant trois choses, l'univers de supports responsables
+          auquel vous avez accès, les frais qui s'empilent, et la fiscalité de vos gains. En
+          pratique, l'assurance vie est le choix polyvalent par défaut, le PER se justifie pour la
+          retraite si vous êtes imposé, le PEA offre des frais légers mais un univers restreint aux
+          actions européennes, et le compte-titres donne une liberté totale sans avantage fiscal. La
+          plupart des stratégies responsables combinent deux enveloppes plutôt que d'en élire une
+          seule.
         </p>
       </div>
 
       <p>
         Vous savez déjà, à peu près, dans quoi vous voulez investir : des fonds labellisés,
         peut-être un ETF ISR, une poche d'épargne solidaire. Mais au moment de passer à l'action, la
-        première question qu'on vous pose n'est pas « quel fonds ? » — c'est « dans quelle enveloppe
-        ? ». Assurance vie, PER, PEA, compte-titres : quatre sigles, quatre régimes fiscaux, et la
+        première question qu'on vous pose est « dans quelle enveloppe ? », avant même « quel fonds ?
+        ». Assurance vie, PER, PEA, compte-titres : quatre sigles, quatre régimes fiscaux, et la
         crainte de choisir la mauvaise boîte, puis de payer ce mauvais choix pendant des années.
       </p>
       <p>
-        Posons la distinction qui débloque tout : une <strong>enveloppe</strong> est un cadre fiscal
-        et juridique dans lequel vous logez des investissements ; les <strong>supports</strong>{" "}
-        (fonds, ETF, actions, obligations) en sont le contenu. « Éthique », « ISR », « responsable »
-        qualifient toujours les supports — jamais l'enveloppe. Choisir son enveloppe n'est donc pas
-        un choix de conviction : c'est un choix d'accès, de frais et de calendrier.
+        Une <strong>enveloppe</strong> est un cadre fiscal et juridique dans lequel vous logez des
+        investissements ; les <strong>supports</strong> (fonds, ETF, actions, obligations) en sont
+        le contenu. « Éthique », « ISR », « responsable » qualifient toujours les supports, jamais
+        l'enveloppe. Choisir son enveloppe revient donc à choisir un accès, des frais et un
+        calendrier.
       </p>
       <p>
-        Dans cet article : ce que chaque enveloppe permet réellement pour une épargne responsable,
-        un tableau comparatif pensé pour la décision, la fiscalité en vigueur en 2026 — elle a
-        changé au 1ᵉʳ janvier, autant le savoir —, et une méthode en quatre étapes pour choisir. Ou,
-        plus souvent, pour combiner.
+        Vous trouverez ci-dessous ce que chaque enveloppe permet pour une épargne responsable, un
+        tableau comparatif pensé pour la décision, la fiscalité en vigueur en 2026, qui a changé au
+        1ᵉʳ janvier, autant le savoir, et une méthode en quatre étapes pour choisir ou, plus
+        souvent, pour combiner.
       </p>
 
       <h2>Une enveloppe peut-elle être « éthique » en soi ?</h2>
       <p>
-        Non — et méfiez-vous des pages commerciales qui suggèrent le contraire. Il n'existe ni «
+        Non, et méfiez-vous des pages commerciales qui suggèrent le contraire. Il n'existe ni «
         assurance vie éthique », ni « PEA vert » en tant que catégories officielles : les labels
         (ISR, Greenfin, Finansol) et la classification européenne SFDR s'appliquent à des fonds, pas
         à des enveloppes. En revanche, l'enveloppe influence votre capacité à investir de façon
-        responsable par trois mécanismes bien réels :
+        responsable par trois mécanismes :
       </p>
       <ul>
         <li>
@@ -78,9 +78,9 @@ export function Corps() {
       <div className="callout">
         <p>
           <strong>Le piège du vocabulaire :</strong> un contrat présenté comme « responsable » est
-          un contrat classique dont l'univers contient des supports labellisés — ce que la loi
-          impose désormais à tous. L'étiquette ne distingue plus rien ; la profondeur réelle de
-          l'univers, si. Nous avons détaillé les critères vérifiables d'un contrat dans notre guide{" "}
+          un contrat classique dont l'univers contient des supports labellisés, ce que la loi impose
+          désormais à tous. Ce qui distingue les contrats est la profondeur de leur univers. Nous
+          avons détaillé les critères vérifiables d'un contrat dans notre guide{" "}
           <LienArticle slug="assurance-vie-isr-guide-2026">
             choisir une assurance vie ISR en 2026
           </LienArticle>
@@ -96,8 +96,8 @@ export function Corps() {
       <p>
         C'est l'enveloppe par défaut de l'épargne de moyen-long terme, et la plus balisée pour un
         projet responsable : depuis le 1ᵉʳ janvier 2022, tout contrat multisupport doit proposer au
-        moins trois unités de compte labellisées — une ISR, une « verte » Greenfin et une solidaire
-        —, comme le rappelle le{" "}
+        moins trois unités de compte labellisées (une ISR, une « verte » Greenfin et une solidaire),
+        comme le rappelle le{" "}
         <a
           href="https://www.lelabelisr.fr/loi-pacte-lassurance-vie-en-soutien-de-linvestissement-socialement-responsable/"
           target="_blank"
@@ -105,17 +105,17 @@ export function Corps() {
         >
           site officiel du Label ISR
         </a>
-        . Ce minimum légal garantit une porte d'entrée, pas la qualité de l'offre : d'un contrat à
-        l'autre, l'univers labellisé va de trois supports alibis à plusieurs dizaines couvrant
-        toutes les classes d'actifs. Votre argent reste disponible à tout moment (un rachat est
-        fiscalisé, jamais interdit), et l'enveloppe ajoute un cadre successoral spécifique qui en
-        fait aussi un outil de transmission.
+        . Ce minimum légal garantit une porte d'entrée et ne dit rien de la qualité de l'offre :
+        d'un contrat à l'autre, l'univers labellisé va de trois supports alibis à plusieurs dizaines
+        couvrant toutes les classes d'actifs. Votre argent reste disponible à tout moment (un rachat
+        est fiscalisé, jamais interdit), et l'enveloppe ajoute un cadre successoral spécifique qui
+        en fait aussi un outil de transmission.
       </p>
 
       <h3>Le PER : la spécialiste retraite</h3>
       <p>
-        Le plan d'épargne retraite reprend la mécanique de l'assurance vie — liste de supports,
-        gestion libre ou pilotée — avec un contrat fiscal inversé : vos versements volontaires sont
+        Le plan d'épargne retraite reprend la mécanique de l'assurance vie (liste de supports,
+        gestion libre ou pilotée) avec un contrat fiscal inversé : vos versements volontaires sont
         déductibles de votre revenu imposable dans la limite d'un plafond annuel, et l'imposition
         est reportée à la sortie, comme le détaille{" "}
         <a
@@ -140,7 +140,7 @@ export function Corps() {
       <h3>Le PEA : la moins chère, mais la plus contrainte</h3>
       <p>
         Le plan d'épargne en actions est l'enveloppe la plus sobre en frais : pas de frais de
-        gestion annuels prélevés sur vos supports comme en assurance vie — restent les frais de
+        gestion annuels prélevés sur vos supports comme en assurance vie. Restent les frais de
         courtage et d'éventuels droits de garde. Son périmètre est en revanche borné par la loi :
         des actions d'entreprises de l'Union européenne ou de l'Espace économique européen, et des
         fonds investis à 75 % au moins dans ces titres, avec un plafond de versements de 150 000 €,
@@ -159,13 +159,14 @@ export function Corps() {
       <h3>Le compte-titres : la liberté totale</h3>
       <p>
         Le compte-titres ordinaire (CTO) n'a ni plafond, ni périmètre, ni condition de durée : tout
-        ce qui se cote s'y achète — ETF ISR sur indices mondiaux, obligations vertes, foncières,
+        ce qui se cote s'y achète : ETF ISR sur indices mondiaux, obligations vertes, foncières,
         actions en direct. Il offre au passage un levier que les enveloppes assurantielles ne
         donnent pas : la détention directe des titres. En assurance vie ou en PER, vous détenez une
-        créance sur l'assureur, pas les actions elles-mêmes ; sur un CTO (ou un PEA), vous êtes
-        actionnaire en titre, avec le droit de voter en assemblée générale — la forme la plus
-        directe d'engagement actionnarial à l'échelle individuelle. Le prix de cette liberté est
-        fiscal : aucun avantage, chaque dividende et chaque plus-value est imposé au fil de l'eau.
+        créance sur l'assureur, et les actions elles-mêmes ne sont pas à votre nom ; sur un CTO (ou
+        un PEA), vous êtes actionnaire en titre, avec le droit de voter en assemblée générale.
+        C'est, à l'échelle individuelle, la forme la plus directe d'engagement actionnarial. Le prix
+        de cette liberté est fiscal : aucun avantage, chaque dividende et chaque plus-value est
+        imposé au fil de l'eau.
       </p>
 
       <table>
@@ -208,7 +209,7 @@ export function Corps() {
               <strong>PEA</strong>
             </td>
             <td>
-              Actions européennes et fonds investis à 75 % minimum en actions UE/EEE — univers
+              Actions européennes et fonds investis à 75 % minimum en actions UE/EEE ; univers
               labellisé plus étroit
             </td>
             <td>Oui, mais un retrait avant 5 ans clôture le plan en principe</td>
@@ -229,35 +230,35 @@ export function Corps() {
         </tbody>
       </table>
 
-      <h2>Le PEA permet-il vraiment d'investir responsable ?</h2>
+      <h2>Le PEA permet-il d'investir responsable ?</h2>
       <p>
-        Oui, avec deux nuances honnêtes. La première : son périmètre européen n'est pas le handicap
-        éthique qu'on croit. L'Europe est la zone où les obligations de transparence
-        extra-financière des entreprises sont les plus développées, et l'offre d'ETF et de fonds
-        appliquant des filtres ESG à des indices d'actions européennes est aujourd'hui fournie. En
-        revanche, l'univers de fonds <em>labellisés</em> éligibles au PEA reste plus étroit qu'en
-        assurance vie ou sur compte-titres : la règle des 75 % d'actions européennes exclut
-        mécaniquement une grande partie des fonds ISR diversifiés, obligataires ou mondiaux.
+        Oui, avec deux nuances. La première : son périmètre européen pèse moins qu'on le croit sur
+        le plan éthique. L'Europe est la zone où les obligations de transparence extra-financière
+        des entreprises sont les plus développées, et l'offre d'ETF et de fonds appliquant des
+        filtres ESG à des indices d'actions européennes est aujourd'hui fournie. En revanche,
+        l'univers de fonds <em>labellisés</em> éligibles au PEA reste plus étroit qu'en assurance
+        vie ou sur compte-titres : la règle des 75 % d'actions européennes exclut mécaniquement une
+        grande partie des fonds ISR diversifiés, obligataires ou mondiaux.
       </p>
       <p>
         La seconde nuance mérite d'être comprise avant d'acheter : certains ETF éligibles au PEA
-        offrent une exposition à des indices non européens — y compris des indices ISR « monde » —
+        offrent une exposition à des indices non européens, y compris des indices ISR « monde »,
         grâce à la <strong>réplication synthétique</strong>. Le fonds détient physiquement un panier
         d'actions européennes (ce qui le rend éligible) et échange sa performance contre celle de
         l'indice visé via un contrat de swap. Financièrement, c'est un mécanisme banal et encadré ;
         mais si la traçabilité de ce que votre argent détient est précisément votre motivation,
-        sachez que le portefeuille réel du fonds ne ressemble pas à l'indice affiché. Ce n'est pas
-        disqualifiant — c'est un paramètre à connaître, expliqué plus en détail dans notre guide{" "}
+        sachez que le portefeuille réel du fonds ne ressemble pas à l'indice affiché. Le fonds reste
+        utilisable en connaissance de cause ; nous l'expliquons plus en détail dans notre guide{" "}
         <LienArticle slug="etf-isr-debutants">choisir un ETF ISR quand on débute</LienArticle>.
       </p>
 
       <h2>Quelle fiscalité pour chaque enveloppe en 2026 ?</h2>
       <p>
-        D'abord, une actualité qui change les ordres de grandeur : depuis le 1ᵉʳ janvier 2026, la
-        hausse de la CSG a porté les prélèvements sociaux sur les revenus du capital de 17,2 % à
-        18,6 % (l'assurance vie et les contrats de capitalisation restent à 17,2 %), et le
-        prélèvement forfaitaire unique (PFU) de 30 % à <strong>31,4 %</strong> (12,8 % d'impôt sur
-        le revenu + 18,6 % de prélèvements sociaux) pour les autres enveloppes, comme l'indique{" "}
+        Les ordres de grandeur ont changé : depuis le 1ᵉʳ janvier 2026, la hausse de la CSG a porté
+        les prélèvements sociaux sur les revenus du capital de 17,2 % à 18,6 % (l'assurance vie et
+        les contrats de capitalisation restent à 17,2 %), et le prélèvement forfaitaire unique (PFU)
+        de 30 % à <strong>31,4 %</strong> (12,8 % d'impôt sur le revenu + 18,6 % de prélèvements
+        sociaux) pour les autres enveloppes, comme l'indique{" "}
         <a
           href="https://entreprendre.service-public.gouv.fr/actualites/A18796"
           target="_blank"
@@ -265,7 +266,7 @@ export function Corps() {
         >
           service-public.gouv.fr
         </a>
-        . Voici où chaque enveloppe prélève — et où elle vous laisse tranquille :
+        . Voici où chaque enveloppe prélève, et où elle ne prélève rien :
       </p>
       <table>
         <thead>
@@ -315,7 +316,7 @@ export function Corps() {
               <strong>Compte-titres</strong>
             </td>
             <td>Rien</td>
-            <td>Dividendes et plus-values imposés au fil de l'eau — PFU de 31,4 % par défaut</td>
+            <td>Dividendes et plus-values imposés au fil de l'eau, au PFU de 31,4 % par défaut</td>
             <td>Identique : le CTO n'a pas de « maturité » fiscale à atteindre</td>
           </tr>
         </tbody>
@@ -330,33 +331,33 @@ export function Corps() {
         >
           service-public.gouv.fr
         </a>
-        . Deux réflexes de lecture : ces règles évoluent — la hausse de la CSG au 1ᵉʳ janvier 2026
-        vient de le rappeler —, vérifiez donc les taux en vigueur au moment de votre décision ; et
-        la fiscalité ne devrait jamais être votre premier critère. Un avantage fiscal ne compense ni
+        . Deux réflexes de lecture : ces règles évoluent (la hausse de la CSG au 1ᵉʳ janvier 2026
+        vient de le rappeler), vérifiez donc les taux en vigueur au moment de votre décision ; et la
+        fiscalité ne devrait jamais être votre premier critère. Un avantage fiscal ne compense ni
         une enveloppe inadaptée à votre horizon, ni un univers de supports dans lequel vos
         convictions ne trouvent rien à acheter.
       </p>
 
       <h2>Comment choisir ? La méthode Dater, Vérifier, Empiler, Combiner</h2>
       <p>
-        Quatre étapes, dans cet ordre — parce que chaque étape élimine des options avant que la
+        Quatre étapes, dans cet ordre, parce que chaque étape élimine des options avant que la
         suivante n'affine :
       </p>
       <ol>
         <li>
-          <strong>Datez votre projet.</strong> C'est l'horizon qui décide, pas le produit. Argent
-          dont vous pourriez avoir besoin avant la retraite : le PER est éliminé. Horizon inférieur
-          à cinq ans : les enveloppes investies en actions ou en unités de compte exposent votre
-          capital à un risque de perte au pire moment — la question de l'enveloppe passe après celle
-          de la prudence. Pour situer votre horizon et votre tolérance au risque, notre{" "}
+          <strong>Datez votre projet.</strong> L'horizon décide avant le produit. Argent dont vous
+          pourriez avoir besoin avant la retraite : le PER est éliminé. Horizon inférieur à cinq ans
+          : les enveloppes investies en actions ou en unités de compte exposent votre capital à un
+          risque de perte au pire moment. La prudence passe alors avant la question de l'enveloppe.
+          Pour situer votre horizon et votre tolérance au risque, notre{" "}
           <a href="/outils/profil-investisseur">outil profil investisseur</a> donne quelques
           premières pistes.
         </li>
         <li>
-          <strong>Vérifiez l'univers responsable réellement accessible.</strong> Demandez la liste
-          complète des supports (assurance vie, PER) ou le périmètre éligible (PEA), et comptez ce
-          qui est labellisé ISR, Greenfin, Finansol ou classé Article 8/9 — document par document,
-          pas sur la page marketing. Notre <a href="/outils/decodeur-label">décodeur de labels</a>{" "}
+          <strong>Vérifiez l'univers responsable accessible.</strong> Demandez la liste complète des
+          supports (assurance vie, PER) ou le périmètre éligible (PEA), et comptez ce qui est
+          labellisé ISR, Greenfin, Finansol ou classé Article 8/9, document par document, sans vous
+          fier à la page marketing. Notre <a href="/outils/decodeur-label">décodeur de labels</a>{" "}
           résume ce que chaque tampon garantit et où le vérifier.
         </li>
         <li>
@@ -365,7 +366,7 @@ export function Corps() {
           c'est le cumul qui compte (les frais pratiqués par le cabinet sont détaillés sur{" "}
           <a href="/tarifs">la page tarifs</a>). Notre{" "}
           <a href="/outils/simulateur">simulateur de projection</a> intègre ces couches année par
-          année et vous donne des pistes chiffrées — sur hypothèses illustratives : les performances
+          année et vous donne des pistes chiffrées, sur hypothèses illustratives : les performances
           passées ne préjugent pas des performances futures, et les supports en unités de compte ou
           en titres vifs présentent un risque de perte en capital.
         </li>
@@ -389,7 +390,7 @@ export function Corps() {
       <h3>Puis-je transférer mon assurance vie vers un PER ou un PEA ?</h3>
       <p>
         Non : il n'existe pas de passerelle entre familles d'enveloppes. Passer de l'une à l'autre
-        suppose un rachat — fiscalisé — puis un nouveau versement. Deux mobilités existent au sein
+        suppose un rachat (fiscalisé), puis un nouveau versement. Deux mobilités existent au sein
         d'une même famille : la transformation d'un contrat d'assurance vie en un autre contrat du
         même assureur en conservant l'antériorité fiscale, et le transfert d'un PER vers un autre
         PER.
@@ -400,8 +401,7 @@ export function Corps() {
         Aucune enveloppe n'impose de minimum légal ; chaque contrat ou courtier fixe son ticket
         d'entrée, souvent de quelques dizaines à quelques centaines d'euros. Une assurance vie avec
         versements programmés ou un compte-titres chez un courtier sobre en frais permettent de
-        démarrer petit — l'essentiel étant que les frais fixes ne dévorent pas les petits montants
-        (voir{" "}
+        démarrer petit, à condition que les frais fixes ne dévorent pas les petits montants (voir{" "}
         <LienArticle slug="investir-ethique-petit-budget">
           investir éthique avec un petit budget
         </LienArticle>
@@ -411,7 +411,7 @@ export function Corps() {
       <h3>Le Livret A ou le LDDS sont-ils des enveloppes « éthiques » ?</h3>
       <p>
         Ce sont des livrets d'épargne réglementée, pas des enveloppes d'investissement : vous ne
-        choisissez pas ce que finance votre dépôt, qui est mutualisé — une partie centralisée
+        choisissez pas ce que finance votre dépôt, qui est mutualisé : une partie centralisée
         finance notamment le logement social, le reste demeure au bilan de votre banque. Si votre
         priorité est de flécher votre épargne de précaution vers des projets à impact, nous avons
         examiné{" "}
@@ -423,7 +423,7 @@ export function Corps() {
 
       <h3>Un PER a-t-il un intérêt si je paie peu d'impôt ?</h3>
       <p>
-        L'avantage phare du PER — la déduction des versements — vaut d'autant plus que votre taux
+        L'avantage phare du PER, la déduction des versements, vaut d'autant plus que votre taux
         d'imposition est élevé ; peu ou pas imposé, vous déduisez peu ou rien, et le blocage jusqu'à
         la retraite reste entier. Notez que la déduction est une option : y renoncer allège la
         fiscalité de sortie. Dans bien des cas modestement imposés, l'assurance vie fait le même
@@ -434,34 +434,32 @@ export function Corps() {
       <p>
         Non. Un même fonds labellisé peut être accessible sur compte-titres, absent de votre contrat
         d'assurance vie (liste fermée) et inéligible au PEA (règle des 75 %). C'est pourquoi la
-        vérification de l'univers se fait enveloppe par enveloppe, avant la souscription — pas
-        après.
+        vérification de l'univers se fait enveloppe par enveloppe, avant la souscription.
       </p>
 
-      <h3>L'enveloppe change-t-elle quelque chose à l'impact réel de mon épargne ?</h3>
+      <h3>L'enveloppe change-t-elle quelque chose à l'impact de mon épargne ?</h3>
       <p>
         Indirectement, oui, par trois canaux : l'univers qu'elle vous ouvre (pas d'impact sans
         supports exigeants disponibles), le mode de détention (les titres détenus en direct sur CTO
         ou PEA donnent des droits de vote, l'assurance vie non), et sa capacité à vous faire tenir
-        l'horizon — une enveloppe inadaptée qu'on liquide au mauvais moment ruine la stratégie la
+        l'horizon : une enveloppe inadaptée qu'on liquide au mauvais moment ruine la stratégie la
         plus vertueuse.
       </p>
 
-      <h2>Commencez par dater votre projet, pas par comparer des sigles</h2>
+      <h2>Commencez par dater votre projet, avant de comparer des sigles</h2>
       <p>
-        La réponse à la question de départ tient en deux temps. Il n'y a pas de « meilleure
-        enveloppe » pour investir éthique : il y a des enveloppes adaptées ou non à votre horizon,
-        puis, parmi elles, celles dont l'univers de supports laisse vos convictions s'exprimer à des
-        frais raisonnables. L'assurance vie est le point de départ polyvalent, le PER l'outil
-        retraite des contribuables imposés, le PEA et le compte-titres les enveloppes de celles et
-        ceux qui veulent choisir leurs titres — et la combinaison de deux d'entre elles est la
-        norme, pas l'exception.
+        Il n'y a pas de « meilleure enveloppe » pour investir éthique : il y a des enveloppes
+        adaptées ou non à votre horizon, puis, parmi elles, celles dont l'univers de supports laisse
+        vos convictions s'exprimer à des frais raisonnables. L'assurance vie est le point de départ
+        polyvalent, le PER l'outil retraite des contribuables imposés, le PEA et le compte-titres
+        les enveloppes de celles et ceux qui veulent choisir leurs titres. Combiner deux d'entre
+        elles est la norme.
       </p>
       <p>
-        Attendre a un coût discret mais réel : les compteurs fiscaux de l'assurance vie (huit ans)
-        et du PEA (cinq ans) ne démarrent qu'à l'ouverture, et chaque année d'hésitation les
-        repousse d'autant — pendant que votre épargne, restée sur des supports par défaut, continue
-        de financer ce que vous n'avez pas choisi.
+        Attendre a un coût : les compteurs fiscaux de l'assurance vie (huit ans) et du PEA (cinq
+        ans) ne démarrent qu'à l'ouverture, et chaque année d'hésitation les repousse d'autant,
+        pendant que votre épargne, restée sur des supports par défaut, continue de financer ce que
+        vous n'avez pas choisi.
       </p>
       <p>
         Deux suites logiques à cette lecture : notre{" "}
@@ -475,10 +473,9 @@ export function Corps() {
         pousse le duel point par point.
       </p>
       <p>
-        Et si vous préférez trancher accompagné, c'est notre métier : lors d'un premier échange
-        offert, vous pouvez échanger avec un conseiller du cabinet sur votre horizon, vos enveloppes
-        déjà ouvertes et ce qu'elles permettent — documents à l'appui, sans jargon et sans
-        engagement. Découvrez{" "}
+        Si vous préférez trancher accompagné, un premier échange offert avec un conseiller du
+        cabinet porte sur votre horizon, vos enveloppes déjà ouvertes et ce qu'elles permettent,
+        documents à l'appui et sans engagement. Découvrez{" "}
         <a href="/cgp-investissement-responsable">l'accompagnement du cabinet</a>.
       </p>
     </>

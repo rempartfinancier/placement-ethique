@@ -25,13 +25,13 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> pour commencer à investir éthique en 2026, définissez d'abord
-          ce que vous refusez de financer, puis apprenez à lire les trois labels français (ISR,
-          Greenfin, Finansol) et la classification européenne SFDR — chacun garantit quelque chose
-          de précis, et ne garantit pas le reste. Choisissez ensuite l'enveloppe adaptée à votre
-          horizon (assurance vie, PER, PEA ou compte-titres), vérifiez chaque support dans ses
-          documents réglementaires plutôt que dans sa brochure, et investissez progressivement.
-          Aucune de ces étapes n'exige d'être expert ; toutes exigent dix minutes de vérification.
+          <strong>La méthode :</strong> pour commencer à investir éthique en 2026, définissez
+          d'abord ce que vous refusez de financer, puis apprenez à lire les trois labels français
+          (ISR, Greenfin, Finansol) et la classification européenne SFDR. Chacun garantit quelque
+          chose de précis et s'arrête là. Choisissez ensuite l'enveloppe adaptée à votre horizon
+          (assurance vie, PER, PEA ou compte-titres), vérifiez chaque support dans ses documents
+          réglementaires plutôt que dans sa brochure, et investissez progressivement. Aucune de ces
+          étapes n'exige d'être expert ; toutes exigent dix minutes de vérification.
         </p>
       </div>
 
@@ -39,38 +39,35 @@ export function Corps() {
         Vous avez une épargne : un livret bien rempli, une assurance vie ouverte il y a des années,
         peut-être un plan d'épargne salariale. Et une gêne diffuse : cet argent finance des
         entreprises, des projets et des pratiques que vous n'avez jamais choisis. Vous aimeriez que
-        votre épargne serve vos convictions — mais chaque fois que vous vous renseignez, vous tombez
+        votre épargne serve vos convictions, mais chaque fois que vous vous renseignez, vous tombez
         sur des produits « verts », « durables », « responsables » dont vous ne savez pas s'ils
         tiennent leurs promesses. Et les affaires de greenwashing qui font régulièrement la presse
         n'aident pas à trancher.
       </p>
       <p>
-        Cette méfiance est saine. L'investissement éthique — le terme grand public qui recouvre
-        l'investissement socialement responsable (ISR), c'est-à-dire la sélection de placements sur
-        des critères extra-financiers en plus des critères financiers — est devenu un argument
-        marketing avant d'être une méthode. La bonne nouvelle, c'est que les outils pour séparer le
-        solide du vernis existent, qu'ils sont publics et gratuits, et qu'ils s'apprennent vite.
+        Cette méfiance est saine. L'investissement éthique (le terme grand public qui recouvre
+        l'investissement socialement responsable, ISR, c'est-à-dire la sélection de placements sur
+        des critères extra-financiers en plus des critères financiers) est devenu un argument
+        marketing avant d'être une méthode. Les outils pour séparer le solide du vernis existent
+        pourtant ; ils sont publics, gratuits et s'apprennent vite.
       </p>
       <p>
-        Ce guide est le point de départ de tout notre travail éditorial : à la fin de votre lecture,
-        vous saurez ce que recouvrent exactement les termes ISR, ESG et impact, ce que les labels et
-        la réglementation garantissent vraiment, comment repérer un produit trop beau pour être
-        vert, quelle enveloppe fiscale choisir, et dans quel ordre avancer. Chaque affirmation
-        vérifiable est sourcée — c'est la règle de la maison. Il s'inscrit dans notre{" "}
+        {" "}
+        Chaque affirmation vérifiable est sourcée, c'est la règle de la maison. Cette méthode pas à
+        pas complète notre{" "}
         <a href="/placement-ethique">page de référence sur le placement éthique</a>, qui donne la
-        vue d'ensemble du sujet : ici, vous avez la méthode pas à pas.
+        vue d'ensemble du sujet.
       </p>
 
-      <h2>Qu'est-ce que l'investissement éthique, concrètement ?</h2>
+      <h2>Qu'est-ce que l'investissement éthique ?</h2>
       <p>
         Investir éthique, c'est confier son épargne à des supports (fonds, obligations, immobilier,
-        entreprises solidaires) sélectionnés non seulement pour leur couple rendement/risque, mais
-        aussi pour leur comportement extra-financier. Ce comportement s'évalue le plus souvent à
-        travers les critères <strong>ESG</strong> : Environnement (émissions de gaz à effet de
-        serre, biodiversité, gestion des déchets), Social (conditions de travail, chaîne de
-        sous-traitance, impact sur les communautés) et Gouvernance (indépendance du conseil,
-        rémunération des dirigeants, transparence fiscale). L'Autorité des marchés financiers (AMF)
-        propose un{" "}
+        entreprises solidaires) sélectionnés pour leur couple rendement/risque et aussi pour leur
+        comportement extra-financier. Ce comportement s'évalue le plus souvent à travers les
+        critères <strong>ESG</strong> : Environnement (émissions de gaz à effet de serre,
+        biodiversité, gestion des déchets), Social (conditions de travail, chaîne de sous-traitance,
+        impact sur les communautés) et Gouvernance (indépendance du conseil, rémunération des
+        dirigeants, transparence fiscale). L'Autorité des marchés financiers (AMF) propose un{" "}
         <a
           href="https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/finance-durable"
           target="_blank"
@@ -81,56 +78,54 @@ export function Corps() {
         qui définit ces notions.
       </p>
       <p>
-        Derrière ce socle commun, plusieurs approches coexistent — et elles ne produisent pas du
-        tout les mêmes portefeuilles :
+        Derrière ce socle commun, plusieurs approches coexistent, et elles ne produisent pas du tout
+        les mêmes portefeuilles :
       </p>
       <ul>
         <li>
-          <strong>L'exclusion sectorielle ou normative</strong> : on écarte des activités (armement
-          controversé, tabac, charbon…) ou des entreprises qui violent des normes internationales.
-          C'est l'approche la plus lisible — on sait ce qui n'y est pas.
+          L'exclusion sectorielle ou normative : on écarte des activités (armement controversé,
+          tabac, charbon…) ou des entreprises qui violent des normes internationales. C'est
+          l'approche la plus lisible, puisqu'on sait ce qui n'y est pas.
         </li>
         <li>
-          <strong>Le best-in-class</strong> : on conserve tous les secteurs, y compris les plus
-          polluants, mais on ne retient que les entreprises les mieux notées de chaque secteur. Un
-          fonds best-in-class peut donc détenir une compagnie pétrolière — la « moins mauvaise » de
-          sa catégorie. Ce n'est pas un scandale, c'est une méthodologie ; encore faut-il le savoir
-          avant de souscrire.
+          Le best-in-class : on conserve tous les secteurs, y compris les plus polluants, mais on ne
+          retient que les entreprises les mieux notées de chaque secteur. Un fonds best-in-class
+          peut donc détenir une compagnie pétrolière, la « moins mauvaise » de sa catégorie. C'est
+          un choix de méthodologie, à connaître avant de souscrire.
         </li>
         <li>
-          <strong>L'approche thématique</strong> : on investit sur un thème précis — transition
-          énergétique, eau, santé, éducation. La pureté du thème dépend de la part réelle du chiffre
-          d'affaires des entreprises liée à ce thème.
+          L'approche thématique : on investit sur un thème précis (transition énergétique, eau,
+          santé, éducation). La pureté du thème dépend de la part réelle du chiffre d'affaires des
+          entreprises liée à ce thème.
         </li>
         <li>
-          <strong>L'engagement actionnarial</strong> : on reste actionnaire, y compris d'entreprises
-          imparfaites, pour peser sur leurs décisions par le vote en assemblée générale et le
-          dialogue. L'efficacité se juge à la politique de vote publiée, pas aux intentions.
+          L'engagement actionnarial : on reste actionnaire, y compris d'entreprises imparfaites,
+          pour peser sur leurs décisions par le vote en assemblée générale et le dialogue.
+          L'efficacité se juge à la politique de vote publiée, pas aux intentions.
         </li>
         <li>
-          <strong>L'impact investing</strong> : on cherche un impact social ou environnemental
-          mesurable, en plus du rendement — avec la notion d'additionnalité : l'investissement
-          provoque-t-il quelque chose qui n'aurait pas eu lieu sans lui ?
+          L'impact investing : on cherche un impact social ou environnemental mesurable, en plus du
+          rendement, avec la notion d'additionnalité : l'investissement provoque-t-il quelque chose
+          qui n'aurait pas eu lieu sans lui ?
         </li>
       </ul>
       <p>
         Aucune de ces approches n'est « la » bonne dans l'absolu : tout dépend de ce que vous
-        cherchez — la cohérence (ne rien financer de contraire à vos valeurs), l'influence (faire
-        bouger les entreprises) ou l'impact (financer ce qui manque). Pour poser le vocabulaire une
-        fois pour toutes, notre article{" "}
+        cherchez, qu'il s'agisse de la cohérence (ne rien financer de contraire à vos valeurs), de
+        l'influence (faire bouger les entreprises) ou de l'impact (financer ce qui manque). Pour
+        poser le vocabulaire une fois pour toutes, notre article{" "}
         <LienArticle slug="isr-esg-impact-investing-differences">
           ISR, ESG, impact investing : quelles différences ?
         </LienArticle>{" "}
-        détaille ces familles avec des exemples de méthodologie — c'est le complément naturel de
-        cette section si ces sigles restent flous.
+        détaille ces familles avec des exemples de méthodologie, utile si ces sigles restent flous.
       </p>
 
       <h2>Que garantissent vraiment les labels ISR, Greenfin et Finansol ?</h2>
       <p>
         La France dispose de trois labels publics ou reconnus qui servent de premier filtre. Premier
         réflexe à acquérir : un label ne certifie pas qu'un fonds est « éthique » au sens de{" "}
-        <em>vos</em> valeurs — il certifie que le fonds respecte un référentiel précis, audité par
-        un organisme tiers. Trois labels, trois référentiels, trois promesses différentes.
+        <em>vos</em> valeurs. Il certifie que le fonds respecte un référentiel précis, audité par un
+        organisme tiers. Chacun des trois a son référentiel et sa promesse.
       </p>
       <table>
         <thead>
@@ -169,7 +164,7 @@ export function Corps() {
             </td>
             <td>
               Une performance, ni une couverture de tous les enjeux sociaux : c'est un label
-              thématique environnemental, pas un label ESG généraliste
+              thématique environnemental et non un label ESG généraliste
             </td>
           </tr>
           <tr>
@@ -183,42 +178,42 @@ export function Corps() {
               en don à des associations
             </td>
             <td>
-              Que le reste du portefeuille soit géré selon une méthodologie ESG exigeante — la
+              Que le reste du portefeuille soit géré selon une méthodologie ESG exigeante, car la
               promesse porte sur la poche solidaire
             </td>
           </tr>
         </tbody>
       </table>
       <p>
-        Le Label ISR mérite un mot de plus, car c'est le plus répandu — et le plus discuté.
-        Longtemps critiqué par des ONG pour sa permissivité (il pouvait labelliser des fonds exposés
-        aux énergies fossiles), il a été réformé : son{" "}
+        Le Label ISR est le plus répandu et le plus discuté. Longtemps critiqué par des ONG pour sa
+        permissivité (il pouvait labelliser des fonds exposés aux énergies fossiles), il a été
+        réformé : son{" "}
         <a href="https://www.lelabelisr.fr/" target="_blank" rel="noreferrer">
           référentiel V3
         </a>{" "}
         s'applique aux nouvelles candidatures depuis mars 2024, et tous les fonds labellisés doivent
         s'y conformer depuis le 1er janvier 2025. Outre les exclusions fossiles, la sélectivité a
         été renforcée : les fonds doivent désormais écarter au moins 30 % de leur univers
-        d'investissement de départ, contre 20 % auparavant. C'est un vrai progrès — et cela reste un
-        filtre de méthodologie, pas un certificat de vertu. Le label Greenfin, lui, publie sa liste
+        d'investissement de départ, contre 20 % auparavant. C'est un progrès, mais le label reste un
+        filtre de méthodologie et ne certifie aucune vertu. Le label Greenfin, lui, publie sa liste
         de fonds sur le{" "}
         <a
           href="https://www.ecologie.gouv.fr/politiques-publiques/label-greenfin"
           target="_blank"
           rel="noreferrer"
         >
-          site du ministère
+          site du ministère{" "}
         </a>{" "}
-        — un peu plus d'une centaine de fonds labellisés début 2026 — et Finansol tient la sienne
-        sur le site de l'association{" "}
+        (un peu plus d'une centaine de fonds labellisés début 2026), et Finansol tient la sienne sur
+        le site de l'association{" "}
         <a href="https://www.finance-fair.org/" target="_blank" rel="noreferrer">
           FAIR
         </a>
         .
       </p>
       <p>
-        Pour comprendre en détail ce que le tampon le plus courant couvre — et ne couvre pas —,
-        lisez ensuite{" "}
+        Pour comprendre en détail ce que le tampon le plus courant couvre et ne couvre pas, lisez
+        ensuite{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
           Le Label ISR garantit-il qu'un fonds est éthique ?
         </LienArticle>{" "}
@@ -240,15 +235,15 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Article 6</strong> — le fonds n'a pas d'objectif de durabilité particulier ; il
+          <strong>Article 6</strong> : le fonds n'a pas d'objectif de durabilité particulier ; il
           indique seulement comment il prend en compte (ou non) les risques de durabilité.
         </li>
         <li>
-          <strong>Article 8</strong> — le fonds « promeut » des caractéristiques environnementales
+          <strong>Article 8</strong> : le fonds « promeut » des caractéristiques environnementales
           ou sociales, sans en faire son objectif central.
         </li>
         <li>
-          <strong>Article 9</strong> — le fonds a un objectif d'investissement durable explicite.
+          <strong>Article 9</strong> : le fonds a un objectif d'investissement durable explicite.
           C'est la catégorie la plus exigeante.
         </li>
       </ul>
@@ -258,12 +253,11 @@ export function Corps() {
         elle-même. L'épisode le plus instructif date de fin 2022 : plusieurs centaines de fonds
         européens ont été reclassés d'Article 9 vers Article 8, d'après les recensements du cabinet
         Morningstar, quand il est apparu que leurs portefeuilles ne soutenaient pas le niveau
-        d'exigence déclaré. La classification SFDR est donc un signal utile — un fonds Article 9
+        d'exigence déclaré. La classification SFDR est donc un signal utile : un fonds Article 9
         s'engage sur un objectif durable et doit en rendre compte dans des annexes réglementaires
-        précises — mais elle se vérifie, elle ne se croit pas sur parole. Pour le détail article par
-        article, lisez{" "}
+        précises. Vérifiez-la tout de même. Pour le détail article par article, lisez{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
-          ce que les Articles 8 et 9 garantissent vraiment
+          ce que les Articles 8 et 9 garantissent
         </LienArticle>
         .
       </p>
@@ -272,7 +266,7 @@ export function Corps() {
         remplacer par des catégories de produits, et la négociation entre les institutions
         européennes n'était pas achevée au 28 septembre 2026. Les catégories Article 6, 8 et 9
         s'appliquent donc toujours, et le nom d'un fonds est déjà encadré depuis 2024-2025 par les
-        orientations de l'ESMA — le détail figure dans{" "}
+        orientations de l'ESMA. Le détail figure dans{" "}
         <LienArticle slug="sfdr-refonte-et-regles-esma-noms-de-fonds-ce-qui-change">
           SFDR 2.0 et noms de fonds ESMA : ce qui change
         </LienArticle>
@@ -281,10 +275,10 @@ export function Corps() {
 
       <h2>Comment repérer le greenwashing avant d'investir ?</h2>
       <p>
-        Le greenwashing — présenter un produit comme plus vertueux qu'il ne l'est — se repère
-        rarement dans la brochure commerciale, qui est justement le document le moins contrôlé. Il
-        se repère dans l'écart entre le discours et les documents réglementaires. Notre méthode
-        tient en trois lectures, accessibles à tout épargnant :
+        Le greenwashing, qui consiste à présenter un produit comme plus vertueux qu'il ne l'est, se
+        repère rarement dans la brochure commerciale, document le moins contrôlé. Il se repère dans
+        l'écart entre le discours et les documents réglementaires. Notre méthode tient en trois
+        lectures, accessibles à tout épargnant :
       </p>
       <ol>
         <li>
@@ -300,8 +294,8 @@ export function Corps() {
         </li>
         <li>
           <strong>L'inventaire du portefeuille</strong> : publié périodiquement, il liste ce que le
-          fonds détient réellement. Dix minutes de lecture suffisent souvent à confronter les dix
-          premières lignes du portefeuille à la promesse du nom.
+          fonds détient. Dix minutes de lecture suffisent souvent à confronter les dix premières
+          lignes du portefeuille à la promesse du nom.
         </li>
       </ol>
       <div className="callout">
@@ -310,15 +304,15 @@ export function Corps() {
           plus durable ») sans méthodologie publiée ; une politique d'exclusion sans seuils chiffrés
           ; un nom de fonds très évocateur adossé à un indice classique à peine filtré ; l'absence
           de rapport d'impact ou de politique de vote ; un discours commercial beaucoup plus disert
-          que le reporting réglementaire. Aucun de ces signaux ne prouve une tromperie — leur
+          que le reporting réglementaire. Aucun de ces signaux ne prouve une tromperie, mais leur
           accumulation justifie de passer son chemin ou de poser des questions écrites.
         </p>
       </div>
       <p>
         Pour vous entraîner sans risque, notre{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> passe en revue ce que chaque tampon
-        garantit, ce qu'il ne garantit pas, et où vérifier qu'un fonds le détient réellement —
-        l'outil donne des pistes de vérification, pas des verdicts. Pour aller plus loin, notre{" "}
+        garantit, ce qu'il ne garantit pas, et où vérifier qu'un fonds le détient. L'outil donne des
+        pistes de vérification, pas des verdicts. Pour aller plus loin, notre{" "}
         <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
           méthode pour repérer le greenwashing d'un fonds « vert »
         </LienArticle>{" "}
@@ -327,37 +321,35 @@ export function Corps() {
 
       <h2>Investir éthique rapporte-t-il moins ?</h2>
       <p>
-        C'est la question qui retient le plus d'épargnants, et elle mérite une réponse honnête :{" "}
+        C'est la question qui retient le plus d'épargnants, et la réponse honnête est la suivante :{" "}
         <strong>le champ est traversé d'études contradictoires</strong>, dont les conclusions
         dépendent de la période observée, de l'univers comparé et de la méthodologie retenue.
         Certaines périodes ont favorisé les fonds durables (forte pondération des valeurs
         technologiques, sous-pondération des énergies fossiles pendant leurs années difficiles),
         d'autres les ont pénalisés (rebond des hydrocarbures). Quiconque vous présente un chiffre
-        unique comme un consensus simplifie à l'excès — dans un sens comme dans l'autre.
+        unique comme un consensus simplifie à l'excès, dans un sens comme dans l'autre.
       </p>
       <p>
-        Ce que l'on peut dire de structurel : restreindre l'univers d'investissement peut priver de
-        certaines hausses sectorielles, mais l'analyse ESG peut aussi écarter des risques bien réels
-        (sanctions, contentieux, actifs échoués). À long terme, les deux effets coexistent. En
-        revanche, deux certitudes demeurent, valables pour tout placement : les frais prélevés
-        chaque année pèsent mécaniquement sur votre rendement final, et le risque de perte en
-        capital existe — les performances passées ne préjugent pas des performances futures.
+        Sur le plan structurel, restreindre l'univers d'investissement peut priver de certaines
+        hausses sectorielles, mais l'analyse ESG peut aussi écarter des risques (sanctions,
+        contentieux, actifs échoués). À long terme, les deux effets coexistent. En revanche, deux
+        certitudes demeurent, valables pour tout placement : les frais prélevés chaque année pèsent
+        mécaniquement sur votre rendement final, et le risque de perte en capital existe. Les
+        performances passées ne préjugent pas des performances futures.
       </p>
       <p>
-        Nous avons consacré un article entier au dossier, sources et limites méthodologiques
-        comprises :{" "}
+        Les sources et les limites méthodologiques sont détaillées dans{" "}
         <LienArticle slug="investir-ethique-performance-chiffres">
-          Investir éthique rapporte-t-il moins ? Ce que disent les chiffres
+          Investir éthique rapporte-t-il moins ? Ce que disent les chiffres{" "}
         </LienArticle>{" "}
-        — à lire si cette question est votre principal frein, car c'est précisément le genre de
-        sujet où les raccourcis abondent.
+        , à lire si cette question est votre principal frein, car les raccourcis y abondent.
       </p>
 
       <h2>Quelle enveloppe choisir : assurance vie, PER, PEA ou compte-titres ?</h2>
       <p>
         Une fois le « quoi » (les supports) dégrossi, reste le « où » : l'enveloppe fiscale qui les
-        abrite. Bonne nouvelle : la loi Pacte a fait de l'assurance vie une porte d'entrée naturelle
-        de l'investissement responsable. Depuis le 1er janvier 2022,{" "}
+        abrite. La loi Pacte a fait de l'assurance vie une porte d'entrée naturelle de
+        l'investissement responsable. Depuis le 1er janvier 2022,{" "}
         <a
           href="https://www.lelabelisr.fr/loi-pacte-lassurance-vie-en-soutien-de-linvestissement-socialement-responsable/"
           target="_blank"
@@ -366,7 +358,7 @@ export function Corps() {
           tout contrat multisupport doit proposer au moins une unité de compte labellisée ISR, une
           labellisée Greenfin et une solidaire
         </a>
-        . C'est un plancher réglementaire, pas un gage de qualité de l'offre — certains contrats
+        . Ce plancher réglementaire ne dit rien de la qualité de l'offre : certains contrats
         s'arrêtent au minimum légal, d'autres référencent des dizaines de supports labellisés. Notre
         guide pour{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">
@@ -455,25 +447,24 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Le bon choix dépend de votre horizon, de votre fiscalité et de votre besoin de liquidité —
-        et il est fréquent de combiner deux enveloppes plutôt que d'en élire une seule. Notre{" "}
+        Le bon choix dépend de votre horizon, de votre fiscalité et de votre besoin de liquidité, et
+        il est fréquent de combiner deux enveloppes plutôt que d'en élire une seule. Notre{" "}
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> vous permet de faire
         le tri vous-même selon votre situation.
       </p>
 
       <h2>Par où commencer ? Les 5 marches de l'épargnant éthique</h2>
       <p>
-        Voici l'ordre de marche que nous conseillons de suivre — chaque étape prépare la suivante,
-        et aucune ne s'improvise à votre place :
+        Voici l'ordre de marche que nous conseillons de suivre, chaque étape préparant la suivante :
       </p>
       <ol>
         <li>
           <strong>Clarifier.</strong> Écrivez noir sur blanc vos exclusions non négociables (ce que
           votre épargne ne doit financer en aucun cas) et vos thèmes prioritaires (ce qu'elle
           devrait soutenir). Ce document d'une demi-page devient votre grille de lecture pour tout
-          le reste — sans lui, vous jugerez chaque produit à l'émotion. Notre{" "}
+          le reste. Sans lui, vous jugerez chaque produit à l'émotion. Notre{" "}
           <a href="/outils/profil-investisseur">questionnaire de profil investisseur</a> peut vous
-          aider à formaliser ces priorités ; il en sort des pistes, pas des verdicts.
+          aider à formaliser ces priorités ; il en sort des pistes, sans verdict.
         </li>
         <li>
           <strong>Cadrer.</strong> Sécurisez d'abord une épargne de précaution disponible
@@ -481,13 +472,13 @@ export function Corps() {
           capacité d'épargne régulière. L'investissement en fonds ISR reste un investissement : il
           se conçoit sur plusieurs années et comporte un risque de perte en capital. Notre{" "}
           <a href="/outils/simulateur">simulateur de projection</a> vous montre l'effet du temps,
-          des versements et des frais — sur des hypothèses illustratives, qui ne constituent pas une
+          des versements et des frais, sur des hypothèses illustratives qui ne constituent pas une
           garantie de performance.
         </li>
         <li>
           <strong>Choisir l'enveloppe.</strong> Assurance vie pour la souplesse et la transmission,
           PER pour la retraite et la déduction fiscale, PEA pour les actions européennes, CTO pour
-          la liberté totale — ou une combinaison (voir le tableau ci-dessus).
+          la liberté totale, ou une combinaison (voir le tableau ci-dessus).
         </li>
         <li>
           <strong>Vérifier chaque support.</strong> Label (lequel, et donc quelle promesse),
@@ -497,15 +488,15 @@ export function Corps() {
         </li>
         <li>
           <strong>Suivre.</strong> Un fonds peut perdre son label, être reclassé SFDR, changer de
-          nom (règles ESMA) ou de stratégie. Une revue annuelle — labels toujours valides,
-          classification inchangée, portefeuille cohérent avec votre grille de l'étape 1 — suffit à
+          nom (règles ESMA) ou de stratégie. Une revue annuelle (labels toujours valides,
+          classification inchangée, portefeuille cohérent avec votre grille de l'étape 1) suffit à
           garder l'alignement dans la durée.
         </li>
       </ol>
       <p>
         Dernier conseil de méthode : commencez progressivement. Des versements réguliers lissent
-        votre point d'entrée sur les marchés et vous laissent le temps d'apprendre en avançant — la
-        vérification devient un réflexe bien plus vite qu'on ne le croit.
+        votre point d'entrée sur les marchés et vous laissent le temps d'apprendre en avançant. La
+        vérification devient vite un réflexe.
       </p>
 
       <h2>Vos questions sur l'investissement éthique</h2>
@@ -522,11 +513,11 @@ export function Corps() {
       </p>
       <h3>Le Livret A est-il un placement éthique ?</h3>
       <p>
-        Le Livret A est une épargne réglementée, garantie et liquide — c'est sa fonction. Une partie
-        de son encours est centralisée à la Caisse des dépôts et finance notamment le logement
-        social ; le reste est employé par les banques. Vous ne choisissez pas ce qu'il finance :
-        c'est un bon socle de précaution, pas un outil d'alignement de votre épargne sur vos
-        valeurs.
+        Le Livret A est une épargne réglementée, garantie et liquide, et c'est sa fonction. Une
+        partie de son encours est centralisée à la Caisse des dépôts et finance notamment le
+        logement social ; le reste est employé par les banques. Vous ne choisissez pas ce qu'il
+        finance : c'est un bon socle de précaution, pas un outil d'alignement de votre épargne sur
+        vos valeurs.
       </p>
       <h3>Faut-il vendre tous mes placements actuels pour repartir de zéro ?</h3>
       <p>
@@ -538,7 +529,7 @@ export function Corps() {
       <h3>Un fonds labellisé peut-il perdre son label ?</h3>
       <p>
         Oui. Les labels sont attribués pour une durée limitée et font l'objet d'audits de suivi ; un
-        fonds peut ne pas être renouvelé ou renoncer au label si le référentiel se durcit — c'est
+        fonds peut ne pas être renouvelé ou renoncer au label si le référentiel se durcit. C'est
         arrivé lors du passage au référentiel V3 du Label ISR. D'où l'intérêt de la revue annuelle
         de l'étape « Suivre ».
       </p>
@@ -546,7 +537,7 @@ export function Corps() {
       <p>
         Il porte les mêmes risques de marché que tout investissement en fonds : la valeur de votre
         épargne fluctue et la perte en capital est possible. Certains fonds thématiques, plus
-        concentrés sur un secteur, peuvent être plus volatils qu'un fonds diversifié — un point à
+        concentrés sur un secteur, peuvent être plus volatils qu'un fonds diversifié, un point à
         vérifier dans le DIC, qui affiche un indicateur de risque de 1 à 7.
       </p>
       <h3>Le fonds en euros de mon assurance vie est-il éthique ?</h3>
@@ -554,34 +545,33 @@ export function Corps() {
         C'est l'une des zones les moins transparentes de l'épargne française : le fonds en euros est
         adossé à l'actif général de l'assureur, dont la composition détaillée n'est pas toujours
         publiée. Certains assureurs proposent des fonds en euros labellisés ou publient un reporting
-        extra-financier — c'est un critère de choix de contrat à part entière, à vérifier avant de
+        extra-financier. C'est un critère de choix de contrat à part entière, à vérifier avant de
         souscrire.
       </p>
       <h3>Ai-je besoin d'un conseiller pour commencer ?</h3>
       <p>
-        Non — ce guide et nos outils suffisent pour poser des bases saines. Un échange avec un
+        Non, ce guide et nos outils suffisent pour poser des bases saines. Un échange avec un
         professionnel devient utile quand votre situation se complexifie : plusieurs enveloppes à
         articuler, une fiscalité à optimiser, une transmission à préparer, ou simplement l'envie
         d'un regard extérieur pour vérifier que rien n'a été oublié.
       </p>
 
-      <h2>Ce qu'il faut retenir avant de placer votre premier euro</h2>
+      <h2>Avant le premier euro : vos valeurs, les labels, l'enveloppe, les documents</h2>
       <p>
-        Investir éthique en 2026 n'exige ni fortune ni expertise : cela exige une méthode.
-        Définissez votre grille de valeurs, comprenez ce que chaque label et chaque classification
-        garantit réellement, choisissez l'enveloppe qui correspond à votre horizon, vérifiez chaque
-        support dans ses documents réglementaires, et faites le point une fois par an. Chaque brique
-        de cette méthode est publique, gratuite et à votre portée.
+        Investir éthique en 2026 demande une méthode, sans fortune ni expertise. Définissez votre
+        grille de valeurs, comprenez ce que chaque label et chaque classification garantit,
+        choisissez l'enveloppe qui correspond à votre horizon, vérifiez chaque support dans ses
+        documents réglementaires, et faites le point une fois par an. Chaque brique de cette méthode
+        est publique, gratuite et à votre portée.
       </p>
       <p>
         Gardez aussi en tête le coût de l'attente : votre épargne n'est jamais neutre. Tant que vous
-        ne choisissez pas ce qu'elle finance, quelqu'un d'autre le choisit pour vous — et chaque
+        ne choisissez pas ce qu'elle finance, quelqu'un d'autre le choisit pour vous, et chaque
         année passée à chercher le produit parfait est une année d'horizon de placement en moins.
         Mieux vaut une démarche imparfaite et vérifiée qu'une abstention prolongée.
       </p>
       <p>
-        Pour la suite logique de votre lecture : si vous hésitez encore entre assurance vie, PER,
-        PEA et compte-titres, notre comparatif{" "}
+        Si vous hésitez encore entre assurance vie, PER, PEA et compte-titres, notre comparatif{" "}
         <LienArticle slug="quelle-enveloppe-investissement-ethique">
           Quelle enveloppe choisir pour investir éthique ?
         </LienArticle>{" "}
@@ -594,7 +584,7 @@ export function Corps() {
         <a href="/cgp-investissement-responsable">
           prendre rendez-vous pour échanger avec un conseiller en investissement responsable
         </a>{" "}
-        : nous partons de la méthode décrite ici — vérifier les documents réglementaires, expliquer
+        . Nous partons de la méthode décrite ici : vérifier les documents réglementaires, expliquer
         ce que les labels garantissent, suivre dans la durée. Le premier échange est offert et sans
         engagement : vous en repartez avec des pistes à vérifier vous-même.
       </p>

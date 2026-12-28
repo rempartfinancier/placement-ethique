@@ -63,7 +63,7 @@ export function StatutTimeline({ statut }: { statut: DossierStatut }) {
                 {meta.label}
                 {meta.engageant && (
                   <span className="ml-2 text-xs font-normal text-muted-foreground">
-                    — hors espace, après recommandation
+                    (hors espace, après recommandation)
                   </span>
                 )}
               </p>

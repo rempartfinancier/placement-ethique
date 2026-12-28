@@ -39,7 +39,7 @@ export const meta: ArticleMeta = {
     },
     {
       q: "Faut-il tout basculer en une seule fois ?",
-      a: "Rien ne l'impose. Sur une assurance vie, un PEA ou un PER, basculer par arbitrage n'a pas de coût fiscal, donc le rythme dépend surtout de votre vérification des supports. Sur un compte-titres, étaler les ventes sur plusieurs années répartit l'impôt mais ne le supprime pas. Dans tous les cas, c'est une décision qui dépend de votre situation et qui se prend chiffres en main.",
+      a: "Rien ne l'impose. Sur une assurance vie, un PEA ou un PER, basculer par arbitrage n'a pas de coût fiscal, donc le rythme dépend surtout de votre vérification des supports. Sur un compte-titres, étaler les ventes sur plusieurs années répartit l'impôt mais ne le supprime pas. Dans tous les cas, faites ce choix chiffres en main.",
     },
   ],
 };
@@ -49,32 +49,33 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> passer son épargne à l'ISR ne coûte aucun impôt tant que
-          l'argent ne sort pas de son enveloppe. Arbitrer vers des supports labellisés à l'intérieur
-          d'une assurance vie, d'un PEA ou d'un PER ne déclenche ni impôt ni perte d'ancienneté. Ce
-          qui coûte : vendre des titres en plus-value sur un compte-titres (31,4 % en 2026), ou
-          racheter une assurance vie pour en rouvrir une ailleurs (gains imposés, décompte de huit
-          ans remis à zéro). Entre les deux, la transformation d'un contrat auprès du même assureur
-          conserve la date du premier versement. Chiffres et règles vérifiés sur sources officielles
-          le 14 novembre 2026.
+          <strong>
+            Passer son épargne à l'ISR ne coûte aucun impôt tant que l'argent ne sort pas de son
+            enveloppe.
+          </strong>{" "}
+          Arbitrer vers des supports labellisés à l'intérieur d'une assurance vie, d'un PEA ou d'un
+          PER ne déclenche ni impôt ni perte d'ancienneté. Ce qui coûte : vendre des titres en
+          plus-value sur un compte-titres (31,4 % en 2026), ou racheter une assurance vie pour en
+          rouvrir une ailleurs (gains imposés, décompte de huit ans remis à zéro). Entre les deux,
+          la transformation d'un contrat auprès du même assureur conserve la date du premier
+          versement. Chiffres et règles vérifiés sur sources officielles le 14 novembre 2026.
         </p>
       </div>
 
       <p>
         Vous avez décidé que votre épargne devait mieux correspondre à vos convictions. Puis vous
         avez ouvert vos relevés : une assurance vie de douze ans investie dans des fonds que vous
-        n'avez jamais vraiment choisis, un compte-titres en plus-value, peut-être un PEA ou un PER.
-        Et la question arrive, très concrète : si je change tout, est-ce que je paie l'impôt sur mes
-        gains ? Est-ce que je perds les huit ans de mon contrat ?
+        n'avez jamais choisis, un compte-titres en plus-value, peut-être un PEA ou un PER. Et la
+        question arrive : si je change tout, est-ce que je paie l'impôt sur mes gains ? Est-ce que
+        je perds les huit ans de mon contrat ?
       </p>
       <p>
         C'est le frein le plus fréquent, et il repose sur une confusion. L'investissement
         socialement responsable (ISR) se décide au niveau des <strong>supports</strong> (les fonds
         que vous détenez). La fiscalité, elle, se joue au niveau de l'<strong>enveloppe</strong>{" "}
         (assurance vie, PEA, PER, compte-titres) et, plus précisément, au moment où l'argent en
-        sort. Cet article passe en revue six façons de basculer, dit pour chacune ce que le fisc en
-        retient, donne un exemple chiffré et liste les cinq erreurs qui coûtent le plus cher. Il ne
-        refait pas le choix d'une enveloppe : pour cela, voir{" "}
+        sort. Il existe six façons de basculer, avec des conséquences fiscales très différentes.
+        Pour le choix d'une enveloppe, voir{" "}
         <LienArticle slug="quelle-enveloppe-investissement-ethique">
           quelle enveloppe pour investir de façon éthique
         </LienArticle>
@@ -146,7 +147,7 @@ export function Corps() {
       </ol>
       <p>
         Pour la méthode qui consiste à faire évoluer un contrat sans le fermer, et pour ce qui
-        distingue vraiment un contrat « éthique » d'un contrat ordinaire, la suite logique est{" "}
+        distingue un contrat « éthique » d'un contrat ordinaire, voir{" "}
         <LienArticle slug="assurance-vie-ethique-ou-classique-differences">
           assurance vie éthique ou classique : quelles différences
         </LienArticle>
@@ -362,8 +363,8 @@ export function Corps() {
         </li>
       </ol>
       <p>
-        Cet arbre ne dit rien de la qualité des supports d'arrivée. Avant d'arbitrer, la
-        vérification du label et de l'inventaire du fonds reste la vôtre :{" "}
+        L'arbre ne dit rien de la qualité des supports d'arrivée. Avant d'arbitrer, la vérification
+        du label et de l'inventaire du fonds reste la vôtre :{" "}
         <LienArticle slug="label-isr-que-garantit-il-vraiment">
           ce que le Label ISR garantit vraiment
         </LienArticle>{" "}
@@ -397,7 +398,7 @@ export function Corps() {
         >
           BOFiP, BOI-RPPM-RCM-30-10-20-20, paragraphe 360
         </a>
-        ). Concrètement, la transformation prend la forme d'un avenant, ou du transfert de l'épargne
+        ). En pratique, la transformation prend la forme d'un avenant, ou du transfert de l'épargne
         vers un nouveau contrat du même assureur. Elle peut être partielle : dans ce cas, le contrat
         d'origine continue de fonctionner et garde lui aussi son ancienneté.
       </p>
@@ -504,14 +505,14 @@ export function Corps() {
           <strong>
             L'arbitrage laisse 60 000 € au travail, contre 53 720 € à 55 405 € ailleurs.
           </strong>{" "}
-          L'écart, de 4 595 € à 6 280 €, est le prix d'une sortie d'enveloppe, pas le prix de l'ISR.
+          L'écart, de 4 595 € à 6 280 €, vient de la sortie d'enveloppe et non de l'ISR.
         </li>
         <li>
-          <strong>Cet impôt est en partie une avance, pas une pure perte.</strong> Sur un
-          compte-titres, la plus-value aurait été imposée le jour d'une vente future ; après la
-          bascule, le prix d'acquisition des nouveaux titres repart de leur valeur d'achat. Ce que
-          vous perdez réellement, c'est le rendement que l'impôt payé plus tôt aurait pu produire,
-          et, pour l'assurance vie, les années d'ancienneté.
+          <strong>Cet impôt est en partie une avance.</strong> Sur un compte-titres, la plus-value
+          aurait été imposée le jour d'une vente future ; après la bascule, le prix d'acquisition
+          des nouveaux titres repart de leur valeur d'achat. Ce que vous perdez, c'est le rendement
+          que l'impôt payé plus tôt aurait pu produire, et, pour l'assurance vie, les années
+          d'ancienneté.
         </li>
         <li>
           <strong>Un rachat partiel n'embarque qu'une fraction des gains.</strong> Dans un rachat
@@ -524,16 +525,16 @@ export function Corps() {
             BOFiP, BOI-RPPM-RCM-20-10-20-50
           </a>
           ). Sur ce contrat, un rachat de 15 000 € contient 5 000 € de gains (15 000 € moins 40 000
-          € x 15 000 / 60 000). Après huit ans, l'abattement de 4 600 € en absorbe l'essentiel :
-          l'impôt sur le revenu tombe à 30 € et les prélèvements sociaux à 860 €, soit 890 € au
-          total. C'est le mécanisme qui explique pourquoi un contrat ancien se quitte parfois par
+          € x 15 000 / 60 000). Après huit ans, l'abattement de 4 600 € en absorbe la plus grande
+          part : l'impôt sur le revenu tombe à 30 € et les prélèvements sociaux à 860 €, soit 890 €
+          au total. C'est le mécanisme qui explique pourquoi un contrat ancien se quitte parfois par
           étapes annuelles plutôt qu'en une fois.
         </li>
       </ul>
       <p>
         Pour refaire la comparaison entre enveloppes avec d'autres durées et d'autres montants, le{" "}
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> donne des pistes de
-        lecture ; il ne remplace pas le calcul sur vos relevés réels.
+        lecture ; il ne remplace pas le calcul sur vos relevés.
       </p>
 
       <h2>PEA et PER : comment basculer vers des supports ISR sans impôt ?</h2>
@@ -648,33 +649,31 @@ export function Corps() {
 
       <h2>Basculer vers l'ISR : changer de supports d'abord, d'enveloppe ensuite</h2>
       <p>
-        <strong>La réponse à votre question.</strong> Passer à l'ISR ne remet pas en cause votre
-        antériorité fiscale tant que vous changez de supports sans sortir de l'enveloppe :
-        l'arbitrage dans une assurance vie, un PEA ou un PER est neutre, et la transformation d'un
-        contrat auprès du même assureur conserve sa date d'origine. L'impôt apparaît avec la vente
-        sur un compte-titres et avec le rachat d'un contrat.
+        Passer à l'ISR ne remet pas en cause votre antériorité fiscale tant que vous changez de
+        supports sans sortir de l'enveloppe : l'arbitrage dans une assurance vie, un PEA ou un PER
+        est neutre, et la transformation d'un contrat auprès du même assureur conserve sa date
+        d'origine. L'impôt apparaît avec la vente sur un compte-titres et avec le rachat d'un
+        contrat.
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> La crainte de l'impôt conduit souvent à ne rien
-        faire, alors que la part de l'épargne qui peut basculer sans aucun coût fiscal est
-        généralement la plus importante. Chaque année d'attente, cette épargne continue de financer
-        des entreprises que vous n'avez pas choisies, pour une économie d'impôt qui, sur ces
-        enveloppes, n'existe pas.
+        La crainte de l'impôt conduit souvent à ne rien faire, alors que la part de l'épargne qui
+        peut basculer sans aucun coût fiscal est généralement la plus importante. Chaque année
+        d'attente, cette épargne continue de financer des entreprises que vous n'avez pas choisies,
+        pour une économie d'impôt qui, sur ces enveloppes, n'existe pas.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Relevez pour chaque enveloppe trois données : la date
-        d'ouverture, les versements et la valeur actuelle. Elles suffisent à situer chaque ligne
-        dans le tableau ci-dessus. Pour l'assurance vie, la liste des supports labellisés de votre
-        contrat est le point de départ ; le{" "}
+        Relevez pour chaque enveloppe trois données : la date d'ouverture, les versements et la
+        valeur actuelle. Elles suffisent à situer chaque ligne dans le tableau ci-dessus. Pour
+        l'assurance vie, la liste des supports labellisés de votre contrat est le point de départ ;
+        le{" "}
         <LienArticle slug="assurance-vie-isr-guide-2026">guide de l'assurance vie ISR</LienArticle>{" "}
-        donne ensuite les critères pour juger une gamme, ce que cet article ne fait pas.
+        donne ensuite les critères pour juger une gamme.
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Vous pouvez échanger avec un conseiller du
-        cabinet pour obtenir des pistes sur l'ordre des opérations ; le premier échange est offert
-        et sans engagement. <a href="/cgp-investissement-responsable">L'accompagnement proposé</a>{" "}
-        est décrit sur une page dédiée, et la grille de rémunération sur{" "}
-        <a href="/tarifs">tarifs</a>.
+        Vous pouvez échanger avec un conseiller du cabinet pour obtenir des pistes sur l'ordre des
+        opérations ; le premier échange est offert et sans engagement.{" "}
+        <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> est décrit sur une
+        page dédiée, et la grille de rémunération sur <a href="/tarifs">tarifs</a>.
       </p>
     </>
   );

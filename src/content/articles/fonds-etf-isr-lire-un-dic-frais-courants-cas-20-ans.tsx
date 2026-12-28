@@ -50,13 +50,13 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> avant de choisir entre un fonds ISR actif et un ETF ISR,
-          lisez le document d'informations clés (DIC) en cinq minutes : objectif, indicateur de
-          risque, coûts, durée recommandée, puis vérifiez le label et l'indice. Pour 50 000 €
+          <strong>Le DIC d'abord :</strong> avant de choisir entre un fonds ISR actif et un ETF ISR,
+          lisez en cinq minutes le document d'informations clés (DIC), avec son objectif, indicateur
+          de risque, coûts et durée recommandée, puis vérifiez le label et l'indice. Pour 50 000 €
           investis pendant 20 ans, à rendement brut identique de 5 % par an, un écart de frais
           annuels d'environ 1,5 point (2,5 % contre 0,95 % tout compris) produit environ 28 700 € de
           différence avant impôt. L'ETF n'est pas toujours moins cher, et un fonds actif peut
-          justifier ses frais : ce qui compte, c'est de savoir ce que l'on paie. Les fonds et ETF
+          justifier ses frais, à condition que vous sachiez ce que vous payez. Les fonds et ETF
           présentent un risque de perte en capital.
         </p>
       </div>
@@ -65,8 +65,7 @@ export function Corps() {
         Vous avez trois fonds et deux ETF « ISR » sur votre écran. Tous portent un label ou une
         étoile, tous affichent une classification Article 8, tous promettent de l'impact. Le seul
         document qui vous permette de les comparer sans filtre commercial est le document
-        d'informations clés. Rares sont ceux qui le lisent, et c'est précisément pour cela qu'il
-        vaut la peine de savoir le faire.
+        d'informations clés. Rares sont ceux qui le lisent.
       </p>
       <p>
         Un fonds d'investissement est un panier de titres géré par une société de gestion. Il est
@@ -76,9 +75,7 @@ export function Corps() {
         environnementaux, sociaux et de gouvernance.
       </p>
       <p>
-        Nous ne recommandons aucun produit nommé. Cet article vous donne trois outils : une lecture
-        du DIC, un guide des pièges de nommage et d'indice, et un cas chiffré qui montre le poids
-        des frais. Les étapes d'achat se trouvent dans{" "}
+        Nous ne recommandons aucun produit nommé. Les étapes d'achat se trouvent dans{" "}
         <LienArticle slug="guide-achat-fonds-etf-isr">
           notre guide d'achat des fonds et ETF ISR
         </LienArticle>
@@ -121,7 +118,7 @@ export function Corps() {
           <tr>
             <td>Scénarios de performance</td>
             <td>Des projections illustratives, défavorable à favorable</td>
-            <td>Une prévision : ce sont des simulations, pas des promesses</td>
+            <td>Une prévision : ce sont des simulations</td>
           </tr>
           <tr>
             <td>Coûts</td>
@@ -131,11 +128,11 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Trois lignes méritent un arrêt systématique. D'abord les frais courants, exprimés en
-        pourcentage annuel de l'encours, et à ne jamais confondre avec les frais d'entrée. Ensuite
-        les coûts de transaction, souvent ignorés, qui peuvent compter pour un fonds au portefeuille
-        très renouvelé. Enfin l'indicateur de risque : un fonds « responsable » classé 6 sur 7 n'est
-        pas moins risqué qu'un fonds classique du même niveau.
+        Arrêtez-vous toujours sur trois lignes. D'abord les frais courants, exprimés en pourcentage
+        annuel de l'encours, et à ne jamais confondre avec les frais d'entrée. Ensuite les coûts de
+        transaction, souvent ignorés, qui peuvent compter pour un fonds au portefeuille très
+        renouvelé. Enfin l'indicateur de risque : un fonds « responsable » classé 6 sur 7 n'est pas
+        moins risqué qu'un fonds classique du même niveau.
       </p>
       <p>
         Le DIC ne contient pas l'information de durabilité. Pour elle, cherchez le prospectus et les
@@ -206,19 +203,18 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Le piège serait de conclure « l'ETF gagne toujours ». L'hypothèse de rendement brut égal est
-        précisément ce que personne ne peut garantir. Un fonds actif qui battrait son indice
-        d'environ 1,5 point par an avant frais, pendant 20 ans, compenserait son surcoût, mais rien
-        ne permet de savoir à l'avance quel gérant y parviendra. À l'inverse, un ETF peut présenter
-        un écart de suivi par rapport à son indice, un indice ESG peut sous-performer sur certaines
-        périodes, et un portefeuille d'ETF thématiques est loin d'un marché large. Le calcul établit
-        ce que l'on paie, pas ce que l'on gagnera.
+        Le piège serait de conclure « l'ETF gagne toujours ». Personne ne peut garantir l'hypothèse
+        de rendement brut égal. Un fonds actif qui battrait son indice d'environ 1,5 point par an
+        avant frais, pendant 20 ans, compenserait son surcoût, mais rien ne permet de savoir à
+        l'avance quel gérant y parviendra. À l'inverse, un ETF peut présenter un écart de suivi par
+        rapport à son indice, un indice ESG peut sous-performer sur certaines périodes, et un
+        portefeuille d'ETF thématiques est loin d'un marché large. Le calcul établit ce que l'on
+        paie et ne dit rien de ce que l'on gagnera.
       </p>
       <p>
-        La conclusion pratique : si vous achetez un fonds actif, soyez capable de dire ce que le
-        gérant fait de différent d'un indice et pourquoi vous pensez qu'il le fait mieux. Si vous
-        achetez un ETF, vérifiez l'indice, la méthode de réplication et les frais propres à votre
-        enveloppe. Notre{" "}
+        En pratique, si vous achetez un fonds actif, soyez capable de dire ce que le gérant fait de
+        différent d'un indice et pourquoi vous pensez qu'il le fait mieux. Si vous achetez un ETF,
+        vérifiez l'indice, la méthode de réplication et les frais propres à votre enveloppe. Notre{" "}
         <LienArticle slug="etf-isr-debutants">article sur les ETF ISR pour débutants</LienArticle>{" "}
         détaille les mécanismes de base.
       </p>
@@ -252,12 +248,12 @@ export function Corps() {
         Les indices européens de référence climat (les gammes « alignés sur l'Accord de Paris » et «
         transition climatique ») appliquent des exclusions plus strictes, mais elles ne sont pas
         identiques à celles du Label ISR. Il n'y a donc pas de hiérarchie simple entre ces signaux :
-        vérifiez ce que chacun exclut réellement.
+        vérifiez ce que chacun exclut.
       </p>
       <h3>Le label confondu avec la performance ou la pureté</h3>
       <p>
-        Le Label ISR atteste d'une méthode de sélection auditée ; il n'est pas une promesse de
-        performance ni de pureté. La{" "}
+        Le Label ISR atteste d'une méthode de sélection auditée ; il ne promet ni performance ni
+        pureté. La{" "}
         <a
           href="https://www.lelabelisr.fr/comment-investir/fonds-labellises/"
           target="_blank"
@@ -280,7 +276,7 @@ export function Corps() {
         ans après sa publication. D'ici là, utilisez la classification comme un point de départ, et
         consultez{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
-          ce que garantissent vraiment les Articles 8 et 9
+          ce que garantissent les Articles 8 et 9
         </LienArticle>
         .
       </p>
@@ -304,22 +300,22 @@ export function Corps() {
       <h2>Où détenir fonds et ETF ISR, et avec quelle fiscalité ?</h2>
       <ul>
         <li>
-          <strong>En assurance vie.</strong> Les gains sont taxés au rachat, selon l'ancienneté du
-          contrat, avec les avantages décrits sur service-public.gouv.fr. Les ETF y sont parfois
-          accessibles avec des frais propres : vérifiez-les.
+          En assurance vie, les gains sont taxés au rachat, selon l'ancienneté du contrat, avec les
+          avantages décrits sur service-public.gouv.fr. Les ETF y sont parfois accessibles avec des
+          frais propres : vérifiez-les.
         </li>
         <li>
-          <strong>En PER.</strong> Avantage fiscal à l'entrée, blocage jusqu'à la retraite : voyez{" "}
+          En PER, l'avantage fiscal est à l'entrée, avec un blocage jusqu'à la retraite : voyez{" "}
           <LienArticle slug="guide-achat-per-isr">le guide du PER ISR</LienArticle>.
         </li>
         <li>
-          <strong>En PEA.</strong> Enveloppe réservée aux actions européennes et aux fonds qui les
-          détiennent à hauteur de 75 % ; la fiscalité dépend de l'ancienneté du plan (cinq ans pour
-          le seuil habituel). Les prélèvements sociaux applicables sont à vérifier à chaque retrait.
+          En PEA, l'enveloppe est réservée aux actions européennes et aux fonds qui les détiennent à
+          hauteur de 75 % ; la fiscalité dépend de l'ancienneté du plan (cinq ans pour le seuil
+          habituel). Les prélèvements sociaux applicables sont à vérifier à chaque retrait.
         </li>
         <li>
-          <strong>En compte-titres.</strong> Prélèvement forfaitaire unique sur les gains, de 31,4 %
-          depuis 2026 (12,8 % d'impôt et 18,6 % de prélèvements sociaux), sans limite de versement.
+          En compte-titres : prélèvement forfaitaire unique sur les gains, de 31,4 % depuis 2026
+          (12,8 % d'impôt et 18,6 % de prélèvements sociaux), sans limite de versement.
         </li>
       </ul>
       <p>
@@ -349,25 +345,19 @@ export function Corps() {
 
       <h2>Les risques propres aux fonds et ETF ISR</h2>
       <ul>
+        <li>Perte en capital : aucun fonds n'est garanti, qu'il soit responsable ou non.</li>
         <li>
-          <strong>Perte en capital.</strong> Aucun fonds n'est garanti, qu'il soit responsable ou
-          non.
+          Biais sectoriels : un filtre ESG peut sous-pondérer ou sur-pondérer certains secteurs, ce
+          qui modifie le profil de risque par rapport à l'indice large.
         </li>
         <li>
-          <strong>Biais sectoriels.</strong> Un filtre ESG peut sous-pondérer ou sur-pondérer
-          certains secteurs, ce qui modifie le profil de risque par rapport à l'indice large.
+          Indice et réplication : un ETF suit son indice avec un écart ; un indice ESG peut changer
+          de méthode.
         </li>
+        <li>Label et classification : un fonds peut perdre son label ou être reclassé.</li>
         <li>
-          <strong>Risque d'indice et de réplication.</strong> Un ETF suit son indice avec un écart ;
-          un indice ESG peut changer de méthode.
-        </li>
-        <li>
-          <strong>Risque de label et de classification.</strong> Un fonds peut perdre son label ou
-          être reclassé.
-        </li>
-        <li>
-          <strong>Risque de liquidité.</strong> Les ETF sont négociables en bourse, mais l'écart
-          entre prix d'achat et de vente peut s'élargir en période de tension.
+          Liquidité : les ETF sont négociables en bourse, mais l'écart entre prix d'achat et de
+          vente peut s'élargir en période de tension.
         </li>
       </ul>
 
@@ -441,10 +431,10 @@ export function Corps() {
 
       <h2>Ce que vous payez se lit, ce que vous gagnerez ne se lit pas</h2>
       <p>
-        Retenons trois choses. Le DIC est le seul document comparable d'un fonds à l'autre :
-        lisez-le avant la brochure. Les frais sont la seule variable certaine, et 1,5 point par an
-        représente plusieurs dizaines de milliers d'euros sur 20 ans. Les labels, classifications et
-        noms sont des signaux utiles, jamais des garanties.
+        Le DIC est le seul document comparable d'un fonds à l'autre : lisez-le avant la brochure.
+        Les frais sont la seule variable certaine, et 1,5 point par an représente plusieurs dizaines
+        de milliers d'euros sur 20 ans. Les labels, classifications et noms sont des signaux utiles,
+        jamais des garanties.
       </p>
       <p>
         Ne pas lire, c'est payer à l'aveugle un coût qui ne figurera sur aucune facture. La

@@ -49,33 +49,32 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> ouvrir une assurance vie ISR est une démarche de neuf étapes,
-          dont trois sont décisives : le choix du contrat (frais et architecture), le questionnaire
-          de préférences de durabilité (qui conditionne l'offre qu'on vous présente), et la lecture
-          du projet de contrat avant de signer. Le reste est administratif : pièces d'identité,
-          justificatif de domicile, RIB, origine des fonds, premier versement par virement depuis
-          un compte à votre nom. Après la signature, vous gardez 30 jours calendaires pour renoncer.
-          Le piège le plus fréquent n'est pas la paperasse : c'est de signer en croyant acheter un
-          contrat « ISR » alors que le label ne s'applique qu'à des fonds, à choisir ensuite un par
-          un.
+          <strong>Le label s'applique aux fonds, jamais au contrat :</strong> ouvrir une assurance
+          vie ISR est une démarche de neuf étapes, dont trois sont décisives : le choix du contrat
+          (frais et architecture), le questionnaire de préférences de durabilité (qui conditionne
+          l'offre qu'on vous présente), et la lecture du projet de contrat avant de signer. Le reste
+          est administratif : pièces d'identité, justificatif de domicile, RIB, origine des fonds,
+          premier versement par virement depuis un compte à votre nom. Après la signature, vous
+          gardez 30 jours calendaires pour renoncer. Le piège le plus fréquent est de signer en
+          croyant acheter un contrat « ISR », alors que les fonds labellisés se choisissent ensuite
+          un par un.
         </p>
       </div>
 
       <p>
         Vous avez déjà décidé d'ouvrir une assurance vie, ou presque. Vous savez que vous voulez des
-        supports responsables. Reste une question très concrète que les brochures traitent en une
-        ligne : qu'est-ce qui se passe, exactement, entre « je veux ouvrir » et « mon argent est
-        investi » ? Quels documents, dans quel ordre, avec quels délais, et à quel moment peut-on
-        encore changer d'avis ?
+        supports responsables. Reste une question que les brochures traitent en une ligne :
+        qu'est-ce qui se passe entre « je veux ouvrir » et « mon argent est investi » ? Quels
+        documents, dans quel ordre, avec quels délais, et à quel moment peut-on encore changer
+        d'avis ?
       </p>
       <p>
-        Cet article déroule le parcours complet, étape par étape, avec les points de contrôle propres
-        à l'ISR : ce que vous devez avoir lu avant de signer, ce que le questionnaire de durabilité
-        change réellement, comment le premier versement se répartit entre le fonds en euros et les
-        unités de compte, et ce que vous pouvez faire après la signature. Nous ne citons aucun
-        contrat commercial : nous décrivons un parcours, des documents et des règles générales. Les
-        délais et seuils précis dépendent de chaque assureur et se lisent dans ses conditions
-        générales. Rien de ce qui suit n'est un conseil personnalisé.
+        Voici le parcours complet, étape par étape, avec les points de contrôle propres à l'ISR : ce
+        que vous devez avoir lu avant de signer, ce que le questionnaire de durabilité change,
+        comment le premier versement se répartit entre le fonds en euros et les unités de compte, et
+        ce que vous pouvez faire après la signature. Nous ne citons aucun contrat commercial : nous
+        décrivons un parcours, des documents et des règles générales. Les délais et seuils précis
+        dépendent de chaque assureur et se lisent dans ses conditions générales.
       </p>
 
       <h2>Que signe-t-on exactement quand on ouvre une assurance vie ISR ?</h2>
@@ -88,9 +87,7 @@ export function Corps() {
         le contrat ne vous rend donc pas « investisseur responsable » : c'est le contenu de vos
         supports, versement après versement, qui le fait.
       </p>
-      <p>
-        Concrètement, vous signez un ensemble de documents :
-      </p>
+      <p>Vous signez un ensemble de documents :</p>
       <ul>
         <li>
           <strong>Le bulletin ou la demande de souscription</strong>, qui vous identifie, précise le
@@ -107,8 +104,8 @@ export function Corps() {
           informations de durabilité.
         </li>
         <li>
-          <strong>Les questionnaires réglementaires</strong> : connaissance et expérience,
-          situation financière, objectifs, tolérance au risque, et préférences de durabilité.
+          <strong>Les questionnaires réglementaires</strong> : connaissance et expérience, situation
+          financière, objectifs, tolérance au risque, et préférences de durabilité.
         </li>
         <li>
           <strong>Le cas échéant, un mandat d'arbitrage</strong> si vous choisissez la gestion
@@ -197,25 +194,24 @@ export function Corps() {
 
       <h2>Étape 1 et 2 : cadrer le projet puis choisir le contrat</h2>
       <p>
-        On souscrit rarement mal par ignorance du formulaire. On souscrit mal parce que l'étape de
-        choix a été expédiée. Deux décisions précèdent tout dossier : à quoi sert ce contrat, et
-        lequel.
+        Une mauvaise souscription vient rarement du formulaire et le plus souvent d'un choix
+        expédié. Deux décisions précèdent tout dossier : à quoi sert ce contrat, et lequel.
       </p>
       <h3>Cadrer : horizon, montant, liquidité</h3>
       <p>
-        Une assurance vie se récupère à tout moment par un rachat, mais elle est faite pour le
-        moyen et long terme : la fiscalité des gains s'allège après huit ans de contrat, et les
-        unités de compte peuvent perdre de la valeur à court terme. Écrivez en une phrase l'horizon
-        (par exemple « compléter ma retraite dans quinze ans » ou « transmettre à mes enfants »), le
+        Une assurance vie se récupère à tout moment par un rachat, mais elle est faite pour le moyen
+        et long terme : la fiscalité des gains s'allège après huit ans de contrat, et les unités de
+        compte peuvent perdre de la valeur à court terme. Écrivez en une phrase l'horizon (par
+        exemple « compléter ma retraite dans quinze ans » ou « transmettre à mes enfants »), le
         montant que vous pouvez immobiliser, et la réserve de précaution que vous gardez ailleurs,
-        sur un livret. Cette phrase servira de référence pour répondre aux questionnaires sans
-        vous laisser guider par les cases cochées d'avance.
+        sur un livret. Cette phrase servira de référence pour répondre aux questionnaires sans vous
+        laisser guider par les cases cochées d'avance.
       </p>
-      <h3>Choisir : ce qui différencie vraiment deux contrats</h3>
+      <h3>Choisir : ce qui différencie deux contrats</h3>
       <p>
-        Pour un contrat à vocation responsable, quatre critères font la différence, dans cet
-        ordre : le coût total, l'architecture, la sécurité de l'assureur et la gamme ISR
-        effectivement accessible.
+        Pour un contrat à vocation responsable, quatre critères font la différence, dans cet ordre :
+        le coût total, l'architecture, la sécurité de l'assureur et la gamme ISR effectivement
+        accessible.
       </p>
       <ul>
         <li>
@@ -226,22 +222,22 @@ export function Corps() {
             notre article sur le coût réel d'une assurance vie ISR
           </LienArticle>{" "}
           sont de 0,88 % par an pour la gestion du contrat sur les unités de compte et 1,60 % pour
-          les frais courants des fonds. Demandez le chiffre « frais annuels totaux » par écrit,
-          avec les supports que vous retiendrez.
+          les frais courants des fonds. Demandez le chiffre « frais annuels totaux » par écrit, avec
+          les supports que vous retiendrez.
         </li>
         <li>
           <strong>L'architecture.</strong> Un contrat « ouvert » donne accès à de nombreux supports
-          de sociétés de gestion différentes ; un contrat « fermé » se limite à une gamme
-          maison. Pour l'ISR, l'ouverture compte : elle conditionne le nombre de fonds labellisés
-          parmi lesquels choisir, et la possibilité de remplacer un fonds qui perd son label.
+          de sociétés de gestion différentes ; un contrat « fermé » se limite à une gamme maison.
+          Pour l'ISR, l'ouverture compte : elle conditionne le nombre de fonds labellisés parmi
+          lesquels choisir, et la possibilité de remplacer un fonds qui perd son label.
         </li>
         <li>
-          <strong>La sécurité de l'assureur.</strong> Le fonds en euros est garanti par l'assureur,
-          pas par l'État. En France, le Fonds de garantie des assurances de personnes (FGAP)
+          <strong>La sécurité de l'assureur.</strong> Le fonds en euros est garanti par l'assureur
+          et non par l'État. En France, le Fonds de garantie des assurances de personnes (FGAP)
           intervient en cas de défaillance de l'assureur, dans la limite de 70 000 € par assuré et
           par assureur pour l'assurance vie, tous contrats confondus ; ce plafond se vérifie sur le
-          site officiel du fonds. Pour un contrat
-          luxembourgeois, le dispositif est différent, avec le{" "}
+          site officiel du fonds. Pour un contrat luxembourgeois, le dispositif est différent, avec
+          le{" "}
           <LienArticle slug="assurance-vie-luxembourgeoise-investissement-responsable">
             triangle de sécurité
           </LienArticle>{" "}
@@ -250,14 +246,12 @@ export function Corps() {
         <li>
           <strong>La gamme ISR accessible.</strong> « Plus de 100 supports responsables » ne dit pas
           combien sont labellisés, ni lesquels sont ouverts à votre mode de gestion. Faites compter
-          les supports portant le Label ISR dans la liste réellement ouverte à la souscription.
+          les supports portant le Label ISR dans la liste ouverte à la souscription.
         </li>
       </ul>
       <p>
         Le choix d'un contrat précis dépasse le cadre de cet article : notre{" "}
-        <LienArticle slug="assurance-vie-isr-guide-2026">
-          guide de l'assurance vie ISR
-        </LienArticle>{" "}
+        <LienArticle slug="assurance-vie-isr-guide-2026">guide de l'assurance vie ISR</LienArticle>{" "}
         détaille les critères, et le{" "}
         <a href="/outils/comparateur-enveloppes">comparateur d'enveloppes</a> permet de situer
         l'assurance vie face au PER, au PEA et au compte-titres avant d'aller plus loin.
@@ -281,23 +275,23 @@ export function Corps() {
         <LienArticle slug="questionnaire-durabilite-assurance-vie-comment-repondre">
           la manière de répondre à ce questionnaire
         </LienArticle>
-        , avec ce que chaque réponse change concrètement.
+        , avec ce que chaque réponse change.
       </p>
       <p>
-        Trois conseils pratiques pour cette étape. D'abord, ne répondez jamais « peu importe »
-        par défaut si ce n'est pas vrai : ce serait vous priver d'un filtre qui travaille pour vous.
-        Ensuite, ne fixez pas de seuil sans savoir ce qu'il implique : un seuil très élevé de
-        « taxonomie » peut réduire l'offre à très peu de supports. Enfin, demandez qu'on vous
-        précise par écrit comment vos réponses ont été prises en compte dans la proposition. Sur un
-        site en ligne, la transcription du questionnaire est généralement disponible dans le
-        parcours ou dans vos documents ; en rendez-vous, elle doit vous être remise.
+        Trois conseils pratiques pour cette étape. D'abord, ne répondez jamais « peu importe » par
+        défaut si ce n'est pas vrai : ce serait vous priver d'un filtre qui travaille pour vous.
+        Ensuite, ne fixez pas de seuil sans savoir ce qu'il implique : un seuil très élevé de «
+        taxonomie » peut réduire l'offre à très peu de supports. Enfin, demandez qu'on vous précise
+        par écrit comment vos réponses ont été prises en compte dans la proposition. Sur un site en
+        ligne, la transcription du questionnaire est généralement disponible dans le parcours ou
+        dans vos documents ; en rendez-vous, elle doit vous être remise.
       </p>
       <div className="callout">
         <p>
           <strong>Point de méthode.</strong> Le questionnaire de durabilité ne garantit pas que
           chaque support soit « éthique » au sens où vous l'entendez : il garantit que l'offre
           respecte des critères réglementaires que vous avez choisis. Pour savoir ce qu'un fonds
-          exclut ou finance réellement, il faut lire son DIC et son rapport de durabilité.{" "}
+          exclut ou finance, il faut lire son DIC et son rapport de durabilité.{" "}
           <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
             Ce que garantissent les articles 8 et 9
           </LienArticle>{" "}
@@ -354,28 +348,29 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        Prévoyez aussi, si vous êtes concerné, les informations de résidence fiscale : un souscripteur
-        qui réside hors de France, ou qui a plusieurs résidences fiscales, doit le déclarer, et le
-        contrat n'est pas toujours ouvert dans ces situations. Ce n'est pas une particularité de
-        l'ISR, mais cela se découvre mieux avant qu'après la saisie du dossier.
+        Prévoyez aussi, si vous êtes concerné, les informations de résidence fiscale : un
+        souscripteur qui réside hors de France, ou qui a plusieurs résidences fiscales, doit le
+        déclarer, et le contrat n'est pas toujours ouvert dans ces situations. Ce n'est pas une
+        particularité de l'ISR, mais cela se découvre mieux avant qu'après la saisie du dossier.
       </p>
       <h3>Origine des fonds : pourquoi on vous la demande</h3>
       <p>
         Quand le premier versement est important, ou qu'il provient d'une vente, d'un héritage ou
         d'une donation, l'assureur peut demander un justificatif : acte notarié, relevé de compte,
-        attestation de cession. Ce n'est pas un soupçon, c'est une obligation légale de l'assureur.
-        Préparez-le dès le début : il s'agit de la cause la plus courante de retard à l'ouverture.
+        attestation de cession. La demande ne traduit aucun soupçon : il s'agit d'une obligation
+        légale de l'assureur. Préparez-le dès le début : il s'agit de la cause la plus courante de
+        retard à l'ouverture.
       </p>
 
       <h2>Étape 5 : gestion libre ou gestion pilotée, à décider avant le versement</h2>
       <p>
         Le mode de gestion se choisit dès la souscription, même s'il peut évoluer ensuite. En
         gestion libre, vous sélectionnez vous-même chaque unité de compte et vous décidez des
-        arbitrages. En gestion pilotée, vous signez un mandat d'arbitrage qui confie les décisions
-        à un professionnel, selon un profil d'allocation. Les deux ont un coût et des conséquences
+        arbitrages. En gestion pilotée, vous signez un mandat d'arbitrage qui confie les décisions à
+        un professionnel, selon un profil d'allocation. Les deux ont un coût et des conséquences
         pour l'ISR : en moyenne en 2025, les frais de contrat sont de 0,79 % par an en gestion libre
-        contre 1,08 % en gestion pilotée, et la part réellement labellisée d'une grille pilotée
-        varie selon le profil.
+        contre 1,08 % en gestion pilotée, et la part labellisée d'une grille pilotée varie selon le
+        profil.
       </p>
       <p>
         Cette décision a un article dédié :{" "}
@@ -384,19 +379,19 @@ export function Corps() {
         </LienArticle>
         . Retenez ici la règle de souscription : si vous optez pour la gestion pilotée, exigez la
         grille d'allocation et la convention de mandat <em>avant</em> de signer, et calculez la part
-        de supports labellisés. Si vous optez pour la gestion libre, assurez-vous que la liste
-        des supports ISR ouverts à votre contrat est consultable et qu'elle contient les fonds
-        qui vous intéressent.
+        de supports labellisés. Si vous optez pour la gestion libre, assurez-vous que la liste des
+        supports ISR ouverts à votre contrat est consultable et qu'elle contient les fonds qui vous
+        intéressent.
       </p>
 
       <h2>Étape 6 : répartir le premier versement entre fonds en euros et unités de compte</h2>
       <p>
-        C'est là que le projet devient concret, et que l'on constate parfois que le contrat
-        « responsable » ne l'est pas autant qu'on le croyait. Le premier versement se répartit
-        entre le fonds en euros (capital garanti par l'assureur, rendement variable, pas de label
-        ISR par nature) et les unités de compte (pas de garantie en capital, supports possiblement
-        labellisés). Plus la part en unités de compte est grande, plus la dimension ISR du contrat
-        est réelle, mais plus le risque de perte en capital l'est aussi.
+        À ce stade, on constate parfois que le contrat « responsable » ne l'est pas autant qu'on le
+        croyait. Le premier versement se répartit entre le fonds en euros (capital garanti par
+        l'assureur, rendement variable, pas de label ISR par nature) et les unités de compte (pas de
+        garantie en capital, supports possiblement labellisés). Plus la part en unités de compte est
+        grande, plus la dimension ISR du contrat est forte, mais plus le risque de perte en capital
+        l'est aussi.
       </p>
       <p>
         Deux précisions utiles. Les fonds en euros ne portent pas, en règle générale, de Label ISR :
@@ -407,26 +402,25 @@ export function Corps() {
         <LienArticle slug="que-finance-votre-assurance-vie-comment-le-savoir">
           que finance votre assurance vie, et comment le savoir
         </LienArticle>
-        . Par ailleurs, certains contrats conditionnent l'accès au fonds en euros à une part minimale
-        en unités de compte, ou limitent la part du fonds en euros dans le versement : lisez ce
-        point dans la note d'information, il détermine ce que vous pouvez réellement faire de votre
+        . Par ailleurs, certains contrats conditionnent l'accès au fonds en euros à une part
+        minimale en unités de compte, ou limitent la part du fonds en euros dans le versement :
+        lisez ce point dans la note d'information, il détermine ce que vous pouvez faire de votre
         premier versement.
       </p>
       <h3>Une répartition illustrative pour comprendre le mécanisme</h3>
       <p>
-        L'exemple suivant est purement pédagogique, il ne constitue pas une recommandation. Pour un
-        premier versement de 20 000 € avec un contrat qui impose au moins 30 % en unités de compte,
-        la répartition minimale est de 6 000 € en UC et 14 000 € maximum sur le fonds en euros. Si
-        vous souhaitez que votre épargne soit majoritairement ISR, vous choisirez davantage d'UC,
-        avec la contrepartie du risque. Il n'y a pas de bonne répartition universelle : elle dépend
-        de votre horizon, de votre tolérance au risque et de votre capacité à subir une baisse
-        temporaire.
+        L'exemple suivant est pédagogique et ne constitue pas une recommandation. Pour un premier
+        versement de 20 000 € avec un contrat qui impose au moins 30 % en unités de compte, la
+        répartition minimale est de 6 000 € en UC et 14 000 € maximum sur le fonds en euros. Si vous
+        souhaitez que votre épargne soit majoritairement ISR, vous choisirez davantage d'UC, avec la
+        contrepartie du risque. Il n'y a pas de bonne répartition universelle : elle dépend de votre
+        horizon, de votre tolérance au risque et de votre capacité à subir une baisse temporaire.
       </p>
       <p>
         Avant de valider, lisez pour chaque unité de compte le DIC : indicateur de risque, frais
-        courants, horizon recommandé, et mentions de durabilité. Un fonds « Article 8 » n'a pas
-        les mêmes contraintes qu'un fonds « Article 9 », et un fonds labellisé n'est pas
-        automatiquement le plus exigeant sur vos critères personnels. Notre{" "}
+        courants, horizon recommandé, et mentions de durabilité. Un fonds « Article 8 » n'a pas les
+        mêmes contraintes qu'un fonds « Article 9 », et un fonds labellisé n'est pas automatiquement
+        le plus exigeant sur vos critères personnels. Notre{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> aide à situer chaque mention.
       </p>
 
@@ -443,8 +437,8 @@ export function Corps() {
         elles se vérifient sur les sources officielles : pour les primes versées avant 70 ans, un
         abattement par bénéficiaire s'applique avant un prélèvement forfaitaire ; pour les primes
         versées après 70 ans, un abattement global s'applique sur les primes, et les gains sont
-        exonérés. Les montants et taux sont fixés par le code général des impôts et peuvent évoluer :
-        vérifiez-les sur{" "}
+        exonérés. Les montants et taux sont fixés par le code général des impôts et peuvent évoluer
+        : vérifiez-les sur{" "}
         <a href="https://www.impots.gouv.fr" target="_blank" rel="noreferrer">
           impots.gouv.fr
         </a>{" "}
@@ -460,17 +454,16 @@ export function Corps() {
         de naissance ; précisez les parts ; prévoyez un bénéficiaire de second rang ; évitez la
         formule vague « mes enfants nés ou à naître » sans réfléchir à ses effets si vous avez une
         famille recomposée. La clause peut être modifiée à tout moment tant que le contrat n'a pas
-        été accepté par un bénéficiaire, dans les conditions prévues par la loi : une relecture
-        tous les deux ou trois ans, et après chaque événement familial, évite les mauvaises
-        surprises.
+        été accepté par un bénéficiaire, dans les conditions prévues par la loi : une relecture tous
+        les deux ou trois ans, et après chaque événement familial, évite les mauvaises surprises.
       </p>
 
       <h2>Étape 8 et 9 : signer, verser, puis surveiller l'ouverture</h2>
       <p>
         Avant de signer, relisez le projet de contrat. C'est le document qui engage l'assureur, et
         la loi impose qu'il regroupe les frais dans une même rubrique. Cherchez, dans l'ordre : le
-        tableau des frais, les conditions de rachat (partiel ou total), les modalités de
-        transfert, la liste des supports et le texte de la clause bénéficiaire par défaut.
+        tableau des frais, les conditions de rachat (partiel ou total), les modalités de transfert,
+        la liste des supports et le texte de la clause bénéficiaire par défaut.
       </p>
       <p>
         Le premier versement s'effectue par virement ou prélèvement depuis un compte à votre nom,
@@ -482,12 +475,12 @@ export function Corps() {
       <h3>Le délai de renonciation : 30 jours pour reprendre sa liberté</h3>
       <p>
         Après la conclusion du contrat, vous disposez d'un délai de 30 jours calendaires, à compter
-        du moment où vous êtes informé de la conclusion, pour y renoncer, par lettre recommandée avec
-        accusé de réception ou envoi recommandé électronique. L'assureur doit vous restituer les
-        sommes versées dans les 30 jours calendaires suivant la réception de votre demande. Ce délai
-        est un vrai filet de sécurité : si, en relisant le contrat reçu, vous découvrez des frais
-        que vous n'aviez pas compris ou une liste de supports différente de celle annoncée, vous
-        pouvez renoncer sans motif.
+        du moment où vous êtes informé de la conclusion, pour y renoncer, par lettre recommandée
+        avec accusé de réception ou envoi recommandé électronique. L'assureur doit vous restituer
+        les sommes versées dans les 30 jours calendaires suivant la réception de votre demande. Ce
+        délai vous protège : si, en relisant le contrat reçu, vous découvrez des frais que vous
+        n'aviez pas compris ou une liste de supports différente de celle annoncée, vous pouvez
+        renoncer sans motif.
       </p>
       <p>
         Le délai de renonciation s'allonge lorsque l'information précontractuelle n'a pas été
@@ -501,15 +494,16 @@ export function Corps() {
         >
           service-public.gouv.fr
         </a>{" "}
-        détaille les situations. Conservez la preuve de la date de conclusion indiquée par l'assureur.
+        détaille les situations. Conservez la preuve de la date de conclusion indiquée par
+        l'assureur.
       </p>
       <h3>Vérifier que les supports investis sont bien ceux demandés</h3>
       <p>
         Dans les semaines suivant l'ouverture, contrôlez l'avis d'opéré ou le premier relevé : les
         supports, les montants et les dates doivent correspondre à votre demande. En cas d'écart,
         écrivez rapidement. Cette vérification est d'autant plus importante en ISR qu'une confusion
-        de ligne (un fonds « classique » à la place d'un fonds labellisé de nom proche) se
-        remarque plus facilement dans les premières semaines qu'au bout de deux ans.
+        de ligne (un fonds « classique » à la place d'un fonds labellisé de nom proche) se remarque
+        plus facilement dans les premières semaines qu'au bout de deux ans.
       </p>
 
       <h2>Souscrire seul, en ligne ou avec un conseiller : ce qui change dans les étapes</h2>
@@ -551,9 +545,8 @@ export function Corps() {
       <p>
         Dans tous les cas, demandez qui vous conseille et sous quel statut. Un intermédiaire
         d'assurance est immatriculé à l'ORIAS, le registre officiel (orias.fr), que vous pouvez
-        consulter gratuitement. Pour notre cabinet, la page{" "}
-        <a href="/tarifs">tarifs</a> détaille la rémunération. Sur le coût d'un conseil, notre
-        article{" "}
+        consulter gratuitement. Pour notre cabinet, la page <a href="/tarifs">tarifs</a> détaille la
+        rémunération. Sur le coût d'un conseil, notre article{" "}
         <LienArticle slug="frais-conseiller-gestion-patrimoine-independant">
           combien coûte un conseiller en gestion de patrimoine indépendant
         </LienArticle>{" "}
@@ -589,7 +582,8 @@ export function Corps() {
         </li>
         <li>
           <strong>Ne jamais relire le contrat après la signature.</strong> Les supports évoluent :
-          un fonds peut perdre son label ou changer de stratégie, d'où l'intérêt d'une revue annuelle.
+          un fonds peut perdre son label ou changer de stratégie, d'où l'intérêt d'une revue
+          annuelle.
         </li>
         <li>
           <strong>Oublier le délai de renonciation.</strong> Il ne dure que 30 jours calendaires :
@@ -604,8 +598,8 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>À un mois :</strong> contrôle des supports investis et conservation du
-          contrat, des DIC et des questionnaires signés.
+          <strong>À un mois :</strong> contrôle des supports investis et conservation du contrat,
+          des DIC et des questionnaires signés.
         </li>
         <li>
           <strong>À six mois :</strong> si vous versez régulièrement, vérification que les
@@ -629,35 +623,33 @@ export function Corps() {
       <h2>Vos questions sur la souscription d'une assurance vie ISR</h2>
       <FaqArticle items={meta.faq!} />
 
-      <h2>Souscrire une assurance vie ISR : ce qu'il faut retenir avant de signer</h2>
+      <h2>Avant de signer : coût total, questionnaire de durabilité, projet de contrat</h2>
       <p>
-        <strong>La réponse.</strong> Souscrire une assurance vie ISR, c'est ouvrir un contrat
-        multisupport, puis y choisir des fonds responsables : le contrat n'est pas « ISR », ses
-        supports peuvent l'être. Les neuf étapes sont simples, mais trois exigent de la rigueur :
-        le choix du contrat sur le coût total, le questionnaire de préférences de durabilité, et la
-        lecture du projet de contrat. Après la signature, 30 jours calendaires pour renoncer.
+        Souscrire une assurance vie ISR, c'est ouvrir un contrat multisupport, puis y choisir des
+        fonds responsables : seuls les supports peuvent être « ISR ». Les neuf étapes sont simples,
+        mais trois exigent de la rigueur : le choix du contrat sur le coût total, le questionnaire
+        de préférences de durabilité, et la lecture du projet de contrat. Après la signature, vous
+        avez 30 jours calendaires pour renoncer.{" "}
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> Signer vite, c'est risquer de payer pendant des
-        années des frais que l'on n'avait pas additionnés, ou de découvrir que la moitié des
-        supports annoncés comme responsables n'étaient pas labellisés. L'écart se chiffre : sur 15
-        ans, un point de frais annuels de plus représente plusieurs milliers d'euros pour un
-        versement de quelques dizaines de milliers.
+        Signer vite, c'est risquer de payer pendant des années des frais que l'on n'avait pas
+        additionnés, ou de découvrir que la moitié des supports annoncés comme responsables
+        n'étaient pas labellisés. L'écart se chiffre : sur 15 ans, un point de frais annuels de plus
+        représente plusieurs milliers d'euros pour un versement de quelques dizaines de milliers.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Écrivez votre horizon, listez les trois à cinq critères
-        responsables qui comptent pour vous, puis demandez par écrit à chaque contrat envisagé les
-        frais annuels totaux et la liste des supports labellisés accessibles. Notre{" "}
+        Écrivez votre horizon, listez les trois à cinq critères responsables qui comptent pour vous,
+        puis demandez par écrit à chaque contrat envisagé les frais annuels totaux et la liste des
+        supports labellisés accessibles. Notre{" "}
         <a href="/outils/simulateur">simulateur de projection</a> aide à mesurer l'effet des frais
         avant de signer.
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Notre cabinet, EXP Capital, est mandataire
-        d'intermédiaire d'assurance (ORIAS n° 25005915, vérifiable sur orias.fr). Vous pouvez
-        échanger avec un conseiller pour faire le point sur votre projet ; le premier échange est
-        offert et sans engagement.{" "}
-        <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> ; rémunération
-        détaillée sur <a href="/tarifs">tarifs</a>.
+        Notre cabinet, EXP Capital, est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915,
+        vérifiable sur orias.fr). Vous pouvez échanger avec un conseiller pour faire le point sur
+        votre projet ; le premier échange est offert et sans engagement.{" "}
+        <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> est décrit sur une
+        page dédiée, et la rémunération sur <a href="/tarifs">tarifs</a>.
       </p>
       <p>
         <em>

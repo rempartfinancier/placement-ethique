@@ -70,6 +70,35 @@ décorative) ont été corrigés avec vérification web des sources ajoutées.
   clichés bannis par le brief (pousse verte ×2, globe terrestre), Bitcoin à
   l'écran, dollars US sur pelouse. Cohérence marque > volume d'illustrations.
 
+## Refonte visuelle (2026-12-26)
+
+Piste « Face à face » retenue par le cabinet parmi quatre maquettes, avec la
+grille de frais en grands chiffres d'une autre piste. Cette section remplace,
+pour la typographie, la palette et le logo, les choix de « Marque & design »
+ci-dessous, conservés pour l'historique.
+
+- **Typographie : Instrument Serif + DM Sans** (au lieu de Fraunces + Inter).
+  Instrument Serif n'a qu'une graisse : elle sert aux grands titres, les
+  intertitres courts passent en DM Sans semi-gras.
+- **Palette** : fond bleu pâle `oklch(0.948 0.014 245)`, panneaux et cartes en
+  blanc, encre `oklch(0.256 0.05 259)`, grenat `oklch(0.433 0.143 17)`,
+  `--grenat-clair` `oklch(0.784 0.082 11)` sur fond sombre. Les variables
+  `--gradient-*` existent toujours pour les composants qui les appellent, mais
+  ce sont des aplats.
+- **Retirés de tout le site** : dégradés, halos flous décoratifs, animation
+  d'apparition (`.fade-up` est neutralisée), soulèvement des cartes au survol,
+  surtitres en capitales espacées avec filet, pastille « P. » du logo. Le logo
+  est le nom du site composé en Instrument Serif.
+- **Accueil** : le formulaire « une question, un email » ouvre la page
+  (`QuestionForm`, source de lead « Accueil : question », même circuit que le
+  formulaire de contact). Viennent ensuite les questions d'avant rendez-vous,
+  la grille de frais résumée, les outils et les placements. Les chiffres de la
+  grille résumée sont recopiés de `/tarifs` : toute modification se fait aux
+  deux endroits.
+- **Téléphone** affiché aussi dans l'en-tête (très grands écrans et menu mobile)
+  et dans le bloc de prise de rendez-vous, en plus du pied de page et de la page
+  contact où il figurait déjà.
+
 ## Marque & design
 
 - **Tagline retenue : « L'investissement éthique, sans le vernis. »** — double sens

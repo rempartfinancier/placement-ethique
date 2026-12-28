@@ -49,14 +49,14 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> depuis le 2 août 2022, le professionnel qui vous conseille
-          une assurance vie ou un placement financier doit vous demander si vous avez des
+          <strong>« Non » ne ferme rien :</strong> depuis le 2 août 2022, le professionnel qui vous
+          conseille une assurance vie ou un placement financier doit vous demander si vous avez des
           préférences de durabilité. Vous répondez d'abord par oui ou par non. Si c'est oui, vous
           pouvez préciser jusqu'à trois critères : une part minimale alignée sur la taxonomie
           européenne, une part minimale d'« investissements durables » au sens du règlement SFDR, et
           les incidences négatives à prendre en compte. Chaque exigence ajoutée réduit la liste des
-          produits qui peuvent vous être conseillés ; répondre « non » vous rend « neutre » et ne
-          ferme rien. Sources officielles consultées le 14 novembre 2026.
+          produits qui peuvent vous être conseillés ; répondre « non » vous rend « neutre ». Sources
+          officielles consultées le 14 novembre 2026.
         </p>
       </div>
 
@@ -82,10 +82,10 @@ export function Corps() {
         pour les conseillers et les clients ». Le « questionnaire de durabilité » est le nom d'usage
         du recueil de vos <strong>préférences en matière de durabilité</strong> : la partie de votre
         profil d'épargnant qui dit si, et dans quelle mesure, vous voulez que des critères
-        environnementaux et sociaux pèsent dans le choix de vos placements. Cet article explique ce
-        que signifie chaque question, ce que chaque réponse change dans l'offre qui vous est
-        présentée, et comment vous préparer. Il ne vous dit pas quoi répondre : c'est précisément le
-        seul point sur lequel personne n'a le droit de vous orienter.
+        environnementaux et sociaux pèsent dans le choix de vos placements. Voici ce que signifie
+        chaque question, ce que chaque réponse change dans l'offre qui vous est présentée, et
+        comment vous préparer. Nous ne vous disons pas quoi répondre : sur ce point, personne n'a le
+        droit de vous orienter.
       </p>
 
       <h2>Qu'est-ce que le questionnaire de durabilité, et qui doit vous le poser ?</h2>
@@ -132,12 +132,12 @@ export function Corps() {
       <p>Trois points de cadrage évitent la plupart des malentendus.</p>
       <ul>
         <li>
-          <strong>La question est obligatoire, la préférence ne l'est pas.</strong> La définition
-          vise « le choix d'un client d'intégrer ou non » des produits durables dans son
-          investissement. « Non » est une réponse prévue par le texte.
+          La question est obligatoire, la préférence reste facultative. La définition vise « le
+          choix d'un client d'intégrer ou non » des produits durables dans son investissement. « Non
+          » est une réponse prévue par le texte.
         </li>
         <li>
-          <strong>Le professionnel doit rester neutre.</strong> Les{" "}
+          Le professionnel doit rester neutre. Les{" "}
           <a
             href="https://www.esma.europa.eu/sites/default/files/2023-04/ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements_FR.pdf"
             target="_blank"
@@ -152,10 +152,10 @@ export function Corps() {
           juillet 2022) demandent la même neutralité pour l'assurance vie.
         </li>
         <li>
-          <strong>Vos préférences passent après le reste de votre profil.</strong> Elles ne sont
-          traitées qu'une fois vérifiés vos connaissances, votre situation financière, votre horizon
-          et votre tolérance au risque. Le questionnaire trie parmi les produits déjà adaptés à
-          votre profil ; il ne permet pas d'en faire entrer un qui serait trop risqué pour vous.
+          Vos préférences passent après le reste de votre profil. Elles ne sont traitées qu'une fois
+          vérifiés vos connaissances, votre situation financière, votre horizon et votre tolérance
+          au risque. Le questionnaire trie parmi les produits déjà adaptés à votre profil ; il ne
+          permet pas d'en faire entrer un qui serait trop risqué pour vous.
         </li>
       </ul>
 
@@ -482,28 +482,27 @@ export function Corps() {
       <p>Ce que l'exemple montre :</p>
       <ul>
         <li>
-          <strong>Méthode de la moyenne : la préférence est respectée.</strong> 7 800 € sur 30 000
-          €, soit 26 %, dépasse les 20 % demandés.
+          Méthode de la moyenne : la préférence est respectée. 7 800 € sur 30 000 €, soit 26 %,
+          dépasse les 20 % demandés.
         </li>
         <li>
-          <strong>Méthode support par support : elle ne l'est pas.</strong> Le fonds en euros, à 5
-          %, est sous le seuil. Le distributeur qui applique cette méthode devrait soit écarter ce
-          support, soit constater que l'allocation ne correspond pas.
+          Méthode support par support : elle ne l'est pas. Le fonds en euros, à 5 %, est sous le
+          seuil. Le distributeur qui applique cette méthode devrait soit écarter ce support, soit
+          constater que l'allocation ne correspond pas.
         </li>
         <li>
-          <strong>Avec un seuil de 40 %, la moyenne ne suffit plus.</strong> 26 % est inférieur à 40
-          %. Une allocation de 6 000 € sur le fonds en euros et 24 000 € sur le support B
-          atteindrait 41 % (300 € + 12 000 €, soit 12 300 € sur 30 000 €), mais elle porterait la
-          part en unités de compte de 60 % à 80 %. Or le profil de risque passe avant les
-          préférences de durabilité : si cette allocation est trop risquée pour l'épargnante, elle
-          ne peut pas lui être conseillée, et l'on revient à la séquence d'adaptation décrite plus
-          haut.
+          Avec un seuil de 40 %, la moyenne ne suffit plus. 26 % est inférieur à 40 %. Une
+          allocation de 6 000 € sur le fonds en euros et 24 000 € sur le support B atteindrait 41 %
+          (300 € + 12 000 €, soit 12 300 € sur 30 000 €), mais elle porterait la part en unités de
+          compte de 60 % à 80 %. Or le profil de risque passe avant les préférences de durabilité :
+          si cette allocation est trop risquée pour l'épargnante, elle ne peut pas lui être
+          conseillée, et l'on revient à la séquence d'adaptation décrite plus haut.
         </li>
       </ul>
       <p>
-        La question utile à poser n'est donc pas seulement « quel pourcentage ? », mais « sur quoi
-        ce pourcentage est-il calculé, et par quelle méthode ? ». Pour savoir ce que contiennent
-        réellement le fonds en euros et les unités de compte d'un contrat, la suite logique est{" "}
+        Au « quel pourcentage ? », ajoutez donc « sur quoi ce pourcentage est-il calculé, et par
+        quelle méthode ? ». Pour savoir ce que contiennent le fonds en euros et les unités de compte
+        d'un contrat, la suite logique est{" "}
         <LienArticle slug="que-finance-votre-assurance-vie-comment-le-savoir">
           que finance votre assurance vie, et comment le savoir
         </LienArticle>
@@ -518,40 +517,40 @@ export function Corps() {
       </p>
       <ol>
         <li>
-          <strong>Avant : décidez si le sujet compte pour vous.</strong> « Non » ou « pas pour ce
-          placement » sont des réponses recevables.
+          Avant : décidez si le sujet compte pour vous. « Non » ou « pas pour ce placement » sont
+          des réponses recevables.
         </li>
         <li>
-          <strong>Avant : notez ce qui vous importe en mots simples.</strong> Climat, conditions de
-          travail, secteurs que vous ne voulez pas financer. Ces mots aideront à choisir entre les
-          trois critères, notamment celui des incidences négatives. L'
+          Avant : notez ce qui vous importe en mots simples. Climat, conditions de travail, secteurs
+          que vous ne voulez pas financer. Ces mots aideront à choisir entre les trois critères,
+          notamment celui des incidences négatives. L'
           <a href="/outils/profil-investisseur">outil profil investisseur</a> donne des pistes pour
           cette mise au clair ; il ne remplace pas le questionnaire réglementaire.
         </li>
         <li>
-          <strong>Pendant : faites-vous expliquer chaque critère.</strong> L'explication sans jargon
-          fait partie des obligations du professionnel, pas d'une faveur.
+          Pendant : faites-vous expliquer chaque critère. Une explication en termes simples fait
+          partie des obligations du professionnel.
         </li>
         <li>
-          <strong>Pendant : demandez la traduction en pourcentage</strong> de tout niveau exprimé en
-          mots, et le contenu exact de tout « profil générique » ou choix prédéfini.
+          Pendant : demandez la traduction en pourcentage de tout niveau exprimé en mots, et le
+          contenu exact de tout « profil générique » ou choix prédéfini.
         </li>
         <li>
-          <strong>Pendant : demandez la méthode.</strong> Critères cumulés ou alternatifs ?
-          Appréciés support par support ou en moyenne sur le contrat ?
+          Pendant : demandez la méthode. Critères cumulés ou alternatifs ? Appréciés support par
+          support ou en moyenne sur le contrat ?
         </li>
         <li>
-          <strong>Pendant : demandez ce qui se passe si rien ne correspond.</strong> La réponse
-          attendue est la séquence en quatre temps décrite plus haut.
+          Pendant : demandez ce qui se passe si rien ne correspond. La réponse attendue est la
+          séquence en quatre temps décrite plus haut.
         </li>
         <li>
-          <strong>Après : relisez le document de conseil.</strong> Vos préférences doivent y
-          figurer, telles que vous les avez exprimées, ainsi que l'explication de la façon dont la
-          proposition y répond. Si vous n'en avez exprimé aucune, cela doit être écrit aussi.
+          Après : relisez le document de conseil. Vos préférences doivent y figurer, telles que vous
+          les avez exprimées, ainsi que l'explication de la façon dont la proposition y répond. Si
+          vous n'en avez exprimé aucune, cela doit être écrit aussi.
         </li>
         <li>
-          <strong>Après : vérifiez un support.</strong> Prenez un des fonds proposés et retrouvez
-          dans son annexe précontractuelle le pourcentage annoncé.
+          Après : vérifiez un support. Prenez un des fonds proposés et retrouvez dans son annexe
+          précontractuelle le pourcentage annoncé.
         </li>
       </ol>
       <p>
@@ -571,42 +570,40 @@ export function Corps() {
       </p>
       <ul>
         <li>
-          <strong>Aucune question n'est posée</strong>, ou la page est validée à votre place en
-          quelques secondes.
+          Aucune question n'est posée, ou la page est validée à votre place en quelques secondes.
         </li>
         <li>
-          <strong>Le recueil n'a aucune incidence sur le conseil</strong> : la proposition serait la
-          même quelles que soient vos réponses.
+          Le recueil n'a aucune incidence sur le conseil : la proposition serait la même quelles que
+          soient vos réponses.
         </li>
         <li>
-          <strong>Les choix sont « peu ambitieux » ou « peu discriminants »</strong> : toutes les
-          options mènent aux mêmes produits.
+          Les choix sont « peu ambitieux » ou « peu discriminants » : toutes les options mènent aux
+          mêmes produits.
         </li>
         <li>
-          <strong>On vous suggère une réponse</strong>, par exemple en vous prévenant d'emblée que
-          tel critère « ne donne rien ». L'AMF a relevé qu'un avertissement de ce type sur la
-          disponibilité des produits alignés sur la taxonomie pouvait influencer le choix des
-          clients.
+          On vous suggère une réponse, par exemple en vous prévenant d'emblée que tel critère « ne
+          donne rien ». L'AMF a relevé qu'un avertissement de ce type sur la disponibilité des
+          produits alignés sur la taxonomie pouvait influencer le choix des clients.
         </li>
         <li>
-          <strong>Le document de conseil ne dit rien de la durabilité</strong> des supports
-          proposés, ou n'explique pas en quoi ils répondent à ce que vous avez exprimé.
+          Le document de conseil ne dit rien de la durabilité des supports proposés, ou n'explique
+          pas en quoi ils répondent à ce que vous avez exprimé.
         </li>
         <li>
-          <strong>Un label tient lieu de réponse.</strong> Un label atteste d'un cahier des charges
-          ; il ne dit pas si le support correspond à vos critères. Sur ce que couvre un label, voir{" "}
+          Un label tient lieu de réponse. Un label atteste d'un cahier des charges ; il ne dit pas
+          si le support correspond à vos critères. Sur ce que couvre un label, voir{" "}
           <LienArticle slug="label-isr-que-garantit-il-vraiment">
-            ce que le Label ISR garantit vraiment
+            ce que le Label ISR garantit
           </LienArticle>
           .
         </li>
       </ul>
       <p>
-        Ces constats visent des pratiques, pas des personnes : les autorités notent elles-mêmes que
-        le dispositif est complexe, qu'il a été déployé tardivement et que la formation reste
-        inégale. Le document du 13 novembre 2025 propose d'ailleurs une méthode simplifiée, non
-        obligatoire pour les professionnels. Un questionnaire laborieux n'est pas forcément le signe
-        d'une mauvaise volonté ; un questionnaire sans effet, si.
+        Ces constats visent des pratiques. Les autorités notent elles-mêmes que le dispositif est
+        complexe, qu'il a été déployé tardivement et que la formation reste inégale. Le document du
+        13 novembre 2025 propose d'ailleurs une méthode simplifiée, non obligatoire pour les
+        professionnels. Un questionnaire laborieux n'est pas forcément le signe d'une mauvaise
+        volonté ; un questionnaire sans effet, si.
       </p>
 
       <h2>Vos questions sur le questionnaire de durabilité</h2>
@@ -614,32 +611,30 @@ export function Corps() {
 
       <h2>Questionnaire de durabilité : comprendre les questions avant de choisir vos réponses</h2>
       <p>
-        <strong>La réponse à votre question.</strong> Le questionnaire de durabilité se résume à une
-        question (avez-vous des préférences ?) et, si oui, à trois critères que vous pouvez retenir
-        ou non : une part minimale alignée sur la taxonomie, une part minimale d'investissements
-        durables, des incidences négatives à prendre en compte. Aucune réponse n'est fausse. Chacune
-        a un effet différent sur la liste des produits qui peuvent vous être conseillés.
+        Le questionnaire de durabilité se résume à une question (avez-vous des préférences ?) et, si
+        oui, à trois critères que vous pouvez retenir ou non : une part minimale alignée sur la
+        taxonomie, une part minimale d'investissements durables, des incidences négatives à prendre
+        en compte. Aucune réponse n'est fausse. Chacune a un effet différent sur la liste des
+        produits qui peuvent vous être conseillés.
       </p>
       <p>
-        <strong>Le coût de l'inaction.</strong> Répondre sans comprendre a deux issues possibles :
-        un « non » par défaut alors que le sujet comptait pour vous, ou des exigences cochées au
-        hasard qui vident l'offre et conduisent à les « adapter » dans la foulée. Dans les deux cas,
-        le document de conseil que vous signez ne dit pas ce que vous pensez, et c'est lui qui fera
-        foi.
+        Répondre sans comprendre a deux issues possibles : un « non » par défaut alors que le sujet
+        comptait pour vous, ou des exigences cochées au hasard qui vident l'offre et conduisent à
+        les « adapter » dans la foulée. Dans les deux cas, le document de conseil que vous signez ne
+        dit pas ce que vous pensez, et c'est lui qui fera foi.
       </p>
       <p>
-        <strong>La prochaine étape.</strong> Notez en quelques lignes ce qui vous importe, puis
-        relisez le tableau « si vous répondez… » avant votre rendez-vous. Si vous détenez déjà un
-        contrat et que vos réponses vous amènent à vouloir en changer les supports,{" "}
+        Notez en quelques lignes ce qui vous importe, puis relisez le tableau « si vous répondez… »
+        avant votre rendez-vous. Si vous détenez déjà un contrat et que vos réponses vous amènent à
+        vouloir en changer les supports,{" "}
         <LienArticle slug="passer-epargne-isr-fiscalite-par-enveloppe">
           passer son épargne en ISR : quelle fiscalité par enveloppe
         </LienArticle>{" "}
         explique ce que chaque opération déclenche comme impôt, question qui se pose juste après.
       </p>
       <p>
-        <strong>Et si vous préférez en parler.</strong> Vous pouvez échanger avec un conseiller du
-        cabinet pour vous faire expliquer ces critères et obtenir des pistes ; le premier échange
-        est offert et sans engagement.{" "}
+        Vous pouvez aussi échanger avec un conseiller du cabinet pour vous faire expliquer ces
+        critères et obtenir des pistes ; le premier échange est offert et sans engagement.{" "}
         <a href="/cgp-investissement-responsable">L'accompagnement proposé</a> est décrit sur une
         page dédiée, et la grille de rémunération sur <a href="/tarifs">tarifs</a>.
       </p>

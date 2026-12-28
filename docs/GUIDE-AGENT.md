@@ -48,6 +48,9 @@ chaque affirmation, et publie sa propre grille de rémunération en clair.
 
 ## 3. Rédaction
 
+> Forme et ton : `docs/GUIDE-STYLE.md` est obligatoire pour tout texte visible
+> (tics d'écriture automatique et formats trop prudents à supprimer).
+
 - **Vouvoiement**, toujours. **« email »**, jamais « e-mail ».
 - Ton : rigoureux, pédagogique, une pointe d'enquête/mythbusting — jamais
   moralisateur envers le lecteur, jamais accusateur sans source.

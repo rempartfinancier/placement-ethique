@@ -18,36 +18,28 @@ export function Corps() {
     <>
       <div className="callout callout-grenat">
         <p>
-          <strong>En résumé :</strong> mesurer l'empreinte carbone de son épargne, c'est évaluer les
-          émissions de gaz à effet de serre financées, directement ou indirectement, par ce que
-          détiennent vos contrats — assurance vie, PER, compte-titres. Ce chiffre mérite votre
-          attention parce qu'il peut peser bien plus lourd que votre empreinte personnelle du
-          quotidien : une banque ou un fonds finance des activités entières, pas seulement vos
-          propres trajets. Il se calcule au moyen de l'intensité carbone (en tonnes de CO2 par
-          million d'euros de chiffre d'affaires), un indicateur que les grands acteurs financiers
-          doivent désormais publier par obligation réglementaire — mais qui reste rarement
-          accessible simplement à l'épargnant individuel, d'où l'intérêt d'une méthode pour le
-          réclamer.
+          Mesurer l'empreinte carbone de son épargne, c'est évaluer les émissions de gaz à effet de
+          serre financées, directement ou indirectement, par ce que détiennent vos contrats
+          (assurance vie, PER, compte-titres). Ce chiffre mérite votre attention parce qu'il peut
+          peser bien plus lourd que votre empreinte personnelle du quotidien : une banque ou un
+          fonds finance des activités entières, bien au-delà de vos propres trajets. Il se calcule
+          au moyen de l'intensité carbone (en tonnes de CO2 par million d'euros de chiffre
+          d'affaires), un indicateur que les grands acteurs financiers doivent désormais publier par
+          obligation réglementaire, mais qui reste rarement accessible simplement à l'épargnant
+          individuel, d'où l'intérêt d'une méthode pour le réclamer.
         </p>
       </div>
 
       <p>
         Vous triez vos déchets, vous avez réduit votre consommation de viande, vous prenez le vélo
-        plutôt que la voiture pour les petits trajets — et vous avez peut-être déjà calculé votre
-        empreinte carbone personnelle. Reste un angle mort presque systématique : les 20 000, 50 000
-        ou 150 000 euros logés dans votre assurance vie ou votre PER continuent, pendant ce temps, à
-        financer ce qu'ils financent — sans que vous ayez jamais vraiment regardé quoi. Personne ne
-        vous a présenté cette facture climatique comme on vous a présenté celle de votre voiture ou
-        de votre chauffage, en partie parce qu'elle est plus difficile à établir et longtemps restée
-        l'affaire des seuls investisseurs institutionnels. Elle est pourtant réelle, et de mieux en
+        plutôt que la voiture pour les petits trajets, et vous avez peut-être déjà calculé votre
+        empreinte carbone personnelle. Il reste un angle mort presque systématique : les 20 000, 50
+        000 ou 150 000 euros logés dans votre assurance vie ou votre PER continuent, pendant ce
+        temps, à financer ce qu'ils financent, sans que vous ayez forcément regardé quoi. Personne
+        ne vous a présenté cette facture climatique comme on vous a présenté celle de votre voiture
+        ou de votre chauffage, en partie parce qu'elle est plus difficile à établir et longtemps
+        restée l'affaire des seuls investisseurs institutionnels. Elle est pourtant de mieux en
         mieux documentée.
-      </p>
-      <p>
-        Dans cet article : pourquoi l'empreinte carbone financée par votre épargne peut dépasser de
-        loin votre empreinte personnelle, comment ce chiffre se calcule, ce qu'il ne garantit pas,
-        un comparatif des grands types de supports face à ce critère, une méthode en quatre étapes
-        pour estimer la vôtre, les documents à réclamer à votre banque ou votre assureur, et ce que
-        la démarche change — ou non — pour le rendement.
       </p>
 
       <h2>
@@ -55,9 +47,9 @@ export function Corps() {
         quotidien ?
       </h2>
       <p>
-        Commençons par remettre les ordres de grandeur face à face. L'empreinte carbone moyenne d'un
-        habitant en France — sa consommation, importations comprises — s'élevait à environ 8,2
-        tonnes de CO2 équivalent en 2024, d'après les statistiques officielles du{" "}
+        L'empreinte carbone moyenne d'un habitant en France (sa consommation, importations
+        comprises) s'élevait à environ 8,2 tonnes de CO2 équivalent en 2024, d'après les
+        statistiques officielles du{" "}
         <a
           href="https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2024"
           target="_blank"
@@ -66,7 +58,7 @@ export function Corps() {
           service statistique du ministère de la Transition écologique
         </a>
         . Les scénarios compatibles avec l'Accord de Paris situent l'objectif collectif visé d'ici
-        2050 autour de 2 tonnes par personne et par an — un repère popularisé par des outils comme{" "}
+        2050 autour de 2 tonnes par personne et par an, un repère popularisé par des outils comme{" "}
         <a
           href="https://nosgestesclimat.fr/blog/environnement/reduire-empreinte-carbone-objectif-deux-tonnes"
           target="_blank"
@@ -78,11 +70,11 @@ export function Corps() {
       </p>
       <p>
         Ces deux chiffres concernent votre consommation directe : transport, logement, alimentation.
-        Ils ne disent rien de ce que finance votre épargne — et l'écart peut être considérable. Une
+        Ils ne disent rien de ce que finance votre épargne, et l'écart peut être considérable. Une
         enquête conjointe des Amis de la Terre et d'Oxfam France, publiée en novembre 2019, a établi
         que les activités de financement et d'investissement des quatre plus grandes banques
         françaises (BNP Paribas, Crédit Agricole, Société Générale, BPCE) ont généré, sur la seule
-        année 2018, plus de deux milliards de tonnes de CO2 équivalent — soit{" "}
+        année 2018, plus de deux milliards de tonnes de CO2 équivalent, soit{" "}
         <a
           href="https://www.oxfamfrance.org/actualite/les-banques-francaises-emettent-45-fois-plus-que-la-france-entiere/"
           target="_blank"
@@ -96,27 +88,27 @@ export function Corps() {
       <p>
         Ce chiffre agrégé ne se divise pas par le nombre de clients pour obtenir « votre » part,
         mais il illustre un principe qui s'applique directement à vous : l'argent confié à une
-        banque ou un assureur ne reste pas inerte, il est prêté et investi — avec un poids
-        climatique qui peut dépasser de plusieurs fois votre empreinte personnelle. Réduire ses
-        trajets en avion sans jamais regarder ce que finance son assurance vie, c'est souvent
-        optimiser le petit levier en ignorant le grand.
+        banque ou un assureur ne reste pas inerte, il est prêté et investi, avec un poids climatique
+        qui peut dépasser de plusieurs fois votre empreinte personnelle. Réduire ses trajets en
+        avion sans jamais regarder ce que finance son assurance vie, c'est souvent optimiser le
+        petit levier en ignorant le grand.
       </p>
 
-      <h2>Comment se calcule concrètement l'empreinte carbone d'un placement ?</h2>
+      <h2>Comment se calcule l'empreinte carbone d'un placement ?</h2>
       <p>
         Deux logiques coexistent. Les <strong>émissions financées</strong> attribuent à chaque
         investisseur une part des émissions d'une entreprise au prorata de sa participation :
         détenir 1 % du capital d'une entreprise qui émet 1 000 tonnes de CO2 par an vous en attribue
-        10 — un exemple purement illustratif. L'<strong>intensité carbone</strong> (souvent désignée
+        10 (exemple purement illustratif). L'<strong>intensité carbone</strong> (souvent désignée
         WACI, pour <em>weighted average carbon intensity</em>) rapporte plutôt les émissions de
         chaque entreprise à son chiffre d'affaires, pondérées par son poids dans le fonds, et
-        s'exprime en tonnes de CO2 par million d'euros de chiffre d'affaires (tCO2e/M€) — ce qui
+        s'exprime en tonnes de CO2 par million d'euros de chiffre d'affaires (tCO2e/M€), ce qui
         permet de comparer des fonds de tailles différentes.
       </p>
       <p>
         Ces calculs reposent sur trois périmètres, ou «&nbsp;scopes&nbsp;» : les émissions directes
         d'une entreprise (scope 1), ses émissions indirectes liées à l'énergie achetée (scope 2), et
-        l'ensemble de sa chaîne de valeur en amont et en aval (scope 3) — généralement le plus lourd
+        l'ensemble de sa chaîne de valeur en amont et en aval (scope 3), généralement le plus lourd
         et le plus difficile à mesurer, ce qui explique pourquoi de nombreux calculs s'en tiennent
         encore aux scopes 1 et 2, au risque d'une image incomplète. Pour savoir quelles activités
         peuvent être qualifiées de durables, un autre référentiel s'applique :{" "}
@@ -125,7 +117,7 @@ export function Corps() {
         </LienArticle>
         . Ce n'est plus un exercice réservé aux think tanks environnementaux : le règlement européen
         SFDR impose désormais aux acteurs des marchés financiers de publier les émissions par scope
-        (PAI 1) et l'empreinte carbone de leurs investissements (PAI 2) — un cadre détaillé dans
+        (PAI 1) et l'empreinte carbone de leurs investissements (PAI 2). Ce cadre est détaillé dans
         notre article sur{" "}
         <LienArticle slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
           ce que garantissent vraiment les classifications Article 8 et 9
@@ -145,12 +137,12 @@ export function Corps() {
 
       <h2>Un chiffre d'intensité carbone bas garantit-il un impact réel sur le climat ?</h2>
       <p>
-        C'est la nuance la plus importante à comprendre avant de courir après ce chiffre : une
-        intensité carbone qui baisse ne signifie pas nécessairement qu'une tonne de CO2 en moins a
-        été émise dans l'atmosphère. Un fonds peut faire chuter son intensité carbone du jour au
-        lendemain simplement en vendant ses lignes d'aciéries ou de cimenteries pour acheter des
-        lignes de technologies — sans qu'aucune usine n'ait modifié son activité d'un gramme. Les
-        titres vendus ont simplement changé de propriétaire.
+        Non, et mieux vaut le savoir avant de courir après ce chiffre : une intensité carbone qui
+        baisse ne signifie pas nécessairement qu'une tonne de CO2 en moins a été émise dans
+        l'atmosphère. Un fonds peut faire chuter son intensité carbone du jour au lendemain
+        simplement en vendant ses lignes d'aciéries ou de cimenteries pour acheter des lignes de
+        technologies, sans qu'aucune usine n'ait modifié son activité d'un gramme. Les titres vendus
+        ont simplement changé de propriétaire.
       </p>
       <p>
         Ce constat n'est pas propre à ce site :{" "}
@@ -162,10 +154,9 @@ export function Corps() {
           une analyse de Novethic
         </a>{" "}
         concluait, cinq ans après l'entrée en vigueur de l'article 173, que ce cadre pionnier
-        peinait encore à transformer réellement les pratiques d'investissement, au-delà d'une
-        vingtaine d'acteurs engagés. Publier un chiffre est une chose ; qu'il traduise une
-        décarbonation réelle de l'économie en est une autre — c'est le débat que nous détaillons
-        dans notre article{" "}
+        peinait encore à transformer les pratiques d'investissement, au-delà d'une vingtaine
+        d'acteurs engagés. Publier un chiffre est une chose ; qu'il traduise une décarbonation
+        réelle de l'économie en est une autre. Nous détaillons ce débat dans notre article{" "}
         <LienArticle slug="engagement-actionnarial-vs-exclusion">
           « Exclure ou engager : quelle stratégie ISR change vraiment les choses ? »
         </LienArticle>
@@ -175,8 +166,7 @@ export function Corps() {
         <p>
           <strong>Signal d'alerte :</strong> méfiez-vous d'un calculateur qui affiche un chiffre
           d'empreinte carbone unique sans jamais préciser sa méthodologie (quels scopes, quelle
-          source, quelle date). Un chiffre sans méthode documentée ne se vérifie pas — il se croit
-          sur parole. Notre{" "}
+          source, quelle date). Un chiffre sans méthode documentée ne se vérifie pas. Notre{" "}
           <LienArticle slug="reperer-greenwashing-fonds-vert-methode">
             méthode pour repérer le greenwashing d'un fonds « vert »
           </LienArticle>{" "}
@@ -186,14 +176,14 @@ export function Corps() {
 
       <h2>Tous les supports d'épargne ont-ils la même empreinte carbone ?</h2>
       <p>
-        Non — l'écart tient moins à l'enveloppe (assurance vie, PER, compte-titres) qu'aux supports
+        Non. L'écart tient moins à l'enveloppe (assurance vie, PER, compte-titres) qu'aux supports
         qu'on y loge :
       </p>
       <table>
         <thead>
           <tr>
             <th>Support</th>
-            <th>Ce que finance concrètement votre argent</th>
+            <th>Ce que finance votre argent</th>
             <th>Empreinte carbone mesurable et publiée ?</th>
           </tr>
         </thead>
@@ -247,8 +237,8 @@ export function Corps() {
               une trajectoire de réduction
             </td>
             <td>
-              Oui, avec un objectif chiffré de réduction suivi dans le temps — à vérifier néanmoins
-              dans le reporting réel, pas seulement la brochure
+              Oui, avec un objectif chiffré de réduction suivi dans le temps, à vérifier néanmoins
+              dans le reporting, au-delà de la brochure
             </td>
           </tr>
           <tr>
@@ -257,8 +247,8 @@ export function Corps() {
             </td>
             <td>Des projets identifiés : rénovation énergétique, renouvelable, mobilité propre</td>
             <td>
-              Oui, projet par projet, via le rapport d'allocation et d'impact publié par l'émetteur
-              — une traçabilité à l'échelle du projet, pas de l'émetteur entier
+              Oui, projet par projet, via le rapport d'allocation et d'impact publié par l'émetteur.
+              La traçabilité porte sur le projet, sans couvrir l'émetteur entier
             </td>
           </tr>
           <tr>
@@ -274,22 +264,21 @@ export function Corps() {
         </tbody>
       </table>
       <p>
-        À retenir : l'empreinte carbone n'est ni universellement mesurée, ni universellement
-        pertinente selon le support. Elle est la plus exploitable sur les fonds Article 8 ou 9 et
-        sur les{" "}
+        L'empreinte carbone n'est ni universellement mesurée, ni universellement pertinente selon le
+        support. Elle est la plus exploitable sur les fonds Article 8 ou 9 et sur les{" "}
         <LienArticle slug="obligations-vertes-vs-obligations-classiques">
           obligations vertes (et ce qui les distingue des obligations classiques)
-        </LienArticle>{" "}
-        — c'est là que la donnée existe vraiment.
+        </LienArticle>
+        , où la donnée existe.
       </p>
 
-      <h2>Comment mesurer, en pratique, l'empreinte carbone de votre propre épargne ?</h2>
+      <h2>Comment mesurer l'empreinte carbone de votre propre épargne ?</h2>
       <p>Voici une méthode en quatre étapes, à appliquer dans cet ordre :</p>
       <ol>
         <li>
-          <strong>Cartographier.</strong> Listez, contrat par contrat, ce que vous détenez
-          réellement : nom exact de chaque fonds ou unité de compte, montant investi dans chacun.
-          Sans cette liste, aucun calcul n'est possible.
+          <strong>Cartographier.</strong> Listez, contrat par contrat, ce que vous détenez : nom
+          exact de chaque fonds ou unité de compte, montant investi dans chacun. Sans cette liste,
+          aucun calcul n'est possible.
         </li>
         <li>
           <strong>Chiffrer.</strong> Pour chaque ligne, cherchez la donnée déjà publiée (voir la
@@ -298,7 +287,7 @@ export function Corps() {
           <a href="/outils/empreinte-carbone-epargne">
             outil d'estimation de l'empreinte carbone de l'épargne
           </a>{" "}
-          donne une indication illustrative — pas un chiffre certifié.
+          donne une indication illustrative, qui n'est pas un chiffre certifié.
         </li>
         <li>
           <strong>Comparer.</strong> Rapportez le chiffre obtenu à un repère : votre empreinte
@@ -307,12 +296,12 @@ export function Corps() {
         </li>
         <li>
           <strong>Corriger.</strong> Si l'écart vous semble significatif, l'arbitrage se joue ligne
-          par ligne — remplacer une unité de compte non filtrée par un équivalent Article 8 ou 9
+          par ligne : remplacer une unité de compte non filtrée par un équivalent Article 8 ou 9
           (voir{" "}
           <LienArticle slug="assurance-vie-isr-guide-2026">
-            comment choisir une assurance vie ISR
-          </LienArticle>
-          ), pas nécessairement tout vendre d'un coup. Chaque arbitrage a des conséquences fiscales
+            comment choisir une assurance vie ISR{" "}
+          </LienArticle>{" "}
+          ), sans nécessairement tout vendre d'un coup. Chaque arbitrage a des conséquences fiscales
           propres à votre situation, à examiner avant d'agir.
         </li>
       </ol>
@@ -330,7 +319,7 @@ export function Corps() {
         </li>
         <li>
           <strong>La fiche périodique (factsheet)</strong> de chaque fonds ou unité de compte, qui
-          mentionne de plus en plus souvent une intensité carbone en tCO2e/M€ — demandez-la si elle
+          mentionne de plus en plus souvent une intensité carbone en tCO2e/M€. Demandez-la si elle
           n'apparaît pas spontanément.
         </li>
         <li>
@@ -339,7 +328,7 @@ export function Corps() {
         </li>
         <li>
           <strong>Le document d'informations clés (DIC)</strong> de chaque support, qui précise la
-          classification SFDR (Article 6, 8 ou 9) — la première case à vérifier.
+          classification SFDR (Article 6, 8 ou 9), la première case à vérifier.
         </li>
       </ul>
       <p>
@@ -352,7 +341,7 @@ export function Corps() {
         Réduire l'empreinte carbone de son épargne fait-il mécaniquement baisser son rendement ?
       </h2>
       <p>
-        Non, pas mécaniquement — mais la réponse complète est plus nuancée, et le champ est traversé
+        Non, pas mécaniquement. La réponse complète est plus nuancée, et le champ est traversé
         d'études contradictoires selon les méthodologies et les périodes. Décarboner une allocation
         revient à sous-pondérer certains secteurs et à surpondérer d'autres, ce qui modifie le
         profil de risque du portefeuille sans en déterminer par avance le sens de la performance.
@@ -367,18 +356,18 @@ export function Corps() {
 
       <h2>Vos questions sur l'empreinte carbone de l'épargne</h2>
 
-      <h3>Qu'est-ce que l'empreinte carbone d'une épargne, exactement ?</h3>
+      <h3>Qu'est-ce que l'empreinte carbone d'une épargne ?</h3>
       <p>
         C'est l'estimation des émissions de gaz à effet de serre financées, directement ou
         indirectement, par les entreprises et projets détenus dans vos contrats, au prorata de votre
-        participation — à distinguer de votre empreinte personnelle, liée à votre consommation
+        participation. Elle se distingue de votre empreinte personnelle, liée à votre consommation
         directe (transport, logement, alimentation).
       </p>
 
       <h3>Le Livret A a-t-il une empreinte carbone ?</h3>
       <p>
         Il en a nécessairement une, puisque les sommes déposées sont réemployées par la Caisse des
-        dépôts et par les banques — mais ce chiffre n'est à ce jour pas publié par livret. La part
+        dépôts et par les banques, mais ce chiffre n'est à ce jour pas publié par livret. La part
         centralisée finance surtout le logement social et les PME ; le solde suit la politique
         propre de chaque établissement.
       </p>
@@ -387,9 +376,9 @@ export function Corps() {
         Un fonds Article 9 a-t-il forcément une empreinte carbone plus faible qu'un Article 8 ?
       </h3>
       <p>
-        En général oui, mais « en général » n'est pas « toujours » : la classification SFDR encadre
-        une intention, pas un résultat chiffré garanti. Vérifiez l'intensité réelle publiée dans le
-        reporting du fonds plutôt que de vous fier à la seule lettre de son article — notre{" "}
+        En général oui, mais pas toujours : la classification SFDR encadre une intention, pas un
+        résultat chiffré garanti. Vérifiez l'intensité réelle publiée dans le reporting du fonds
+        plutôt que de vous fier à la seule lettre de son article. Notre{" "}
         <a href="/outils/decodeur-label">décodeur de labels</a> détaille ce que chaque référentiel
         garantit vraiment.
       </p>
@@ -399,8 +388,8 @@ export function Corps() {
         Oui : notre{" "}
         <a href="/outils/empreinte-carbone-epargne">outil d'empreinte carbone de l'épargne</a> vous
         donne un ordre de grandeur pédagogique à partir de la répartition indicative de vos
-        placements, sans inscription — un point de départ pour poser les bonnes questions, pas un
-        substitut au chiffre officiel de votre assureur.
+        placements, sans inscription. Il sert de point de départ pour poser les bonnes questions et
+        ne remplace pas le chiffre officiel de votre assureur.
       </p>
 
       <h3>Faut-il tout vendre pour réduire son empreinte carbone ?</h3>
@@ -420,36 +409,34 @@ export function Corps() {
         individuel, qu'il faut le plus souvent reconstituer vous-même.
       </p>
 
-      <h2>Un chiffre à interroger, pas un totem à afficher</h2>
+      <h2>Demandez la méthode avec le chiffre</h2>
       <p>
-        Oui, l'empreinte carbone de votre épargne se mesure — de mieux en mieux, à mesure que la
+        L'empreinte carbone de votre épargne se mesure de mieux en mieux, à mesure que la
         réglementation (SFDR, article 29) oblige les acteurs financiers à publier des données qu'ils
         gardaient pour eux. Et oui, ce chiffre mérite votre attention au moins autant que celui de
         vos trajets ou de votre chauffage, parce qu'il peut peser, euro pour euro, bien plus lourd
         sur le climat que votre consommation directe.
       </p>
       <p>
-        Le coût de l'inaction n'est pas seulement climatique : c'est celui d'ignorer un critère
-        pertinent sur une part de patrimoine parfois plus importante que tous vos postes de
-        consommation réunis, simplement parce qu'il n'apparaît pas sur votre relevé trimestriel. À
-        l'inverse, courir après une intensité carbone affichée sans en comprendre la méthodologie
-        revient à remplacer une ignorance par une fausse certitude.
+        Ne pas la regarder a un coût au-delà du climat : vous ignorez un critère pertinent sur une
+        part de patrimoine parfois plus importante que tous vos postes de consommation réunis,
+        simplement parce qu'il n'apparaît pas sur votre relevé trimestriel. À l'inverse, courir
+        après une intensité carbone affichée sans en comprendre la méthodologie revient à remplacer
+        une ignorance par une fausse certitude.
       </p>
       <p>
-        Pour la suite logique de cette lecture : replacer cette question dans une démarche
-        d'ensemble grâce à notre{" "}
+        Pour replacer cette question dans une démarche d'ensemble, lisez notre{" "}
         <LienArticle slug="investissement-ethique-guide-complet-2026">
           guide complet de l'investissement éthique
         </LienArticle>
-        , qui situe chaque brique — dont celle-ci — dans une allocation cohérente.
+        , qui situe chaque brique, dont celle-ci, dans une allocation cohérente.
       </p>
       <p>
-        Et si vous préférez faire cet exercice de cartographie accompagné — relire vos contrats,
-        obtenir les bons documents, situer votre allocation face à ce critère —, c'est notre métier
-        : lors d'un premier échange offert,{" "}
+        Et si vous préférez faire cet exercice de cartographie accompagné (relire vos contrats,
+        obtenir les bons documents, situer votre allocation face à ce critère), c'est notre métier :
+        lors d'un premier échange offert,{" "}
         <a href="/cgp-investissement-responsable">un conseiller du cabinet</a> peut vous aider à
-        obtenir des pistes de lecture de vos contrats, documents à l'appui, sans jargon et sans
-        engagement.
+        obtenir des pistes de lecture de vos contrats, documents à l'appui et sans engagement.
       </p>
     </>
   );

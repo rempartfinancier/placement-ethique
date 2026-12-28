@@ -54,7 +54,7 @@ function ArticlesIndex() {
             </span>
           </>
         }
-        lead="Coûts, comparaisons, limites des labels, performance réelle : nous publions en clair ce que d'autres réservent à un rendez-vous commercial. Chaque article répond à une vraie question d'épargnant."
+        lead="Coûts, comparaisons, limites des labels, performance réelle : nous publions ce que d'autres réservent à un rendez-vous commercial. Chaque article répond à une question d'épargnant."
       />
 
       {/* Articles à la une */}
@@ -144,7 +144,7 @@ function ArticlesIndex() {
                   </div>
                 )}
                 <span className="eyebrow text-xs">{a.category}</span>
-                <h3 className="font-display text-xl mt-3 text-foreground leading-snug">
+                <h3 className="font-sans font-semibold text-xl mt-3 text-foreground leading-snug">
                   {a.title}
                 </h3>
                 <p className="mt-2.5 text-sm text-muted-foreground leading-relaxed flex-1">
@@ -176,7 +176,7 @@ function ArticlesIndex() {
 
       <CTA
         eyebrow="Une question sans réponse ?"
-        title="Posez-la nous directement."
+        title="Posez-la-nous directement."
         text="Si un sujet vous préoccupe et que nous ne l'avons pas encore traité, écrivez-nous : les questions de nos lecteurs deviennent nos prochains articles."
       />
     </SiteLayout>

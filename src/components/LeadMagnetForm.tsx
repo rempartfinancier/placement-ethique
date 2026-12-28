@@ -59,7 +59,7 @@ export function LeadMagnetForm({
         className={`rounded-2xl border border-[var(--grenat)] bg-card p-6 text-center animate-in fade-in zoom-in-95 duration-300 ${className}`}
       >
         <CheckCircle2 className="mx-auto text-[var(--grenat)] mb-3" size={32} />
-        <p className="font-display text-lg text-foreground">C'est envoyé !</p>
+        <p className="font-sans font-semibold text-lg text-foreground">C'est envoyé !</p>
         <p className="mt-2 text-sm text-muted-foreground">
           Le lien de téléchargement part aussi vers{" "}
           <strong className="text-foreground">{email}</strong>. Pensez à vérifier vos courriers

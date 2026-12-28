@@ -34,7 +34,7 @@ export function FicheAllocation({ profil }: { profil: ProfilType }) {
       <div className="rounded-2xl border border-border bg-card p-8">
         <h3 className="font-display text-2xl text-foreground">{profil.libelle}</h3>
         <p className="text-sm text-muted-foreground mt-3 leading-relaxed">{profil.description}</p>
-        <p className="mt-5 rounded-xl border border-[oklch(0.8_0.08_82)] bg-[oklch(0.97_0.025_85)] p-4 text-sm text-foreground leading-relaxed">
+        <p className="mt-5 rounded-xl border border-[var(--grenat)] bg-accent p-4 text-sm text-foreground leading-relaxed">
           La composition détaillée de ce profil est en cours de validation par le cabinet. Elle vous
           sera présentée en rendez-vous, avec le document d'informations clés (DIC) de chaque
           support.
@@ -55,7 +55,7 @@ export function FicheAllocation({ profil }: { profil: ProfilType }) {
       <div className="rounded-2xl border border-border bg-card p-6 sm:p-8">
         <div className="flex flex-wrap items-baseline justify-between gap-3">
           <h3 className="font-display text-2xl text-foreground">
-            {profil.libelle} — exemple de portefeuille type
+            {profil.libelle} : exemple de portefeuille type
           </h3>
           {profil.indicateurs && <JaugeSri sri={profil.indicateurs.sri} />}
         </div>
@@ -154,10 +154,10 @@ export function FicheAllocation({ profil }: { profil: ProfilType }) {
         </div>
         <p className="px-4 py-2.5 text-xs text-muted-foreground border-t border-border/60">
           {total !== null && Math.round(total) !== 100
-            ? `⚠ Somme des poids : ${pct(total)} % — allocation à revalider par le cabinet. `
+            ? `⚠ Somme des poids : ${pct(total)} %. Allocation à revalider par le cabinet. `
             : ""}
           Le document d'informations clés (DIC) de chaque support prime sur les informations de ce
-          tableau — disponible sur demande auprès du cabinet.
+          tableau. Il est disponible sur demande auprès du cabinet.
         </p>
       </div>
 
@@ -208,9 +208,7 @@ function JaugeSri({ sri }: { sri: number }) {
           <span
             key={n}
             className={`flex h-6 w-6 items-center justify-center rounded text-xs font-medium ${
-              n === sri
-                ? "bg-[var(--grenat)] text-white"
-                : "bg-[oklch(0.94_0.01_80)] text-muted-foreground"
+              n === sri ? "bg-[var(--grenat)] text-white" : "bg-muted text-muted-foreground"
             }`}
           >
             {n}
@@ -225,7 +223,7 @@ function Indicateur({ libelle, valeur }: { libelle: string; valeur: string }) {
   return (
     <div className="rounded-xl border border-border bg-background p-4">
       <dt className="text-xs text-muted-foreground">{libelle}</dt>
-      <dd className="font-display text-xl text-foreground mt-1">{valeur}</dd>
+      <dd className="font-sans font-semibold text-xl text-foreground mt-1">{valeur}</dd>
     </div>
   );
 }

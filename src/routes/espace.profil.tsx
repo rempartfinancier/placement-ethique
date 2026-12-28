@@ -59,7 +59,7 @@ function ProfilPage() {
       <div className="mt-10 grid gap-6 lg:grid-cols-2">
         {/* Coordonnées : saisies par le client */}
         <div className="card-paper p-6">
-          <h2 className="font-display text-xl text-foreground">Vos coordonnées</h2>
+          <h2 className="font-sans font-semibold text-xl text-foreground">Vos coordonnées</h2>
           <p className="mt-1.5 text-sm text-muted-foreground">
             Utilisées uniquement pour que votre conseiller puisse vous recontacter sur vos dossiers.
           </p>
@@ -99,7 +99,7 @@ function ProfilPage() {
                 className="bg-muted/50"
               />
               <p className="mt-1 text-xs text-muted-foreground">
-                Affiché pour information — pour le changer, contactez le cabinet (vérification
+                Affiché pour information. Pour le changer, contactez le cabinet (vérification
                 d'identité oblige).
               </p>
             </div>
@@ -160,7 +160,9 @@ function ProfilPage() {
 
         {/* Droits RGPD */}
         <div className="card-paper p-6">
-          <h2 className="font-display text-xl text-foreground">Vos droits sur ces données</h2>
+          <h2 className="font-sans font-semibold text-xl text-foreground">
+            Vos droits sur ces données
+          </h2>
           <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-muted-foreground">
             <li>
               <strong className="text-foreground">Accès et rectification :</strong> tout ce que nous
@@ -176,15 +178,14 @@ function ProfilPage() {
               et les données associées, écrivez-nous à{" "}
               <a href="mailto:contact@placement-ethique.fr" className="underline">
                 contact@placement-ethique.fr
-              </a>{" "}
-              — nous confirmons sous 30 jours, sous réserve des obligations légales de conservation
+              </a>
+              . Nous confirmons sous 30 jours, sous réserve des obligations légales de conservation
               propres aux intermédiaires financiers.
             </li>
             <li>
               <strong className="text-foreground">Aucun autre usage :</strong> pas de newsletter
               sans opt-in séparé, pas de transmission à un tiers commercial, pas de profilage
-              automatisé — les recommandations sont écrites par un conseiller, pas par un
-              algorithme.
+              automatisé. Les recommandations sont écrites par un conseiller.
             </li>
           </ul>
         </div>
@@ -192,16 +193,18 @@ function ProfilPage() {
 
       {/* Registre des consentements : données CONFIRMÉES, jamais modifiables */}
       <div className="card-paper mt-6 p-6">
-        <h2 className="font-display text-xl text-foreground">Registre de vos consentements</h2>
+        <h2 className="font-sans font-semibold text-xl text-foreground">
+          Registre de vos consentements
+        </h2>
         <p className="mt-1.5 text-sm text-muted-foreground">
-          Chaque consentement donné lors d'une transmission de dossier est archivé ici — libellé
-          exact, version, date. C'est votre trace autant que la nôtre.
+          Chaque consentement donné lors d'une transmission de dossier est archivé ici avec son
+          libellé exact, sa version et sa date.
         </p>
         {consents.isLoading ? (
           <div className="mt-5 h-16 animate-pulse rounded-xl bg-muted" />
         ) : !consents.data || consents.data.length === 0 ? (
           <p className="mt-5 rounded-xl bg-muted/50 px-4 py-3 text-sm text-muted-foreground">
-            Aucun consentement enregistré pour l'instant — vous n'avez encore transmis aucun
+            Aucun consentement enregistré pour l'instant : vous n'avez encore transmis aucun
             dossier.
           </p>
         ) : (
@@ -236,8 +239,8 @@ function ProfilPage() {
         ou{" "}
         <Link to="/contact" className="underline">
           écrivez-nous
-        </Link>{" "}
-        — un humain répond.
+        </Link>
+        . Un humain vous répond.
       </p>
     </div>
   );

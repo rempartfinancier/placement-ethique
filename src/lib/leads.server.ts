@@ -86,12 +86,12 @@ async function sendResultsEmail(input: ProcessLeadInput) {
     if (input.download_url) {
       const label = input.download_label || "votre guide";
       const html = `<!doctype html><html><body style="font-family:Georgia,serif;color:#1a1a1a;max-width:640px;margin:24px auto;padding:24px;">
-        <h1 style="color:#142030;">Voici ${label} — Placement-éthique.fr</h1>
+        <h1 style="color:#142030;">Voici ${label} · Placement-éthique.fr</h1>
         <p>Bonjour${input.name ? " " + input.name : ""},</p>
         <p>Comme demandé, voici le lien de téléchargement de votre document :</p>
         <p style="margin:28px 0;"><a href="${input.download_url}" style="background:#7a2331;color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;display:inline-block;">Télécharger le PDF</a></p>
         <p style="font-size:13px;color:#555;">Si le bouton ne s'affiche pas, copiez ce lien dans votre navigateur : <a href="${input.download_url}">${input.download_url}</a></p>
-        <p style="margin-top:28px;">Quel que soit le résultat de votre lecture, ce document vous dit où chercher — pas ce qu'il faut en conclure pour votre situation propre (antériorité fiscale, autres enveloppes, horizon, objectifs de transmission). C'est l'objet du premier échange offert, 30 minutes, sans engagement : <a href="https://placement-ethique.fr/contact">placement-ethique.fr/contact</a></p>
+        <p style="margin-top:28px;">Quel que soit le résultat de votre lecture, ce document vous dit où chercher. Ce qu'il faut en conclure pour votre situation propre (antériorité fiscale, autres enveloppes, horizon, objectifs de transmission) est l'objet du premier échange offert, 30 minutes, sans engagement : <a href="https://placement-ethique.fr/contact">placement-ethique.fr/contact</a></p>
         <p style="font-size:12px;color:#777;margin-top:32px;">Cet email est purement pédagogique et ne constitue pas un conseil en investissement personnalisé.</p>
       </body></html>`;
       const res = await fetch("https://api.brevo.com/v3/smtp/email", {
@@ -103,7 +103,7 @@ async function sendResultsEmail(input: ProcessLeadInput) {
         body: JSON.stringify({
           sender: { name: "Placement-éthique.fr", email: senderEmail },
           to: [{ email: input.email, name: input.name || undefined }],
-          subject: `${label} — votre lien de téléchargement`,
+          subject: `${label} : votre lien de téléchargement`,
           htmlContent: html,
         }),
       });
@@ -125,7 +125,7 @@ async function sendResultsEmail(input: ProcessLeadInput) {
     }
 
     const html = `<!doctype html><html><body style="font-family:Georgia,serif;color:#1a1a1a;max-width:640px;margin:24px auto;padding:24px;">
-      <h1 style="color:#142030;">Vos résultats — Placement-éthique.fr</h1>
+      <h1 style="color:#142030;">Vos résultats · Placement-éthique.fr</h1>
       <p>Bonjour${input.name ? " " + input.name : ""},</p>
       <p>Voici les informations liées à votre demande <strong>${input.source}</strong> :</p>
       <div style="background:#fafaf7;border-left:3px solid #b8893d;padding:16px;white-space:pre-wrap;">${dynamicSummary || "Demande bien reçue."}</div>
@@ -141,7 +141,7 @@ async function sendResultsEmail(input: ProcessLeadInput) {
       body: JSON.stringify({
         sender: { name: "Placement-éthique.fr", email: senderEmail },
         to: [{ email: input.email, name: input.name || undefined }],
-        subject: `Vos résultats — ${input.source}`,
+        subject: `Vos résultats : ${input.source}`,
         htmlContent: html,
       }),
     });
