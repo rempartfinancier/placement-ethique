@@ -344,6 +344,7 @@ function DiagnosticPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="arbre-prairie"
         eyebrow="Outil · Diagnostic"
         title={
           <>

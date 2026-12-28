@@ -63,6 +63,7 @@ function PortefeuillesTypesPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="cretes-brume"
         eyebrow="Outil · Portefeuilles types"
         title={
           <>

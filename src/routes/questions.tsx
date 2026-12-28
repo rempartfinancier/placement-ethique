@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ChevronDown, Search } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
+import { Photo } from "@/components/Photo";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 
@@ -460,6 +462,7 @@ function QuestionsPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="pile-de-livres"
         eyebrow="Questions fréquentes"
         title={
           <>
@@ -526,8 +529,16 @@ function QuestionsPage() {
       <section className="section">
         <div className="container-prose max-w-3xl">
           {filteredCategories.length > 0 ? (
-            filteredCategories.map((cat) => (
+            filteredCategories.map((cat, i) => (
               <div key={cat.id} className="mb-14 last:mb-0">
+                {(i === 1 || i === 3) && (
+                  <Photo
+                    nom={i === 1 ? "sentier-foret" : "eoliennes-orage"}
+                    ratio="21/9"
+                    sizes="(min-width: 768px) 690px, 100vw"
+                    className="mb-14 max-md:!aspect-[4/3]"
+                  />
+                )}
                 <h2 className="display-3 mb-6">{cat.cat}</h2>
                 <div className="space-y-3">
                   {cat.items.map((item) => (
@@ -554,6 +565,8 @@ function QuestionsPage() {
           )}
         </div>
       </section>
+
+      <PhotoLarge nom="montagnes-bleues" />
 
       <CTA
         eyebrow="Votre question n'est pas ici ?"

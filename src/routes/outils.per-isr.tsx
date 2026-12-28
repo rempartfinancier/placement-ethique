@@ -262,6 +262,7 @@ function PerIsrPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="montagnes-bleues"
         eyebrow="Outil · Retraite & fiscalité"
         title={
           <>

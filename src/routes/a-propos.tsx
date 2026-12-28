@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 import {
@@ -89,6 +90,7 @@ function AProposPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="mains-argile"
         eyebrow="Notre cabinet"
         title={
           <>
@@ -103,10 +105,12 @@ function AProposPage() {
       />
 
       {/* 1. Qui sommes-nous ? */}
-      <section className="section border-b border-border/40">
+      <section className="section text-white" style={{ background: "var(--ink)" }}>
         <div className="container-prose">
           <div className="text-center mb-14">
-            <p className="eyebrow justify-center">Qui sommes-nous ?</p>
+            <p className="eyebrow justify-center" style={{ color: "var(--grenat-clair)" }}>
+              Qui sommes-nous ?
+            </p>
             <h2 className="display-2 mt-4">
               Deux personnes joignables, qui signent ce qu'elles écrivent
             </h2>
@@ -114,7 +118,10 @@ function AProposPage() {
 
           <div className="grid gap-8 md:grid-cols-2 md:gap-12">
             {conseillers.map((c) => (
-              <article key={c.nom} className="card-paper flex flex-col items-center text-center">
+              <article
+                key={c.nom}
+                className="card-paper flex flex-col items-center text-center text-foreground"
+              >
                 <div className="h-32 w-32 overflow-hidden rounded-full border-4 border-background bg-muted shadow-md">
                   <img
                     src={c.img}
@@ -217,6 +224,8 @@ function AProposPage() {
         </div>
       </section>
 
+      <PhotoLarge nom="sentier-foret" />
+
       {/* 3. Approche éditoriale */}
       <section className="section border-b border-border/40">
         <div className="container-prose max-w-3xl text-center">
@@ -282,6 +291,8 @@ function AProposPage() {
           </div>
         </div>
       </section>
+
+      <PhotoLarge nom="cretes-brume" />
 
       {/* 5. Le Réseau EXP Capital */}
       <section

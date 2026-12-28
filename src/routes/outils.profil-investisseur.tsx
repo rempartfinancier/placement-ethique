@@ -402,6 +402,7 @@ function ProfilInvestisseurPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="graminees-mer"
         eyebrow="Outil · Quiz"
         title={
           <>

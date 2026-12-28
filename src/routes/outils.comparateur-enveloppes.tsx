@@ -467,6 +467,7 @@ function ComparateurEnveloppesPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="champ-laboure"
         eyebrow="Outil · Comparateur"
         title={
           <>
