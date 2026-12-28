@@ -630,6 +630,10 @@ export function Corps() {
         <LienArticle slug="obligations-vertes-vs-obligations-classiques">
           obligations vertes et obligations classiques
         </LienArticle>
+        . La part non cotée d'un contrat, avec ses règles de rachat, fait l'objet de{" "}
+        <LienArticle slug="non-cote-capital-investissement-impact-assurance-vie-per">
+          notre article sur le non coté à impact
+        </LienArticle>
         .
       </p>
 
