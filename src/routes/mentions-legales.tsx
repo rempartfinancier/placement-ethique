@@ -119,6 +119,15 @@ function MentionsLegalesPage() {
               .
             </p>
           </Bloc>
+
+          <Bloc titre="Crédits photographiques">
+            <p>
+              Les portraits de Sébastien Petrisot et d'Alexandre Pollet sont ceux des deux
+              conseillers du cabinet. Les autres photographies du site sont des images
+              d'illustration issues d'Unsplash, utilisées sous la licence Unsplash. Elles ne
+              représentent ni le cabinet, ni ses locaux, ni ses clients.
+            </p>
+          </Bloc>
         </div>
       </section>
     </SiteLayout>

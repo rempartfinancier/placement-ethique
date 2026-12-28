@@ -1,11 +1,12 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { getArticle, articleContent } from "@/content/articles";
+import { getArticle, chargerCorps, CorpsArticle } from "@/content/articles";
 import { ArticleLayout } from "@/components/ArticleLayout";
 
 export const Route = createFileRoute("/articles/$slug")({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const article = getArticle(params.slug);
     if (!article) throw notFound();
+    await chargerCorps(params.slug);
     return { article };
   },
   head: ({ loaderData }) => {
@@ -116,7 +117,6 @@ export const Route = createFileRoute("/articles/$slug")({
 
 function ArticlePage() {
   const { article } = Route.useLoaderData();
-  const Content = articleContent[article.slug];
   return (
     <ArticleLayout
       slug={article.slug}
@@ -127,7 +127,7 @@ function ArticlePage() {
       updated={article.updated}
       author={article.author}
     >
-      {Content ? <Content /> : <p>Contenu en cours de rédaction.</p>}
+      <CorpsArticle slug={article.slug} />
     </ArticleLayout>
   );
 }
