@@ -8,11 +8,11 @@ import {
   Faq,
   HeroProduit,
   Limites,
-  Photo,
+  CartePhoto,
+  PhotoLarge,
   Resume,
   Sommaire,
   Tableau,
-  type PhotoProduit,
 } from "@/components/PageProduit";
 import { CONTRATS, GRILLE_FRAIS_ENTREE } from "@/lib/simulateur-placements/contrats";
 
@@ -330,20 +330,6 @@ const nonFaisons: ReactNode[] = [
   "Nous ne remplissons pas votre déclaration de revenus et nous ne remplaçons ni un avocat fiscaliste ni un notaire.",
 ];
 
-/* Emplacements des photographies, dans l'ordre de la page. Un emplacement
-   à `null` n'affiche rien. */
-const photos: Record<
-  "tete" | "plafond" | "frais" | "verification" | "souscription" | "limites",
-  PhotoProduit | null
-> = {
-  tete: null,
-  plafond: null,
-  frais: null,
-  verification: null,
-  souscription: null,
-  limites: null,
-};
-
 /* Mêmes chiffres que /tarifs, lus dans contrats.ts. */
 const chiffres = [
   {
@@ -391,7 +377,7 @@ function PerEthiquePage() {
         chapo="Un plan d'épargne retraite investi en supports responsables se juge sur quatre points : votre tranche d'imposition, la composition de la gestion, le total des frais et la fiscalité de sortie. Les voici, avec la grille des deux PER que nous distribuons."
       />
 
-      <Photo photo={photos.tete} format="tete" />
+      <PhotoLarge nom="marcheur-horizon" position="center 55%" prioritaire />
 
       <Resume
         chiffres={chiffres}
@@ -498,15 +484,20 @@ function PerEthiquePage() {
           les gains sont taxés. Ce choix est définitif pour le versement concerné.
         </p>
 
-        <h3>Ce n'est pas le bon produit dans six situations</h3>
-        <ul>
-          {pasPourVous.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
+        <CartePhoto
+          nom="foret-lumiere"
+          position="center"
+          titre="Ce n'est pas le bon produit dans six situations"
+          fond="bleu"
+        >
+          <ul>
+            {pasPourVous.map((p) => (
+              <li key={p}>{p}</li>
+            ))}
+          </ul>
+        </CartePhoto>
       </BlocPanneau>
-      <Photo photo={photos.plafond} />
-      <Bloc>
+      <Bloc photo="sentier-foret" position="center">
         <h2 id="plafond">Combien vous pouvez déduire</h2>
         <p>
           Pour un salarié, le plafond annuel est égal à 10&nbsp;% des revenus d'activité de l'année
@@ -652,7 +643,7 @@ function PerEthiquePage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.frais} />
+      <PhotoLarge nom="cote-rocheuse" ratio="21/9" position="center 70%" />
       <Bloc>
         <h2 id="frais">Ce que nous distribuons, et à quels frais</h2>
         <p>Nous distribuons deux PER individuels d'assurance, les mêmes pour tous nos clients :</p>
@@ -777,8 +768,7 @@ function PerEthiquePage() {
           placée.
         </p>
       </BlocPanneau>
-      <Photo photo={photos.verification} />
-      <Bloc>
+      <Bloc photo="route-foret-automne" position="40% center">
         <h2 id="methode">Comment nous vérifions un support avant de le proposer</h2>
         <p>
           Nous ne citons aucun fonds sur cette page. Chaque support passe six contrôles, tous faits
@@ -850,7 +840,7 @@ function PerEthiquePage() {
           passées ne préjugent pas des performances futures.
         </p>
       </BlocPanneau>
-      <Photo photo={photos.souscription} />
+      <PhotoLarge nom="randonneuse" ratio="21/9" position="center 40%" />
       <Bloc>
         <h2 id="souscription">Souscrire avec nous, étape par étape</h2>
         <ol>
@@ -864,7 +854,6 @@ function PerEthiquePage() {
           : un versement de fin d'année se prépare à l'automne.
         </p>
       </Bloc>
-      <Photo photo={photos.limites} />
       <Limites id="limites" items={nonFaisons}>
         Placement-ethique.fr est édité par EXP Capital (SASU, RCS Versailles
         987&#8239;986&#8239;247, ORIAS n° 25005915, vérifiable sur{" "}

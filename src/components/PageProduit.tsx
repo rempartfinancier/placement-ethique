@@ -1,45 +1,36 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { ChevronDown } from "lucide-react";
+import { Photo } from "@/components/Photo";
+import type { NomPhoto } from "@/content/photos";
 
 /* Briques de mise en page des pages produits (/assurance-vie-ethique,
    /per-ethique, /scpi-isr) : en-tête, résumé chiffré, blocs de texte sur
    fond bleu ou en panneau blanc, photographies, FAQ. Aplats uniquement. */
 
-export type PhotoProduit = {
-  src: string;
-  alt: string;
-  largeur: number;
-  hauteur: number;
-  credit?: string;
-};
-
-/** Emplacement de photographie. Sans image fournie, rien n'est rendu. */
-export function Photo({
-  photo,
-  format = "large",
+/** Photographie en pleine largeur du conteneur, entre deux blocs. */
+export function PhotoLarge({
+  nom,
+  ratio = "21/9",
+  position,
+  prioritaire = false,
 }: {
-  photo: PhotoProduit | null;
-  format?: "tete" | "large";
+  nom: NomPhoto;
+  ratio?: string;
+  position?: string;
+  prioritaire?: boolean;
 }) {
-  if (!photo) return null;
   return (
-    <figure className="container-prose my-8 md:my-12">
-      <img
-        src={photo.src}
-        alt={photo.alt}
-        width={photo.largeur}
-        height={photo.hauteur}
-        loading={format === "tete" ? "eager" : "lazy"}
-        decoding="async"
-        className={`block w-full rounded-[1.75rem] object-cover ${
-          format === "tete" ? "aspect-[4/3] md:aspect-[21/9]" : "aspect-[4/3] md:aspect-[16/7]"
-        }`}
+    <div className="container-prose my-8 md:my-12">
+      <Photo
+        nom={nom}
+        ratio={ratio}
+        position={position}
+        prioritaire={prioritaire}
+        sizes="(min-width: 1200px) 1090px, 100vw"
+        className="rounded-[1.75rem] max-md:!aspect-[4/3]"
       />
-      {photo.credit && (
-        <figcaption className="mt-2 text-sm text-muted-foreground">{photo.credit}</figcaption>
-      )}
-    </figure>
+    </div>
   );
 }
 
@@ -122,11 +113,38 @@ export function Sommaire({ entrees }: { entrees: { id: string; label: string }[]
 const PROSE =
   "prose-article mx-auto max-w-3xl [&>h2]:scroll-mt-24 [&>h2:first-child]:mt-0 [&>h3:first-child]:mt-0";
 
-/** Texte courant, posé sur le fond bleu. */
-export function Bloc({ children }: { children: ReactNode }) {
+/** Texte courant, posé sur le fond bleu. Avec `photo`, une photographie
+    verticale accompagne le texte : à droite sur grand écran, au-dessus sinon. */
+export function Bloc({
+  photo,
+  position,
+  children,
+}: {
+  photo?: NomPhoto;
+  position?: string;
+  children: ReactNode;
+}) {
+  if (!photo) {
+    return (
+      <section className="container-prose py-10 md:py-14">
+        <div className={PROSE}>{children}</div>
+      </section>
+    );
+  }
   return (
     <section className="container-prose py-10 md:py-14">
-      <div className={PROSE}>{children}</div>
+      <div className="flex flex-col gap-x-14 gap-y-8 lg:flex-row-reverse lg:items-start">
+        <div className="mx-auto w-full max-w-3xl lg:sticky lg:top-28 lg:w-[19rem] lg:shrink-0">
+          <Photo
+            nom={photo}
+            ratio="4/5"
+            position={position}
+            sizes="(min-width: 1024px) 304px, 100vw"
+            className="max-lg:!aspect-[3/2]"
+          />
+        </div>
+        <div className={`${PROSE} min-w-0 lg:mx-0 lg:flex-1`}>{children}</div>
+      </div>
     </section>
   );
 }
@@ -142,16 +160,38 @@ export function BlocPanneau({ children }: { children: ReactNode }) {
   );
 }
 
-/** Liste des cas où le produit ne convient pas, en carte bordée. */
-export function CarteListe({ titre, items }: { titre: string; items: ReactNode[] }) {
+/** Carte avec une photographie en vignette : les cas où le produit ne convient pas.
+    `fond="bleu"` dans un panneau blanc, `fond="blanc"` sur le fond bleu de la page. */
+export function CartePhoto({
+  nom,
+  position,
+  titre,
+  fond = "bleu",
+  children,
+}: {
+  nom: NomPhoto;
+  position?: string;
+  titre: string;
+  fond?: "bleu" | "blanc";
+  children: ReactNode;
+}) {
   return (
-    <div className="card-paper">
-      <h3 className="!mt-0">{titre}</h3>
-      <ul>
-        {items.map((item, i) => (
-          <li key={i}>{item}</li>
-        ))}
-      </ul>
+    <div
+      className={`!mt-8 flex flex-col gap-x-7 gap-y-5 rounded-[1.25rem] p-5 sm:flex-row sm:items-start md:p-7 ${
+        fond === "bleu" ? "bg-background" : "bg-card"
+      }`}
+    >
+      <Photo
+        nom={nom}
+        ratio="1/1"
+        position={position}
+        sizes="(min-width: 640px) 160px, 100vw"
+        className="rounded-[0.9rem] max-sm:!aspect-[16/9] sm:w-40 sm:shrink-0"
+      />
+      <div className="min-w-0 [&>ul]:mt-3">
+        <h3 className="!mt-0">{titre}</h3>
+        {children}
+      </div>
     </div>
   );
 }

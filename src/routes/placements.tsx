@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
+import { Photo } from "@/components/Photo";
 import {
   ShieldCheck,
   PiggyBank,
@@ -84,6 +85,7 @@ const ancres = [
 const classes = [
   {
     id: "assurance-vie",
+    photo: "lecture-jardin",
     icon: ShieldCheck,
     tag: "Enveloppe · supports ISR",
     title: "Assurance vie responsable",
@@ -122,6 +124,7 @@ const classes = [
   },
   {
     id: "per",
+    photo: "sentier-foret",
     icon: PiggyBank,
     tag: "Enveloppe · retraite & fiscalité",
     title: "PER : plan d'épargne retraite",
@@ -160,6 +163,7 @@ const classes = [
   },
   {
     id: "scpi",
+    photo: "paris-toits",
     icon: Building2,
     tag: "Pierre-papier",
     title: "SCPI & immobilier durable",
@@ -197,6 +201,7 @@ const classes = [
   },
   {
     id: "actions-etf",
+    photo: "eoliennes-horizon",
     icon: LineChart,
     tag: "Marchés cotés",
     title: "Actions & ETF ISR",
@@ -229,6 +234,7 @@ const classes = [
   },
   {
     id: "obligations-vertes",
+    photo: "eoliennes-tournesols",
     icon: Landmark,
     tag: "Obligataire",
     title: "Obligations vertes",
@@ -265,6 +271,7 @@ const classes = [
   },
   {
     id: "epargne-solidaire",
+    photo: "potager",
     icon: HandCoins,
     tag: "Impact social",
     title: "Épargne solidaire",
@@ -310,6 +317,7 @@ const classes = [
   },
   {
     id: "immobilier-direct",
+    photo: "grange-verger",
     icon: Home,
     tag: "Immobilier en direct",
     title: "Immobilier direct responsable",
@@ -344,6 +352,7 @@ const classes = [
   },
   {
     id: "metaux-precieux",
+    photo: "amethyste",
     icon: Gem,
     tag: "Diversification · le débat",
     title: "Métaux précieux",
@@ -547,6 +556,12 @@ function PlacementsPage() {
               <article key={c.id} id={c.id} className="card-paper scroll-mt-24">
                 <div className="grid gap-8 lg:grid-cols-2">
                   <div>
+                    <Photo
+                      nom={c.photo}
+                      ratio="16/9"
+                      sizes="(min-width: 1024px) 520px, 100vw"
+                      className="mb-6"
+                    />
                     <div className="flex items-center gap-3">
                       <span
                         className="inline-flex h-11 w-11 items-center justify-center rounded-full"

@@ -114,9 +114,13 @@ n° 26, mises au style de la refonte.
   avec les frais en grands chiffres (recopiés de `/tarifs` et de `contrats.ts`),
   sommaire, blocs de texte sur fond bleu ou en panneau blanc, panneau encre
   « Ce que nous ne faisons pas », FAQ.
-- **Photographies** : chaque page déclare ses emplacements dans une constante
-  `photos`. Un emplacement à `null` n'affiche rien ; renseigner `src`, `alt`,
-  `largeur`, `hauteur` suffit à faire apparaître l'image.
+- **Photographies** : six par page, prises dans la banque `src/content/photos.ts`
+  et choisies par le sens (famille et transmission, marche et horizon,
+  immeubles et terres). Trois formats : pleine largeur (`PhotoLarge`), à côté
+  d'un texte (`<Bloc photo="…">`), vignette de carte (`CartePhoto`). Aucune
+  légende : le texte alternatif décrit ce qu'on voit, jamais le cabinet ni un
+  immeuble de SCPI. `/placements` reçoit une photo par classe d'actifs. Quatre
+  photos ajoutées à la banque (immeubles, façades, fenêtre, améthyste).
 
 ## Marque & design
 

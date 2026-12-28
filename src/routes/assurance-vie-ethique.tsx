@@ -7,11 +7,11 @@ import {
   Faq,
   HeroProduit,
   Limites,
-  Photo,
+  CartePhoto,
+  PhotoLarge,
   Resume,
   Sommaire,
   Tableau,
-  type PhotoProduit,
 } from "@/components/PageProduit";
 import type { ReactNode } from "react";
 
@@ -188,20 +188,6 @@ const contrats: { ligne: string; pvp: string; uaf: string }[] = [
   },
 ];
 
-/* Emplacements des photographies, dans l'ordre de la page. Un emplacement
-   à `null` n'affiche rien. */
-const photos: Record<
-  "tete" | "contrats" | "methode" | "risques" | "limites" | "variantes",
-  PhotoProduit | null
-> = {
-  tete: null,
-  contrats: null,
-  methode: null,
-  risques: null,
-  limites: null,
-  variantes: null,
-};
-
 /* Mêmes chiffres que /tarifs et contrats.ts. */
 const chiffres = [
   {
@@ -328,7 +314,7 @@ function AssuranceVieEthiquePage() {
         chapo="Les deux contrats que nous distribuons, leurs frais au total, la façon dont nous vérifions les supports, la fiscalité, les risques et le déroulé d'une souscription. Avec les cas où un contrat en ligne moins cher vous servira aussi bien."
       />
 
-      <Photo photo={photos.tete} format="tete" />
+      <PhotoLarge nom="famille-plage" position="center 62%" prioritaire />
 
       <Resume
         chiffres={chiffres}
@@ -388,28 +374,35 @@ function AssuranceVieEthiquePage() {
           raisonnement est le même ; ce qui change, c'est le poids des frais d'entrée et l'intérêt
           de répartir entre plusieurs assureurs.
         </p>
-        <h3>Les cas où nous vous orientons ailleurs</h3>
-        <ul>
-          <li>
-            Vous aurez besoin de cette somme d'ici deux ou trois ans. Les frais d'entrée et les
-            variations des unités de compte n'ont pas le temps de s'amortir : un livret ou un fonds
-            en euros seul fait mieux l'affaire.
-          </li>
-          <li>
-            Vous n'avez pas encore d'épargne de précaution. Elle passe avant tout placement,
-            responsable ou non.
-          </li>
-          <li>
-            Votre objectif premier est de réduire votre impôt sur le revenu de l'année. L'assurance
-            vie ne donne aucune déduction à l'entrée ; c'est le rôle du PER, que nous comparons dans{" "}
-            <Article slug="per-vs-assurance-vie-isr">PER ou assurance vie ISR</Article>.
-          </li>
-          <li>
-            Vous voulez détenir des actions ou des ETF en direct, aux frais les plus bas. Le PEA et
-            le compte-titres sont faits pour cela (voir{" "}
-            <Link to="/enveloppes">le comparatif des enveloppes</Link>).
-          </li>
-        </ul>
+        <CartePhoto
+          nom="arbre-prairie"
+          position="30% center"
+          titre="Les cas où nous vous orientons ailleurs"
+          fond="bleu"
+        >
+          <ul>
+            <li>
+              Vous aurez besoin de cette somme d'ici deux ou trois ans. Les frais d'entrée et les
+              variations des unités de compte n'ont pas le temps de s'amortir : un livret ou un
+              fonds en euros seul fait mieux l'affaire.
+            </li>
+            <li>
+              Vous n'avez pas encore d'épargne de précaution. Elle passe avant tout placement,
+              responsable ou non.
+            </li>
+            <li>
+              Votre objectif premier est de réduire votre impôt sur le revenu de l'année.
+              L'assurance vie ne donne aucune déduction à l'entrée ; c'est le rôle du PER, que nous
+              comparons dans{" "}
+              <Article slug="per-vs-assurance-vie-isr">PER ou assurance vie ISR</Article>.
+            </li>
+            <li>
+              Vous voulez détenir des actions ou des ETF en direct, aux frais les plus bas. Le PEA
+              et le compte-titres sont faits pour cela (voir{" "}
+              <Link to="/enveloppes">le comparatif des enveloppes</Link>).
+            </li>
+          </ul>
+        </CartePhoto>
         <h3>Quand un contrat en ligne moins cher fait aussi bien</h3>
         <p>
           Si vous savez lire un document d'informations clés, si vous êtes prêt à trier vous-même
@@ -433,7 +426,7 @@ function AssuranceVieEthiquePage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.contrats} />
+      <PhotoLarge nom="lecture-jardin" ratio="21/9" position="center 70%" />
       <Bloc>
         {/* ───────── 3. Les deux contrats ───────── */}
         <h2 id="contrats">Les deux contrats que nous distribuons</h2>
@@ -568,8 +561,7 @@ function AssuranceVieEthiquePage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.methode} />
-      <Bloc>
+      <Bloc photo="page-ombres" position="center">
         {/* ───────── 5. Méthode ───────── */}
         <h2 id="methode">Comment nous vérifions un support avant de le proposer</h2>
         <p>
@@ -700,7 +692,7 @@ function AssuranceVieEthiquePage() {
           publication de la loi au Journal officiel.
         </p>
       </BlocPanneau>
-      <Photo photo={photos.risques} />
+      <PhotoLarge nom="eoliennes-orage" ratio="21/9" position="center 60%" />
       <Bloc>
         {/* ───────── 7. Risques ───────── */}
         <h2 id="risques">Les risques</h2>
@@ -791,12 +783,11 @@ function AssuranceVieEthiquePage() {
           . Pour commencer, vous pouvez <Link to="/contact">prendre rendez-vous</Link>.
         </p>
       </Bloc>
-      <Photo photo={photos.limites} />
       <Limites id="limites" items={limites}>
         Placement-ethique.fr est édité par EXP Capital (SASU, RCS Versailles 987 986 247, ORIAS n°
         25005915, vérifiable sur <Ext href={SRC.orias}>www.orias.fr</Ext>).
       </Limites>
-      <Bloc>
+      <Bloc photo="enfant-plage" position="22% center">
         {/* ───────── 10. Variantes ───────── */}
         <h2 id="variantes">Les variantes que l'on nous demande souvent</h2>
         <h3>Le contrat de capitalisation</h3>
@@ -853,7 +844,6 @@ function AssuranceVieEthiquePage() {
           .
         </p>
       </Bloc>
-      <Photo photo={photos.variantes} />
       <Bloc>
         {/* ───────── Outils ───────── */}
         <h2>Pour avancer seul avant de nous parler</h2>

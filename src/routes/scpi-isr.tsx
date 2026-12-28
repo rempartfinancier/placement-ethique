@@ -8,11 +8,11 @@ import {
   Faq,
   HeroProduit,
   Limites,
-  Photo,
+  CartePhoto,
+  PhotoLarge,
   Resume,
   Sommaire,
   Tableau,
-  type PhotoProduit,
 } from "@/components/PageProduit";
 import { CONTRATS, GRILLE_FRAIS_ENTREE } from "@/lib/simulateur-placements/contrats";
 
@@ -276,20 +276,6 @@ const nonFaisons: ReactNode[] = [
   "Nous ne remplissons pas votre déclaration de revenus fonciers ; la société de gestion vous envoie chaque année le relevé fiscal qui sert à la remplir.",
 ];
 
-/* Emplacements des photographies, dans l'ordre de la page. Un emplacement
-   à `null` n'affiche rien. */
-const photos: Record<
-  "tete" | "pourQui" | "jouissance" | "detention" | "souscription" | "limites",
-  PhotoProduit | null
-> = {
-  tete: null,
-  pourQui: null,
-  jouissance: null,
-  detention: null,
-  souscription: null,
-  limites: null,
-};
-
 /* Mêmes chiffres que la grille SCPI de /tarifs. */
 const chiffres = [
   {
@@ -338,7 +324,7 @@ function ScpiIsrPage() {
         chapo="Une SCPI labellisée ISR reste une SCPI : environ 12&nbsp;% de frais d'entrée, des revenus imposés chaque année, une revente sans garantie de délai. Le label ajoute une méthode auditée sur les immeubles. Voici ce qu'il faut savoir avant de signer un bulletin de souscription."
       />
 
-      <Photo photo={photos.tete} format="tete" />
+      <PhotoLarge nom="paris-toits" position="center 65%" prioritaire />
 
       <Resume
         chiffres={chiffres}
@@ -424,7 +410,6 @@ function ScpiIsrPage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.pourQui} />
       <Bloc>
         <h2 id="pour-qui">Pour qui, et pour qui ce n'est pas le bon placement</h2>
         <p>
@@ -433,12 +418,18 @@ function ScpiIsrPage() {
           Elle convient à un épargnant peu imposé qui cherche un complément de revenus, et à un
           épargnant plus imposé à condition de choisir le bon mode de détention (voir plus bas).
         </p>
-        <p>Nous vous la déconseillons dans six situations :</p>
-        <ul>
-          {pasPourVous.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
+        <CartePhoto
+          nom="fenetre-pierre"
+          position="center 70%"
+          titre="Nous vous la déconseillons dans six situations"
+          fond="blanc"
+        >
+          <ul>
+            {pasPourVous.map((p) => (
+              <li key={p}>{p}</li>
+            ))}
+          </ul>
+        </CartePhoto>
       </Bloc>
       <BlocPanneau>
         <h2 id="frais">Les frais : environ 12&nbsp;% à l'entrée, dont la moitié pour nous</h2>
@@ -499,8 +490,7 @@ function ScpiIsrPage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.jouissance} />
-      <Bloc>
+      <Bloc photo="facades-colorees" position="center">
         <h2 id="jouissance">Le délai de jouissance : plusieurs mois sans revenu</h2>
         <p>
           Vos parts ne donnent pas droit aux revenus dès la souscription. Le délai de jouissance est
@@ -633,7 +623,7 @@ function ScpiIsrPage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.detention} />
+      <PhotoLarge nom="immeubles-ville" ratio="21/9" position="center 75%" />
       <Bloc>
         <h2 id="detention">Quatre façons de détenir la même SCPI</h2>
 
@@ -715,8 +705,7 @@ function ScpiIsrPage() {
           .
         </p>
       </BlocPanneau>
-      <Photo photo={photos.souscription} />
-      <Bloc>
+      <Bloc photo="grange-verger" position="22% center">
         <h2 id="souscription">Souscrire avec nous, étape par étape</h2>
         <ol>
           {etapes.map((e, i) => (
@@ -730,7 +719,7 @@ function ScpiIsrPage() {
           concerne.
         </p>
       </Bloc>
-      <Photo photo={photos.limites} />
+      <PhotoLarge nom="campagne-vallee" ratio="21/9" position="center 60%" />
       <Limites id="limites" items={nonFaisons}>
         Placement-ethique.fr est édité par EXP Capital (SASU, RCS Versailles
         987&#8239;986&#8239;247, ORIAS n° 25005915, vérifiable sur{" "}
