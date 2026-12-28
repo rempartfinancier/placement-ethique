@@ -31,6 +31,7 @@ import * as scpiIsrNuePropriete from "./articles/scpi-isr-nue-propriete-demembre
 import * as engagementVsExclusion from "./articles/engagement-actionnarial-vs-exclusion";
 import * as assuranceVieIsrGuide from "./articles/assurance-vie-isr-guide-2026";
 import * as assuranceVieLuxembourgeoise from "./articles/assurance-vie-luxembourgeoise-investissement-responsable";
+import * as girardinIndustriel from "./articles/girardin-industriel-placement-ethique-ou-defiscalisation";
 import * as perVsAssuranceVie from "./articles/per-vs-assurance-vie-isr";
 import * as guideAchatPerIsr from "./articles/guide-achat-per-isr";
 import * as perProtectionFamiliale from "./articles/per-protection-familiale";
@@ -107,6 +108,7 @@ const modules: ArticleModule[] = [
   engagementVsExclusion,
   assuranceVieIsrGuide,
   assuranceVieLuxembourgeoise,
+  girardinIndustriel,
   perVsAssuranceVie,
   perProtectionFamiliale,
   perEthiqueRetraite,
