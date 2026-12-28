@@ -41,6 +41,7 @@ import * as fondsEurosResponsables from "./articles/fonds-euros-responsables-exi
 import * as quelleEnveloppe from "./articles/quelle-enveloppe-investissement-ethique";
 import * as assuranceVieEnfants from "./articles/assurance-vie-enfants-transmettre-valeurs";
 import * as scpiIsrPanorama from "./articles/scpi-isr-environnementales-panorama";
+import * as nonCoteImpact from "./articles/non-cote-capital-investissement-impact-assurance-vie-per";
 import * as scpiIsrVsClassique from "./articles/scpi-isr-vs-scpi-classique";
 import * as immobilierResponsable from "./articles/investissement-immobilier-responsable-commencer";
 import * as dispositifsFiscaux from "./articles/dispositifs-fiscaux-demarche-ethique";
@@ -83,6 +84,9 @@ import * as ouSouscrireAvIsr from "./articles/ou-souscrire-assurance-vie-isr-ban
 import * as reserveHereditaire from "./articles/reserve-hereditaire-quotite-disponible-donner-selon-ses-valeurs";
 import * as guideAchatAvIsr from "./articles/guide-achat-assurance-vie-isr";
 import * as guideAchatAvLuxembourgeoise from "./articles/guide-achat-assurance-vie-luxembourgeoise-responsable";
+import * as changerAvBancaire from "./articles/changer-assurance-vie-bancaire-transfert-rachat-anteriorite-fiscale";
+import * as venteImmobiliere from "./articles/vente-immobiliere-placer-prix-de-vente-facon-responsable";
+import * as peac from "./articles/plan-epargne-avenir-climat-peac-fonctionnement-limites";
 import * as contratCapitalisationOuAssuranceVie from "./articles/contrat-de-capitalisation-ou-assurance-vie-differences";
 import * as guideAchatScpiIsr from "./articles/guide-achat-scpi-isr";
 import * as guideAchatFondsEtfIsr from "./articles/guide-achat-fonds-etf-isr";
@@ -131,6 +135,7 @@ const modules: ArticleModule[] = [
   quelleEnveloppe,
   assuranceVieEnfants,
   scpiIsrPanorama,
+  nonCoteImpact,
   scpiIsrVsClassique,
   immobilierResponsable,
   dispositifsFiscaux,
@@ -174,6 +179,9 @@ const modules: ArticleModule[] = [
   guideAchatAvIsr,
   guideAchatPerIsr,
   guideAchatAvLuxembourgeoise,
+  changerAvBancaire,
+  venteImmobiliere,
+  peac,
   contratCapitalisationOuAssuranceVie,
   guideAchatScpiIsr,
   guideAchatFondsEtfIsr,
