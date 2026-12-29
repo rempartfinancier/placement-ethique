@@ -3,6 +3,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import { CartePhoto } from "@/components/PhotoBlocs";
+import { Photo } from "@/components/Photo";
 import { CalWidget } from "@/components/CalWidget";
 import { ContactForm } from "@/components/ContactForm";
 import { useContactPrefill } from "@/lib/espace/useContactPrefill";
@@ -312,6 +314,12 @@ function ContactPage() {
                   </span>
                 </li>
               </ul>
+              <Photo
+                nom="plantes-en-pot"
+                ratio="3/2"
+                sizes="40vw"
+                className="mt-10 max-md:hidden"
+              />
             </div>
             <div className="md:col-span-7 bg-card border border-border shadow-[var(--shadow-subtle)] rounded-2xl p-6 md:p-8">
               <ContactForm
@@ -325,7 +333,7 @@ function ContactPage() {
         </div>
       </section>
 
-      <PhotoLarge nom="arbre-prairie" />
+      <PhotoLarge nom="arbre-prairie" position="50% 0%" />
 
       {/* À quoi vous attendre */}
       <section className="section text-white" style={{ background: "var(--ink)" }}>
@@ -443,10 +451,7 @@ function ContactPage() {
       {/* Pas encore prêt ? */}
       <section className="pb-24">
         <div className="container-prose">
-          <div
-            className="rounded-3xl border border-border p-8 md:p-12"
-            style={{ background: "var(--gradient-paper)" }}
-          >
+          <CartePhoto nom="banc-bord-de-lac">
             <p className="eyebrow">Pas encore prêt ?</p>
             <h2 className="display-2 mt-4 max-w-3xl">Faites d'abord vos propres vérifications</h2>
             <p className="lead mt-5 max-w-2xl">
@@ -463,7 +468,7 @@ function ContactPage() {
                 <CalendarCheck size={15} aria-hidden /> Lire nos réponses aux questions fréquentes
               </Link>
             </div>
-          </div>
+          </CartePhoto>
         </div>
       </section>
     </SiteLayout>

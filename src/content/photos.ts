@@ -338,6 +338,41 @@ export const photos = {
     largeur: 1400,
     hauteur: 1050,
   },
+  "parcelles-ciel": {
+    alt: "Parcelles agricoles vues du ciel",
+    largeur: 1400,
+    hauteur: 788,
+  },
+  "vallee-automne": {
+    alt: "Vallée en automne au pied des Dolomites",
+    largeur: 1400,
+    hauteur: 933,
+  },
+  "table-soleil": {
+    alt: "Table et bancs en bois près d'une baie vitrée, au soleil",
+    largeur: 1400,
+    hauteur: 929,
+  },
+  "facade-volets": {
+    alt: "Façade ocre aux volets bleus, à Roussillon",
+    largeur: 1400,
+    hauteur: 933,
+  },
+  "hameau-alpage": {
+    alt: "Hameau de chalets de bergers dans un alpage",
+    largeur: 1400,
+    hauteur: 927,
+  },
+  "alpage-vache": {
+    alt: "Vache dans un alpage, des sommets au loin",
+    largeur: 1400,
+    hauteur: 962,
+  },
+  "salle-claire": {
+    alt: "Grande table en bois dans une pièce claire",
+    largeur: 1400,
+    hauteur: 933,
+  },
 } as const;
 
 export type NomPhoto = keyof typeof photos;
