@@ -5,6 +5,7 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { Photo } from "@/components/Photo";
 import { PageHero } from "@/components/PageHero";
+import type { NomPhoto } from "@/content/photos";
 import { CTA } from "@/components/CTA";
 
 /* ─────────────────────────── Types & données ─────────────────────────── */
@@ -441,6 +442,14 @@ export const Route = createFileRoute("/questions")({
 
 /* ─────────────────────────────── Page ─────────────────────────────── */
 
+const photosCategories: NomPhoto[] = [
+  "sentier-foret",
+  "graminees-mer",
+  "facade-volets",
+  "grange-verger",
+  "lecture-jardin",
+];
+
 function QuestionsPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("all");
@@ -527,19 +536,24 @@ function QuestionsPage() {
 
       {/* Accordéons */}
       <section className="section">
-        <div className="container-prose max-w-3xl">
+        <div className="container-prose">
           {filteredCategories.length > 0 ? (
-            filteredCategories.map((cat, i) => (
-              <div key={cat.id} className="mb-14 last:mb-0">
-                {(i === 1 || i === 3) && (
+            filteredCategories.map((cat) => (
+              <div
+                key={cat.id}
+                className="mb-16 grid items-start gap-6 last:mb-0 lg:mb-24 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.6fr)] lg:gap-12"
+              >
+                <div className="lg:sticky lg:top-28">
                   <Photo
-                    nom={i === 1 ? "sentier-foret" : "eoliennes-orage"}
-                    ratio="21/9"
-                    sizes="(min-width: 768px) 690px, 100vw"
-                    className="mb-14 max-md:!aspect-[4/3]"
+                    nom={
+                      photosCategories[categories.findIndex((c) => c.id === cat.id)] ??
+                      "sentier-foret"
+                    }
+                    sizes="(min-width: 1024px) 380px, 100vw"
+                    className="aspect-[16/7] lg:aspect-[4/3]"
                   />
-                )}
-                <h2 className="display-3 mb-6">{cat.cat}</h2>
+                  <h2 className="display-3 mt-6">{cat.cat}</h2>
+                </div>
                 <div className="space-y-3">
                   {cat.items.map((item) => (
                     <FaqRow key={item.q} item={item} />
@@ -548,7 +562,7 @@ function QuestionsPage() {
               </div>
             ))
           ) : (
-            <div className="text-center py-12 card-paper border border-dashed border-border/80">
+            <div className="mx-auto max-w-3xl text-center py-12 card-paper border border-dashed border-border/80">
               <p className="text-muted-foreground text-sm">
                 Aucune question ne correspond à votre recherche. Essayez un autre terme, ou
                 posez-nous directement votre question via la page{" "}

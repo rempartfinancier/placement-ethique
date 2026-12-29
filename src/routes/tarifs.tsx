@@ -3,6 +3,8 @@ import { useEffect, useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import { CartePhoto, PhotoDuo } from "@/components/PhotoBlocs";
+import { Photo } from "@/components/Photo";
 import { CTA } from "@/components/CTA";
 import {
   BadgeCheck,
@@ -670,13 +672,7 @@ function TarifsPage() {
       {/* Engagement */}
       <section className="pb-4 pt-8">
         <div className="container-prose">
-          <div
-            className="rounded-2xl border p-7 md:p-9"
-            style={{
-              background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
-              borderColor: "var(--grenat)",
-            }}
-          >
+          <CartePhoto nom="pommes-dans-les-mains">
             <p className="eyebrow" style={{ color: "var(--grenat)" }}>
               Notre engagement
             </p>
@@ -698,7 +694,7 @@ function TarifsPage() {
               nous demandons aux fonds, nous les devons d'abord sur notre propre grille de
               rémunération.
             </p>
-          </div>
+          </CartePhoto>
         </div>
       </section>
 
@@ -1032,6 +1028,8 @@ function TarifsPage() {
                   formule reste l'exception, activée uniquement à votre demande.
                 </Callout>
               </LongSection>
+
+              <Photo nom="hameau-alpage" ratio="16/9" />
 
               {/* 5 */}
               <LongSection
@@ -1382,6 +1380,8 @@ function TarifsPage() {
                 </p>
               </LongSection>
 
+              <Photo nom="toits-tuiles" ratio="16/9" />
+
               {/* 10 */}
               <LongSection
                 id="cabinets-semblent-ne-rien-couter"
@@ -1574,6 +1574,10 @@ function TarifsPage() {
           </div>
         </div>
       </section>
+
+      <div className="pb-16">
+        <PhotoDuo gauche="alpage-vache" droite="volet-bleu" />
+      </div>
 
       {/* À qui nous ne convenons pas */}
       <section id="a-qui-nous-ne-convenons-pas" className="pb-20 scroll-mt-28">

@@ -17,6 +17,8 @@ import {
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import { CartePhoto } from "@/components/PhotoBlocs";
+import { Photo } from "@/components/Photo";
 import { CTA } from "@/components/CTA";
 
 export const Route = createFileRoute("/enveloppes")({
@@ -330,20 +332,14 @@ function EnveloppesPage() {
           </div>
 
           {/* Encadré LFSS 2026 */}
-          <div
-            className="mt-12 rounded-3xl border p-7 md:p-9"
-            style={{
-              borderColor: "var(--grenat)",
-              background: "color-mix(in oklch, var(--grenat) 4%, var(--card))",
-            }}
-          >
-            <p className="eyebrow" style={{ color: "var(--grenat)" }}>
+          <CartePhoto nom="parcelles-ciel" encre className="mt-12">
+            <p className="eyebrow" style={{ color: "var(--grenat-clair)" }}>
               Ce qui a changé au 1ᵉʳ janvier 2026
             </p>
             <h3 className="display-3 mt-3 font-display">
               La « flat tax » est passée de 30 % à 31,4 %, avec des exceptions
             </h3>
-            <p className="mt-4 text-foreground/80 leading-relaxed">
+            <p className="mt-4 text-white/85 leading-relaxed">
               La loi de financement de la sécurité sociale pour 2026 a relevé la CSG sur la plupart
               des revenus du capital : les prélèvements sociaux passent de 17,2 % à 18,6 % sur les
               dividendes, intérêts et plus-values de cession de titres (
@@ -351,7 +347,7 @@ function EnveloppesPage() {
                 href="https://www.service-public.gouv.fr/particuliers/actualites/A17544"
                 target="_blank"
                 rel="noreferrer"
-                className="underline underline-offset-2 hover:text-[var(--grenat)] transition-colors"
+                className="underline underline-offset-2 hover:text-[var(--grenat-clair)] transition-colors"
               >
                 service-public.gouv.fr
               </a>
@@ -365,7 +361,7 @@ function EnveloppesPage() {
               capitalisantes s'est encore creusé. Les chiffres détaillés, enveloppe par enveloppe,
               sont sourcés ci-dessous.
             </p>
-          </div>
+          </CartePhoto>
         </div>
       </section>
 
@@ -998,6 +994,13 @@ function EnveloppesPage() {
           </div>
           <div className="grid gap-5 md:grid-cols-3">
             <Link to="/outils/comparateur-enveloppes" className="card-paper group">
+              <Photo
+                nom="champ-laboure"
+                ratio="16/9"
+                alt=""
+                vignette
+                className="mb-5 !rounded-xl"
+              />
               <span
                 className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
                 style={{ background: "var(--gradient-grenat)", color: "var(--grenat-foreground)" }}
@@ -1014,6 +1017,7 @@ function EnveloppesPage() {
               </span>
             </Link>
             <Link to="/outils/simulateur" className="card-paper group">
+              <Photo nom="epis-ble" ratio="16/9" alt="" vignette className="mb-5 !rounded-xl" />
               <span
                 className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
                 style={{ background: "var(--gradient-grenat)", color: "var(--grenat-foreground)" }}
@@ -1030,6 +1034,13 @@ function EnveloppesPage() {
               </span>
             </Link>
             <Link to="/outils/per-isr" className="card-paper group">
+              <Photo
+                nom="montagnes-bleues"
+                ratio="16/9"
+                alt=""
+                vignette
+                className="mb-5 !rounded-xl"
+              />
               <span
                 className="inline-flex h-11 w-11 items-center justify-center rounded-xl"
                 style={{ background: "var(--gradient-grenat)", color: "var(--grenat-foreground)" }}

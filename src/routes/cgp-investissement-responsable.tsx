@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import { Photo } from "@/components/Photo";
 import { CTA } from "@/components/CTA";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
@@ -214,6 +215,13 @@ function CgpPage() {
             reprendre leur argumentaire commercial.
           </p>
 
+          <Photo
+            nom="salle-claire"
+            ratio="16/9"
+            className="!my-10"
+            sizes="(min-width: 800px) 720px, 100vw"
+          />
+
           <h2>Comment se déroule le travail avec nous ?</h2>
           <ol>
             {etapes.map((e) => (
@@ -259,6 +267,13 @@ function CgpPage() {
             .
           </p>
 
+          <Photo
+            nom="plante-bureau"
+            ratio="16/9"
+            className="!my-10"
+            sizes="(min-width: 800px) 720px, 100vw"
+          />
+
           <h2>Comment est rémunéré le cabinet ?</h2>
           <p>
             Par défaut, vous ne réglez aucun honoraire : nos partenaires (compagnies d'assurance,
@@ -285,6 +300,24 @@ function CgpPage() {
           </ul>
 
           <h2>Qui sommes-nous ?</h2>
+          <div className="!my-8 grid grid-cols-2 gap-4 sm:gap-6">
+            {[
+              { src: "/alexandre.jpg", nom: "Alexandre Pollet" },
+              { src: "/sebastien.jpeg", nom: "Sébastien Petrisot" },
+            ].map((c) => (
+              <figure key={c.nom}>
+                <img
+                  src={c.src}
+                  alt={c.nom}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full rounded-[1.25rem] object-cover"
+                />
+                <figcaption className="mt-3 text-sm font-semibold text-foreground">
+                  {c.nom}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
           <p>
             Placement-ethique.fr est édité par EXP Capital (SASU, RCS Versailles 987 986 247, ORIAS
             n° 25005915, vérifiable sur{" "}

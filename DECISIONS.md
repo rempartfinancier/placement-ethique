@@ -198,3 +198,11 @@ n° 26, mises au style de la refonte.
   utiliser (le 01 84 60 25 30 du site halal n'est pas repris d'office — appartenance
   à ce site précis non confirmée). Email `contact@placement-ethique.fr` affiché
   partout (boîte à provisionner, GO-LIVE-CHECKLIST item 6).
+
+## Images d'article : compléments (2026-12-28)
+
+La correspondance slug → photo reste dans `src/content/photos-articles.ts`.
+`PhotoArticle` l'applique à la liste, à la tête d'article et aux cartes « À lire
+ensuite ». Un article qui a son propre `meta.image` la garde : déposer à côté du
+fichier les dérivés `-600.webp`, `-900.webp` et `-1600.webp`. La même image sert
+d'`og:image`.

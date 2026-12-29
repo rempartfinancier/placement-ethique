@@ -3,9 +3,8 @@ import { useState, useEffect } from "react";
 import { Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { CTA } from "@/components/CTA";
-import { Photo } from "@/components/Photo";
-import { photoArticle } from "@/content/photos-articles";
-import type { ArticleCategory } from "@/content/article-types";
+import { PhotoArticle } from "@/components/PhotoArticle";
+import { getArticle } from "@/content/articles";
 import { ArrowRight, ChevronDown, ChevronUp, ChevronRight, Clock } from "lucide-react";
 import { getRelatedArticles } from "@/content/related";
 
@@ -29,6 +28,7 @@ export function ArticleLayout({
   children: ReactNode;
 }) {
   const related = slug ? getRelatedArticles(slug) : [];
+  const article = slug ? getArticle(slug) : undefined;
   const [headings, setHeadings] = useState<{ id: string; text: string }[]>([]);
   const [activeId, setActiveId] = useState<string>("");
   const [isMobileTocOpen, setIsMobileTocOpen] = useState(false);
@@ -163,9 +163,9 @@ export function ArticleLayout({
               </>
             )}
           </div>
-          {slug && (
-            <Photo
-              nom={photoArticle(slug, category as ArticleCategory)}
+          {article && (
+            <PhotoArticle
+              article={article}
               prioritaire
               sizes="(min-width: 1024px) 1024px, 100vw"
               className="mt-10 aspect-[16/10] sm:aspect-[21/9]"
@@ -231,8 +231,15 @@ export function ArticleLayout({
                       <Link
                         to="/articles/$slug"
                         params={{ slug: r.slug }}
-                        className="card-paper block h-full"
+                        className="card-paper block h-full overflow-hidden"
                       >
+                        <span className="-mx-7 -mt-7 mb-5 block">
+                          <PhotoArticle
+                            article={r}
+                            vignette
+                            className="aspect-[16/9] rounded-none!"
+                          />
+                        </span>
                         <span className="eyebrow text-xs">{r.category}</span>
                         <span className="mt-2 block font-sans font-semibold text-lg leading-snug">
                           {r.title}

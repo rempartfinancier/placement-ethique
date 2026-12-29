@@ -4,6 +4,8 @@ import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
+import type { NomPhoto } from "@/content/photos";
+import { Photo } from "@/components/Photo";
 import { CTA } from "@/components/CTA";
 import {
   Calculator,
@@ -251,7 +253,7 @@ function GuideWizard() {
   };
 
   return (
-    <section className="section pt-0">
+    <section className="section !pt-12">
       <div className="container-prose max-w-3xl">
         <div
           className="rounded-2xl border bg-card p-7 md:p-9 shadow-sm"
@@ -500,6 +502,21 @@ const steps: { step: string; heading: string; sub: string; tools: Tool[] }[] = [
   },
 ];
 
+/** Vignettes des cartes : la photo d'en-tête de chaque outil, sauf si elle figure déjà sur la page. */
+const photosOutils: Record<string, NomPhoto> = {
+  "/outils/diagnostic": "arbre-prairie",
+  "/outils/profil-investisseur": "graminees-mer",
+  "/outils/type-investissement": "potager",
+  "/outils/simulateur": "collines-toscane",
+  "/outils/portefeuilles-types": "cretes-brume",
+  "/outils/retraite": "randonneuse",
+  "/outils/per-isr": "montagnes-bleues",
+  "/outils/comparateur-enveloppes": "champ-laboure",
+  "/outils/decodeur-label": "foret-lumiere",
+  "/outils/empreinte-carbone-epargne": "eoliennes-horizon",
+  "/outils/comparateur-eco-ptz": "facades-colorees",
+};
+
 function OutilsIndex() {
   return (
     <SiteLayout>
@@ -552,6 +569,16 @@ function OutilsIndex() {
                       to={t.to}
                       className="group rounded-2xl border border-border bg-card text-foreground p-7 hover:border-[var(--grenat)] transition-colors flex flex-col"
                     >
+                      {photosOutils[t.to] && (
+                        <Photo
+                          nom={photosOutils[t.to]}
+                          position={t.to === "/outils/diagnostic" ? "50% 10%" : undefined}
+                          ratio="5/2"
+                          alt=""
+                          vignette
+                          className="mb-6 !rounded-xl"
+                        />
+                      )}
                       <div className="flex items-start gap-4 flex-1">
                         <div
                           className="inline-flex h-11 w-11 items-center justify-center rounded-xl shrink-0"

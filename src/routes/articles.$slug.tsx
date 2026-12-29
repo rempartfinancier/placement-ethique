@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { getArticle, chargerCorps, CorpsArticle } from "@/content/articles";
 import { ArticleLayout } from "@/components/ArticleLayout";
+import { imagePartageArticle } from "@/content/photos-articles";
 
 export const Route = createFileRoute("/articles/$slug")({
   loader: async ({ params }) => {
@@ -20,6 +21,7 @@ export const Route = createFileRoute("/articles/$slug")({
         { property: "og:description", content: a.excerpt },
         { property: "og:type", content: "article" },
         { property: "og:url", content: `https://placement-ethique.fr/articles/${a.slug}` },
+        { property: "og:image", content: imagePartageArticle(a) },
       ],
       links: [{ rel: "canonical", href: `https://placement-ethique.fr/articles/${a.slug}` }],
       scripts: [
@@ -46,6 +48,7 @@ export const Route = createFileRoute("/articles/$slug")({
             "@type": "Article",
             headline: a.title,
             description: a.excerpt,
+            image: imagePartageArticle(a),
             datePublished: a.date,
             dateModified: a.updated ?? a.date,
             author: {
