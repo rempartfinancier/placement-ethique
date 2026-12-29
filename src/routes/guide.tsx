@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
+import { Photo } from "@/components/Photo";
 import { PageHero } from "@/components/PageHero";
 import { LeadMagnetForm } from "@/components/LeadMagnetForm";
 import { CheckCircle2, ArrowRight } from "lucide-react";
@@ -60,6 +62,8 @@ function GuidePage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="carnet-stylo"
+        enfantsSurPanneau
         eyebrow="Guide gratuit · 16 pages, format PDF"
         title={<>Assurance vie et PER « ISR »&nbsp;: le diagnostic documentaire noté sur 40</>}
         lead="Ce guide vous permet de savoir en 30 minutes si votre contrat étiqueté « ISR » est transparent ou seulement bien marketé. Que vous ayez déjà vos documents en main ou aucun d'entre eux, vous y trouvez la méthode complète pour vérifier, noter et repérer où creuser."
@@ -93,6 +97,8 @@ function GuidePage() {
           </ul>
         </div>
       </section>
+
+      <PhotoLarge nom="livre-the" />
 
       <section className="section border-b border-border/40">
         <div className="container-prose max-w-3xl">
@@ -156,6 +162,12 @@ function GuidePage() {
               <h2 className="display-3 mt-3 max-w-xl">
                 15 à 30 minutes, avec ou sans vos documents en main
               </h2>
+              <Photo
+                nom="page-ombres"
+                ratio="3/2"
+                sizes="(min-width: 768px) 55vw, 100vw"
+                className="mt-8"
+              />
             </div>
             <div className="md:col-span-5">
               <LeadMagnetForm buttonText="Recevoir le PDF gratuitement" />

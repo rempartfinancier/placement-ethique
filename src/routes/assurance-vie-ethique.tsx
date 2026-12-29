@@ -1,8 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
-import { ChevronDown } from "lucide-react";
+import {
+  Bloc,
+  BlocPanneau,
+  Faq,
+  HeroProduit,
+  Limites,
+  CartePhoto,
+  PhotoLarge,
+  Resume,
+  Sommaire,
+  Tableau,
+} from "@/components/PageProduit";
 import type { ReactNode } from "react";
 
 const TITLE = "Assurance vie éthique : contrats, frais réels et méthode";
@@ -172,20 +182,35 @@ const contrats: { ligne: string; pvp: string; uaf: string }[] = [
     uaf: "1,00 % par an",
   },
   {
-    ligne: "Frais de gestion, fonds en euros",
-    pvp: "[À COMPLÉTER : taux en cours de confirmation]",
-    uaf: "[À COMPLÉTER : taux en cours de confirmation]",
-  },
-  {
-    ligne: "Frais d'arbitrage et de rachat",
-    pvp: "[À COMPLÉTER : barème des conditions générales]",
-    uaf: "[À COMPLÉTER : barème des conditions générales]",
-  },
-  {
     ligne: "Souscription",
     pvp: "En rendez-vous avec le cabinet, pas d'ouverture en ligne",
     uaf: "En rendez-vous avec le cabinet",
   },
+];
+
+/* Mêmes chiffres que /tarifs et contrats.ts. */
+const chiffres = [
+  {
+    libelle: "À l'entrée",
+    valeur: "1\u00a0%",
+    detail:
+      "jusqu'à 200\u00a0000\u00a0€ versés, puis 0,50\u00a0% jusqu'à 400\u00a0000\u00a0€, puis 0\u00a0%.",
+  },
+  {
+    libelle: "Chaque année",
+    valeur: "1,00 à 1,08\u00a0%",
+    detail:
+      "de frais de gestion sur les unités de compte, selon le contrat, plus les frais de chaque support.",
+  },
+];
+
+const limites: ReactNode[] = [
+  "Nous ne certifions pas qu'un fonds est éthique. Nous vérifions ce que disent ses documents et nous vous le montrons.",
+  "Nous ne garantissons ni rendement ni absence de perte.",
+  "Nous ne comparons pas tous les contrats du marché : nous distribuons les deux présentés plus haut, tous deux de droit français.",
+  "Nous n'ouvrons pas de contrat en ligne et nous ne gérons pas votre contrat à votre place : aucun arbitrage n'est passé sans votre accord.",
+  "Nous ne facturons pas d'honoraires par défaut. Une lettre de mission tarifée n'existe que si vous la demandez, pour un audit ponctuel.",
+  "Nos outils en ligne donnent des pistes. Le mot « recommandation » désigne uniquement l'avis écrit d'un conseiller, après échange.",
 ];
 
 const couches: { poste: string; montant: string; qui: string }[] = [
@@ -278,96 +303,83 @@ function Article({ slug, children }: { slug: string; children: ReactNode }) {
 function AssuranceVieEthiquePage() {
   return (
     <SiteLayout>
-      <PageHero
-        eyebrow="Assurance vie"
-        title={
+      <HeroProduit
+        rubrique="Assurance vie"
+        titre={
           <>
-            Assurance vie{" "}
-            <span className="italic" style={{ color: "var(--grenat)" }}>
-              éthique
-            </span>{" "}
-            : ce que vous achetez, ce que vous payez
+            Assurance vie <em style={{ color: "var(--grenat)" }}>éthique</em> : ce que vous achetez,
+            ce que vous payez
           </>
         }
-        lead="Les deux contrats que nous distribuons, leurs frais au total, la façon dont nous vérifions les supports, la fiscalité, les risques et le déroulé d'une souscription. Avec les cas où un contrat en ligne moins cher vous servira aussi bien."
+        chapo="Les deux contrats que nous distribuons, leurs frais au total, la façon dont nous vérifions les supports, la fiscalité, les risques et le déroulé d'une souscription. Avec les cas où un contrat en ligne moins cher vous servira aussi bien."
       />
 
-      <section className="pb-10 pt-6">
-        <div className="container-prose max-w-3xl prose-article">
-          <div className="callout callout-grenat">
-            <p>
-              Une assurance vie éthique est une assurance vie ordinaire, remplie de supports
-              responsables vérifiés un par un. Nous en distribuons deux :{" "}
-              <strong>Patrimoine Vie Plus</strong> (Suravenir) et <strong>Version Absolue 2</strong>{" "}
-              (Spirica). Frais d'entrée de <strong>1 %</strong> jusqu'à 200 000 €, frais de gestion
-              de <strong>1,08 %</strong> et <strong>1,00 %</strong> par an sur les unités de compte.
-              Ce ne sont pas les moins chers du marché. Les unités de compte présentent un risque de
-              perte en capital.
-            </p>
-          </div>
+      <PhotoLarge nom="famille-plage" position="center 62%" prioritaire />
 
-          <p className="text-sm text-muted-foreground">
-            Page mise à jour le 26 décembre 2026. Les chiffres fiscaux et légaux ont été vérifiés ce
-            jour-là sur les sources officielles liées dans le texte.
-          </p>
+      <Resume
+        chiffres={chiffres}
+        note="Page mise à jour le 26 décembre 2026. Les chiffres fiscaux et légaux ont été vérifiés ce jour-là sur les sources officielles liées dans le texte."
+      >
+        Une assurance vie éthique est une assurance vie ordinaire, remplie de supports responsables
+        vérifiés un par un. Nous en distribuons deux : Patrimoine Vie Plus (Suravenir) et Version
+        Absolue 2 (Spirica). Ils coûtent plus cher que les meilleurs contrats en ligne. Les unités
+        de compte présentent un risque de perte en capital.
+      </Resume>
 
-          <nav aria-label="Sommaire">
-            <ul>
-              {sommaire.map((s) => (
-                <li key={s.id}>
-                  <a href={`#${s.id}`}>{s.label}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+      <Sommaire entrees={sommaire} />
 
-          {/* ───────── 1. Ce que vous achetez ───────── */}
-          <h2 id="ce-que-vous-achetez" className="scroll-mt-24">
-            Ce que vous achetez : un contrat ordinaire, des supports choisis un par un
-          </h2>
-          <p>
-            Aucun contrat d'assurance vie n'est « éthique » ou « ISR ». Les labels (Label ISR,
-            Greenfin, Finansol) et la classification européenne SFDR (Article 8 ou 9) s'attachent à
-            des fonds. Le contrat, lui, est une enveloppe juridique et fiscale : il fixe les frais,
-            la liste des supports accessibles, les règles de retrait et de transmission.
-          </p>
-          <p>
-            Dans cette enveloppe, votre argent se répartit entre deux familles de supports. Le{" "}
-            <strong>fonds en euros</strong> est garanti par l'assureur, dans les conditions du
-            contrat. Les <strong>unités de compte</strong> (fonds actions, obligataires,
-            immobiliers, indiciels) suivent les marchés : l'assureur garantit un nombre de parts,
-            pas leur valeur, et vous pouvez perdre une partie du capital investi (
-            <Ext href={SRC.fonctionnement}>service-public.gouv.fr, fonctionnement du contrat</Ext>
-            ).
-          </p>
-          <p>
-            La loi oblige tout contrat multisupport à proposer au moins une unité de compte
-            labellisée ISR, une labellisée Greenfin et une solidaire. Trois supports sur plusieurs
-            centaines suffisent donc à respecter le texte. La mention « gamme responsable » sur une
-            plaquette ne dit rien de plus : il faut compter les supports, puis ouvrir leurs
-            documents. Nous expliquons les écarts avec un contrat classique dans{" "}
-            <Article slug="assurance-vie-ethique-ou-classique-differences">
-              assurance vie éthique ou classique : quelles différences
-            </Article>
-            , et la façon de retrouver ce que finance un contrat existant dans{" "}
-            <Article slug="que-finance-votre-assurance-vie-comment-le-savoir">
-              que finance votre assurance vie
-            </Article>
-            .
-          </p>
-
-          {/* ───────── 2. Pour qui ───────── */}
-          <h2 id="pour-qui" className="scroll-mt-24">
-            Pour qui c'est le bon produit, et pour qui non
-          </h2>
-          <p>
-            L'assurance vie convient à une épargne que vous n'aurez pas besoin de mobiliser avant
-            plusieurs années, que vous voulez garder disponible en cas d'imprévu, et que vous
-            souhaitez un jour transmettre hors succession. Avec 20 000 € comme avec 300 000 €, le
-            raisonnement est le même ; ce qui change, c'est le poids des frais d'entrée et l'intérêt
-            de répartir entre plusieurs assureurs.
-          </p>
-          <h3>Les cas où nous vous orientons ailleurs</h3>
+      <Bloc>
+        {/* ───────── 1. Ce que vous achetez ───────── */}
+        <h2 id="ce-que-vous-achetez">
+          Ce que vous achetez : un contrat ordinaire, des supports choisis un par un
+        </h2>
+        <p>
+          Aucun contrat d'assurance vie n'est « éthique » ou « ISR ». Les labels (Label ISR,
+          Greenfin, Finansol) et la classification européenne SFDR (Article 8 ou 9) s'attachent à
+          des fonds. Le contrat, lui, est une enveloppe juridique et fiscale : il fixe les frais, la
+          liste des supports accessibles, les règles de retrait et de transmission.
+        </p>
+        <p>
+          Dans cette enveloppe, votre argent se répartit entre deux familles de supports. Le{" "}
+          <strong>fonds en euros</strong> est garanti par l'assureur, dans les conditions du
+          contrat. Les <strong>unités de compte</strong> (fonds actions, obligataires, immobiliers,
+          indiciels) suivent les marchés : l'assureur garantit un nombre de parts, pas leur valeur,
+          et vous pouvez perdre une partie du capital investi (
+          <Ext href={SRC.fonctionnement}>service-public.gouv.fr, fonctionnement du contrat</Ext>
+          ).
+        </p>
+        <p>
+          La loi oblige tout contrat multisupport à proposer au moins une unité de compte labellisée
+          ISR, une labellisée Greenfin et une solidaire. Trois supports sur plusieurs centaines
+          suffisent donc à respecter le texte. La mention « gamme responsable » sur une plaquette ne
+          dit rien de plus : il faut compter les supports, puis ouvrir leurs documents. Nous
+          expliquons les écarts avec un contrat classique dans{" "}
+          <Article slug="assurance-vie-ethique-ou-classique-differences">
+            assurance vie éthique ou classique : quelles différences
+          </Article>
+          , et la façon de retrouver ce que finance un contrat existant dans{" "}
+          <Article slug="que-finance-votre-assurance-vie-comment-le-savoir">
+            que finance votre assurance vie
+          </Article>
+          .
+        </p>
+      </Bloc>
+      <BlocPanneau>
+        {/* ───────── 2. Pour qui ───────── */}
+        <h2 id="pour-qui">Pour qui c'est le bon produit, et pour qui non</h2>
+        <p>
+          L'assurance vie convient à une épargne que vous n'aurez pas besoin de mobiliser avant
+          plusieurs années, que vous voulez garder disponible en cas d'imprévu, et que vous
+          souhaitez un jour transmettre hors succession. Avec 20 000 € comme avec 300 000 €, le
+          raisonnement est le même ; ce qui change, c'est le poids des frais d'entrée et l'intérêt
+          de répartir entre plusieurs assureurs.
+        </p>
+        <CartePhoto
+          nom="arbre-prairie"
+          position="30% center"
+          titre="Les cas où nous vous orientons ailleurs"
+          fond="bleu"
+        >
           <ul>
             <li>
               Vous aurez besoin de cette somme d'ici deux ou trois ans. Les frais d'entrée et les
@@ -390,539 +402,479 @@ function AssuranceVieEthiquePage() {
               <Link to="/enveloppes">le comparatif des enveloppes</Link>).
             </li>
           </ul>
-          <h3>Quand un contrat en ligne moins cher fait aussi bien</h3>
-          <p>
-            Si vous savez lire un document d'informations clés, si vous êtes prêt à trier vous-même
-            les fonds labellisés et à refaire ce tri chaque année, un contrat en ligne en gestion
-            libre vous suffit. Les mieux placés prélèvent des frais de gestion inférieurs de{" "}
-            <strong>0,4 à 0,5 point par an</strong> aux nôtres, sans frais d'entrée (relevé publié
-            dans{" "}
-            <Article slug="avis-patrimoine-vie-plus-uaf-life-version-absolue">
-              notre avis sur nos deux contrats
-            </Article>
-            ). Sur 100 000 € en unités de compte, cela fait 400 à 500 € par an.
-          </p>
-          <p>
-            Cet écart paie un travail : la vérification des supports avant de vous les présenter, le
-            bilan patrimonial, la rédaction de la clause bénéficiaire, le suivi quand un fonds perd
-            son label ou change de stratégie. Si vous ne comptez pas vous en servir, prenez le
-            contrat en ligne. Le comparatif complet des circuits est dans{" "}
-            <Article slug="ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp">
-              où souscrire une assurance vie ISR
-            </Article>
-            .
-          </p>
-
-          {/* ───────── 3. Les deux contrats ───────── */}
-          <h2 id="contrats" className="scroll-mt-24">
-            Les deux contrats que nous distribuons
-          </h2>
-          <p>
-            Nous travaillons avec deux contrats, parce que notre cabinet a des accords de
-            distribution avec ces deux partenaires. Nous n'avons pas passé en revue tous les
-            contrats du marché pour retenir ceux-là, et nous sommes rémunérés quand vous y
-            souscrivez. Lisez donc ce qui suit comme l'avis de professionnels qui utilisent ces
-            contrats tous les jours.
-          </p>
-          <div className="overflow-x-auto hyphens-auto md:hyphens-manual">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">&nbsp;</th>
-                  <th scope="col">Patrimoine Vie Plus</th>
-                  <th scope="col">Version Absolue 2</th>
+        </CartePhoto>
+        <h3>Quand un contrat en ligne moins cher fait aussi bien</h3>
+        <p>
+          Si vous savez lire un document d'informations clés, si vous êtes prêt à trier vous-même
+          les fonds labellisés et à refaire ce tri chaque année, un contrat en ligne en gestion
+          libre vous suffit. Les mieux placés prélèvent des frais de gestion inférieurs de{" "}
+          <strong>0,4 à 0,5 point par an</strong> aux nôtres, sans frais d'entrée (relevé publié
+          dans{" "}
+          <Article slug="avis-patrimoine-vie-plus-uaf-life-version-absolue">
+            notre avis sur nos deux contrats
+          </Article>
+          ). Sur 100 000 € en unités de compte, cela fait 400 à 500 € par an.
+        </p>
+        <p>
+          Cet écart paie un travail : la vérification des supports avant de vous les présenter, le
+          bilan patrimonial, la rédaction de la clause bénéficiaire, le suivi quand un fonds perd
+          son label ou change de stratégie. Si vous ne comptez pas vous en servir, prenez le contrat
+          en ligne. Le comparatif complet des circuits est dans{" "}
+          <Article slug="ou-souscrire-assurance-vie-isr-banque-courtier-en-ligne-cgp">
+            où souscrire une assurance vie ISR
+          </Article>
+          .
+        </p>
+      </BlocPanneau>
+      <PhotoLarge nom="lecture-jardin" ratio="21/9" position="center 70%" />
+      <Bloc>
+        {/* ───────── 3. Les deux contrats ───────── */}
+        <h2 id="contrats">Les deux contrats que nous distribuons</h2>
+        <p>
+          Nous travaillons avec deux contrats, parce que notre cabinet a des accords de distribution
+          avec ces deux partenaires. Nous n'avons pas passé en revue tous les contrats du marché
+          pour retenir ceux-là, et nous sommes rémunérés quand vous y souscrivez. Lisez donc ce qui
+          suit comme l'avis de professionnels qui utilisent ces contrats tous les jours.
+        </p>
+        <Tableau>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">&nbsp;</th>
+                <th scope="col">Patrimoine Vie Plus</th>
+                <th scope="col">Version Absolue 2</th>
+              </tr>
+            </thead>
+            <tbody>
+              {contrats.map((c) => (
+                <tr key={c.ligne}>
+                  <th scope="row">{c.ligne}</th>
+                  <td>{c.pvp}</td>
+                  <td>{c.uaf}</td>
                 </tr>
-              </thead>
-              <tbody>
-                {contrats.map((c) => (
-                  <tr key={c.ligne}>
-                    <th scope="row">{c.ligne}</th>
-                    <td>{c.pvp}</td>
-                    <td>{c.uaf}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-sm text-muted-foreground">
-            Grille identique à celle de la page <Link to="/tarifs">tarifs</Link>. Les lignes
-            marquées « à compléter » seront renseignées dès confirmation écrite ; en attendant, ces
-            frais se lisent dans les conditions générales que nous vous remettons avant toute
-            signature.
-          </p>
-          <h3>Les points de vigilance que nous assumons</h3>
-          <p>
-            Ces deux contrats coûtent plus cher que les meilleurs contrats en ligne, sur les frais
-            de gestion comme sur les frais d'entrée jusqu'à 400 000 €.
-          </p>
-          <p>
-            Leur grille contractuelle autorise des frais d'entrée plus élevés que ceux que nous
-            appliquons. C'est courant pour les contrats vendus par des conseillers. Chez nous comme
-            ailleurs, demandez par écrit la grille qui vous sera appliquée, avant de signer.
-          </p>
-          <p>
-            Par défaut, leur gamme contient aussi des fonds sans aucune démarche responsable. Rien
-            n'est filtré automatiquement : la sélection se fait support par support.
-          </p>
-          <p>
-            Le fonds en euros est le support le moins documenté des deux contrats sur le plan
-            extra-financier. Nous regardons avec vous ce que l'assureur publie sur la composition de
-            son actif et sur sa classification SFDR, sans en déduire plus que ce qui est écrit.
-          </p>
-          <p>
-            Le détail, avec la comparaison aux contrats en ligne, est dans{" "}
-            <Article slug="avis-patrimoine-vie-plus-uaf-life-version-absolue">
-              Patrimoine Vie Plus et Version Absolue 2 : avis et frais
-            </Article>
-            .
-          </p>
-
-          {/* ───────── 4. Frais ───────── */}
-          <h2 id="frais" className="scroll-mt-24">
-            Ce que vous payez au total, et à qui
-          </h2>
-          <p>
-            Vous payez trois étages de frais, tous prélevés sur votre contrat. Vous ne nous versez
-            rien directement : nous sommes rémunérés par l'assureur et par les sociétés de gestion,
-            sur ces mêmes frais.
-          </p>
-          <div className="overflow-x-auto hyphens-auto md:hyphens-manual">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Poste</th>
-                  <th scope="col">Montant</th>
-                  <th scope="col">Qui l'encaisse</th>
+              ))}
+            </tbody>
+          </table>
+        </Tableau>
+        <p className="text-sm text-muted-foreground">
+          Grille identique à celle de la page <Link to="/tarifs">tarifs</Link>. Les frais de gestion
+          du fonds en euros, les frais d'arbitrage et les éventuels frais de rachat figurent dans
+          les conditions générales de chaque contrat, que nous vous remettons avant toute signature.
+        </p>
+        <h3>Les points de vigilance que nous assumons</h3>
+        <p>
+          Ces deux contrats coûtent plus cher que les meilleurs contrats en ligne, sur les frais de
+          gestion comme sur les frais d'entrée jusqu'à 400 000 €.
+        </p>
+        <p>
+          Leur grille contractuelle autorise des frais d'entrée plus élevés que ceux que nous
+          appliquons. C'est courant pour les contrats vendus par des conseillers. Chez nous comme
+          ailleurs, demandez par écrit la grille qui vous sera appliquée, avant de signer.
+        </p>
+        <p>
+          Par défaut, leur gamme contient aussi des fonds sans aucune démarche responsable. Rien
+          n'est filtré automatiquement : la sélection se fait support par support.
+        </p>
+        <p>
+          Le fonds en euros est le support le moins documenté des deux contrats sur le plan
+          extra-financier. Nous regardons avec vous ce que l'assureur publie sur la composition de
+          son actif et sur sa classification SFDR, sans en déduire plus que ce qui est écrit.
+        </p>
+        <p>
+          Le détail, avec la comparaison aux contrats en ligne, est dans{" "}
+          <Article slug="avis-patrimoine-vie-plus-uaf-life-version-absolue">
+            Patrimoine Vie Plus et Version Absolue 2 : avis et frais
+          </Article>
+          .
+        </p>
+      </Bloc>
+      <BlocPanneau>
+        {/* ───────── 4. Frais ───────── */}
+        <h2 id="frais">Ce que vous payez au total, et à qui</h2>
+        <p>
+          Vous payez trois étages de frais, tous prélevés sur votre contrat. Vous ne nous versez
+          rien directement : nous sommes rémunérés par l'assureur et par les sociétés de gestion,
+          sur ces mêmes frais.
+        </p>
+        <Tableau>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Poste</th>
+                <th scope="col">Montant</th>
+                <th scope="col">Qui l'encaisse</th>
+              </tr>
+            </thead>
+            <tbody>
+              {couches.map((c) => (
+                <tr key={c.poste}>
+                  <th scope="row">{c.poste}</th>
+                  <td>{c.montant}</td>
+                  <td>{c.qui}</td>
                 </tr>
-              </thead>
-              <tbody>
-                {couches.map((c) => (
-                  <tr key={c.poste}>
-                    <th scope="row">{c.poste}</th>
-                    <td>{c.montant}</td>
-                    <td>{c.qui}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p>
-            Le troisième étage crée un conflit d'intérêts : un fonds à gestion active, plus chargé
-            en frais, nous rapporte davantage qu'un fonds indiciel. Notre garde-fou : un support est
-            retenu sur ses documents (label, classification SFDR, inventaire, frais courants),
-            jamais sur ce qu'il nous reverse. Les arbitrages, eux, ne nous rapportent rien. Ce
-            garde-fou a des limites, exposées avec le mécanisme complet sur la page{" "}
-            <Link to="/tarifs">Comment nous sommes rémunérés</Link>.
-          </p>
-          <h3>Deux exemples de calcul</h3>
-          <p>
-            Pour un versement unique entièrement investi en unités de compte, à encours constant. Ce
-            tableau applique nos taux à deux montants ; il ne projette aucun rendement.
-          </p>
-          <div className="overflow-x-auto hyphens-auto md:hyphens-manual">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Poste</th>
-                  <th scope="col">20 000 € versés</th>
-                  <th scope="col">300 000 € versés</th>
+              ))}
+            </tbody>
+          </table>
+        </Tableau>
+        <p>
+          Le troisième étage crée un conflit d'intérêts : un fonds à gestion active, plus chargé en
+          frais, nous rapporte davantage qu'un fonds indiciel. Notre garde-fou : un support est
+          retenu sur ses documents (label, classification SFDR, inventaire, frais courants), jamais
+          sur ce qu'il nous reverse. Les arbitrages, eux, ne nous rapportent rien. Ce garde-fou a
+          des limites, exposées avec le mécanisme complet sur la page{" "}
+          <Link to="/tarifs">Comment nous sommes rémunérés</Link>.
+        </p>
+        <h3>Deux exemples de calcul</h3>
+        <p>
+          Pour un versement unique entièrement investi en unités de compte, à encours constant. Ce
+          tableau applique nos taux à deux montants ; il ne projette aucun rendement.
+        </p>
+        <Tableau>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Poste</th>
+                <th scope="col">20 000 € versés</th>
+                <th scope="col">300 000 € versés</th>
+              </tr>
+            </thead>
+            <tbody>
+              {exemples.map((e) => (
+                <tr key={e.poste}>
+                  <th scope="row">{e.poste}</th>
+                  <td>{e.a}</td>
+                  <td>{e.b}</td>
                 </tr>
-              </thead>
-              <tbody>
-                {exemples.map((e) => (
-                  <tr key={e.poste}>
-                    <th scope="row">{e.poste}</th>
-                    <td>{e.a}</td>
-                    <td>{e.b}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p>
-            Sur quinze ans, ce sont les frais annuels qui pèsent, bien plus que les frais d'entrée.
-            Additionnez toujours les frais de gestion du contrat et les frais courants du support :
-            c'est ce total qui est retiré chaque année de la valeur de votre épargne. Pour mesurer
-            l'effet de cet empilement sur votre propre cas, utilisez{" "}
-            <Link to="/outils/simulateur">le simulateur</Link>, ou lisez{" "}
-            <Article slug="assurance-vie-isr-frais-reels-combien-ca-coute">
-              combien coûtent les frais d'une assurance vie ISR
+              ))}
+            </tbody>
+          </table>
+        </Tableau>
+        <p>
+          Sur quinze ans, ce sont les frais annuels qui pèsent, bien plus que les frais d'entrée.
+          Additionnez toujours les frais de gestion du contrat et les frais courants du support :
+          c'est ce total qui est retiré chaque année de la valeur de votre épargne. Pour mesurer
+          l'effet de cet empilement sur votre propre cas, utilisez{" "}
+          <Link to="/outils/simulateur">le simulateur</Link>, ou lisez{" "}
+          <Article slug="assurance-vie-isr-frais-reels-combien-ca-coute">
+            combien coûtent les frais d'une assurance vie ISR
+          </Article>
+          .
+        </p>
+      </BlocPanneau>
+      <Bloc photo="page-ombres" position="center">
+        {/* ───────── 5. Méthode ───────── */}
+        <h2 id="methode">Comment nous vérifions un support avant de le proposer</h2>
+        <p>
+          Nous lisons les documents réglementaires du fonds, dans le même ordre à chaque fois. Un
+          support qui échoue à une étape ne figure pas dans nos pistes.
+        </p>
+        <ol>
+          <li>
+            Le document d'informations clés (DIC) : l'indicateur de risque, noté de 1 à 7, et les
+            frais courants, que nous comparons à ceux de fonds équivalents.
+          </li>
+          <li>
+            L'annexe précontractuelle SFDR : la classification Article 8 ou 9 compte moins que les
+            engagements chiffrés que la société de gestion y prend, comme la part minimale
+            d'investissements durables. Voir{" "}
+            <Article slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
+              ce que garantit un fonds Article 8 ou 9
             </Article>
             .
-          </p>
-
-          {/* ───────── 5. Méthode ───────── */}
-          <h2 id="methode" className="scroll-mt-24">
-            Comment nous vérifions un support avant de le proposer
-          </h2>
-          <p>
-            Nous lisons les documents réglementaires du fonds, dans le même ordre à chaque fois. Un
-            support qui échoue à une étape ne figure pas dans nos pistes.
-          </p>
-          <ol>
-            <li>
-              Le document d'informations clés (DIC) : l'indicateur de risque, noté de 1 à 7, et les
-              frais courants, que nous comparons à ceux de fonds équivalents.
-            </li>
-            <li>
-              L'annexe précontractuelle SFDR : la classification Article 8 ou 9 compte moins que les
-              engagements chiffrés que la société de gestion y prend, comme la part minimale
-              d'investissements durables. Voir{" "}
-              <Article slug="sfdr-article-8-ou-9-ce-que-ca-garantit">
-                ce que garantit un fonds Article 8 ou 9
-              </Article>
-              .
-            </li>
-            <li>
-              Le label, sa date d'obtention et la version du référentiel appliquée. Notre{" "}
-              <Link to="/outils/decodeur-label">décodeur de labels</Link> résume ce que chacun exige
-              et ce qu'il laisse passer.
-            </li>
-            <li>
-              L'inventaire du portefeuille : les titres détenus, ligne par ligne. C'est là qu'on
-              voit si un fonds « climat » détient des entreprises que vous vouliez exclure.
-            </li>
-            <li>
-              La politique d'exclusion et le rapport d'engagement actionnarial : ce que le gérant
-              s'interdit, comment il vote, ce qu'il a obtenu.
-            </li>
-          </ol>
-          <p>
-            Cette vérification décrit ce qu'un fonds fait. Elle ne certifie pas qu'il est éthique au
-            sens où vous l'entendez : vos exclusions personnelles se confrontent à l'inventaire,
-            avec nous, en rendez-vous. La méthode complète, à appliquer seul si vous le préférez,
-            est dans{" "}
-            <Article slug="reperer-greenwashing-fonds-vert-methode">
-              repérer le greenwashing d'un fonds
-            </Article>
-            .
-          </p>
-          <p>
-            Nous ne citons aucun fonds sur cette page. La liste des supports responsables
-            accessibles dans nos deux contrats est en cours de validation ; nous ne publierons pas
-            de nom avant d'avoir relu les documents de chaque fonds. En rendez-vous, vous recevez la
-            liste à jour, avec le DIC de chaque support retenu. Tous ces supports sont des unités de
-            compte : ils présentent un risque de perte en capital, label ou non.
-          </p>
-
-          {/* ───────── 6. Fiscalité ───────── */}
-          <h2 id="fiscalite" className="scroll-mt-24">
-            La fiscalité à connaître avant de verser
-          </h2>
-          <p>
-            Tant que vous ne retirez rien, vous ne payez pas d'impôt sur le revenu. Lors d'un
-            retrait (un « rachat »), seule la part de gains comprise dans la somme retirée est
-            imposée ; la part de capital ne l'est pas. Les règles ci-dessous valent pour un contrat
-            ouvert aujourd'hui (
-            <Ext href={SRC.fiscalite}>
-              service-public.gouv.fr, imposition des revenus d'un contrat d'assurance vie
-            </Ext>
-            ).
-          </p>
-          <div className="overflow-x-auto hyphens-auto md:hyphens-manual">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Au moment du retrait</th>
-                  <th scope="col">Impôt sur les gains</th>
-                  <th scope="col">Prélèvements sociaux</th>
+          </li>
+          <li>
+            Le label, sa date d'obtention et la version du référentiel appliquée. Notre{" "}
+            <Link to="/outils/decodeur-label">décodeur de labels</Link> résume ce que chacun exige
+            et ce qu'il laisse passer.
+          </li>
+          <li>
+            L'inventaire du portefeuille : les titres détenus, ligne par ligne. C'est là qu'on voit
+            si un fonds « climat » détient des entreprises que vous vouliez exclure.
+          </li>
+          <li>
+            La politique d'exclusion et le rapport d'engagement actionnarial : ce que le gérant
+            s'interdit, comment il vote, ce qu'il a obtenu.
+          </li>
+        </ol>
+        <p>
+          Cette vérification décrit ce qu'un fonds fait. Elle ne certifie pas qu'il est éthique au
+          sens où vous l'entendez : vos exclusions personnelles se confrontent à l'inventaire, avec
+          nous, en rendez-vous. La méthode complète, à appliquer seul si vous le préférez, est dans{" "}
+          <Article slug="reperer-greenwashing-fonds-vert-methode">
+            repérer le greenwashing d'un fonds
+          </Article>
+          .
+        </p>
+        <p>
+          Nous ne citons aucun fonds sur cette page. En rendez-vous, vous recevez la liste à jour
+          des supports responsables accessibles dans nos deux contrats, avec le DIC de chaque
+          support retenu. Tous ces supports sont des unités de compte : ils présentent un risque de
+          perte en capital, label ou non.
+        </p>
+      </Bloc>
+      <BlocPanneau>
+        {/* ───────── 6. Fiscalité ───────── */}
+        <h2 id="fiscalite">La fiscalité à connaître avant de verser</h2>
+        <p>
+          Tant que vous ne retirez rien, vous ne payez pas d'impôt sur le revenu. Lors d'un retrait
+          (un « rachat »), seule la part de gains comprise dans la somme retirée est imposée ; la
+          part de capital ne l'est pas. Les règles ci-dessous valent pour un contrat ouvert
+          aujourd'hui (
+          <Ext href={SRC.fiscalite}>
+            service-public.gouv.fr, imposition des revenus d'un contrat d'assurance vie
+          </Ext>
+          ).
+        </p>
+        <Tableau>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Au moment du retrait</th>
+                <th scope="col">Impôt sur les gains</th>
+                <th scope="col">Prélèvements sociaux</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rachat.map((r) => (
+                <tr key={r.cas}>
+                  <th scope="row">{r.cas}</th>
+                  <td>{r.impot}</td>
+                  <td>{r.social}</td>
                 </tr>
-              </thead>
-              <tbody>
-                {rachat.map((r) => (
-                  <tr key={r.cas}>
-                    <th scope="row">{r.cas}</th>
-                    <td>{r.impot}</td>
-                    <td>{r.social}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p>
-            L'abattement de 4 600 € ou 9 200 € vaut pour l'ensemble de vos contrats et se
-            reconstitue chaque année. Le seuil de 150 000 € s'apprécie sur le total de vos
-            versements, tous contrats confondus. Ouvrir tôt, même avec un petit versement, fait
-            courir le délai de huit ans : c'est la date d'ouverture du contrat qui compte.
-          </p>
-          <h3>Au décès, le capital sort de la succession</h3>
-          <p>
-            Les sommes sont versées aux bénéficiaires que vous avez désignés, selon une fiscalité
-            propre qui dépend de votre âge au moment de chaque versement (
-            <Ext href={SRC.fiscalite}>service-public.gouv.fr</Ext>).
-          </p>
-          <div className="overflow-x-auto hyphens-auto md:hyphens-manual">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Versements</th>
-                  <th scope="col">Imposition du bénéficiaire</th>
+              ))}
+            </tbody>
+          </table>
+        </Tableau>
+        <p>
+          L'abattement de 4 600 € ou 9 200 € vaut pour l'ensemble de vos contrats et se reconstitue
+          chaque année. Le seuil de 150 000 € s'apprécie sur le total de vos versements, tous
+          contrats confondus. Ouvrir tôt, même avec un petit versement, fait courir le délai de huit
+          ans : c'est la date d'ouverture du contrat qui compte.
+        </p>
+        <h3>Au décès, le capital sort de la succession</h3>
+        <p>
+          Les sommes sont versées aux bénéficiaires que vous avez désignés, selon une fiscalité
+          propre qui dépend de votre âge au moment de chaque versement (
+          <Ext href={SRC.fiscalite}>service-public.gouv.fr</Ext>).
+        </p>
+        <Tableau>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Versements</th>
+                <th scope="col">Imposition du bénéficiaire</th>
+              </tr>
+            </thead>
+            <tbody>
+              {deces.map((d) => (
+                <tr key={d.cas}>
+                  <th scope="row">{d.cas}</th>
+                  <td>{d.regle}</td>
                 </tr>
-              </thead>
-              <tbody>
-                {deces.map((d) => (
-                  <tr key={d.cas}>
-                    <th scope="row">{d.cas}</th>
-                    <td>{d.regle}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p>
-            Le conjoint marié ou le partenaire de Pacs est exonéré dans les deux cas. Si aucun
-            bénéficiaire n'est désigné, le capital retombe dans la succession et cet avantage est
-            perdu (<Ext href={SRC.souscription}>service-public.gouv.fr, souscription</Ext>) : la
-            clause bénéficiaire se rédige à l'ouverture et se relit à chaque changement familial.
-            Passé 70 ans, l'argument successoral s'éteint vite, puisque l'exonération se limite à 30
-            500 € de versements au total.
-          </p>
-          <p>
-            <strong>Loi de finances pour 2027.</strong> Le texte adopté par le Parlement le 18
-            décembre 2026 a été déféré au Conseil constitutionnel et n'était pas promulgué le 26
-            décembre 2026. Il comporte un article qui modifie les conditions d'accès au régime
-            fiscal de l'assurance vie. Les chiffres de cette section sont ceux du droit en vigueur à
-            cette date ; nous relirons la page à la publication de la loi au Journal officiel.
-          </p>
+              ))}
+            </tbody>
+          </table>
+        </Tableau>
+        <p>
+          Le conjoint marié ou le partenaire de Pacs est exonéré dans les deux cas. Si aucun
+          bénéficiaire n'est désigné, le capital retombe dans la succession et cet avantage est
+          perdu (<Ext href={SRC.souscription}>service-public.gouv.fr, souscription</Ext>) : la
+          clause bénéficiaire se rédige à l'ouverture et se relit à chaque changement familial.
+          Passé 70 ans, l'argument successoral s'éteint vite, puisque l'exonération se limite à 30
+          500 € de versements au total.
+        </p>
+        <h3>Loi de finances pour 2027 : adoptée, pas encore promulguée</h3>
+        <p>
+          Le texte adopté par le Parlement le 18 décembre 2026 a été déféré au Conseil
+          constitutionnel et n'était pas promulgué le 26 décembre 2026. Il comporte un article qui
+          modifie les conditions d'accès au régime fiscal de l'assurance vie. Les chiffres de cette
+          section sont ceux du droit en vigueur à cette date ; nous relirons la page à la
+          publication de la loi au Journal officiel.
+        </p>
+      </BlocPanneau>
+      <PhotoLarge nom="eoliennes-orage" ratio="21/9" position="center 60%" />
+      <Bloc>
+        {/* ───────── 7. Risques ───────── */}
+        <h2 id="risques">Les risques</h2>
+        <p>
+          Le premier est la <strong>perte en capital</strong> sur les unités de compte. Un fonds
+          labellisé baisse avec les marchés comme les autres, et ses frais continuent d'être
+          prélevés pendant la baisse. Les performances passées ne préjugent pas des performances
+          futures.
+        </p>
+        <p>
+          Le fonds en euros est garanti par l'assureur, pas par l'État. En cas de défaillance de la
+          compagnie, un fonds de garantie des assurances de personnes (FGAP) indemnise les assurés
+          dans la limite d'un plafond par assuré et par assureur, fixé par l'
+          <Ext href={SRC.fgap}>article R. 423-7 du Code des assurances</Ext>. La garantie des dépôts
+          bancaires ne s'applique pas à l'assurance vie (
+          <Ext href={SRC.fgdr}>garantiedesdepots.fr</Ext>). Pour un montant élevé, répartir son
+          épargne entre deux assureurs a du sens.
+        </p>
+        <p>
+          Votre épargne reste disponible, avec deux réserves. L'assureur a jusqu'à deux mois pour
+          verser un rachat (<Ext href={SRC.fonctionnement}>service-public.gouv.fr</Ext>). Et en cas
+          de crise financière grave, le Haut Conseil de stabilité financière peut limiter
+          temporairement les rachats et les arbitrages sur tous les contrats (
+          <Ext href={SRC.hcsf}>article L. 631-2-1 du Code monétaire et financier</Ext>).
+        </p>
+        <p>
+          Il existe enfin un risque propre aux supports responsables : un fonds peut perdre son
+          label, être reclassé d'Article 9 en Article 8, ou changer de gérant et de méthode. Ce que
+          vous avez vérifié à la souscription n'est plus forcément vrai trois ans plus tard. D'où la
+          revue annuelle. Les autres limites sont détaillées dans{" "}
+          <Article slug="pieges-inconvenients-investissement-ethique">
+            les pièges de l'investissement éthique
+          </Article>
+          .
+        </p>
 
-          {/* ───────── 7. Risques ───────── */}
-          <h2 id="risques" className="scroll-mt-24">
-            Les risques
-          </h2>
-          <p>
-            Le premier est la <strong>perte en capital</strong> sur les unités de compte. Un fonds
-            labellisé baisse avec les marchés comme les autres, et ses frais continuent d'être
-            prélevés pendant la baisse. Les performances passées ne préjugent pas des performances
-            futures.
-          </p>
-          <p>
-            Le fonds en euros est garanti par l'assureur, pas par l'État. En cas de défaillance de
-            la compagnie, un fonds de garantie des assurances de personnes (FGAP) indemnise les
-            assurés dans la limite d'un plafond par assuré et par assureur, fixé par l'
-            <Ext href={SRC.fgap}>article R. 423-7 du Code des assurances</Ext>. La garantie des
-            dépôts bancaires ne s'applique pas à l'assurance vie (
-            <Ext href={SRC.fgdr}>garantiedesdepots.fr</Ext>). Pour un montant élevé, répartir son
-            épargne entre deux assureurs a du sens.
-          </p>
-          <p>
-            Votre épargne reste disponible, avec deux réserves. L'assureur a jusqu'à deux mois pour
-            verser un rachat (<Ext href={SRC.fonctionnement}>service-public.gouv.fr</Ext>). Et en
-            cas de crise financière grave, le Haut Conseil de stabilité financière peut limiter
-            temporairement les rachats et les arbitrages sur tous les contrats (
-            <Ext href={SRC.hcsf}>article L. 631-2-1 du Code monétaire et financier</Ext>).
-          </p>
-          <p>
-            Il existe enfin un risque propre aux supports responsables : un fonds peut perdre son
-            label, être reclassé d'Article 9 en Article 8, ou changer de gérant et de méthode. Ce
-            que vous avez vérifié à la souscription n'est plus forcément vrai trois ans plus tard.
-            D'où la revue annuelle. Les autres limites sont détaillées dans{" "}
-            <Article slug="pieges-inconvenients-investissement-ethique">
-              les pièges de l'investissement éthique
+        {/* ───────── 8. Souscription ───────── */}
+        <h2 id="souscription">Souscrire avec nous, étape par étape</h2>
+        <ol>
+          <li>
+            Un premier échange en visioconférence, offert et sans engagement. Vous nous dites ce que
+            vous voulez financer, ce que vous refusez de financer, et à quoi servira cet argent.
+          </li>
+          <li>
+            Le bilan patrimonial. Nous relisons vos contrats existants avant de parler d'en ouvrir
+            un nouveau : il arrive qu'un arbitrage dans un contrat déjà ancien soit préférable,
+            parce qu'il conserve son antériorité fiscale.
+          </li>
+          <li>
+            Les questionnaires réglementaires : connaissances, situation financière, tolérance au
+            risque, préférences de durabilité. Ce dernier filtre les supports que l'on a le droit de
+            vous présenter ; nous expliquons{" "}
+            <Article slug="questionnaire-durabilite-assurance-vie-comment-repondre">
+              comment y répondre
             </Article>
             .
-          </p>
+          </li>
+          <li>
+            Des pistes chiffrées, avec pour chaque support son DIC, ses frais et son niveau de
+            risque. Si vous souhaitez aller plus loin, un conseiller vous remet une recommandation
+            écrite.
+          </li>
+          <li>
+            La remise des documents : projet de contrat ou note d'information, conditions générales,
+            compte rendu écrit de vos besoins, grille de frais appliquée. Prenez le temps de les
+            lire avant de signer.
+          </li>
+          <li>
+            Le dossier et la signature : pièce d'identité, justificatif de domicile, RIB, origine
+            des fonds pour les montants importants, clause bénéficiaire rédigée. Le versement se
+            fait par virement depuis un compte à votre nom.
+          </li>
+          <li>
+            Trente jours calendaires pour renoncer, à compter du moment où vous êtes informé de la
+            conclusion du contrat. L'assureur restitue alors la totalité des sommes versées (
+            <Ext href={SRC.souscription}>service-public.gouv.fr</Ext>).
+          </li>
+          <li>
+            Le suivi : une revue annuelle des supports, et un contact à chaque événement qui change
+            la donne (héritage, naissance, départ à la retraite).
+          </li>
+        </ol>
+        <p>
+          Le parcours complet, pièces et documents compris, est décrit dans{" "}
+          <Article slug="souscrire-assurance-vie-isr-etapes-documents-delais">
+            souscrire une assurance vie ISR : étapes et documents
+          </Article>
+          . Pour commencer, vous pouvez <Link to="/contact">prendre rendez-vous</Link>.
+        </p>
+      </Bloc>
+      <Limites id="limites" items={limites}>
+        Placement-ethique.fr est édité par EXP Capital (SASU, RCS Versailles 987 986 247, ORIAS n°
+        25005915, vérifiable sur <Ext href={SRC.orias}>www.orias.fr</Ext>).
+      </Limites>
+      <Bloc photo="enfant-plage" position="22% center">
+        {/* ───────── 10. Variantes ───────── */}
+        <h2 id="variantes">Les variantes que l'on nous demande souvent</h2>
+        <h3>Le contrat de capitalisation</h3>
+        <p>
+          Nos deux contrats existent aussi en version capitalisation, aux mêmes frais. Les supports
+          et la fiscalité des retraits sont ceux de l'assurance vie. La différence est successorale
+          : sans assuré ni clause bénéficiaire, le contrat ne se dénoue pas au décès et entre dans
+          la succession. Il intéresse surtout ceux qui ont déjà utilisé leurs abattements
+          d'assurance vie, ou qui envisagent de donner le contrat de leur vivant. Ce choix se fait
+          avec un notaire ; le cadre général des donations est dans{" "}
+          <Article slug="donation-transmission-coherence-valeurs">donation et transmission</Article>
+          .
+        </p>
+        <h3>L'assurance vie luxembourgeoise</h3>
+        <p>
+          Pour un résident fiscal français, elle est imposée comme un contrat français. Sa
+          protection renforcée couvre le risque de défaillance de l'assureur, sans rendre le
+          portefeuille plus responsable. Son intérêt pour une démarche éthique tient aux supports
+          personnalisés, où vos exclusions peuvent être écrites au contrat, ce qui suppose des
+          montants élevés. C'est aussi le type de contrat que vise en partie l'article de la loi de
+          finances pour 2027 cité plus haut : attendez sa promulgation avant de décider. Nos deux
+          articles :{" "}
+          <Article slug="assurance-vie-luxembourgeoise-investissement-responsable">
+            atouts et limites pour l'ISR
+          </Article>{" "}
+          et{" "}
+          <Article slug="guide-achat-assurance-vie-luxembourgeoise-responsable">
+            le guide d'achat
+          </Article>
+          .
+        </p>
+        <h3>Gestion pilotée ou gestion libre</h3>
+        <p>
+          En gestion libre, vous choisissez chaque support et vous pouvez viser un contrat composé
+          uniquement de fonds vérifiés. En gestion pilotée, un gérant arbitre selon un profil
+          (prudent, équilibré ou dynamique), et la part responsable dépend d'une grille que vous
+          n'avez pas écrite, avec des frais supplémentaires. Avant d'accepter une gestion pilotée
+          dite responsable, demandez sa grille ligne par ligne. Le comparatif :{" "}
+          <Article slug="gestion-pilotee-ou-gestion-libre-assurance-vie-isr">
+            gestion pilotée ou gestion libre
+          </Article>
+          .
+        </p>
+        <h3>Un contrat pour un enfant</h3>
+        <p>
+          Un mineur ne peut pas souscrire lui-même ; ses parents le font en son nom (
+          <Ext href={SRC.souscription}>service-public.gouv.fr</Ext>). L'argent versé lui appartient
+          définitivement et il en dispose à sa majorité, sauf aménagement prévu à l'avance. Ouvrir
+          tôt fait courir le délai fiscal de huit ans avant ses études. Les règles de donation et
+          les précautions à prendre sont dans{" "}
+          <Article slug="assurance-vie-enfants-transmettre-valeurs">
+            assurance vie pour un enfant mineur
+          </Article>
+          .
+        </p>
+      </Bloc>
+      <Bloc>
+        {/* ───────── Outils ───────── */}
+        <h2>Pour avancer seul avant de nous parler</h2>
+        <ul>
+          <li>
+            <Link to="/outils/simulateur">Le simulateur de projection</Link> : votre épargne année
+            par année, avec les frais de nos contrats ou ceux que vous saisissez.
+          </li>
+          <li>
+            <Link to="/outils/comparateur-enveloppes">Le comparateur d'enveloppes</Link> : assurance
+            vie, PER, PEA et compte-titres, nets d'impôt selon votre horizon.
+          </li>
+          <li>
+            <Link to="/guide">Le guide gratuit</Link> : la grille de diagnostic pour passer au
+            crible un contrat que vous détenez déjà.
+          </li>
+        </ul>
+        <p>
+          Les résultats de ces outils sont des pistes fondées sur des hypothèses illustratives. Pour
+          le choix du contrat lui-même, lisez aussi{" "}
+          <Article slug="guide-achat-assurance-vie-isr">
+            le guide d'achat de l'assurance vie ISR
+          </Article>
+          .
+        </p>
+      </Bloc>
 
-          {/* ───────── 8. Souscription ───────── */}
-          <h2 id="souscription" className="scroll-mt-24">
-            Souscrire avec nous, étape par étape
-          </h2>
-          <ol>
-            <li>
-              Un premier échange en visioconférence, offert et sans engagement. Vous nous dites ce
-              que vous voulez financer, ce que vous refusez de financer, et à quoi servira cet
-              argent.
-            </li>
-            <li>
-              Le bilan patrimonial. Nous relisons vos contrats existants avant de parler d'en ouvrir
-              un nouveau : il arrive qu'un arbitrage dans un contrat déjà ancien soit préférable,
-              parce qu'il conserve son antériorité fiscale.
-            </li>
-            <li>
-              Les questionnaires réglementaires : connaissances, situation financière, tolérance au
-              risque, préférences de durabilité. Ce dernier filtre les supports que l'on a le droit
-              de vous présenter ; nous expliquons{" "}
-              <Article slug="questionnaire-durabilite-assurance-vie-comment-repondre">
-                comment y répondre
-              </Article>
-              .
-            </li>
-            <li>
-              Des pistes chiffrées, avec pour chaque support son DIC, ses frais et son niveau de
-              risque. Si vous souhaitez aller plus loin, un conseiller vous remet une recommandation
-              écrite.
-            </li>
-            <li>
-              La remise des documents : projet de contrat ou note d'information, conditions
-              générales, compte rendu écrit de vos besoins, grille de frais appliquée. Prenez le
-              temps de les lire avant de signer.
-            </li>
-            <li>
-              Le dossier et la signature : pièce d'identité, justificatif de domicile, RIB, origine
-              des fonds pour les montants importants, clause bénéficiaire rédigée. Le versement se
-              fait par virement depuis un compte à votre nom.
-            </li>
-            <li>
-              Trente jours calendaires pour renoncer, à compter du moment où vous êtes informé de la
-              conclusion du contrat. L'assureur restitue alors la totalité des sommes versées (
-              <Ext href={SRC.souscription}>service-public.gouv.fr</Ext>).
-            </li>
-            <li>
-              Le suivi : une revue annuelle des supports, et un contact à chaque événement qui
-              change la donne (héritage, naissance, départ à la retraite).
-            </li>
-          </ol>
-          <p>
-            Le parcours complet, pièces et documents compris, est décrit dans{" "}
-            <Article slug="souscrire-assurance-vie-isr-etapes-documents-delais">
-              souscrire une assurance vie ISR : étapes et documents
-            </Article>
-            . Pour commencer, vous pouvez <Link to="/contact">prendre rendez-vous</Link>.
-          </p>
-
-          {/* ───────── 9. Limites ───────── */}
-          <h2 id="limites" className="scroll-mt-24">
-            Ce que nous ne faisons pas
-          </h2>
-          <ul>
-            <li>
-              Nous ne certifions pas qu'un fonds est éthique. Nous vérifions ce que disent ses
-              documents et nous vous le montrons.
-            </li>
-            <li>Nous ne garantissons ni rendement ni absence de perte.</li>
-            <li>
-              Nous ne comparons pas tous les contrats du marché : nous distribuons les deux
-              présentés plus haut, tous deux de droit français.
-            </li>
-            <li>
-              Nous n'ouvrons pas de contrat en ligne et nous ne gérons pas votre contrat à votre
-              place : aucun arbitrage n'est passé sans votre accord.
-            </li>
-            <li>
-              Nous ne facturons pas d'honoraires par défaut. Une lettre de mission tarifée n'existe
-              que si vous la demandez, pour un audit ponctuel.
-            </li>
-            <li>
-              Nos outils en ligne donnent des pistes. Le mot « recommandation » désigne uniquement
-              l'avis écrit d'un conseiller, après échange.
-            </li>
-          </ul>
-          <p>
-            Placement-ethique.fr est édité par EXP Capital (SASU, RCS Versailles 987 986 247, ORIAS
-            n° 25005915, vérifiable sur <Ext href={SRC.orias}>www.orias.fr</Ext>).
-          </p>
-
-          {/* ───────── 10. Variantes ───────── */}
-          <h2 id="variantes" className="scroll-mt-24">
-            Les variantes que l'on nous demande souvent
-          </h2>
-          <h3>Le contrat de capitalisation</h3>
-          <p>
-            Nos deux contrats existent aussi en version capitalisation, aux mêmes frais. Les
-            supports et la fiscalité des retraits sont ceux de l'assurance vie. La différence est
-            successorale : sans assuré ni clause bénéficiaire, le contrat ne se dénoue pas au décès
-            et entre dans la succession. Il intéresse surtout ceux qui ont déjà utilisé leurs
-            abattements d'assurance vie, ou qui envisagent de donner le contrat de leur vivant. Ce
-            choix se fait avec un notaire ; la comparaison détaillée est dans{" "}
-            <Article slug="contrat-de-capitalisation-ou-assurance-vie-differences">
-              contrat de capitalisation ou assurance vie
-            </Article>
-            .
-          </p>
-          <h3>L'assurance vie luxembourgeoise</h3>
-          <p>
-            Pour un résident fiscal français, elle est imposée comme un contrat français. Sa
-            protection renforcée couvre le risque de défaillance de l'assureur, sans rendre le
-            portefeuille plus responsable. Son intérêt pour une démarche éthique tient aux supports
-            personnalisés, où vos exclusions peuvent être écrites au contrat, ce qui suppose des
-            montants élevés. C'est aussi le type de contrat que vise en partie l'article de la loi
-            de finances pour 2027 cité plus haut : attendez sa promulgation avant de décider. Nos
-            deux articles :{" "}
-            <Article slug="assurance-vie-luxembourgeoise-investissement-responsable">
-              atouts et limites pour l'ISR
-            </Article>{" "}
-            et{" "}
-            <Article slug="guide-achat-assurance-vie-luxembourgeoise-responsable">
-              le guide d'achat
-            </Article>
-            .
-          </p>
-          <h3>Gestion pilotée ou gestion libre</h3>
-          <p>
-            En gestion libre, vous choisissez chaque support et vous pouvez viser un contrat composé
-            uniquement de fonds vérifiés. En gestion pilotée, un gérant arbitre selon un profil
-            (prudent, équilibré ou dynamique), et la part responsable dépend d'une grille que vous
-            n'avez pas écrite, avec des frais supplémentaires. Avant d'accepter une gestion pilotée
-            dite responsable, demandez sa grille ligne par ligne. Le comparatif :{" "}
-            <Article slug="gestion-pilotee-ou-gestion-libre-assurance-vie-isr">
-              gestion pilotée ou gestion libre
-            </Article>
-            .
-          </p>
-          <h3>Un contrat pour un enfant</h3>
-          <p>
-            Un mineur ne peut pas souscrire lui-même ; ses parents le font en son nom (
-            <Ext href={SRC.souscription}>service-public.gouv.fr</Ext>). L'argent versé lui
-            appartient définitivement et il en dispose à sa majorité, sauf aménagement prévu à
-            l'avance. Ouvrir tôt fait courir le délai fiscal de huit ans avant ses études. Les
-            règles de donation et les précautions à prendre sont dans{" "}
-            <Article slug="assurance-vie-enfants-transmettre-valeurs">
-              assurance vie pour un enfant mineur
-            </Article>
-            .
-          </p>
-
-          {/* ───────── Outils ───────── */}
-          <h2>Pour avancer seul avant de nous parler</h2>
-          <ul>
-            <li>
-              <Link to="/outils/simulateur">Le simulateur de projection</Link> : votre épargne année
-              par année, avec les frais de nos contrats ou ceux que vous saisissez.
-            </li>
-            <li>
-              <Link to="/outils/comparateur-enveloppes">Le comparateur d'enveloppes</Link> :
-              assurance vie, PER, PEA et compte-titres, nets d'impôt selon votre horizon.
-            </li>
-            <li>
-              <Link to="/guide">Le guide gratuit</Link> : la grille de diagnostic pour passer au
-              crible un contrat que vous détenez déjà.
-            </li>
-          </ul>
-          <p>
-            Les résultats de ces outils sont des pistes fondées sur des hypothèses illustratives.
-            Pour le choix du contrat lui-même, lisez aussi{" "}
-            <Article slug="guide-achat-assurance-vie-isr">
-              le guide d'achat de l'assurance vie ISR
-            </Article>
-            .
-          </p>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section id="faq" className="section pt-4 scroll-mt-24">
-        <div className="container-prose max-w-3xl">
-          <p className="eyebrow">Questions fréquentes</p>
-          <h2 className="display-2 mt-4">Vos questions sur l'assurance vie éthique</h2>
-          <div className="mt-8 divide-y divide-border rounded-2xl border border-border">
-            {faqItems.map(({ q, a }) => (
-              <details key={q} className="group px-5 py-4">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">
-                  <h3 className="text-base font-medium">{q}</h3>
-                  <ChevronDown
-                    size={18}
-                    className="shrink-0 text-muted-foreground transition-transform group-open:rotate-180"
-                  />
-                </summary>
-                <p className="mt-3 text-muted-foreground leading-relaxed">{a}</p>
-              </details>
-            ))}
-          </div>
-          <p className="mt-6 text-sm text-muted-foreground">
-            Cette page est informative et éducative. Les supports en unités de compte présentent un
-            risque de perte en capital.
-          </p>
-        </div>
-      </section>
+      <Faq titre="Vos questions sur l'assurance vie éthique" items={faqItems}>
+        Cette page est informative et éducative. Les supports en unités de compte présentent un
+        risque de perte en capital.
+      </Faq>
 
       <CTA
         eyebrow="Prochaine étape"

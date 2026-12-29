@@ -1,8 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
+import { Photo } from "@/components/Photo";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 import type { LucideIcon } from "lucide-react";
+import type { NomPhoto } from "@/content/photos";
 import {
   ArrowRight,
   BookOpen,
@@ -56,6 +59,15 @@ type Objectif = {
   pistes: { nom: string; detail: string }[];
   outils: { to: string; label: string; desc: string }[];
   articles: { slug: string; label: string }[];
+};
+
+const photosObjectifs: Record<string, NomPhoto> = {
+  retraite: "randonneuse",
+  capital: "grange-verger",
+  enfants: "enfant-plage",
+  impots: "champ-laboure",
+  transmission: "famille-plage",
+  "epargne-qui-dort": "potager",
 };
 
 const objectifs: Objectif[] = [
@@ -383,6 +395,7 @@ function ObjectifsPage() {
   return (
     <SiteLayout>
       <PageHero
+        photo="marcheur-horizon"
         eyebrow="Par où commencer"
         title={
           <>
@@ -450,7 +463,7 @@ function ObjectifsPage() {
       </section>
 
       {/* Les six objectifs */}
-      <section className="section">
+      <section className="section" style={{ background: "var(--ink)" }}>
         <div className="container-prose space-y-12 md:space-y-16">
           {objectifs.map(
             (
@@ -473,6 +486,12 @@ function ObjectifsPage() {
                 id={id}
                 className="scroll-mt-28 rounded-3xl border border-border/60 bg-card p-7 md:p-10"
               >
+                <Photo
+                  nom={photosObjectifs[id]}
+                  ratio="21/9"
+                  sizes="(min-width: 1200px) 1000px, 100vw"
+                  className="mb-8 max-md:!aspect-[3/2]"
+                />
                 {/* En-tête */}
                 <div className="flex flex-wrap items-start gap-4">
                   <span
@@ -625,6 +644,8 @@ function ObjectifsPage() {
           )}
         </div>
       </section>
+
+      <PhotoLarge nom="cretes-brume" />
 
       {/* Plusieurs objectifs à la fois */}
       <section className="section border-t border-border/40">

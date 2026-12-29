@@ -70,6 +70,22 @@ décorative) ont été corrigés avec vérification web des sources ajoutées.
   clichés bannis par le brief (pousse verte ×2, globe terrestre), Bitcoin à
   l'écran, dollars US sur pelouse. Cohérence marque > volume d'illustrations.
 
+## Photographies et accueil hybride (2026-12-28)
+
+Retour du propriétaire sur la refonte du 26/12 : l'accueil faisait encore plus
+« intelligence artificielle » qu'avant, faute d'images. Décision : un accueil
+hybride. De l'ancienne version reviennent l'en-tête sur fond encre avec la
+question « Votre épargne finance quelque chose. Savez-vous quoi ? », le constat
+en trois faits, la méthode en trois étapes, les six placements en cartes et le
+guide PDF. De la refonte restent le formulaire de question, les deux portraits,
+la grille de frais en grands chiffres, la typographie et les aplats. Chaque
+section porte une photographie.
+
+Source des photos : Unsplash (licence Unsplash), choisies dans l'index public
+« Lite » d'Unsplash parce que unsplash.com refuse les robots. Détail dans
+`docs/PHOTOS.md`. Aucune photo d'illustration n'est présentée comme le cabinet,
+ses locaux ou ses clients ; les seules photos de l'équipe sont les deux portraits.
+
 ## Refonte visuelle (2026-12-26)
 
 Piste « Face à face » retenue par le cabinet parmi quatre maquettes, avec la
@@ -98,6 +114,29 @@ ci-dessous, conservés pour l'historique.
 - **Téléphone** affiché aussi dans l'en-tête (très grands écrans et menu mobile)
   et dans le bloc de prise de rendez-vous, en plus du pied de page et de la page
   contact où il figurait déjà.
+
+## Pages produits (2026-12-28)
+
+`/assurance-vie-ethique`, `/per-ethique` et `/scpi-isr`, issues des PR n° 25 et
+n° 26, mises au style de la refonte.
+
+- **Plus aucun « [À COMPLÉTER] » ni « À VALIDER » affiché** sur ces trois pages
+  (décision du cabinet). Quand la donnée manque, la ligne ou la phrase est
+  retirée, ou remplacée par l'endroit où le lecteur la trouve (notice,
+  conditions générales, documentation remise avant signature). Aucun chiffre,
+  nom de contrat ou liste de fonds n'a été ajouté pour combler un trou. Les
+  données encore attendues sont listées dans la PR.
+- **Briques communes dans `src/components/PageProduit.tsx`** : en-tête, résumé
+  avec les frais en grands chiffres (recopiés de `/tarifs` et de `contrats.ts`),
+  sommaire, blocs de texte sur fond bleu ou en panneau blanc, panneau encre
+  « Ce que nous ne faisons pas », FAQ.
+- **Photographies** : six par page, prises dans la banque `src/content/photos.ts`
+  et choisies par le sens (famille et transmission, marche et horizon,
+  immeubles et terres). Trois formats : pleine largeur (`PhotoLarge`), à côté
+  d'un texte (`<Bloc photo="…">`), vignette de carte (`CartePhoto`). Aucune
+  légende : le texte alternatif décrit ce qu'on voit, jamais le cabinet ni un
+  immeuble de SCPI. `/placements` reçoit une photo par classe d'actifs. Quatre
+  photos ajoutées à la banque (immeubles, façades, fenêtre, améthyste).
 
 ## Marque & design
 

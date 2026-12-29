@@ -1,6 +1,8 @@
+import { Fragment } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
+import { PhotoLarge } from "@/components/PageProduit";
 import { PageHero } from "@/components/PageHero";
 import { CTA } from "@/components/CTA";
 import {
@@ -502,6 +504,7 @@ function OutilsIndex() {
   return (
     <SiteLayout>
       <PageHero
+        photo="route-foret-automne"
         eyebrow="Outils gratuits"
         title={
           <>
@@ -517,61 +520,80 @@ function OutilsIndex() {
 
       <GuideWizard />
 
-      {steps.map((g) => (
-        <section key={g.heading} className="section pb-6">
-          <div className="container-prose">
-            <div className="mb-6">
-              <p className="eyebrow" style={{ color: "var(--grenat)" }}>
-                {g.step}
-              </p>
-              <h2 className="font-display text-2xl text-foreground mt-1">{g.heading}</h2>
-              <p className="text-sm text-muted-foreground mt-1.5">{g.sub}</p>
-            </div>
-            <div className="grid gap-5 md:grid-cols-2">
-              {g.tools.map((t) => (
-                <Link
-                  key={t.to}
-                  to={t.to}
-                  className="group rounded-2xl border border-border bg-card p-7 hover:border-[var(--grenat)] transition-colors flex flex-col"
-                >
-                  <div className="flex items-start gap-4 flex-1">
-                    <div
-                      className="inline-flex h-11 w-11 items-center justify-center rounded-xl shrink-0"
-                      style={{
-                        background: "var(--gradient-grenat)",
-                        color: "var(--grenat-foreground)",
-                      }}
+      {steps.map((g, i) => {
+        const encre = i % 2 === 1;
+        return (
+          <Fragment key={g.heading}>
+            {i === 0 && <PhotoLarge nom="epis-ble" />}
+            {i === 2 && <PhotoLarge nom="lecture-jardin" />}
+            <section
+              className={`section ${encre ? "text-white" : ""}`}
+              style={encre ? { background: "var(--ink)" } : undefined}
+            >
+              <div className="container-prose">
+                <div className="mb-6">
+                  <p
+                    className="eyebrow"
+                    style={{ color: encre ? "var(--grenat-clair)" : "var(--grenat)" }}
+                  >
+                    {g.step}
+                  </p>
+                  <h2 className="font-display text-3xl mt-1">{g.heading}</h2>
+                  <p
+                    className={`text-sm mt-1.5 ${encre ? "text-white/80" : "text-muted-foreground"}`}
+                  >
+                    {g.sub}
+                  </p>
+                </div>
+                <div className="grid gap-5 md:grid-cols-2">
+                  {g.tools.map((t) => (
+                    <Link
+                      key={t.to}
+                      to={t.to}
+                      className="group rounded-2xl border border-border bg-card text-foreground p-7 hover:border-[var(--grenat)] transition-colors flex flex-col"
                     >
-                      <t.icon size={20} />
-                    </div>
-                    <div className="flex-1">
-                      <div className="flex items-center justify-between gap-2">
-                        <p className="eyebrow !mb-0">{t.tag}</p>
-                        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground shrink-0">
-                          <Clock size={12} /> {t.duration}
-                        </span>
+                      <div className="flex items-start gap-4 flex-1">
+                        <div
+                          className="inline-flex h-11 w-11 items-center justify-center rounded-xl shrink-0"
+                          style={{
+                            background: "var(--gradient-grenat)",
+                            color: "var(--grenat-foreground)",
+                          }}
+                        >
+                          <t.icon size={20} />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center justify-between gap-2">
+                            <p className="eyebrow !mb-0">{t.tag}</p>
+                            <span className="inline-flex items-center gap-1 text-xs text-muted-foreground shrink-0">
+                              <Clock size={12} /> {t.duration}
+                            </span>
+                          </div>
+                          <h3 className="font-sans font-semibold text-xl mt-1.5 text-foreground">
+                            {t.title}
+                          </h3>
+                          <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                            {t.body}
+                          </p>
+                          <p className="mt-3 text-xs text-foreground/75">
+                            <span className="font-semibold" style={{ color: "var(--grenat)" }}>
+                              Vous obtenez :
+                            </span>{" "}
+                            {t.outcome}
+                          </p>
+                          <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-foreground group-hover:text-[var(--grenat)]">
+                            Ouvrir l'outil <ArrowRight size={14} />
+                          </span>
+                        </div>
                       </div>
-                      <h3 className="font-sans font-semibold text-xl mt-1.5 text-foreground">
-                        {t.title}
-                      </h3>
-                      <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{t.body}</p>
-                      <p className="mt-3 text-xs text-foreground/75">
-                        <span className="font-semibold" style={{ color: "var(--grenat)" }}>
-                          Vous obtenez :
-                        </span>{" "}
-                        {t.outcome}
-                      </p>
-                      <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-foreground group-hover:text-[var(--grenat)]">
-                        Ouvrir l'outil <ArrowRight size={14} />
-                      </span>
-                    </div>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-      ))}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </section>
+          </Fragment>
+        );
+      })}
 
       <CTA
         eyebrow="Et après ces pistes ?"
