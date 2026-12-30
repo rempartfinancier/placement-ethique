@@ -6,6 +6,10 @@ Toutes viennent d'Unsplash et sont publiées sous la licence Unsplash (usage com
 
 La photo de chaque article (en-tête et vignette de `/articles`) est choisie dans `src/content/photos-articles.ts`. Un article absent de ce fichier reçoit la photo de repli de sa catégorie.
 
+## Images de partage (og:image, twitter:image)
+
+`public/og/<chemin>.jpg` (1200×630) compose une photo du tableau ci-dessous, le titre de la page, « Placement-éthique.fr », la mention de risque ou la rubrique, et le crédit « Photo : auteur (Unsplash) ». Après l'ajout d'une page ou un changement de titre : `bun run og`, puis committer `public/og/` et `scripts/og/manifeste.json`. Sans cela, la page affiche l'image de l'accueil. Photos, mentions et remplacements : `scripts/og/regles.mjs`. Les photos à texte ou marque lisible et à architecture récente ne sont pas composées.
+
 | Fichier | Sujet | Auteur | Lieu indiqué | Page source |
 |---|---|---|---|---|
 | `eoliennes-horizon.webp` | Rangée d'éoliennes à l'horizon d'une plaine, sous un grand ciel | Karsten Würth | non indiqué | https://unsplash.com/photos/ZKWgoRUYuMk |

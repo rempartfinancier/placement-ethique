@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { balisesImagePartage } from "../lib/og";
 import { rejouerEnvoisEnAttente } from "../lib/envoi-fiable";
 import "../lib/leads-fiable";
 import "../components/LeadGate";
@@ -78,7 +79,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  head: ({ matches }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -100,16 +101,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Cabinet de gestion de patrimoine spécialisé en investissement éthique et responsable : ISR, ESG, labels décodés, assurance vie, PER, SCPI — sans greenwashing.",
       },
+      // Pas de twitter:title ni twitter:description : posés ici, ils écraseraient sur X
+      // ceux de chaque page. X reprend og:title et og:description.
       { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Placement-éthique.fr — L'investissement éthique, sans le vernis",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Cabinet de gestion de patrimoine spécialisé en investissement éthique et responsable : ISR, ESG, labels décodés, assurance vie, PER, SCPI — sans greenwashing.",
-      },
+      ...balisesImagePartage(matches[matches.length - 1]?.pathname ?? "/"),
     ],
     links: [
       {

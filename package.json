@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "start": "node app.js",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "og": "bun scripts/og/generer.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
