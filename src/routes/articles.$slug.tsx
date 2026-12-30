@@ -21,7 +21,6 @@ export const Route = createFileRoute("/articles/$slug")({
         { property: "og:description", content: a.excerpt },
         { property: "og:type", content: "article" },
         { property: "og:url", content: `https://placement-ethique.fr/articles/${a.slug}` },
-        { property: "og:image", content: imagePartageArticle(a) },
       ],
       links: [{ rel: "canonical", href: `https://placement-ethique.fr/articles/${a.slug}` }],
       scripts: [

@@ -114,7 +114,7 @@ export function photoArticle(slug: string, categorie: ArticleCategory): NomPhoto
   return parSlug[slug] ?? repli[categorie];
 }
 
-/** URL absolue de l'image de partage (`og:image`). */
+/** URL absolue de la photo de l'article (données structurées ; og:image : voir lib/og.ts). */
 export function imagePartageArticle(article: ArticleMeta): string {
   const chemin =
     article.image ?? `/images/photos/${photoArticle(article.slug, article.category)}.webp`;
